@@ -34,7 +34,7 @@ og song i hus og lund.
 Eit enkelt liv dei levde,
 før lagnads tunge stund.
 
-Det skjedde i dei dagar,
+Det hende i dei dagar,
 i nitten ått-og-førr.
 Frå skot og skremsel rømde dei,
 frå heimen sin mot sør.
