@@ -22,7 +22,7 @@ og bønner finn sin klang.
 I olivenlunden levde
 ein ganske vanleg mann.
 Dei gamle trea stelte han,
-og Hassans var hans namn.
+og Hassan var hans namn.
 
 Dei trea som han stelte
 har stått i mange år.
