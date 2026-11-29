@@ -53,5 +53,26 @@ class ArchiveBuildTests(unittest.TestCase):
             self.assertEqual((builder.DEST / 'arkiv.html').read_text(), 'Eksisterande kopi')
 
 
+class ConcurrentEditTests(unittest.TestCase):
+    def test_edit_during_build_is_never_overwritten(self):
+        spec = importlib.util.spec_from_file_location('bygg', ROOT / 'verktoy/bygg.py')
+        builder = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(builder)
+        with tempfile.TemporaryDirectory() as folder:
+            builder.ROOT = Path(folder)
+            (builder.ROOT / 'ballade').mkdir()
+            page = builder.ROOT / 'ballade/index.html'
+            original = '<h2>Last ned arkivet</h2><h2>Om materialet</h2>'
+            edited = '<h2>Om materialet</h2><h2>Last ned arkivet</h2>'
+            page.write_text(original)
+            (builder.ROOT / 'ballade/genererte-sider.json').write_text('{"retired": []}')
+            def edit_while_building(*args, **kwargs):
+                page.write_text(edited)
+            with patch.object(builder.subprocess, 'run', side_effect=edit_while_building), patch('sys.argv', ['bygg.py']):
+                with self.assertRaisesRegex(SystemExit, 'Endringane dine er bevarte'):
+                    builder.main()
+            self.assertEqual(page.read_text(), edited)
+
+
 if __name__ == '__main__':
     unittest.main()

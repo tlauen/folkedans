@@ -80,7 +80,8 @@ npm run test:browser
 
 Byggjekommandoen arbeider i ei mellombels mappe. Arkivkopi, søkedata,
 balladesider, songoversikt, toppmeny og kolofon blir bygde og kontrollerte før
-endra utdata blir kopierte tilbake. `--check` kontrollerer at ei isolert
+endra utdata blir kopierte tilbake. Dersom du redigerer kjeldefiler medan
+bygginga køyrer, stoppar ho utan å overskrive endringane dine. `--check` kontrollerer at ei isolert
 nybygging gir byte-identiske filer. Markørfila for den genererte arkivkopien
 er med i Git, slik at bygging òg fungerer i ein fersk klone. Ukjende mapper
 utan markør blir framleis ikkje overskrivne.
@@ -166,3 +167,12 @@ gruppelister, relevante tematiske underlister og søket, og rettar dei tomme
 overskriftene på oppskriftene. Originalmaterialet blir ikkje endra.
 `genererte-sider.json` registrerer òg adresser som uttrykkjeleg er tekne ut;
 bygginga fjernar berre desse genererte HTML-filene.
+
+## TSB-katalogen
+
+`ballade/tsb-katalog.pdf` er ei komprimert nedlastingsutgåve av den opplasta
+katalogen, med alle 332 sider og den søkbare teksten bevart. Den store
+originalfila med namnet `Jonsson_Bengt_R-The_Types_of_the_Scandinavian_Medieval_Ballad.pdf`
+er bevart lokalt og ignorert av Git og bygginga. Ho blir ikkje overskriven.
+Framsideteksten og rekkjefølgja på dei vanlege innhaldsbolkane blir redigerte
+direkte i `ballade/index.html`. Berre dei merkte fellesdelane blir genererte.

@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Bygg alt isolert, valider, og oppdater berre ferdige, endra utdata."""
 import argparse
+import hashlib
+import os
 import json
 from pathlib import Path
 import shutil
@@ -13,6 +15,8 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def ignored(directory, names):
     excluded = {'.git', 'node_modules', '__pycache__', '.DS_Store', '.venv', '_site'}
+    if Path(directory) == ROOT / 'ballade':
+        excluded.add('Jonsson_Bengt_R-The_Types_of_the_Scandinavian_Medieval_Ballad.pdf')
     if Path(directory) == ROOT / 'balladearkiv':
         return [name for name in names if name not in {'balladearkivet', 'balladearkivet.zip'} and not name.endswith('.py')]
     return [name for name in names if name in excluded]
@@ -25,10 +29,33 @@ def outputs(root):
     return sorted({path.relative_to(root) for path in files if path.is_file()})
 
 
+
+def input_snapshot():
+    """Registrer redigerbare kjelder utan å lese store nedlastingsfiler."""
+    snapshot = {}
+    extensions = {'.html', '.json', '.py', '.md', '.css', '.js', '.txt', '.yml', '.yaml'}
+    for directory, folders, names in os.walk(ROOT):
+        skipped = set(ignored(directory, folders + names))
+        folders[:] = [name for name in folders if name not in skipped]
+        for name in names:
+            path = Path(directory) / name
+            if name in skipped or path.suffix not in extensions:
+                continue
+            snapshot[path.relative_to(ROOT)] = hashlib.sha256(path.read_bytes()).digest()
+    return snapshot
+
+
+def ensure_unchanged(before):
+    after = input_snapshot()
+    changed = sorted(path for path in before.keys() | after.keys() if before.get(path) != after.get(path))
+    if changed:
+        raise SystemExit('Filer vart endra medan bygginga køyrde. Endringane dine er bevarte; bygg på nytt:\n' + '\n'.join(map(str, changed[:30])))
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true', help='Kontroller at innsjeka utdata er oppdaterte, utan å endre filer.')
     args = parser.parse_args()
+    before = input_snapshot()
     with tempfile.TemporaryDirectory(prefix='folkedans-bygg-') as directory:
         stage = Path(directory) / 'folkedans'
         shutil.copytree(ROOT, stage, ignore=ignored)
@@ -42,6 +69,8 @@ def main():
                 raise SystemExit('Genererte filer er utdaterte. Køyr python3 verktoy/bygg.py:\n' + '\n'.join(map(str, changed[:30])))
             print('OK: isolert gjenbygging er byte-identisk.')
             return
+        # Ikkje skriv ein gammal arbeidskopi over samtidige redigeringar.
+        ensure_unchanged(before)
         # Alle byggjesteg og kontrollar er ferdige før arbeidskopien blir rørt.
         for relative in changed:
             destination = ROOT / relative
