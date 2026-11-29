@@ -11,7 +11,6 @@
 .ballade-tekst { overflow-wrap: anywhere; }
 .ballade-tekst table { border-collapse: collapse; max-width: 100%; font: inherit; }
 .ballade-tekst td, .ballade-tekst th { padding: .35rem .6rem; vertical-align: top; }
-.ballade-tekst font { font: inherit; color: inherit; }
 .ballade-tekst refreng { font-style: italic; }
 .ballade-tekst img { max-width: 100%; height: auto; }
 .ballade-rulle { overflow-x: auto; }

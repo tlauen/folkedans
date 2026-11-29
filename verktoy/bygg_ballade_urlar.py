@@ -67,6 +67,15 @@ def render(path):
     doc = BeautifulSoup((root / 'arkiv' / display_path).read_text(), 'html.parser')
     for tag in doc.select('script,style,link,meta,base,iframe,object,embed,form'):
         tag.decompose()
+    # Fontformatering høyrer til i CSS; behald all tekst og nestla innhald.
+    for font in doc.find_all('font'):
+        font.unwrap()
+    if path.startswith('lister/'):
+        # Feilplasserte komma utanfor tabellceller blir flytta framfor tabellen
+        # av nettlesaren. Fjern berre slike lause komma i registra.
+        for text in list(doc.find_all(string=True)):
+            if text.parent.name in {'table', 'thead', 'tbody', 'tfoot', 'tr'} and text.strip() == ',':
+                text.extract()
     for img in doc.find_all('img'):
         if re.search(r'dp_vign|bull_rust', img.get('src', ''), re.I):
             parent = img.parent
