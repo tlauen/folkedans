@@ -9,6 +9,7 @@ from html import escape
 from bs4 import BeautifulSoup, Doctype
 from ballade_tillegg import additions, supplement_register
 from geografi import collect, navigation
+from personregister import navigation as person_navigation
 
 root = Path(__file__).resolve().parents[1] / 'ballade'
 data = json.loads((root / 'sok.json').read_text())
@@ -137,6 +138,7 @@ def render(path):
     content = ''.join(str(child) for child in body.contents if not isinstance(child, Doctype))
     if path in geo_by_source:
         content += navigation(geo_by_source[path])
+        content += person_navigation(root.parent, geo_by_source[path])
     content += ('<p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a>'
                 '<a href="' + escape(source_url, quote=True) + '">Vis denne sida i historisk utgåve</a></p>')
     own = next((item for item in data['titles'] if item['path'] == path), None)

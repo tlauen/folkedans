@@ -37,7 +37,7 @@ const csv = require('papaparse').unparse([
     page.on('pageerror', error => errors.push(error.message));
     for (const viewport of [{width:1440,height:900},{width:390,height:844}]) {
       await page.setViewportSize(viewport);
-      for (const url of ['/ballade/geografi/','/ballade/geografi/telemark/','/ballade/geografi/telemark/kviteseid/','/ballade/gruppe/naturmytiske/','/ballade/agnete_og_havmannen/variant1/','/song/kark/','/innhald/','/bilbokvadi/','/kjelder/','/']) {
+      for (const url of ['/ballade/oppskrivarar/','/ballade/songarar/','/ballade/kjelder/','/ballade/geografi/','/ballade/geografi/telemark/','/ballade/geografi/telemark/kviteseid/','/ballade/gruppe/naturmytiske/','/ballade/agnete_og_havmannen/variant1/','/song/kark/','/innhald/','/bilbokvadi/','/kjelder/','/']) {
         console.log(viewport.width + ' px: ' + url);
         const firstRequest = requests.length;
         await page.goto('https://local.test' + url);
@@ -45,6 +45,14 @@ const csv = require('papaparse').unparse([
         assert.equal(await page.locator('#årstal').textContent(),String(new Date().getFullYear()));
         assert.equal(await page.evaluate(() => document.body.scrollWidth > innerWidth), false, url);
         assert(!requests.slice(firstRequest).some(url => /sok(?:-titlar)?\.json|urlar\.json/.test(url)), url);
+        if (['/ballade/oppskrivarar/','/ballade/songarar/','/ballade/kjelder/'].includes(url)) {
+          assert(await page.locator('#register-liste li').count() > 10);
+          await page.locator('#register-filter').fill('xyz-ingen-treff');
+          assert.equal(await page.locator('#register-liste li:visible').count(), 0);
+          await page.locator('#register-filter').fill('');
+          await page.locator('#register-liste a').first().click();
+          assert(await page.locator('[data-oppskrift]').count() > 0);
+        }
         if (url === '/bilbokvadi/') assert.equal(await page.locator('#bilbokvadi-liste li').count(),9);
         if (url === '/ballade/gruppe/naturmytiske/' && viewport.width === 390) {
           assert(await page.locator('.ballade-rulle').evaluate(node => node.scrollWidth > node.clientWidth));
@@ -90,6 +98,8 @@ const csv = require('papaparse').unparse([
     assert.equal(await plain.locator('#ballade-lesar h1').textContent(),'Naturmytiske balladar');
     await plain.goto('https://local.test/ballade/geografi/');
     assert.equal(await plain.locator('#ballade-lesar h1').textContent(),'Geografisk register');
+    await plain.goto('https://local.test/ballade/songarar/');
+    assert(await plain.locator('#register-liste a').count() > 100);
     await offline.close();
     assert.deepEqual(errors,[]);
     if (process.env.FOLKEDANS_SCREENSHOT) {
