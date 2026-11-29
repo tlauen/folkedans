@@ -9,35 +9,48 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../stilar/hovud.css">
+  <link rel="stylesheet" href="ballade.css">
 </head>
 <body>
   <div id="topp-include"></div>
   <main class="omslag">
+    <nav class="brodsmular" aria-label="Brødsmular"><ol id="brodsmular"><li><a href="/">Heim</a></li><li aria-current="page">Balladearkivet</li></ol></nav>
     <article class="kort">
+      <form class="ballade-sok" id="ballade-sok" role="search">
+        <label for="ballade-sporsmal">Søk etter balladetittel eller TSB-nummer</label>
+        <input type="search" id="ballade-sporsmal" name="q" placeholder="Til dømes Bendik eller A 047" autocomplete="off">
+        <button type="submit">Søk</button>
+      </form>
+      <p id="sok-status" role="status" aria-live="polite"></p>
+      <section id="sok-resultat" hidden aria-label="Søkeresultat"></section>
+      <div id="ballade-lesar" class="ballade-tekst" hidden></div>
+      <div id="ballade-framside">
       <h1>Balladearkivet</h1>
       <p>Norske balladar med tekstar, variantar og kjeldeopplysningar frå Balladearkivet 1997 ved Dokumentasjonsprosjektet, Universitetet i Oslo.</p>
       <p>Her finn du 3 714 balladeoppskrifter med tilhøyrande fotnotar. Same ballade kan finnast i fleire variantar, etter ulike songarar og oppskrifter.</p>
       <h2>Finn ein ballade</h2>
       <ul>
-        <li><a href="/ballade/arkiv/lister/alfatitler.html">Alfabetisk register over balladetitlar</a></li>
-        <li><a href="/ballade/arkiv/lister/tsbtitler.html">Register etter TSB-nummer</a></li>
-        <li><a href="/ballade/arkiv/lister/tema_titler/tsb_tema.html">Tematisk oversyn</a></li>
+        <li><a href="/ballade/?side=lister/alfatitler.html">Alfabetisk register over balladetitlar</a></li>
+        <li><a href="/ballade/?side=lister/tsbtitler.html">Register etter TSB-nummer</a></li>
+        <li><a href="/ballade/?side=lister/tema_titler/tsb_tema.html">Tematisk oversyn</a></li>
       </ul>
       <h2>Hovudgrupper</h2>
       <ul>
-        <li><a href="/ballade/arkiv/lister/tsbalfa_titler/titler_a.html">Naturmytiske balladar</a></li>
-        <li><a href="/ballade/arkiv/lister/tsbalfa_titler/titler_b.html">Legendeviser</a></li>
-        <li><a href="/ballade/arkiv/lister/tsbalfa_titler/titler_c.html">Historiske balladar</a></li>
-        <li><a href="/ballade/arkiv/lister/tsbalfa_titler/titler_d.html">Riddarballadar</a></li>
-        <li><a href="/ballade/arkiv/lister/tsbalfa_titler/titler_e.html">Kjempe- og trollballadar</a></li>
-        <li><a href="/ballade/arkiv/lister/tsbalfa_titler/titler_f.html">Skjemteballadar</a></li>
+        <li><a href="/ballade/?side=lister/tsbalfa_titler/titler_a.html">Naturmytiske balladar</a></li>
+        <li><a href="/ballade/?side=lister/tsbalfa_titler/titler_b.html">Legendeviser</a></li>
+        <li><a href="/ballade/?side=lister/tsbalfa_titler/titler_c.html">Historiske balladar</a></li>
+        <li><a href="/ballade/?side=lister/tsbalfa_titler/titler_d.html">Riddarballadar</a></li>
+        <li><a href="/ballade/?side=lister/tsbalfa_titler/titler_e.html">Kjempe- og trollballadar</a></li>
+        <li><a href="/ballade/?side=lister/tsbalfa_titler/titler_f.html">Skjemteballadar</a></li>
       </ul>
       <h2>Om materialet</h2>
-      <p>Arkivet er ein kopi av dei tilsendte arkivfilene. Balladetekstane og registra har behalde den opphavlege utsjånaden. Nokre lenkjer til eldre hjelpesider og støttefiler manglar i materialet.</p>
-      <p><a href="/ballade/arkiv/om_ballpro/balpro.html">Les om tekstgrunnlaget</a> eller <a href="/ballade/arkiv/arkiv.html">opne den opphavlege framsida til arkivet</a>.</p>
+      <p>Arkivet er ein kopi av dei tilsendte arkivfilene. Balladetekstane blir viste med ny navigasjon. Kjeldeopplysningane er bevarte. Nokre lenkjer til eldre hjelpesider og støttefiler manglar i materialet.</p>
+      <p><a href="/ballade/?side=om_ballpro/balpro.html">Les om tekstgrunnlaget</a> eller <a href="/ballade/arkiv/arkiv.html">opne den opphavlege framsida til arkivet</a>.</p>
+      </div>
     </article>
   </main>
   <div id="kolofon-include"></div>
   <script src="../skript/inkluder.js"></script>
+  <script src="ballade.js" defer></script>
 </body>
 </html>

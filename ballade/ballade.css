@@ -1,0 +1,20 @@
+#topp-include { position: sticky; top: 0; z-index: 20; }
+.ballade-sok { display: flex; gap: .7rem; flex-wrap: wrap; margin: 1rem 0; }
+.ballade-sok label { width: 100%; font-weight: 600; }
+.ballade-sok input { font: inherit; padding: .7rem; border: 1px solid var(--farge-border-sterk); border-radius: 5px; flex: 1; min-width: 12rem; }
+.ballade-sok button { font: inherit; padding: .7rem 1rem; background: var(--farge-accent); color: white; border: 0; border-radius: 5px; cursor: pointer; }
+.brodsmular ol { display: flex; flex-wrap: wrap; list-style: none; padding: 0; gap: .5rem; font-size: .9rem; }
+.brodsmular li + li::before { content: '/'; margin-right: .5rem; color: var(--farge-mjuk-tekst); }
+.ballade-resultat { padding-left: 1.4rem; }
+.ballade-resultat li { margin: .8rem 0; }
+.ballade-resultat small { display: block; color: var(--farge-mjuk-tekst); }
+.ballade-tekst { overflow-wrap: anywhere; }
+.ballade-tekst table { border-collapse: collapse; max-width: 100%; font: inherit; }
+.ballade-tekst td, .ballade-tekst th { padding: .35rem .6rem; vertical-align: top; }
+.ballade-tekst font { font: inherit; color: inherit; }
+.ballade-tekst refreng { font-style: italic; }
+.ballade-tekst img { max-width: 100%; height: auto; }
+.ballade-rulle { overflow-x: auto; }
+.ballade-tekst h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); }
+.ballade-verktoy { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1rem 0 1.5rem; }
+[hidden] { display: none !important; }
