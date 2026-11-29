@@ -1,6 +1,6 @@
 (() => {
   // Endre denne når du har oppdatert topp/kolofon og vil tvinge refresh i Safari
-  const INC_VERSJON = "2026-03-05-2";
+  const INC_VERSJON = "2026-11-29-ballade";
   const DEV_NO_CACHE = false; // set true berre under testing
   const scriptSrc = document.currentScript?.src || "skript/inkluder.js";
   const scriptUrl = new URL(scriptSrc, window.location.href);
@@ -88,6 +88,7 @@
       { prefix: "innhald", nav: "innhald" },  // /innhald
       { prefix: "song/",   nav: "innhald" },  // /song/...
       { prefix: "pdf/",    nav: "innhald" },  // /pdf/...
+      { prefix: "ballade", nav: "ballade" },
       { prefix: "kjelder", nav: "kjelder" },  // /kjelder
       { prefix: "om",      nav: "om" }        // /om  
     ];

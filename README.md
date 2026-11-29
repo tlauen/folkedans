@@ -79,3 +79,9 @@ Repoet er sett opp for **GitHub Pages**.
 ## Lisens
 
 Sjå [LICENSE](LICENSE).
+
+## Balladearkivet
+
+`ballade/index.html` er inngangssida på `/ballade/`. `ballade/arkiv/` inneheld den lokale kopien av Balladearkivet 1997, med opphavleg utsjånad. Dei 9 092 filene er kopierte frå `../balladearkiv/nettstad/` (utan byggjemarkøren); kjelda er den tilsendte mappa `../balladearkiv/balladearkivet/`, og lenkjer og teiknsett er tilpassa av `bygg_lokalt.py` i det prosjektet. Dei ti kjende manglande støttefil-lenkjene er dokumenterte i `../balladearkiv/lokal-kontroll.json`.
+
+Inngangssida brukar felles toppmeny og stilark. Arkivsidene brukar relative lenkjer og kan også lesast direkte frå disk. Endringar i kjeldematerialet må byggjast i balladearkiv-prosjektet før den genererte arkivmappa blir kopiert på nytt. Oppdatering av `ballade/index.html` blir gjort her.
