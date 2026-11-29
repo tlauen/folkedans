@@ -1,9 +1,12 @@
-"""Bygg statiske inngangssider og URL-kart frå det historiske arkivet."""
+"""Bygg ferdige HTML-sider og URL-kart (krev beautifulsoup4)."""
 import json
 import re
 import unicodedata
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
+from html import escape
+
+from bs4 import BeautifulSoup
 
 root = Path(__file__).resolve().parents[1] / 'ballade'
 data = json.loads((root / 'sok.json').read_text())
@@ -51,10 +54,74 @@ template = (root / 'index.html').read_text()
 for path, url in routes.items():
     template = template.replace('/ballade/?side=' + path, '/ballade/' + url + '/')
 (root / 'index.html').write_text(template)
+def render(path):
+    """Flytt arkivinnhaldet inn i sidemalen ved bygging, utan nettlesarskript."""
+    notes = path.replace('.html', '_fnote.html')
+    display_path = notes if notes in routes else path
+    source_url = '/ballade/arkiv/' + display_path
+    doc = BeautifulSoup((root / 'arkiv' / display_path).read_text(), 'html.parser')
+    for tag in doc.select('script,style,link,meta,base,iframe,object,embed,form'):
+        tag.decompose()
+    for img in doc.find_all('img'):
+        if re.search(r'dp_vign|bull_rust', img.get('src', ''), re.I):
+            parent = img.parent
+            img.decompose()
+            if parent.name == 'a' and not parent.get_text(strip=True) and not parent.contents:
+                parent.decompose()
+    for tag in doc.find_all(True):
+        for attr in list(tag.attrs):
+            if attr.startswith('on') or attr in {'style', 'bgcolor', 'color', 'face', 'size', 'width', 'height', 'align', 'valign', 'cellspacing', 'cellpadding', 'border'}:
+                del tag[attr]
+        for attr in ('href', 'src', 'background'):
+            if attr not in tag.attrs:
+                continue
+            url = urljoin(source_url, tag[attr])
+            parts = urlsplit(url)
+            if parts.scheme and parts.scheme not in {'http', 'https', 'mailto'}:
+                del tag[attr]
+                continue
+            if attr == 'href' and not parts.netloc and parts.path.startswith('/ballade/arkiv/') and parts.path.endswith('.html'):
+                target = parts.path.removeprefix('/ballade/arkiv/')
+                if target in {path, display_path}:
+                    url = '/ballade/' + routes[path] + '/#' + (parts.fragment or 'ballade-lesar')
+                elif target in routes:
+                    url = '/ballade/' + routes[target] + '/'
+                    if parts.fragment:
+                        url += '#' + parts.fragment
+            tag[attr] = url
+    heading = doc.find(['h2', 'h1'])
+    title = heading.get_text(strip=True) if heading else doc.title.get_text(strip=True) if doc.title else 'Balladearkivet'
+    if heading:
+        heading.name = 'h1'
+        heading.clear()
+        heading.string = title
+    for table in list(doc.find_all('table')):
+        wrapper = doc.new_tag('div', attrs={'class': 'ballade-rulle'})
+        table.wrap(wrapper)
+    body = doc.body or doc
+    if body is doc and doc.head:
+        doc.head.decompose()
+    content = ''.join(str(child) for child in body.contents)
+    content += ('<p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a>'
+                '<a href="' + escape(source_url, quote=True) + '">Vis denne sida i historisk utgåve</a></p>')
+    own = next((item for item in data['titles'] if item['path'] == path), None)
+    parents = data.get('parents', {}).get(path, [])
+    crumbs = '<li><a href="/">Heim</a></li><li><a href="/ballade/">Balladearkivet</a></li>'
+    if parents:
+        parent = parents[0]
+        crumbs += '<li><a href="/ballade/' + routes[parent['path']] + '/">' + escape(parent['title']) + '</a></li>'
+    crumbs += '<li aria-current="page">' + escape(own['title'] if own else title) + '</li>'
+    page = template.replace('<title>Balladearkivet – folkedans.net</title>', '<title>' + escape(title) + ' – Balladearkivet – folkedans.net</title>')
+    page = re.sub(r'(<ol id="brodsmular">).*?(</ol>)', lambda m: m[1] + crumbs + m[2], page, flags=re.S)
+    page = page.replace('<div id="ballade-lesar" class="ballade-tekst" hidden></div>', '<div id="ballade-lesar" class="ballade-tekst">' + content + '</div>')
+    page = re.sub(r'      <div id="ballade-framside">.*?      </div>\n', '', page, flags=re.S)
+    return '\n'.join(line.rstrip() for line in page.split('\n'))
+
+
 for path, url in routes.items():
     if path.endswith('_fnote.html'):
         continue
     destination = root / url / 'index.html'
     destination.parent.mkdir(parents=True, exist_ok=True)
-    destination.write_text(template.replace('<body>', '<body data-arkivside="' + path + '">'))
-print(f'Bygde {len(set(routes.values()))} adresser.')
+    destination.write_text(render(path))
+print(f'Bygde {len(set(routes.values()))} ferdige HTML-sider.')

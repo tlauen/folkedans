@@ -1,6 +1,5 @@
 (async () => {
   const root = new URL('./', document.currentScript.src);
-  const archive = new URL('arkiv/', root);
   const front = document.getElementById('ballade-framside');
   const reader = document.getElementById('ballade-lesar');
   const results = document.getElementById('sok-resultat');
@@ -37,7 +36,7 @@
   // The reader can still display a page if the optional search index fails.
   index.catch(() => {});
   async function search(query) {
-    front.hidden = true; reader.hidden = true; results.hidden = false;
+    if (front) front.hidden = true; reader.hidden = true; results.hidden = false;
     results.replaceChildren(); breadcrumbs([{title: 'Søk'}]);
     status.textContent = 'Søkjer …';
     try {
@@ -56,72 +55,14 @@
         const meta = document.createElement('small'); meta.textContent = `${item.tsb.toUpperCase()} · ${item.variants}`; li.append(meta); list.append(li);
       }
       results.append(list);
-    } catch (error) { status.textContent = error.message + ' Du kan framleis bruke registra.'; front.hidden = false; }
+    } catch (error) { status.textContent = error.message + ' Du kan framleis bruke registra.'; if (front) front.hidden = false; else reader.hidden = false; }
   }
   document.getElementById('ballade-sok').addEventListener('submit', e => {
     e.preventDefault(); const query = input.value.trim(); const url = new URL(root);
     url.searchParams.set('q', query); history.pushState(null, '', url); search(query);
   });
   window.addEventListener('popstate', () => location.reload());
-  async function show(path) {
-    front.hidden = true; reader.hidden = false; status.textContent = 'Lastar sida …';
-    try {
-      const notePath = path.replace('.html', '_fnote.html');
-      // Footnote files contain the complete text with inline notes and source details.
-      const displayPath = routes[notePath] ? notePath : path;
-      const source = new URL(displayPath, archive);
-      if (!source.href.startsWith(archive.href) || !source.pathname.endsWith('.html') || source.search || source.hash) throw Error('Ugyldig arkivadresse.');
-      const response = await fetch(source);
-      if (!response.ok) throw Error('Denne sida finst ikkje i den lokale arkivkopien.');
-      const doc = new DOMParser().parseFromString(await response.text(), 'text/html');
-      doc.querySelectorAll('script,style,link,meta,base,iframe,object,embed,form').forEach(el => el.remove());
-      doc.querySelectorAll('img').forEach(img => {
-        if (/dp_vign|bull_rust/i.test(img.getAttribute('src') || '')) {
-          const parent = img.parentElement;
-          img.remove();
-          if (parent?.tagName === 'A' && !parent.textContent.trim() && !parent.children.length) parent.remove();
-        }
-      });
-      doc.querySelectorAll('*').forEach(el => {
-        for (const attr of [...el.attributes]) {
-          if (/^on/i.test(attr.name) || ['style','bgcolor','color','face','size','width','height','align','valign','cellspacing','cellpadding','border'].includes(attr.name)) el.removeAttribute(attr.name);
-        }
-        for (const attr of ['href','src','background']) {
-          if (!el.hasAttribute(attr)) continue;
-          const value = el.getAttribute(attr);
-          const url = new URL(value, source);
-          if (!['http:', 'https:', 'mailto:'].includes(url.protocol)) { el.removeAttribute(attr); continue; }
-          if (attr === 'href' && url.href.startsWith(archive.href) && url.pathname.endsWith('.html')) {
-            const target = url.pathname.slice(archive.pathname.length);
-            if (target === displayPath || target === path) el.setAttribute(attr, url.hash || '#ballade-lesar');
-            else el.setAttribute(attr, route(target, url.hash));
-          } else el.setAttribute(attr, url.href);
-        }
-      });
-      const heading = doc.querySelector('h2,h1');
-      const title = heading?.textContent.trim() || doc.title || 'Balladearkivet';
-      if (heading) {
-        const h1 = doc.createElement('h1'); h1.textContent = title; heading.replaceWith(h1);
-      }
-      reader.replaceChildren(...doc.body.childNodes);
-      reader.querySelectorAll('table').forEach(table => { const wrap = document.createElement('div'); wrap.className = 'ballade-rulle'; table.before(wrap); wrap.append(table); });
-      const tools = document.createElement('p'); tools.className = 'ballade-verktoy';
-      tools.append(link('Til balladearkivet', root), link('Vis denne sida i historisk utgåve', source)); reader.append(tools);
-      const data = await index.catch(() => null);
-      const own = data?.titles.find(item => item.path === path);
-      const parent = data?.parents[path]?.[0];
-      const items = parent ? [{title: parent.title, path: parent.path}] : [];
-      if (path.endsWith('_fnote.html')) items.push({title: 'Balladetekst', path: path.replace('_fnote.html','.html')});
-      items.push({title: path.endsWith('_fnote.html') ? 'Fotnotar og opplysningar' : own?.title || title});
-      breadcrumbs(items); document.title = `${title} – Balladearkivet – folkedans.net`; status.textContent = '';
-      if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
-    } catch (error) {
-      status.textContent = error.message;
-      reader.replaceChildren(link('Tilbake til balladearkivet', root));
-      breadcrumbs([{title:'Sida kunne ikkje lastast'}]);
-    }
-  }
-  const path = document.body.dataset.arkivside;
-  if (path) show(path);
-  else if (params.has('q')) { input.value = params.get('q'); search(input.value); }
+  if (params.has('side') && routes[params.get('side')]) {
+    location.replace(route(params.get('side'), location.hash));
+  } else if (params.has('q')) { input.value = params.get('q'); search(input.value); }
 })();
