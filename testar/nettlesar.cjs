@@ -37,7 +37,7 @@ const csv = require('papaparse').unparse([
     page.on('pageerror', error => errors.push(error.message));
     for (const viewport of [{width:1440,height:900},{width:390,height:844}]) {
       await page.setViewportSize(viewport);
-      for (const url of ['/ballade/gruppe/naturmytiske/','/ballade/agnete_og_havmannen/variant1/','/song/kark/','/innhald/','/bilbokvadi/','/kjelder/','/']) {
+      for (const url of ['/ballade/geografi/','/ballade/geografi/telemark/','/ballade/geografi/telemark/kviteseid/','/ballade/gruppe/naturmytiske/','/ballade/agnete_og_havmannen/variant1/','/song/kark/','/innhald/','/bilbokvadi/','/kjelder/','/']) {
         console.log(viewport.width + ' px: ' + url);
         const firstRequest = requests.length;
         await page.goto('https://local.test' + url);
@@ -69,6 +69,10 @@ const csv = require('papaparse').unparse([
     await page.goto('https://local.test/ballade/sivard_snarensvend/variant1/');
     assert.equal(await page.locator('#ballade-lesar h1').textContent(),'Sivard Snarensvend');
     assert(await page.locator('#ballade-lesar').isVisible());
+    await page.goto('https://local.test/ballade/agnete_og_havmannen/variant1/');
+    await page.locator('.ballade-geografi a').last().click();
+    assert((await page.locator('#ballade-lesar h1').textContent()).includes('Kviteseid'));
+    assert(await page.locator('a[href="/ballade/agnete_og_havmannen/variant1/"]').count());
     // Navigasjon og songoversikt skal finnast også når JavaScript er av.
     const offline = await browser.newContext({javaScriptEnabled:false});
     await offline.route('**/*', async route => {
@@ -84,6 +88,8 @@ const csv = require('papaparse').unparse([
     assert(await plain.locator('nav.toppmeny').isVisible());
     await plain.goto('https://local.test/ballade/gruppe/naturmytiske/');
     assert.equal(await plain.locator('#ballade-lesar h1').textContent(),'Naturmytiske balladar');
+    await plain.goto('https://local.test/ballade/geografi/');
+    assert.equal(await plain.locator('#ballade-lesar h1').textContent(),'Geografisk register');
     await offline.close();
     assert.deepEqual(errors,[]);
     if (process.env.FOLKEDANS_SCREENSHOT) {

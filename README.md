@@ -176,3 +176,17 @@ originalfila med namnet `Jonsson_Bengt_R-The_Types_of_the_Scandinavian_Medieval_
 er bevart lokalt og ignorert av Git og bygginga. Ho blir ikkje overskriven.
 Framsideteksten og rekkjefølgja på dei vanlege innhaldsbolkane blir redigerte
 direkte i `ballade/index.html`. Berre dei merkte fellesdelane blir genererte.
+
+## Geografisk register
+
+`verktoy/bygg_geografi.py` byggjer `ballade/geografi/` frå stadfelta i dei
+opphavlege oppskriftene. Registeret har områdeoversyn, stadlister og lenkjer til
+kvar oppskrift. Variantsidene har lenkjer tilbake til sitt geografiske register.
+Originalstadteksten blir alltid vist i lista.
+
+`verktoy/geografi.py` samordnar teiknsetjing og nokre dokumenterte stavemåtar,
+men tilordnar ikkje einslege stadnamn til eit fylke ved gissing. Historiske
+fylkesnamn og uttrykkjelege område frå kjelda er brukte; ukjende, usikre og
+samansette stadopplysningar har eigne samlingar. `geografi/oversyn.json` held
+oversikt over utdata og teljingar. Testane kontrollerer at kvar oppskrift finst
+nøyaktig éin gong i stadlistene, og at originale stadtekstar blir bevarte.

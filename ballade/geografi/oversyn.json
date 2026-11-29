@@ -1,0 +1,3122 @@
+{
+  "total": 3714,
+  "regions": [
+    {
+      "name": "Akershus",
+      "url": "/ballade/geografi/akershus/",
+      "count": 18,
+      "places": [
+        {
+          "name": "Asker, Lier",
+          "url": "/ballade/geografi/akershus/asker_lier/",
+          "count": 1
+        },
+        {
+          "name": "Aurskog",
+          "url": "/ballade/geografi/akershus/aurskog/",
+          "count": 1
+        },
+        {
+          "name": "Aurskog, Romerike",
+          "url": "/ballade/geografi/akershus/aurskog_romerike/",
+          "count": 1
+        },
+        {
+          "name": "Billingstad, Asker",
+          "url": "/ballade/geografi/akershus/billingstad_asker/",
+          "count": 1
+        },
+        {
+          "name": "Eidsvoll",
+          "url": "/ballade/geografi/akershus/eidsvoll/",
+          "count": 1
+        },
+        {
+          "name": "Feiring",
+          "url": "/ballade/geografi/akershus/feiring/",
+          "count": 3
+        },
+        {
+          "name": "Gjerdrum",
+          "url": "/ballade/geografi/akershus/gjerdrum/",
+          "count": 1
+        },
+        {
+          "name": "Maridalen",
+          "url": "/ballade/geografi/akershus/maridalen/",
+          "count": 2
+        },
+        {
+          "name": "Nes",
+          "url": "/ballade/geografi/akershus/nes/",
+          "count": 1
+        },
+        {
+          "name": "Sørkedalen",
+          "url": "/ballade/geografi/akershus/sorkedalen/",
+          "count": 1
+        },
+        {
+          "name": "Sørkedalen, (Ringerike)",
+          "url": "/ballade/geografi/akershus/sorkedalen_ringerike/",
+          "count": 1
+        },
+        {
+          "name": "Sørum",
+          "url": "/ballade/geografi/akershus/sorum/",
+          "count": 1
+        },
+        {
+          "name": "Sørum, Romerike",
+          "url": "/ballade/geografi/akershus/sorum_romerike/",
+          "count": 1
+        },
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/akershus/utan_naerare_stad/",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "Aust-Agder",
+      "url": "/ballade/geografi/aust_agder/",
+      "count": 154,
+      "places": [
+        {
+          "name": "(Hovden), Bykle",
+          "url": "/ballade/geografi/aust_agder/hovden_bykle/",
+          "count": 4
+        },
+        {
+          "name": "Austad i Bygland",
+          "url": "/ballade/geografi/aust_agder/austad_i_bygland/",
+          "count": 1
+        },
+        {
+          "name": "Austad, Bygland",
+          "url": "/ballade/geografi/aust_agder/austad_bygland/",
+          "count": 3
+        },
+        {
+          "name": "Austad, Bygland, Setesdal",
+          "url": "/ballade/geografi/aust_agder/austad_bygland_setesdal/",
+          "count": 3
+        },
+        {
+          "name": "Austad, Setesdal",
+          "url": "/ballade/geografi/aust_agder/austad_setesdal/",
+          "count": 1
+        },
+        {
+          "name": "Bygland",
+          "url": "/ballade/geografi/aust_agder/bygland/",
+          "count": 34
+        },
+        {
+          "name": "Bygland, (Austad)",
+          "url": "/ballade/geografi/aust_agder/bygland_austad/",
+          "count": 1
+        },
+        {
+          "name": "Bygland, Setedsdal",
+          "url": "/ballade/geografi/aust_agder/bygland_setedsdal/",
+          "count": 1
+        },
+        {
+          "name": "Bygland, Setesdal",
+          "url": "/ballade/geografi/aust_agder/bygland_setesdal/",
+          "count": 7
+        },
+        {
+          "name": "Bykle",
+          "url": "/ballade/geografi/aust_agder/bykle/",
+          "count": 37
+        },
+        {
+          "name": "Bykle Setesdal",
+          "url": "/ballade/geografi/aust_agder/bykle_setesdal_e1996968/",
+          "count": 1
+        },
+        {
+          "name": "Bykle, Setedal",
+          "url": "/ballade/geografi/aust_agder/bykle_setedal/",
+          "count": 1
+        },
+        {
+          "name": "Bykle, Setesdal",
+          "url": "/ballade/geografi/aust_agder/bykle_setesdal_73208301/",
+          "count": 14
+        },
+        {
+          "name": "Bykle, Valle, Setesdal",
+          "url": "/ballade/geografi/aust_agder/bykle_valle_setesdal/",
+          "count": 2
+        },
+        {
+          "name": "Bykle,Setesdal",
+          "url": "/ballade/geografi/aust_agder/bykle_setesdal_45f057ff/",
+          "count": 1
+        },
+        {
+          "name": "Evje",
+          "url": "/ballade/geografi/aust_agder/evje/",
+          "count": 1
+        },
+        {
+          "name": "Frøyrak, Bygland",
+          "url": "/ballade/geografi/aust_agder/froyrak_bygland/",
+          "count": 1
+        },
+        {
+          "name": "Gjøvdal",
+          "url": "/ballade/geografi/aust_agder/gjovdal/",
+          "count": 1
+        },
+        {
+          "name": "Grungedal",
+          "url": "/ballade/geografi/aust_agder/grungedal/",
+          "count": 1
+        },
+        {
+          "name": "Hylestad",
+          "url": "/ballade/geografi/aust_agder/hylestad/",
+          "count": 1
+        },
+        {
+          "name": "Iveland",
+          "url": "/ballade/geografi/aust_agder/iveland/",
+          "count": 1
+        },
+        {
+          "name": "Lillesand",
+          "url": "/ballade/geografi/aust_agder/lillesand/",
+          "count": 2
+        },
+        {
+          "name": "Moland",
+          "url": "/ballade/geografi/aust_agder/moland/",
+          "count": 1
+        },
+        {
+          "name": "Rysstad, Valle",
+          "url": "/ballade/geografi/aust_agder/rysstad_valle/",
+          "count": 1
+        },
+        {
+          "name": "Setesdal",
+          "url": "/ballade/geografi/aust_agder/setesdal/",
+          "count": 14
+        },
+        {
+          "name": "Sirdal",
+          "url": "/ballade/geografi/aust_agder/sirdal/",
+          "count": 1
+        },
+        {
+          "name": "Skåmedal, Bygland, Setesdal",
+          "url": "/ballade/geografi/aust_agder/skamedal_bygland_setesdal/",
+          "count": 5
+        },
+        {
+          "name": "Tovdal",
+          "url": "/ballade/geografi/aust_agder/tovdal/",
+          "count": 1
+        },
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/aust_agder/utan_naerare_stad/",
+          "count": 1
+        },
+        {
+          "name": "Valle",
+          "url": "/ballade/geografi/aust_agder/valle/",
+          "count": 2
+        },
+        {
+          "name": "Valle, Setesdal",
+          "url": "/ballade/geografi/aust_agder/valle_setesdal/",
+          "count": 2
+        },
+        {
+          "name": "Åmli",
+          "url": "/ballade/geografi/aust_agder/amli/",
+          "count": 5
+        },
+        {
+          "name": "Åmli, Lisle, Tovdal",
+          "url": "/ballade/geografi/aust_agder/amli_lisle_tovdal/",
+          "count": 1
+        },
+        {
+          "name": "Åseral",
+          "url": "/ballade/geografi/aust_agder/aseral/",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Buskerud",
+      "url": "/ballade/geografi/buskerud/",
+      "count": 13,
+      "places": [
+        {
+          "name": "Eggedal",
+          "url": "/ballade/geografi/buskerud/eggedal/",
+          "count": 2
+        },
+        {
+          "name": "Eggedal, Sigdal",
+          "url": "/ballade/geografi/buskerud/eggedal_sigdal/",
+          "count": 1
+        },
+        {
+          "name": "Gol i Hallingdal",
+          "url": "/ballade/geografi/buskerud/gol_i_hallingdal/",
+          "count": 1
+        },
+        {
+          "name": "Gol, Hallingdal",
+          "url": "/ballade/geografi/buskerud/gol_hallingdal/",
+          "count": 1
+        },
+        {
+          "name": "Hallingdal",
+          "url": "/ballade/geografi/buskerud/hallingdal/",
+          "count": 1
+        },
+        {
+          "name": "Sigdal",
+          "url": "/ballade/geografi/buskerud/sigdal/",
+          "count": 5
+        },
+        {
+          "name": "Ål",
+          "url": "/ballade/geografi/buskerud/al/",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "Dalane",
+      "url": "/ballade/geografi/dalane/",
+      "count": 2,
+      "places": [
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/dalane/utan_naerare_stad/",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "Finnmark",
+      "url": "/ballade/geografi/finnmark/",
+      "count": 1,
+      "places": [
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/finnmark/utan_naerare_stad/",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Gudbrandsdalen",
+      "url": "/ballade/geografi/gudbrandsdalen/",
+      "count": 5,
+      "places": [
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/gudbrandsdalen/utan_naerare_stad/",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "Hallingdal",
+      "url": "/ballade/geografi/hallingdal/",
+      "count": 2,
+      "places": [
+        {
+          "name": "Aal",
+          "url": "/ballade/geografi/hallingdal/aal/",
+          "count": 1
+        },
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/hallingdal/utan_naerare_stad/",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Hardanger",
+      "url": "/ballade/geografi/hardanger/",
+      "count": 4,
+      "places": [
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/hardanger/utan_naerare_stad/",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "Hedmark",
+      "url": "/ballade/geografi/hedmark/",
+      "count": 31,
+      "places": [
+        {
+          "name": "(Skogbygda), Løten",
+          "url": "/ballade/geografi/hedmark/skogbygda_loten/",
+          "count": 2
+        },
+        {
+          "name": "Brandval",
+          "url": "/ballade/geografi/hedmark/brandval/",
+          "count": 6
+        },
+        {
+          "name": "Brandval, Solør",
+          "url": "/ballade/geografi/hedmark/brandval_solor/",
+          "count": 1
+        },
+        {
+          "name": "Brandvold",
+          "url": "/ballade/geografi/hedmark/brandvold/",
+          "count": 1
+        },
+        {
+          "name": "Eidskog",
+          "url": "/ballade/geografi/hedmark/eidskog/",
+          "count": 3
+        },
+        {
+          "name": "Grue",
+          "url": "/ballade/geografi/hedmark/grue/",
+          "count": 5
+        },
+        {
+          "name": "Grue, Solør",
+          "url": "/ballade/geografi/hedmark/grue_solor/",
+          "count": 1
+        },
+        {
+          "name": "Hamar",
+          "url": "/ballade/geografi/hedmark/hamar/",
+          "count": 2
+        },
+        {
+          "name": "Hoff, Solør",
+          "url": "/ballade/geografi/hedmark/hoff_solor/",
+          "count": 1
+        },
+        {
+          "name": "Løten",
+          "url": "/ballade/geografi/hedmark/loten/",
+          "count": 4
+        },
+        {
+          "name": "Solør",
+          "url": "/ballade/geografi/hedmark/solor/",
+          "count": 1
+        },
+        {
+          "name": "søndre Osen, Trysil",
+          "url": "/ballade/geografi/hedmark/sondre_osen_trysil/",
+          "count": 1
+        },
+        {
+          "name": "Sør-Odal",
+          "url": "/ballade/geografi/hedmark/sor_odal/",
+          "count": 1
+        },
+        {
+          "name": "Trysil",
+          "url": "/ballade/geografi/hedmark/trysil/",
+          "count": 1
+        },
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/hedmark/utan_naerare_stad/",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Hordaland",
+      "url": "/ballade/geografi/hordaland/",
+      "count": 33,
+      "places": [
+        {
+          "name": "Alversund",
+          "url": "/ballade/geografi/hordaland/alversund/",
+          "count": 1
+        },
+        {
+          "name": "Halsnøy i Fjelberg",
+          "url": "/ballade/geografi/hordaland/halsnoy_i_fjelberg/",
+          "count": 1
+        },
+        {
+          "name": "Hardanger",
+          "url": "/ballade/geografi/hordaland/hardanger/",
+          "count": 6
+        },
+        {
+          "name": "Haus",
+          "url": "/ballade/geografi/hordaland/haus/",
+          "count": 4
+        },
+        {
+          "name": "Kinsarvik",
+          "url": "/ballade/geografi/hordaland/kinsarvik/",
+          "count": 1
+        },
+        {
+          "name": "Kvam",
+          "url": "/ballade/geografi/hordaland/kvam/",
+          "count": 1
+        },
+        {
+          "name": "Masfjord",
+          "url": "/ballade/geografi/hordaland/masfjord/",
+          "count": 1
+        },
+        {
+          "name": "Oppedal, Ullensvang",
+          "url": "/ballade/geografi/hordaland/oppedal_ullensvang/",
+          "count": 1
+        },
+        {
+          "name": "Stord",
+          "url": "/ballade/geografi/hordaland/stord/",
+          "count": 13
+        },
+        {
+          "name": "Ullensvang",
+          "url": "/ballade/geografi/hordaland/ullensvang/",
+          "count": 2
+        },
+        {
+          "name": "Voss",
+          "url": "/ballade/geografi/hordaland/voss/",
+          "count": 1
+        },
+        {
+          "name": "Øvre Eksingedal, Evanger",
+          "url": "/ballade/geografi/hordaland/ovre_eksingedal_evanger/",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Jæren",
+      "url": "/ballade/geografi/jaeren/",
+      "count": 1,
+      "places": [
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/jaeren/utan_naerare_stad/",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Kristiania",
+      "url": "/ballade/geografi/kristiania/",
+      "count": 3,
+      "places": [
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/kristiania/utan_naerare_stad/",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "Møre og Romsdal",
+      "url": "/ballade/geografi/more_og_romsdal/",
+      "count": 6,
+      "places": [
+        {
+          "name": "Hjørundfjord",
+          "url": "/ballade/geografi/more_og_romsdal/hjorundfjord/",
+          "count": 1
+        },
+        {
+          "name": "Nordmøre",
+          "url": "/ballade/geografi/more_og_romsdal/nordmore/",
+          "count": 1
+        },
+        {
+          "name": "Sunnmøre",
+          "url": "/ballade/geografi/more_og_romsdal/sunnmore/",
+          "count": 2
+        },
+        {
+          "name": "Todal, Surnadal",
+          "url": "/ballade/geografi/more_og_romsdal/todal_surnadal/",
+          "count": 1
+        },
+        {
+          "name": "Ålvundeid",
+          "url": "/ballade/geografi/more_og_romsdal/alvundeid/",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Nord-Trøndelag",
+      "url": "/ballade/geografi/nord_trondelag/",
+      "count": 3,
+      "places": [
+        {
+          "name": "Namdalseid",
+          "url": "/ballade/geografi/nord_trondelag/namdalseid/",
+          "count": 1
+        },
+        {
+          "name": "Sparbu",
+          "url": "/ballade/geografi/nord_trondelag/sparbu/",
+          "count": 1
+        },
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/nord_trondelag/utan_naerare_stad/",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Nordhordland",
+      "url": "/ballade/geografi/nordhordland/",
+      "count": 6,
+      "places": [
+        {
+          "name": "Haus",
+          "url": "/ballade/geografi/nordhordland/haus/",
+          "count": 1
+        },
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/nordhordland/utan_naerare_stad/",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "name": "Nordland",
+      "url": "/ballade/geografi/nordland/",
+      "count": 4,
+      "places": [
+        {
+          "name": "Dønna",
+          "url": "/ballade/geografi/nordland/donna/",
+          "count": 1
+        },
+        {
+          "name": "Søre Helgeland",
+          "url": "/ballade/geografi/nordland/sore_helgeland/",
+          "count": 1
+        },
+        {
+          "name": "Velfjord",
+          "url": "/ballade/geografi/nordland/velfjord/",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "Oppland",
+      "url": "/ballade/geografi/oppland/",
+      "count": 37,
+      "places": [
+        {
+          "name": "Bøverdal, Lom",
+          "url": "/ballade/geografi/oppland/boverdal_lom/",
+          "count": 1
+        },
+        {
+          "name": "Bøverdalen",
+          "url": "/ballade/geografi/oppland/boverdalen/",
+          "count": 2
+        },
+        {
+          "name": "Bøverdalen, Lom",
+          "url": "/ballade/geografi/oppland/boverdalen_lom/",
+          "count": 1
+        },
+        {
+          "name": "Dovre",
+          "url": "/ballade/geografi/oppland/dovre/",
+          "count": 1
+        },
+        {
+          "name": "Heidal",
+          "url": "/ballade/geografi/oppland/heidal/",
+          "count": 2
+        },
+        {
+          "name": "Kolbu",
+          "url": "/ballade/geografi/oppland/kolbu/",
+          "count": 1
+        },
+        {
+          "name": "Kvam i Fron",
+          "url": "/ballade/geografi/oppland/kvam_i_fron/",
+          "count": 1
+        },
+        {
+          "name": "Kvam i Nord-Fron",
+          "url": "/ballade/geografi/oppland/kvam_i_nord_fron/",
+          "count": 1
+        },
+        {
+          "name": "Kvikne, Nord-Fron",
+          "url": "/ballade/geografi/oppland/kvikne_nord_fron/",
+          "count": 1
+        },
+        {
+          "name": "Land",
+          "url": "/ballade/geografi/oppland/land/",
+          "count": 2
+        },
+        {
+          "name": "Lestja",
+          "url": "/ballade/geografi/oppland/lestja/",
+          "count": 1
+        },
+        {
+          "name": "Lom",
+          "url": "/ballade/geografi/oppland/lom/",
+          "count": 7
+        },
+        {
+          "name": "Nord-Aurdal, Valdres",
+          "url": "/ballade/geografi/oppland/nord_aurdal_valdres/",
+          "count": 1
+        },
+        {
+          "name": "Slidre",
+          "url": "/ballade/geografi/oppland/slidre/",
+          "count": 1
+        },
+        {
+          "name": "Slidre i Valdres",
+          "url": "/ballade/geografi/oppland/slidre_i_valdres/",
+          "count": 1
+        },
+        {
+          "name": "Slidre, Valdres",
+          "url": "/ballade/geografi/oppland/slidre_valdres/",
+          "count": 1
+        },
+        {
+          "name": "Valdres",
+          "url": "/ballade/geografi/oppland/valdres/",
+          "count": 8
+        },
+        {
+          "name": "Vang i Valdres",
+          "url": "/ballade/geografi/oppland/vang_i_valdres/",
+          "count": 1
+        },
+        {
+          "name": "Østre Gausdal",
+          "url": "/ballade/geografi/oppland/ostre_gausdal/",
+          "count": 1
+        },
+        {
+          "name": "Østre Slidre, Valdres",
+          "url": "/ballade/geografi/oppland/ostre_slidre_valdres/",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "Rogaland",
+      "url": "/ballade/geografi/rogaland/",
+      "count": 11,
+      "places": [
+        {
+          "name": "Bjerkrei(m)",
+          "url": "/ballade/geografi/rogaland/bjerkrei_m/",
+          "count": 1
+        },
+        {
+          "name": "Bjerkreim",
+          "url": "/ballade/geografi/rogaland/bjerkreim/",
+          "count": 2
+        },
+        {
+          "name": "Brattebø, Bjerkreim",
+          "url": "/ballade/geografi/rogaland/brattebo_bjerkreim/",
+          "count": 1
+        },
+        {
+          "name": "Heskestad",
+          "url": "/ballade/geografi/rogaland/heskestad/",
+          "count": 1
+        },
+        {
+          "name": "Heskestad i Dalarne",
+          "url": "/ballade/geografi/rogaland/heskestad_i_dalarne/",
+          "count": 1
+        },
+        {
+          "name": "Sokndal",
+          "url": "/ballade/geografi/rogaland/sokndal/",
+          "count": 4
+        },
+        {
+          "name": "Suldal",
+          "url": "/ballade/geografi/rogaland/suldal/",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Setesdal",
+      "url": "/ballade/geografi/setesdal/",
+      "count": 29,
+      "places": [
+        {
+          "name": "Austad",
+          "url": "/ballade/geografi/setesdal/austad/",
+          "count": 2
+        },
+        {
+          "name": "Austad, Byggland",
+          "url": "/ballade/geografi/setesdal/austad_byggland/",
+          "count": 1
+        },
+        {
+          "name": "Austad, Bygland",
+          "url": "/ballade/geografi/setesdal/austad_bygland/",
+          "count": 3
+        },
+        {
+          "name": "Bygland",
+          "url": "/ballade/geografi/setesdal/bygland/",
+          "count": 4
+        },
+        {
+          "name": "Bykle",
+          "url": "/ballade/geografi/setesdal/bykle/",
+          "count": 2
+        },
+        {
+          "name": "fraa Bygland",
+          "url": "/ballade/geografi/setesdal/fraa_bygland/",
+          "count": 1
+        },
+        {
+          "name": "Rysstad, Valle",
+          "url": "/ballade/geografi/setesdal/rysstad_valle/",
+          "count": 1
+        },
+        {
+          "name": "Skåmedal, Bygland",
+          "url": "/ballade/geografi/setesdal/skamedal_bygland/",
+          "count": 3
+        },
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/setesdal/utan_naerare_stad/",
+          "count": 11
+        },
+        {
+          "name": "Valle",
+          "url": "/ballade/geografi/setesdal/valle/",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Sogn og Fjordane",
+      "url": "/ballade/geografi/sogn_og_fjordane/",
+      "count": 6,
+      "places": [
+        {
+          "name": "Fjaler",
+          "url": "/ballade/geografi/sogn_og_fjordane/fjaler/",
+          "count": 1
+        },
+        {
+          "name": "Jølster",
+          "url": "/ballade/geografi/sogn_og_fjordane/jolster/",
+          "count": 1
+        },
+        {
+          "name": "Sunnfjord",
+          "url": "/ballade/geografi/sogn_og_fjordane/sunnfjord/",
+          "count": 1
+        },
+        {
+          "name": "Systran, Leikanger",
+          "url": "/ballade/geografi/sogn_og_fjordane/systran_leikanger/",
+          "count": 1
+        },
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/sogn_og_fjordane/utan_naerare_stad/",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "Solør",
+      "url": "/ballade/geografi/solor/",
+      "count": 4,
+      "places": [
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/solor/utan_naerare_stad/",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "Sunnfjord",
+      "url": "/ballade/geografi/sunnfjord/",
+      "count": 2,
+      "places": [
+        {
+          "name": "Førde",
+          "url": "/ballade/geografi/sunnfjord/forde/",
+          "count": 1
+        },
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/sunnfjord/utan_naerare_stad/",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Sunnhordland",
+      "url": "/ballade/geografi/sunnhordland/",
+      "count": 1,
+      "places": [
+        {
+          "name": "Stord",
+          "url": "/ballade/geografi/sunnhordland/stord/",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Sør-Trøndelag",
+      "url": "/ballade/geografi/sor_trondelag/",
+      "count": 2,
+      "places": [
+        {
+          "name": "Røros",
+          "url": "/ballade/geografi/sor_trondelag/roros/",
+          "count": 1
+        },
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/sor_trondelag/utan_naerare_stad/",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Telemark",
+      "url": "/ballade/geografi/telemark/",
+      "count": 2715,
+      "places": [
+        {
+          "name": "(Austnaa), Kviteseid",
+          "url": "/ballade/geografi/telemark/austnaa_kviteseid/",
+          "count": 1
+        },
+        {
+          "name": "(Eidsborg), Lårdal",
+          "url": "/ballade/geografi/telemark/eidsborg_lardal_8f49e9fe/",
+          "count": 1
+        },
+        {
+          "name": "(Fyresdal, ), Buffalo River, Minnesota, U.S.A",
+          "url": "/ballade/geografi/telemark/fyresdal_buffalo_river_minnesota_u_s_a/",
+          "count": 1
+        },
+        {
+          "name": "(Fyresdal, ), Buffalo River, Minnsota, USA",
+          "url": "/ballade/geografi/telemark/fyresdal_buffalo_river_minnsota_usa/",
+          "count": 1
+        },
+        {
+          "name": "(Høydalsmo), Lårdal",
+          "url": "/ballade/geografi/telemark/hoydalsmo_lardal_8e83147c/",
+          "count": 1
+        },
+        {
+          "name": "(Kolberg), Lårdal",
+          "url": "/ballade/geografi/telemark/kolberg_lardal/",
+          "count": 2
+        },
+        {
+          "name": "(Møsstrand), Tinn",
+          "url": "/ballade/geografi/telemark/mosstrand_tinn/",
+          "count": 1
+        },
+        {
+          "name": "(Seljord) Kviteseid",
+          "url": "/ballade/geografi/telemark/seljord_kviteseid_f76600ec/",
+          "count": 1
+        },
+        {
+          "name": "Aamaas, Drangedal",
+          "url": "/ballade/geografi/telemark/aamaas_drangedal/",
+          "count": 1
+        },
+        {
+          "name": "Aust-",
+          "url": "/ballade/geografi/telemark/aust/",
+          "count": 4
+        },
+        {
+          "name": "Borggren, Fyresdal",
+          "url": "/ballade/geografi/telemark/borggren_fyresdal/",
+          "count": 1
+        },
+        {
+          "name": "Borggrend, Fyresdal",
+          "url": "/ballade/geografi/telemark/borggrend_fyresdal/",
+          "count": 1
+        },
+        {
+          "name": "Brunkeberg",
+          "url": "/ballade/geografi/telemark/brunkeberg/",
+          "count": 3
+        },
+        {
+          "name": "Brunkeberg i Kviteseid",
+          "url": "/ballade/geografi/telemark/brunkeberg_i_kviteseid/",
+          "count": 1
+        },
+        {
+          "name": "Brunkeberg, Kviteseid",
+          "url": "/ballade/geografi/telemark/brunkeberg_kviteseid/",
+          "count": 17
+        },
+        {
+          "name": "Brunkebjerg, Kviteseid",
+          "url": "/ballade/geografi/telemark/brunkebjerg_kviteseid/",
+          "count": 1
+        },
+        {
+          "name": "Bukkegrend, Seljord",
+          "url": "/ballade/geografi/telemark/bukkegrend_seljord/",
+          "count": 1
+        },
+        {
+          "name": "Byrte, Mo",
+          "url": "/ballade/geografi/telemark/byrte_mo/",
+          "count": 1
+        },
+        {
+          "name": "Bø",
+          "url": "/ballade/geografi/telemark/bo/",
+          "count": 95
+        },
+        {
+          "name": "Bø, Eidsborg",
+          "url": "/ballade/geografi/telemark/bo_eidsborg/",
+          "count": 1
+        },
+        {
+          "name": "Bøherad",
+          "url": "/ballade/geografi/telemark/boherad/",
+          "count": 13
+        },
+        {
+          "name": "Bøle, Tinn",
+          "url": "/ballade/geografi/telemark/bole_tinn/",
+          "count": 1
+        },
+        {
+          "name": "Dalane i Kviteseid",
+          "url": "/ballade/geografi/telemark/dalane_i_kviteseid/",
+          "count": 1
+        },
+        {
+          "name": "Dalane, Kviteseid",
+          "url": "/ballade/geografi/telemark/dalane_kviteseid/",
+          "count": 3
+        },
+        {
+          "name": "Drangedal",
+          "url": "/ballade/geografi/telemark/drangedal/",
+          "count": 6
+        },
+        {
+          "name": "Eidsberg, Lårdal",
+          "url": "/ballade/geografi/telemark/eidsberg_lardal/",
+          "count": 5
+        },
+        {
+          "name": "Eidsborg",
+          "url": "/ballade/geografi/telemark/eidsborg/",
+          "count": 7
+        },
+        {
+          "name": "Eidsborg i Lårdal",
+          "url": "/ballade/geografi/telemark/eidsborg_i_lardal/",
+          "count": 3
+        },
+        {
+          "name": "Eidsborg, Laardal",
+          "url": "/ballade/geografi/telemark/eidsborg_laardal/",
+          "count": 3
+        },
+        {
+          "name": "Eidsborg, Lårdal",
+          "url": "/ballade/geografi/telemark/eidsborg_lardal_0d697523/",
+          "count": 57
+        },
+        {
+          "name": "Felland, Mo",
+          "url": "/ballade/geografi/telemark/felland_mo/",
+          "count": 1
+        },
+        {
+          "name": "Flatdal",
+          "url": "/ballade/geografi/telemark/flatdal/",
+          "count": 4
+        },
+        {
+          "name": "Flatdal, Seljord",
+          "url": "/ballade/geografi/telemark/flatdal_seljord_c685dc3e/",
+          "count": 17
+        },
+        {
+          "name": "Flatdal. Seljord",
+          "url": "/ballade/geografi/telemark/flatdal_seljord_750fc1fd/",
+          "count": 1
+        },
+        {
+          "name": "Flateland, Vinje",
+          "url": "/ballade/geografi/telemark/flateland_vinje/",
+          "count": 1
+        },
+        {
+          "name": "Froland",
+          "url": "/ballade/geografi/telemark/froland/",
+          "count": 1
+        },
+        {
+          "name": "Froland, Mo",
+          "url": "/ballade/geografi/telemark/froland_mo/",
+          "count": 4
+        },
+        {
+          "name": "Fyresdal",
+          "url": "/ballade/geografi/telemark/fyresdal/",
+          "count": 221
+        },
+        {
+          "name": "Fyresdal, f. i Skafså",
+          "url": "/ballade/geografi/telemark/fyresdal_f_i_skafsa/",
+          "count": 2
+        },
+        {
+          "name": "Fyresdal, Vrådal",
+          "url": "/ballade/geografi/telemark/fyresdal_vradal/",
+          "count": 1
+        },
+        {
+          "name": "Gjøvdal, Kviteseid",
+          "url": "/ballade/geografi/telemark/gjovdal_kviteseid/",
+          "count": 1
+        },
+        {
+          "name": "Gransherad",
+          "url": "/ballade/geografi/telemark/gransherad/",
+          "count": 6
+        },
+        {
+          "name": "Gransherred",
+          "url": "/ballade/geografi/telemark/gransherred/",
+          "count": 1
+        },
+        {
+          "name": "Grungedal",
+          "url": "/ballade/geografi/telemark/grungedal/",
+          "count": 1
+        },
+        {
+          "name": "Grungedal i Vinje",
+          "url": "/ballade/geografi/telemark/grungedal_i_vinje/",
+          "count": 2
+        },
+        {
+          "name": "Grungedal, Vinje",
+          "url": "/ballade/geografi/telemark/grungedal_vinje/",
+          "count": 29
+        },
+        {
+          "name": "Haukeli, Vinje",
+          "url": "/ballade/geografi/telemark/haukeli_vinje/",
+          "count": 2
+        },
+        {
+          "name": "Heddal",
+          "url": "/ballade/geografi/telemark/heddal/",
+          "count": 29
+        },
+        {
+          "name": "Heiddal",
+          "url": "/ballade/geografi/telemark/heiddal/",
+          "count": 1
+        },
+        {
+          "name": "Hjardal",
+          "url": "/ballade/geografi/telemark/hjardal/",
+          "count": 1
+        },
+        {
+          "name": "Hjartdal",
+          "url": "/ballade/geografi/telemark/hjartdal/",
+          "count": 13
+        },
+        {
+          "name": "Hjartdal, Aust-",
+          "url": "/ballade/geografi/telemark/hjartdal_aust/",
+          "count": 1
+        },
+        {
+          "name": "Hollsæ i Veum, Fyresdal",
+          "url": "/ballade/geografi/telemark/hollsae_i_veum_fyresdal/",
+          "count": 1
+        },
+        {
+          "name": "Hussrøye, Fyresdal",
+          "url": "/ballade/geografi/telemark/hussroye_fyresdal/",
+          "count": 1
+        },
+        {
+          "name": "Høgdalsmo",
+          "url": "/ballade/geografi/telemark/hogdalsmo/",
+          "count": 1
+        },
+        {
+          "name": "Høgdalsmo, Lårdal",
+          "url": "/ballade/geografi/telemark/hogdalsmo_lardal/",
+          "count": 5
+        },
+        {
+          "name": "Høidalsmo",
+          "url": "/ballade/geografi/telemark/hoidalsmo/",
+          "count": 1
+        },
+        {
+          "name": "Høidalsmo, Lårdal",
+          "url": "/ballade/geografi/telemark/hoidalsmo_lardal/",
+          "count": 2
+        },
+        {
+          "name": "Høydalsmo",
+          "url": "/ballade/geografi/telemark/hoydalsmo/",
+          "count": 7
+        },
+        {
+          "name": "Høydalsmo, Laardal",
+          "url": "/ballade/geografi/telemark/hoydalsmo_laardal/",
+          "count": 2
+        },
+        {
+          "name": "Høydalsmo, Lårdal",
+          "url": "/ballade/geografi/telemark/hoydalsmo_lardal_367aafd2/",
+          "count": 39
+        },
+        {
+          "name": "i Skafså, Mo",
+          "url": "/ballade/geografi/telemark/i_skafsa_mo/",
+          "count": 1
+        },
+        {
+          "name": "Kastedalen, Mo",
+          "url": "/ballade/geografi/telemark/kastedalen_mo/",
+          "count": 1
+        },
+        {
+          "name": "Kleivegrend, Fyresdal",
+          "url": "/ballade/geografi/telemark/kleivegrend_fyresdal/",
+          "count": 1
+        },
+        {
+          "name": "Kleivgrenn, Fyresdal",
+          "url": "/ballade/geografi/telemark/kleivgrenn_fyresdal/",
+          "count": 2
+        },
+        {
+          "name": "Kleivi, Byrte, Mo",
+          "url": "/ballade/geografi/telemark/kleivi_byrte_mo/",
+          "count": 1
+        },
+        {
+          "name": "Kviteseid",
+          "url": "/ballade/geografi/telemark/kviteseid/",
+          "count": 143
+        },
+        {
+          "name": "Kviteseid, Seljord",
+          "url": "/ballade/geografi/telemark/kviteseid_seljord/",
+          "count": 1
+        },
+        {
+          "name": "Kvitseid",
+          "url": "/ballade/geografi/telemark/kvitseid/",
+          "count": 7
+        },
+        {
+          "name": "Kåsi, Tuddal, Hjartdal",
+          "url": "/ballade/geografi/telemark/kasi_tuddal_hjartdal/",
+          "count": 1
+        },
+        {
+          "name": "Laardal",
+          "url": "/ballade/geografi/telemark/laardal/",
+          "count": 4
+        },
+        {
+          "name": "Leer, Krødsherad",
+          "url": "/ballade/geografi/telemark/leer_krodsherad/",
+          "count": 1
+        },
+        {
+          "name": "Lintveit, Brunkeberg",
+          "url": "/ballade/geografi/telemark/lintveit_brunkeberg/",
+          "count": 1
+        },
+        {
+          "name": "Lintveit, Brunkeberg, Kviteseid",
+          "url": "/ballade/geografi/telemark/lintveit_brunkeberg_kviteseid/",
+          "count": 3
+        },
+        {
+          "name": "Lintveit, Brunkenberg, Kviteseid",
+          "url": "/ballade/geografi/telemark/lintveit_brunkenberg_kviteseid/",
+          "count": 1
+        },
+        {
+          "name": "Lofthus, Tuddal, Hjartdal",
+          "url": "/ballade/geografi/telemark/lofthus_tuddal_hjartdal/",
+          "count": 1
+        },
+        {
+          "name": "Lunde",
+          "url": "/ballade/geografi/telemark/lunde/",
+          "count": 1
+        },
+        {
+          "name": "Lårdal",
+          "url": "/ballade/geografi/telemark/lardal/",
+          "count": 150
+        },
+        {
+          "name": "Manheimstrand",
+          "url": "/ballade/geografi/telemark/manheimstrand/",
+          "count": 1
+        },
+        {
+          "name": "Mannsverk ( ved Ripilen ), Mo",
+          "url": "/ballade/geografi/telemark/mannsverk_ved_ripilen_mo/",
+          "count": 1
+        },
+        {
+          "name": "Midt-",
+          "url": "/ballade/geografi/telemark/midt/",
+          "count": 1
+        },
+        {
+          "name": "Mjøsstrand",
+          "url": "/ballade/geografi/telemark/mjosstrand/",
+          "count": 1
+        },
+        {
+          "name": "Mjøsstrand, Rauland",
+          "url": "/ballade/geografi/telemark/mjosstrand_rauland/",
+          "count": 1
+        },
+        {
+          "name": "MO",
+          "url": "/ballade/geografi/telemark/mo/",
+          "count": 496
+        },
+        {
+          "name": "Mo (f. i Lårdal)",
+          "url": "/ballade/geografi/telemark/mo_f_i_lardal/",
+          "count": 1
+        },
+        {
+          "name": "Mo, (Skafså)",
+          "url": "/ballade/geografi/telemark/mo_skafsa_9f6c1e26/",
+          "count": 2
+        },
+        {
+          "name": "Mo, Skafså",
+          "url": "/ballade/geografi/telemark/mo_skafsa_e171f0e4/",
+          "count": 2
+        },
+        {
+          "name": "Mo-Skafså",
+          "url": "/ballade/geografi/telemark/mo_skafsa_cb484082/",
+          "count": 1
+        },
+        {
+          "name": "Moland",
+          "url": "/ballade/geografi/telemark/moland/",
+          "count": 1
+        },
+        {
+          "name": "Moland Fyresdal",
+          "url": "/ballade/geografi/telemark/moland_fyresdal_87a6eecb/",
+          "count": 1
+        },
+        {
+          "name": "Moland i Fyresdal",
+          "url": "/ballade/geografi/telemark/moland_i_fyresdal/",
+          "count": 4
+        },
+        {
+          "name": "Moland, Fyresdal",
+          "url": "/ballade/geografi/telemark/moland_fyresdal_cf08dcbc/",
+          "count": 19
+        },
+        {
+          "name": "Morgedal",
+          "url": "/ballade/geografi/telemark/morgedal/",
+          "count": 4
+        },
+        {
+          "name": "Morgedal, Kviteseid",
+          "url": "/ballade/geografi/telemark/morgedal_kviteseid/",
+          "count": 24
+        },
+        {
+          "name": "Møsstrand, Rauland",
+          "url": "/ballade/geografi/telemark/mosstrand_rauland/",
+          "count": 1
+        },
+        {
+          "name": "Møsstrond, Rauland",
+          "url": "/ballade/geografi/telemark/mosstrond_rauland/",
+          "count": 4
+        },
+        {
+          "name": "Møstrand, Rauland",
+          "url": "/ballade/geografi/telemark/mostrand_rauland/",
+          "count": 1
+        },
+        {
+          "name": "Nedre Telemark",
+          "url": "/ballade/geografi/telemark/nedre_telemark/",
+          "count": 1
+        },
+        {
+          "name": "Nes, Sauherad",
+          "url": "/ballade/geografi/telemark/nes_sauherad/",
+          "count": 1
+        },
+        {
+          "name": "Nissedal",
+          "url": "/ballade/geografi/telemark/nissedal/",
+          "count": 29
+        },
+        {
+          "name": "Nissedal, Kviteseid",
+          "url": "/ballade/geografi/telemark/nissedal_kviteseid/",
+          "count": 1
+        },
+        {
+          "name": "Nuten Lintveit, Brunkeberg, Kviteseid",
+          "url": "/ballade/geografi/telemark/nuten_lintveit_brunkeberg_kviteseid/",
+          "count": 1
+        },
+        {
+          "name": "Nuten, Brunkeberg, Kviteseid",
+          "url": "/ballade/geografi/telemark/nuten_brunkeberg_kviteseid/",
+          "count": 1
+        },
+        {
+          "name": "Rauland",
+          "url": "/ballade/geografi/telemark/rauland/",
+          "count": 17
+        },
+        {
+          "name": "Rauland (Øyfjell)",
+          "url": "/ballade/geografi/telemark/rauland_oyfjell/",
+          "count": 1
+        },
+        {
+          "name": "Rindedalen, Seljord",
+          "url": "/ballade/geografi/telemark/rindedalen_seljord/",
+          "count": 1
+        },
+        {
+          "name": "Sandland",
+          "url": "/ballade/geografi/telemark/sandland/",
+          "count": 1
+        },
+        {
+          "name": "Sandvik, Mo",
+          "url": "/ballade/geografi/telemark/sandvik_mo/",
+          "count": 1
+        },
+        {
+          "name": "Saude",
+          "url": "/ballade/geografi/telemark/saude/",
+          "count": 1
+        },
+        {
+          "name": "Saude, Sauherad",
+          "url": "/ballade/geografi/telemark/saude_sauherad/",
+          "count": 3
+        },
+        {
+          "name": "Sauherad",
+          "url": "/ballade/geografi/telemark/sauherad/",
+          "count": 10
+        },
+        {
+          "name": "Sauland",
+          "url": "/ballade/geografi/telemark/sauland/",
+          "count": 5
+        },
+        {
+          "name": "Sauland i Hjartdal",
+          "url": "/ballade/geografi/telemark/sauland_i_hjartdal/",
+          "count": 1
+        },
+        {
+          "name": "Sauland, Hjartdal",
+          "url": "/ballade/geografi/telemark/sauland_hjartdal/",
+          "count": 6
+        },
+        {
+          "name": "Seljor",
+          "url": "/ballade/geografi/telemark/seljor/",
+          "count": 1
+        },
+        {
+          "name": "Seljord",
+          "url": "/ballade/geografi/telemark/seljord/",
+          "count": 270
+        },
+        {
+          "name": "Seljord, Flatdal",
+          "url": "/ballade/geografi/telemark/seljord_flatdal/",
+          "count": 1
+        },
+        {
+          "name": "Seljord, Kviteseid",
+          "url": "/ballade/geografi/telemark/seljord_kviteseid_1ab9b8fa/",
+          "count": 1
+        },
+        {
+          "name": "Sellgjord",
+          "url": "/ballade/geografi/telemark/sellgjord/",
+          "count": 1
+        },
+        {
+          "name": "Skafså",
+          "url": "/ballade/geografi/telemark/skafsa/",
+          "count": 9
+        },
+        {
+          "name": "Skafså i Mo",
+          "url": "/ballade/geografi/telemark/skafsa_i_mo/",
+          "count": 18
+        },
+        {
+          "name": "Skafså, Mo",
+          "url": "/ballade/geografi/telemark/skafsa_mo/",
+          "count": 180
+        },
+        {
+          "name": "Skafså, Mo, Laardal",
+          "url": "/ballade/geografi/telemark/skafsa_mo_laardal/",
+          "count": 1
+        },
+        {
+          "name": "Skafså, Mo, Lårdal",
+          "url": "/ballade/geografi/telemark/skafsa_mo_lardal/",
+          "count": 2
+        },
+        {
+          "name": "Skafså, Moe",
+          "url": "/ballade/geografi/telemark/skafsa_moe/",
+          "count": 2
+        },
+        {
+          "name": "Stokklannshua",
+          "url": "/ballade/geografi/telemark/stokklannshua/",
+          "count": 1
+        },
+        {
+          "name": "Suldal",
+          "url": "/ballade/geografi/telemark/suldal/",
+          "count": 1
+        },
+        {
+          "name": "Sundherad",
+          "url": "/ballade/geografi/telemark/sundherad/",
+          "count": 1
+        },
+        {
+          "name": "Tinn",
+          "url": "/ballade/geografi/telemark/tinn/",
+          "count": 18
+        },
+        {
+          "name": "Treungen, Nissedal",
+          "url": "/ballade/geografi/telemark/treungen_nissedal/",
+          "count": 3
+        },
+        {
+          "name": "Tuddal",
+          "url": "/ballade/geografi/telemark/tuddal/",
+          "count": 24
+        },
+        {
+          "name": "Tuddal, Hjartdal",
+          "url": "/ballade/geografi/telemark/tuddal_hjartdal/",
+          "count": 49
+        },
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/telemark/utan_naerare_stad/",
+          "count": 286
+        },
+        {
+          "name": "Uvdalsheia, Bøherad",
+          "url": "/ballade/geografi/telemark/uvdalsheia_boherad/",
+          "count": 1
+        },
+        {
+          "name": "vest i Moland, Fyresdal",
+          "url": "/ballade/geografi/telemark/vest_i_moland_fyresdal/",
+          "count": 1
+        },
+        {
+          "name": "Vest-",
+          "url": "/ballade/geografi/telemark/vest/",
+          "count": 4
+        },
+        {
+          "name": "Veum i Fyresdal",
+          "url": "/ballade/geografi/telemark/veum_i_fyresdal/",
+          "count": 1
+        },
+        {
+          "name": "Veum, Fyrendal",
+          "url": "/ballade/geografi/telemark/veum_fyrendal/",
+          "count": 1
+        },
+        {
+          "name": "Veum, Fyresdal",
+          "url": "/ballade/geografi/telemark/veum_fyresdal/",
+          "count": 8
+        },
+        {
+          "name": "Vinje",
+          "url": "/ballade/geografi/telemark/vinje/",
+          "count": 41
+        },
+        {
+          "name": "Vinje, Grungedal",
+          "url": "/ballade/geografi/telemark/vinje_grungedal/",
+          "count": 2
+        },
+        {
+          "name": "Vinje, Mo",
+          "url": "/ballade/geografi/telemark/vinje_mo/",
+          "count": 1
+        },
+        {
+          "name": "Vraadal, Kviteseid",
+          "url": "/ballade/geografi/telemark/vraadal_kviteseid/",
+          "count": 1
+        },
+        {
+          "name": "Vrådal",
+          "url": "/ballade/geografi/telemark/vradal/",
+          "count": 31
+        },
+        {
+          "name": "Vrådal i Kviteseid",
+          "url": "/ballade/geografi/telemark/vradal_i_kviteseid/",
+          "count": 2
+        },
+        {
+          "name": "Vrådal, Kviteseid",
+          "url": "/ballade/geografi/telemark/vradal_kviteseid/",
+          "count": 112
+        },
+        {
+          "name": "Vrådal, Kvitseid",
+          "url": "/ballade/geografi/telemark/vradal_kvitseid/",
+          "count": 1
+        },
+        {
+          "name": "Vrårdal, Kviteseid",
+          "url": "/ballade/geografi/telemark/vrardal_kviteseid/",
+          "count": 1
+        },
+        {
+          "name": "Vårdal, Kviteseid",
+          "url": "/ballade/geografi/telemark/vardal_kviteseid/",
+          "count": 1
+        },
+        {
+          "name": "Øverland, Seljord",
+          "url": "/ballade/geografi/telemark/overland_seljord/",
+          "count": 1
+        },
+        {
+          "name": "Øyann, Veum, Fyresdal",
+          "url": "/ballade/geografi/telemark/oyann_veum_fyresdal/",
+          "count": 1
+        },
+        {
+          "name": "Øyfjell",
+          "url": "/ballade/geografi/telemark/oyfjell/",
+          "count": 2
+        },
+        {
+          "name": "Øyfjell, Rauland",
+          "url": "/ballade/geografi/telemark/oyfjell_rauland/",
+          "count": 8
+        },
+        {
+          "name": "Åmotsdal",
+          "url": "/ballade/geografi/telemark/amotsdal/",
+          "count": 5
+        },
+        {
+          "name": "Åmotsdal, Seljord",
+          "url": "/ballade/geografi/telemark/amotsdal_seljord/",
+          "count": 15
+        },
+        {
+          "name": "Åse, Bø",
+          "url": "/ballade/geografi/telemark/ase_bo/",
+          "count": 1
+        },
+        {
+          "name": "Åsgrend i Mo",
+          "url": "/ballade/geografi/telemark/asgrend_i_mo/",
+          "count": 1
+        },
+        {
+          "name": "Åsgrend, Mo",
+          "url": "/ballade/geografi/telemark/asgrend_mo/",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "Troms",
+      "url": "/ballade/geografi/troms/",
+      "count": 1,
+      "places": [
+        {
+          "name": "Trondenes",
+          "url": "/ballade/geografi/troms/trondenes/",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "USA",
+      "url": "/ballade/geografi/usa/",
+      "count": 2,
+      "places": [
+        {
+          "name": "Fergus Fall, Minnesota",
+          "url": "/ballade/geografi/usa/fergus_fall_minnesota/",
+          "count": 1
+        },
+        {
+          "name": "Minnesota",
+          "url": "/ballade/geografi/usa/minnesota/",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Valdres",
+      "url": "/ballade/geografi/valdres/",
+      "count": 7,
+      "places": [
+        {
+          "name": "Aurdal",
+          "url": "/ballade/geografi/valdres/aurdal/",
+          "count": 1
+        },
+        {
+          "name": "Kvåle, Vestre Slidre",
+          "url": "/ballade/geografi/valdres/kvale_vestre_slidre/",
+          "count": 1
+        },
+        {
+          "name": "Ulnes",
+          "url": "/ballade/geografi/valdres/ulnes/",
+          "count": 1
+        },
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/valdres/utan_naerare_stad/",
+          "count": 3
+        },
+        {
+          "name": "Vang",
+          "url": "/ballade/geografi/valdres/vang/",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Vest-Agder",
+      "url": "/ballade/geografi/vest_agder/",
+      "count": 85,
+      "places": [
+        {
+          "name": "Eiken",
+          "url": "/ballade/geografi/vest_agder/eiken/",
+          "count": 1
+        },
+        {
+          "name": "Finsland",
+          "url": "/ballade/geografi/vest_agder/finsland/",
+          "count": 1
+        },
+        {
+          "name": "Fjotland",
+          "url": "/ballade/geografi/vest_agder/fjotland/",
+          "count": 5
+        },
+        {
+          "name": "Fjotland, Kvinesdal",
+          "url": "/ballade/geografi/vest_agder/fjotland_kvinesdal/",
+          "count": 1
+        },
+        {
+          "name": "Gjøvdal",
+          "url": "/ballade/geografi/vest_agder/gjovdal/",
+          "count": 1
+        },
+        {
+          "name": "Hægebostad",
+          "url": "/ballade/geografi/vest_agder/haegebostad/",
+          "count": 1
+        },
+        {
+          "name": "Kristiansand",
+          "url": "/ballade/geografi/vest_agder/kristiansand/",
+          "count": 1
+        },
+        {
+          "name": "Kvinesdal",
+          "url": "/ballade/geografi/vest_agder/kvinesdal/",
+          "count": 10
+        },
+        {
+          "name": "Lista",
+          "url": "/ballade/geografi/vest_agder/lista/",
+          "count": 2
+        },
+        {
+          "name": "Lognavatn, Åseral",
+          "url": "/ballade/geografi/vest_agder/lognavatn_aseral/",
+          "count": 1
+        },
+        {
+          "name": "Lognevasdalen, Åserall",
+          "url": "/ballade/geografi/vest_agder/lognevasdalen_aserall/",
+          "count": 1
+        },
+        {
+          "name": "Lognevassdalen, Aaseral",
+          "url": "/ballade/geografi/vest_agder/lognevassdalen_aaseral/",
+          "count": 1
+        },
+        {
+          "name": "Lognevassdalen, Åseral",
+          "url": "/ballade/geografi/vest_agder/lognevassdalen_aseral/",
+          "count": 1
+        },
+        {
+          "name": "Mandalen",
+          "url": "/ballade/geografi/vest_agder/mandalen/",
+          "count": 1
+        },
+        {
+          "name": "Nes",
+          "url": "/ballade/geografi/vest_agder/nes/",
+          "count": 4
+        },
+        {
+          "name": "Setesdal",
+          "url": "/ballade/geografi/vest_agder/setesdal/",
+          "count": 1
+        },
+        {
+          "name": "Sirdal",
+          "url": "/ballade/geografi/vest_agder/sirdal/",
+          "count": 12
+        },
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/vest_agder/utan_naerare_stad/",
+          "count": 6
+        },
+        {
+          "name": "Ådneram, Øvre Sirdal",
+          "url": "/ballade/geografi/vest_agder/adneram_ovre_sirdal/",
+          "count": 1
+        },
+        {
+          "name": "Åseral",
+          "url": "/ballade/geografi/vest_agder/aseral/",
+          "count": 28
+        },
+        {
+          "name": "Åserall",
+          "url": "/ballade/geografi/vest_agder/aserall/",
+          "count": 1
+        },
+        {
+          "name": "Åserål, Setesdal",
+          "url": "/ballade/geografi/vest_agder/aseral_setesdal/",
+          "count": 1
+        },
+        {
+          "name": "Åsnal",
+          "url": "/ballade/geografi/vest_agder/asnal/",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "name": "Vestfold",
+      "url": "/ballade/geografi/vestfold/",
+      "count": 9,
+      "places": [
+        {
+          "name": "Andebu",
+          "url": "/ballade/geografi/vestfold/andebu/",
+          "count": 2
+        },
+        {
+          "name": "Jarlsberg",
+          "url": "/ballade/geografi/vestfold/jarlsberg/",
+          "count": 1
+        },
+        {
+          "name": "Sandefjord",
+          "url": "/ballade/geografi/vestfold/sandefjord/",
+          "count": 2
+        },
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/vestfold/utan_naerare_stad/",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "Vestlandet",
+      "url": "/ballade/geografi/vestlandet/",
+      "count": 1,
+      "places": [
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/vestlandet/utan_naerare_stad/",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Østerdalen",
+      "url": "/ballade/geografi/osterdalen/",
+      "count": 1,
+      "places": [
+        {
+          "name": "Utan nærare stad",
+          "url": "/ballade/geografi/osterdalen/utan_naerare_stad/",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "name": "Østfold",
+      "url": "/ballade/geografi/ostfold/",
+      "count": 13,
+      "places": [
+        {
+          "name": "Aremark",
+          "url": "/ballade/geografi/ostfold/aremark/",
+          "count": 7
+        },
+        {
+          "name": "Berg",
+          "url": "/ballade/geografi/ostfold/berg/",
+          "count": 2
+        },
+        {
+          "name": "Øymark",
+          "url": "/ballade/geografi/ostfold/oymark/",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "name": "Stader utan oppgitt fylke eller område",
+      "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/",
+      "count": 73,
+      "places": [
+        {
+          "name": "Austad",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/austad/",
+          "count": 3
+        },
+        {
+          "name": "Brunkeberg",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/brunkeberg/",
+          "count": 1
+        },
+        {
+          "name": "Bygland",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/bygland/",
+          "count": 2
+        },
+        {
+          "name": "Bykle",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/bykle/",
+          "count": 1
+        },
+        {
+          "name": "Bærum",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/baerum/",
+          "count": 3
+        },
+        {
+          "name": "Dalane",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/dalane/",
+          "count": 1
+        },
+        {
+          "name": "Edland",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/edland/",
+          "count": 1
+        },
+        {
+          "name": "Eidsborg, Lårdal",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/eidsborg_lardal/",
+          "count": 1
+        },
+        {
+          "name": "Eikebygd",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/eikebygd/",
+          "count": 3
+        },
+        {
+          "name": "Exingedalen",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/exingedalen/",
+          "count": 1
+        },
+        {
+          "name": "Fjotland, Lister",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/fjotland_lister/",
+          "count": 1
+        },
+        {
+          "name": "Fljotland",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/fljotland/",
+          "count": 1
+        },
+        {
+          "name": "Fyresdal",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/fyresdal/",
+          "count": 1
+        },
+        {
+          "name": "Fyresdal, Vrådal",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/fyresdal_vradal/",
+          "count": 1
+        },
+        {
+          "name": "Grungedal",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/grungedal/",
+          "count": 1
+        },
+        {
+          "name": "Herøy, Hareid, Mo i Rana",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/heroy_hareid_mo_i_rana/",
+          "count": 1
+        },
+        {
+          "name": "Heskestad",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/heskestad/",
+          "count": 1
+        },
+        {
+          "name": "Holme Gjeld",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/holme_gjeld/",
+          "count": 1
+        },
+        {
+          "name": "i Spind, Farsund",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/i_spind_farsund/",
+          "count": 1
+        },
+        {
+          "name": "Kollevold i Spind, Farsund",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/kollevold_i_spind_farsund/",
+          "count": 1
+        },
+        {
+          "name": "Kristiansand",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/kristiansand/",
+          "count": 1
+        },
+        {
+          "name": "Kvinesdal",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/kvinesdal/",
+          "count": 1
+        },
+        {
+          "name": "Li",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/li/",
+          "count": 1
+        },
+        {
+          "name": "Lisle, Tovdal",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/lisle_tovdal_d1ea8b2b/",
+          "count": 1
+        },
+        {
+          "name": "Lisle-Tovdal",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/lisle_tovdal_3f836af5/",
+          "count": 1
+        },
+        {
+          "name": "Lårdal, Eidsborg",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/lardal_eidsborg/",
+          "count": 1
+        },
+        {
+          "name": "Mo",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/mo/",
+          "count": 2
+        },
+        {
+          "name": "Moland",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/moland/",
+          "count": 1
+        },
+        {
+          "name": "Moland, Fyresdal",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/moland_fyresdal/",
+          "count": 2
+        },
+        {
+          "name": "Nord-Odal",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/nord_odal/",
+          "count": 5
+        },
+        {
+          "name": "Ringebu",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/ringebu/",
+          "count": 1
+        },
+        {
+          "name": "Samnanger",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/samnanger/",
+          "count": 1
+        },
+        {
+          "name": "Sande, Sunnmøre",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/sande_sunnmore/",
+          "count": 1
+        },
+        {
+          "name": "Seljord",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/seljord/",
+          "count": 1
+        },
+        {
+          "name": "Skafså, Mo",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/skafsa_mo/",
+          "count": 1
+        },
+        {
+          "name": "Skodje",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/skodje/",
+          "count": 1
+        },
+        {
+          "name": "Stranden, Sunnmøre",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/stranden_sunnmore/",
+          "count": 1
+        },
+        {
+          "name": "Strandvik",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/strandvik/",
+          "count": 1
+        },
+        {
+          "name": "Strøget Kvikne-Hedalen",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/stroget_kvikne_hedalen/",
+          "count": 1
+        },
+        {
+          "name": "Sæbryggje",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/saebryggje/",
+          "count": 1
+        },
+        {
+          "name": "Sørfolden",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/sorfolden/",
+          "count": 1
+        },
+        {
+          "name": "Tonstad, Sudal",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/tonstad_sudal/",
+          "count": 1
+        },
+        {
+          "name": "Vestfjorddalen, Tinn",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/vestfjorddalen_tinn/",
+          "count": 1
+        },
+        {
+          "name": "Veum",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/veum/",
+          "count": 4
+        },
+        {
+          "name": "Veum, Fyresdal",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/veum_fyresdal/",
+          "count": 2
+        },
+        {
+          "name": "VOLDA, SOGN",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/volda_sogn/",
+          "count": 2
+        },
+        {
+          "name": "Volda, Sunnmøre",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/volda_sunnmore/",
+          "count": 1
+        },
+        {
+          "name": "Vrådal, Kviteseid",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/vradal_kviteseid/",
+          "count": 4
+        },
+        {
+          "name": "Ådalen, Bygland",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/adalen_bygland/",
+          "count": 1
+        },
+        {
+          "name": "Ålvundeid",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/alvundeid/",
+          "count": 1
+        },
+        {
+          "name": "Åseral",
+          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/aseral/",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "name": "Ukjend stad",
+      "url": "/ballade/geografi/ukjend_stad/",
+      "count": 331,
+      "places": [
+        {
+          "name": "Stad ikkje oppgitt",
+          "url": "/ballade/geografi/ukjend_stad/stad_ikkje_oppgitt/",
+          "count": 331
+        }
+      ]
+    },
+    {
+      "name": "Usikre eller samansette stadopplysningar",
+      "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/",
+      "count": 98,
+      "places": [
+        {
+          "name": "a) Voss, Hordaland. b) Valdres, Opland",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/a_voss_hordaland_b_valdres_opland/",
+          "count": 1
+        },
+        {
+          "name": "Brunkeberg eller Seljord, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/brunkeberg_eller_seljord_telemark/",
+          "count": 1
+        },
+        {
+          "name": "Bykle, Setesdal, Agd",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/bykle_setesdal_agd/",
+          "count": 1
+        },
+        {
+          "name": "Bykle, Setesdal, Aust-Agder og Grungedal, Vinje, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/bykle_setesdal_aust_agder_og_grungedal_vinje_telemark_beaa7d79/",
+          "count": 3
+        },
+        {
+          "name": "Bykle, Setesdal, Aust-Agder. og Grungedal, Vinje, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/bykle_setesdal_aust_agder_og_grungedal_vinje_telemark_f918fa28/",
+          "count": 1
+        },
+        {
+          "name": "Bø ?, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/bo_telemark/",
+          "count": 3
+        },
+        {
+          "name": "Drangedal?, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/drangedal_telemark/",
+          "count": 1
+        },
+        {
+          "name": "Fjotland og Sirdal, Vest-Agder",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/fjotland_og_sirdal_vest_agder/",
+          "count": 1
+        },
+        {
+          "name": "Fjotland sogn og Fylke",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/fjotland_sogn_og_fylke/",
+          "count": 1
+        },
+        {
+          "name": "Fyresdal (eller Vrådal), Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/fyresdal_eller_vradal_telemark/",
+          "count": 2
+        },
+        {
+          "name": "Fyresdal og Vrådal, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/fyresdal_og_vradal_telemark/",
+          "count": 5
+        },
+        {
+          "name": "Fyresdal? Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/fyresdal_telemark_82d5a83b/",
+          "count": 1
+        },
+        {
+          "name": "Fyresdal?, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/fyresdal_telemark_c94a2ffc/",
+          "count": 1
+        },
+        {
+          "name": "Gjøvdal, Aust-Agder, Seljord, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/gjovdal_aust_agder_seljord_telemark/",
+          "count": 1
+        },
+        {
+          "name": "Gjøvdal?, Aust-Agder",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/gjovdal_aust_agder/",
+          "count": 1
+        },
+        {
+          "name": "Hedmark?",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/hedmark/",
+          "count": 1
+        },
+        {
+          "name": "Hemne og Orkdalen, Sør-Trøndelag",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/hemne_og_orkdalen_sor_trondelag/",
+          "count": 1
+        },
+        {
+          "name": "Hjartdal?, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/hjartdal_telemark/",
+          "count": 1
+        },
+        {
+          "name": "Kviteseid ?, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/kviteseid_telemark_de19d0ac/",
+          "count": 2
+        },
+        {
+          "name": "Kviteseid el. Vraadal, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/kviteseid_el_vraadal_telemark/",
+          "count": 1
+        },
+        {
+          "name": "Kviteseid, (el. Seljord), Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/kviteseid_el_seljord_telemark/",
+          "count": 1
+        },
+        {
+          "name": "Kviteseid?, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/kviteseid_telemark_1056dfde/",
+          "count": 4
+        },
+        {
+          "name": "Kvitseid? Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/kvitseid_telemark/",
+          "count": 1
+        },
+        {
+          "name": "Lårdal (?), Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/lardal_telemark_f988a25b/",
+          "count": 1
+        },
+        {
+          "name": "Lårdal ?, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/lardal_telemark_ef84084d/",
+          "count": 1
+        },
+        {
+          "name": "Lårdal og Seljord, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/lardal_og_seljord_telemark/",
+          "count": 1
+        },
+        {
+          "name": "Lårdal? Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/lardal_telemark_c6f18725/",
+          "count": 1
+        },
+        {
+          "name": "Lårdal?, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/lardal_telemark_3114b816/",
+          "count": 4
+        },
+        {
+          "name": "Mo (el. Lårdal?), Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/mo_el_lardal_telemark/",
+          "count": 1
+        },
+        {
+          "name": "Mo eller Lårdal, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/mo_eller_lardal_telemark/",
+          "count": 2
+        },
+        {
+          "name": "Mo? Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/mo_telemark_fce8304c/",
+          "count": 2
+        },
+        {
+          "name": "Mo?, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/mo_telemark_0d1d6166/",
+          "count": 4
+        },
+        {
+          "name": "Nissedal ?, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/nissedal_telemark/",
+          "count": 1
+        },
+        {
+          "name": "Nissedal el. Fyresdal, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/nissedal_el_fyresdal_telemark/",
+          "count": 1
+        },
+        {
+          "name": "Norderhov, Sør-Aurdal, Oppland eller Buskerud",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/norderhov_sor_aurdal_oppland_eller_buskerud/",
+          "count": 1
+        },
+        {
+          "name": "Oppland og Buskerud",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/oppland_og_buskerud/",
+          "count": 1
+        },
+        {
+          "name": "Rauland (?), Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/rauland_telemark_6be0cf63/",
+          "count": 1
+        },
+        {
+          "name": "Rauland ?, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/rauland_telemark_e906be1d/",
+          "count": 1
+        },
+        {
+          "name": "Rauland el. Seljord Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/rauland_el_seljord_telemark/",
+          "count": 1
+        },
+        {
+          "name": "Rauland el. Vinje, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/rauland_el_vinje_telemark/",
+          "count": 1
+        },
+        {
+          "name": "Rauland?, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/rauland_telemark_92f5cab4/",
+          "count": 2
+        },
+        {
+          "name": "S(L?)illeherred",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/s_l_illeherred/",
+          "count": 1
+        },
+        {
+          "name": "Sauherad el. Tinn, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/sauherad_el_tinn_telemark/",
+          "count": 2
+        },
+        {
+          "name": "Seljord ?, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/seljord_telemark_f0066147/",
+          "count": 1
+        },
+        {
+          "name": "Seljord eller Grungedal, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/seljord_eller_grungedal_telemark/",
+          "count": 2
+        },
+        {
+          "name": "Seljord?, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/seljord_telemark_aa371064/",
+          "count": 1
+        },
+        {
+          "name": "Setesdal(?) A-Agder",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/setesdal_a_agder_1eaefcae/",
+          "count": 1
+        },
+        {
+          "name": "Setesdal(?), A-Agder",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/setesdal_a_agder_9f260e92/",
+          "count": 1
+        },
+        {
+          "name": "Setesdal? Aust-Agder",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/setesdal_aust_agder/",
+          "count": 1
+        },
+        {
+          "name": "Skafså, Mo/ Lårdal, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/skafsa_mo_lardal_telemark_c890a022/",
+          "count": 1
+        },
+        {
+          "name": "Skafså, Mo/Lårdal, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/skafsa_mo_lardal_telemark_2636af4a/",
+          "count": 2
+        },
+        {
+          "name": "Sogn og Fjordene, Sunnfjord?",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/sogn_og_fjordene_sunnfjord/",
+          "count": 1
+        },
+        {
+          "name": "Sogndal, Rogaland?",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/sogndal_rogaland/",
+          "count": 1
+        },
+        {
+          "name": "Sunnfjord? Sogn og Fjordane",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/sunnfjord_sogn_og_fjordane/",
+          "count": 1
+        },
+        {
+          "name": "Telemark?",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/telemark/",
+          "count": 2
+        },
+        {
+          "name": "Tjøme el. Lista",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/tjome_el_lista/",
+          "count": 1
+        },
+        {
+          "name": "trolig fra Tjørsvåg, Egersund, Vest-Agder",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/trolig_fra_tjorsvag_egersund_vest_agder/",
+          "count": 1
+        },
+        {
+          "name": "trolig Lårdal, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/trolig_lardal_telemark/",
+          "count": 1
+        },
+        {
+          "name": "Trondheim? Sør-Trøndelag",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/trondheim_sor_trondelag_c994607c/",
+          "count": 1
+        },
+        {
+          "name": "Trondheim?, Sør-Trøndelag",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/trondheim_sor_trondelag_3118b7bb/",
+          "count": 1
+        },
+        {
+          "name": "truleg Seljord, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/truleg_seljord_telemark/",
+          "count": 1
+        },
+        {
+          "name": "truleg Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/truleg_telemark/",
+          "count": 1
+        },
+        {
+          "name": "truleg Øystre Slidre, Opland",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/truleg_oystre_slidre_opland/",
+          "count": 1
+        },
+        {
+          "name": "Tveitstøl i Åseral / Holsa i Veum",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/tveitstol_i_aseral_holsa_i_veum/",
+          "count": 1
+        },
+        {
+          "name": "Ulvik?",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/ulvik/",
+          "count": 1
+        },
+        {
+          "name": "uten lokalitet / Værdalen",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/uten_lokalitet_vaerdalen/",
+          "count": 1
+        },
+        {
+          "name": "Vestfold?",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/vestfold/",
+          "count": 1
+        },
+        {
+          "name": "Vestlandet?",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/vestlandet/",
+          "count": 1
+        },
+        {
+          "name": "Vinje?, Telemark",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/vinje_telemark/",
+          "count": 3
+        },
+        {
+          "name": "Østerdalen?",
+          "url": "/ballade/geografi/usikre_eller_samansette_stadopplysningar/osterdalen/",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "pages": [
+    "geografi",
+    "geografi/akershus",
+    "geografi/akershus/asker_lier",
+    "geografi/akershus/aurskog",
+    "geografi/akershus/aurskog_romerike",
+    "geografi/akershus/billingstad_asker",
+    "geografi/akershus/eidsvoll",
+    "geografi/akershus/feiring",
+    "geografi/akershus/gjerdrum",
+    "geografi/akershus/maridalen",
+    "geografi/akershus/nes",
+    "geografi/akershus/sorkedalen",
+    "geografi/akershus/sorkedalen_ringerike",
+    "geografi/akershus/sorum",
+    "geografi/akershus/sorum_romerike",
+    "geografi/akershus/utan_naerare_stad",
+    "geografi/aust_agder",
+    "geografi/aust_agder/amli",
+    "geografi/aust_agder/amli_lisle_tovdal",
+    "geografi/aust_agder/aseral",
+    "geografi/aust_agder/austad_bygland",
+    "geografi/aust_agder/austad_bygland_setesdal",
+    "geografi/aust_agder/austad_i_bygland",
+    "geografi/aust_agder/austad_setesdal",
+    "geografi/aust_agder/bygland",
+    "geografi/aust_agder/bygland_austad",
+    "geografi/aust_agder/bygland_setedsdal",
+    "geografi/aust_agder/bygland_setesdal",
+    "geografi/aust_agder/bykle",
+    "geografi/aust_agder/bykle_setedal",
+    "geografi/aust_agder/bykle_setesdal_45f057ff",
+    "geografi/aust_agder/bykle_setesdal_73208301",
+    "geografi/aust_agder/bykle_setesdal_e1996968",
+    "geografi/aust_agder/bykle_valle_setesdal",
+    "geografi/aust_agder/evje",
+    "geografi/aust_agder/froyrak_bygland",
+    "geografi/aust_agder/gjovdal",
+    "geografi/aust_agder/grungedal",
+    "geografi/aust_agder/hovden_bykle",
+    "geografi/aust_agder/hylestad",
+    "geografi/aust_agder/iveland",
+    "geografi/aust_agder/lillesand",
+    "geografi/aust_agder/moland",
+    "geografi/aust_agder/rysstad_valle",
+    "geografi/aust_agder/setesdal",
+    "geografi/aust_agder/sirdal",
+    "geografi/aust_agder/skamedal_bygland_setesdal",
+    "geografi/aust_agder/tovdal",
+    "geografi/aust_agder/utan_naerare_stad",
+    "geografi/aust_agder/valle",
+    "geografi/aust_agder/valle_setesdal",
+    "geografi/buskerud",
+    "geografi/buskerud/al",
+    "geografi/buskerud/eggedal",
+    "geografi/buskerud/eggedal_sigdal",
+    "geografi/buskerud/gol_hallingdal",
+    "geografi/buskerud/gol_i_hallingdal",
+    "geografi/buskerud/hallingdal",
+    "geografi/buskerud/sigdal",
+    "geografi/dalane",
+    "geografi/dalane/utan_naerare_stad",
+    "geografi/finnmark",
+    "geografi/finnmark/utan_naerare_stad",
+    "geografi/gudbrandsdalen",
+    "geografi/gudbrandsdalen/utan_naerare_stad",
+    "geografi/hallingdal",
+    "geografi/hallingdal/aal",
+    "geografi/hallingdal/utan_naerare_stad",
+    "geografi/hardanger",
+    "geografi/hardanger/utan_naerare_stad",
+    "geografi/hedmark",
+    "geografi/hedmark/brandval",
+    "geografi/hedmark/brandval_solor",
+    "geografi/hedmark/brandvold",
+    "geografi/hedmark/eidskog",
+    "geografi/hedmark/grue",
+    "geografi/hedmark/grue_solor",
+    "geografi/hedmark/hamar",
+    "geografi/hedmark/hoff_solor",
+    "geografi/hedmark/loten",
+    "geografi/hedmark/skogbygda_loten",
+    "geografi/hedmark/solor",
+    "geografi/hedmark/sondre_osen_trysil",
+    "geografi/hedmark/sor_odal",
+    "geografi/hedmark/trysil",
+    "geografi/hedmark/utan_naerare_stad",
+    "geografi/hordaland",
+    "geografi/hordaland/alversund",
+    "geografi/hordaland/halsnoy_i_fjelberg",
+    "geografi/hordaland/hardanger",
+    "geografi/hordaland/haus",
+    "geografi/hordaland/kinsarvik",
+    "geografi/hordaland/kvam",
+    "geografi/hordaland/masfjord",
+    "geografi/hordaland/oppedal_ullensvang",
+    "geografi/hordaland/ovre_eksingedal_evanger",
+    "geografi/hordaland/stord",
+    "geografi/hordaland/ullensvang",
+    "geografi/hordaland/voss",
+    "geografi/jaeren",
+    "geografi/jaeren/utan_naerare_stad",
+    "geografi/kristiania",
+    "geografi/kristiania/utan_naerare_stad",
+    "geografi/more_og_romsdal",
+    "geografi/more_og_romsdal/alvundeid",
+    "geografi/more_og_romsdal/hjorundfjord",
+    "geografi/more_og_romsdal/nordmore",
+    "geografi/more_og_romsdal/sunnmore",
+    "geografi/more_og_romsdal/todal_surnadal",
+    "geografi/nord_trondelag",
+    "geografi/nord_trondelag/namdalseid",
+    "geografi/nord_trondelag/sparbu",
+    "geografi/nord_trondelag/utan_naerare_stad",
+    "geografi/nordhordland",
+    "geografi/nordhordland/haus",
+    "geografi/nordhordland/utan_naerare_stad",
+    "geografi/nordland",
+    "geografi/nordland/donna",
+    "geografi/nordland/sore_helgeland",
+    "geografi/nordland/velfjord",
+    "geografi/oppland",
+    "geografi/oppland/boverdal_lom",
+    "geografi/oppland/boverdalen",
+    "geografi/oppland/boverdalen_lom",
+    "geografi/oppland/dovre",
+    "geografi/oppland/heidal",
+    "geografi/oppland/kolbu",
+    "geografi/oppland/kvam_i_fron",
+    "geografi/oppland/kvam_i_nord_fron",
+    "geografi/oppland/kvikne_nord_fron",
+    "geografi/oppland/land",
+    "geografi/oppland/lestja",
+    "geografi/oppland/lom",
+    "geografi/oppland/nord_aurdal_valdres",
+    "geografi/oppland/ostre_gausdal",
+    "geografi/oppland/ostre_slidre_valdres",
+    "geografi/oppland/slidre",
+    "geografi/oppland/slidre_i_valdres",
+    "geografi/oppland/slidre_valdres",
+    "geografi/oppland/valdres",
+    "geografi/oppland/vang_i_valdres",
+    "geografi/osterdalen",
+    "geografi/osterdalen/utan_naerare_stad",
+    "geografi/ostfold",
+    "geografi/ostfold/aremark",
+    "geografi/ostfold/berg",
+    "geografi/ostfold/oymark",
+    "geografi/rogaland",
+    "geografi/rogaland/bjerkrei_m",
+    "geografi/rogaland/bjerkreim",
+    "geografi/rogaland/brattebo_bjerkreim",
+    "geografi/rogaland/heskestad",
+    "geografi/rogaland/heskestad_i_dalarne",
+    "geografi/rogaland/sokndal",
+    "geografi/rogaland/suldal",
+    "geografi/setesdal",
+    "geografi/setesdal/austad",
+    "geografi/setesdal/austad_byggland",
+    "geografi/setesdal/austad_bygland",
+    "geografi/setesdal/bygland",
+    "geografi/setesdal/bykle",
+    "geografi/setesdal/fraa_bygland",
+    "geografi/setesdal/rysstad_valle",
+    "geografi/setesdal/skamedal_bygland",
+    "geografi/setesdal/utan_naerare_stad",
+    "geografi/setesdal/valle",
+    "geografi/sogn_og_fjordane",
+    "geografi/sogn_og_fjordane/fjaler",
+    "geografi/sogn_og_fjordane/jolster",
+    "geografi/sogn_og_fjordane/sunnfjord",
+    "geografi/sogn_og_fjordane/systran_leikanger",
+    "geografi/sogn_og_fjordane/utan_naerare_stad",
+    "geografi/solor",
+    "geografi/solor/utan_naerare_stad",
+    "geografi/sor_trondelag",
+    "geografi/sor_trondelag/roros",
+    "geografi/sor_trondelag/utan_naerare_stad",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/adalen_bygland",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/alvundeid",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/aseral",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/austad",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/baerum",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/brunkeberg",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/bygland",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/bykle",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/dalane",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/edland",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/eidsborg_lardal",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/eikebygd",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/exingedalen",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/fjotland_lister",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/fljotland",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/fyresdal",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/fyresdal_vradal",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/grungedal",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/heroy_hareid_mo_i_rana",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/heskestad",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/holme_gjeld",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/i_spind_farsund",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/kollevold_i_spind_farsund",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/kristiansand",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/kvinesdal",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/lardal_eidsborg",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/li",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/lisle_tovdal_3f836af5",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/lisle_tovdal_d1ea8b2b",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/mo",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/moland",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/moland_fyresdal",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/nord_odal",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/ringebu",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/saebryggje",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/samnanger",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/sande_sunnmore",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/seljord",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/skafsa_mo",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/skodje",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/sorfolden",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/stranden_sunnmore",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/strandvik",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/stroget_kvikne_hedalen",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/tonstad_sudal",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/vestfjorddalen_tinn",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/veum",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/veum_fyresdal",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/volda_sogn",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/volda_sunnmore",
+    "geografi/stader_utan_oppgitt_fylke_eller_omrade/vradal_kviteseid",
+    "geografi/sunnfjord",
+    "geografi/sunnfjord/forde",
+    "geografi/sunnfjord/utan_naerare_stad",
+    "geografi/sunnhordland",
+    "geografi/sunnhordland/stord",
+    "geografi/telemark",
+    "geografi/telemark/aamaas_drangedal",
+    "geografi/telemark/amotsdal",
+    "geografi/telemark/amotsdal_seljord",
+    "geografi/telemark/ase_bo",
+    "geografi/telemark/asgrend_i_mo",
+    "geografi/telemark/asgrend_mo",
+    "geografi/telemark/aust",
+    "geografi/telemark/austnaa_kviteseid",
+    "geografi/telemark/bo",
+    "geografi/telemark/bo_eidsborg",
+    "geografi/telemark/boherad",
+    "geografi/telemark/bole_tinn",
+    "geografi/telemark/borggren_fyresdal",
+    "geografi/telemark/borggrend_fyresdal",
+    "geografi/telemark/brunkeberg",
+    "geografi/telemark/brunkeberg_i_kviteseid",
+    "geografi/telemark/brunkeberg_kviteseid",
+    "geografi/telemark/brunkebjerg_kviteseid",
+    "geografi/telemark/bukkegrend_seljord",
+    "geografi/telemark/byrte_mo",
+    "geografi/telemark/dalane_i_kviteseid",
+    "geografi/telemark/dalane_kviteseid",
+    "geografi/telemark/drangedal",
+    "geografi/telemark/eidsberg_lardal",
+    "geografi/telemark/eidsborg",
+    "geografi/telemark/eidsborg_i_lardal",
+    "geografi/telemark/eidsborg_laardal",
+    "geografi/telemark/eidsborg_lardal_0d697523",
+    "geografi/telemark/eidsborg_lardal_8f49e9fe",
+    "geografi/telemark/felland_mo",
+    "geografi/telemark/flatdal",
+    "geografi/telemark/flatdal_seljord_750fc1fd",
+    "geografi/telemark/flatdal_seljord_c685dc3e",
+    "geografi/telemark/flateland_vinje",
+    "geografi/telemark/froland",
+    "geografi/telemark/froland_mo",
+    "geografi/telemark/fyresdal",
+    "geografi/telemark/fyresdal_buffalo_river_minnesota_u_s_a",
+    "geografi/telemark/fyresdal_buffalo_river_minnsota_usa",
+    "geografi/telemark/fyresdal_f_i_skafsa",
+    "geografi/telemark/fyresdal_vradal",
+    "geografi/telemark/gjovdal_kviteseid",
+    "geografi/telemark/gransherad",
+    "geografi/telemark/gransherred",
+    "geografi/telemark/grungedal",
+    "geografi/telemark/grungedal_i_vinje",
+    "geografi/telemark/grungedal_vinje",
+    "geografi/telemark/haukeli_vinje",
+    "geografi/telemark/heddal",
+    "geografi/telemark/heiddal",
+    "geografi/telemark/hjardal",
+    "geografi/telemark/hjartdal",
+    "geografi/telemark/hjartdal_aust",
+    "geografi/telemark/hogdalsmo",
+    "geografi/telemark/hogdalsmo_lardal",
+    "geografi/telemark/hoidalsmo",
+    "geografi/telemark/hoidalsmo_lardal",
+    "geografi/telemark/hollsae_i_veum_fyresdal",
+    "geografi/telemark/hoydalsmo",
+    "geografi/telemark/hoydalsmo_laardal",
+    "geografi/telemark/hoydalsmo_lardal_367aafd2",
+    "geografi/telemark/hoydalsmo_lardal_8e83147c",
+    "geografi/telemark/hussroye_fyresdal",
+    "geografi/telemark/i_skafsa_mo",
+    "geografi/telemark/kasi_tuddal_hjartdal",
+    "geografi/telemark/kastedalen_mo",
+    "geografi/telemark/kleivegrend_fyresdal",
+    "geografi/telemark/kleivgrenn_fyresdal",
+    "geografi/telemark/kleivi_byrte_mo",
+    "geografi/telemark/kolberg_lardal",
+    "geografi/telemark/kviteseid",
+    "geografi/telemark/kviteseid_seljord",
+    "geografi/telemark/kvitseid",
+    "geografi/telemark/laardal",
+    "geografi/telemark/lardal",
+    "geografi/telemark/leer_krodsherad",
+    "geografi/telemark/lintveit_brunkeberg",
+    "geografi/telemark/lintveit_brunkeberg_kviteseid",
+    "geografi/telemark/lintveit_brunkenberg_kviteseid",
+    "geografi/telemark/lofthus_tuddal_hjartdal",
+    "geografi/telemark/lunde",
+    "geografi/telemark/manheimstrand",
+    "geografi/telemark/mannsverk_ved_ripilen_mo",
+    "geografi/telemark/midt",
+    "geografi/telemark/mjosstrand",
+    "geografi/telemark/mjosstrand_rauland",
+    "geografi/telemark/mo",
+    "geografi/telemark/mo_f_i_lardal",
+    "geografi/telemark/mo_skafsa_9f6c1e26",
+    "geografi/telemark/mo_skafsa_cb484082",
+    "geografi/telemark/mo_skafsa_e171f0e4",
+    "geografi/telemark/moland",
+    "geografi/telemark/moland_fyresdal_87a6eecb",
+    "geografi/telemark/moland_fyresdal_cf08dcbc",
+    "geografi/telemark/moland_i_fyresdal",
+    "geografi/telemark/morgedal",
+    "geografi/telemark/morgedal_kviteseid",
+    "geografi/telemark/mosstrand_rauland",
+    "geografi/telemark/mosstrand_tinn",
+    "geografi/telemark/mosstrond_rauland",
+    "geografi/telemark/mostrand_rauland",
+    "geografi/telemark/nedre_telemark",
+    "geografi/telemark/nes_sauherad",
+    "geografi/telemark/nissedal",
+    "geografi/telemark/nissedal_kviteseid",
+    "geografi/telemark/nuten_brunkeberg_kviteseid",
+    "geografi/telemark/nuten_lintveit_brunkeberg_kviteseid",
+    "geografi/telemark/overland_seljord",
+    "geografi/telemark/oyann_veum_fyresdal",
+    "geografi/telemark/oyfjell",
+    "geografi/telemark/oyfjell_rauland",
+    "geografi/telemark/rauland",
+    "geografi/telemark/rauland_oyfjell",
+    "geografi/telemark/rindedalen_seljord",
+    "geografi/telemark/sandland",
+    "geografi/telemark/sandvik_mo",
+    "geografi/telemark/saude",
+    "geografi/telemark/saude_sauherad",
+    "geografi/telemark/sauherad",
+    "geografi/telemark/sauland",
+    "geografi/telemark/sauland_hjartdal",
+    "geografi/telemark/sauland_i_hjartdal",
+    "geografi/telemark/seljor",
+    "geografi/telemark/seljord",
+    "geografi/telemark/seljord_flatdal",
+    "geografi/telemark/seljord_kviteseid_1ab9b8fa",
+    "geografi/telemark/seljord_kviteseid_f76600ec",
+    "geografi/telemark/sellgjord",
+    "geografi/telemark/skafsa",
+    "geografi/telemark/skafsa_i_mo",
+    "geografi/telemark/skafsa_mo",
+    "geografi/telemark/skafsa_mo_laardal",
+    "geografi/telemark/skafsa_mo_lardal",
+    "geografi/telemark/skafsa_moe",
+    "geografi/telemark/stokklannshua",
+    "geografi/telemark/suldal",
+    "geografi/telemark/sundherad",
+    "geografi/telemark/tinn",
+    "geografi/telemark/treungen_nissedal",
+    "geografi/telemark/tuddal",
+    "geografi/telemark/tuddal_hjartdal",
+    "geografi/telemark/utan_naerare_stad",
+    "geografi/telemark/uvdalsheia_boherad",
+    "geografi/telemark/vardal_kviteseid",
+    "geografi/telemark/vest",
+    "geografi/telemark/vest_i_moland_fyresdal",
+    "geografi/telemark/veum_fyrendal",
+    "geografi/telemark/veum_fyresdal",
+    "geografi/telemark/veum_i_fyresdal",
+    "geografi/telemark/vinje",
+    "geografi/telemark/vinje_grungedal",
+    "geografi/telemark/vinje_mo",
+    "geografi/telemark/vraadal_kviteseid",
+    "geografi/telemark/vradal",
+    "geografi/telemark/vradal_i_kviteseid",
+    "geografi/telemark/vradal_kviteseid",
+    "geografi/telemark/vradal_kvitseid",
+    "geografi/telemark/vrardal_kviteseid",
+    "geografi/troms",
+    "geografi/troms/trondenes",
+    "geografi/ukjend_stad",
+    "geografi/ukjend_stad/stad_ikkje_oppgitt",
+    "geografi/usa",
+    "geografi/usa/fergus_fall_minnesota",
+    "geografi/usa/minnesota",
+    "geografi/usikre_eller_samansette_stadopplysningar",
+    "geografi/usikre_eller_samansette_stadopplysningar/a_voss_hordaland_b_valdres_opland",
+    "geografi/usikre_eller_samansette_stadopplysningar/bo_telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/brunkeberg_eller_seljord_telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/bykle_setesdal_agd",
+    "geografi/usikre_eller_samansette_stadopplysningar/bykle_setesdal_aust_agder_og_grungedal_vinje_telemark_beaa7d79",
+    "geografi/usikre_eller_samansette_stadopplysningar/bykle_setesdal_aust_agder_og_grungedal_vinje_telemark_f918fa28",
+    "geografi/usikre_eller_samansette_stadopplysningar/drangedal_telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/fjotland_og_sirdal_vest_agder",
+    "geografi/usikre_eller_samansette_stadopplysningar/fjotland_sogn_og_fylke",
+    "geografi/usikre_eller_samansette_stadopplysningar/fyresdal_eller_vradal_telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/fyresdal_og_vradal_telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/fyresdal_telemark_82d5a83b",
+    "geografi/usikre_eller_samansette_stadopplysningar/fyresdal_telemark_c94a2ffc",
+    "geografi/usikre_eller_samansette_stadopplysningar/gjovdal_aust_agder",
+    "geografi/usikre_eller_samansette_stadopplysningar/gjovdal_aust_agder_seljord_telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/hedmark",
+    "geografi/usikre_eller_samansette_stadopplysningar/hemne_og_orkdalen_sor_trondelag",
+    "geografi/usikre_eller_samansette_stadopplysningar/hjartdal_telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/kviteseid_el_seljord_telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/kviteseid_el_vraadal_telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/kviteseid_telemark_1056dfde",
+    "geografi/usikre_eller_samansette_stadopplysningar/kviteseid_telemark_de19d0ac",
+    "geografi/usikre_eller_samansette_stadopplysningar/kvitseid_telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/lardal_og_seljord_telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/lardal_telemark_3114b816",
+    "geografi/usikre_eller_samansette_stadopplysningar/lardal_telemark_c6f18725",
+    "geografi/usikre_eller_samansette_stadopplysningar/lardal_telemark_ef84084d",
+    "geografi/usikre_eller_samansette_stadopplysningar/lardal_telemark_f988a25b",
+    "geografi/usikre_eller_samansette_stadopplysningar/mo_el_lardal_telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/mo_eller_lardal_telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/mo_telemark_0d1d6166",
+    "geografi/usikre_eller_samansette_stadopplysningar/mo_telemark_fce8304c",
+    "geografi/usikre_eller_samansette_stadopplysningar/nissedal_el_fyresdal_telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/nissedal_telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/norderhov_sor_aurdal_oppland_eller_buskerud",
+    "geografi/usikre_eller_samansette_stadopplysningar/oppland_og_buskerud",
+    "geografi/usikre_eller_samansette_stadopplysningar/osterdalen",
+    "geografi/usikre_eller_samansette_stadopplysningar/rauland_el_seljord_telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/rauland_el_vinje_telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/rauland_telemark_6be0cf63",
+    "geografi/usikre_eller_samansette_stadopplysningar/rauland_telemark_92f5cab4",
+    "geografi/usikre_eller_samansette_stadopplysningar/rauland_telemark_e906be1d",
+    "geografi/usikre_eller_samansette_stadopplysningar/s_l_illeherred",
+    "geografi/usikre_eller_samansette_stadopplysningar/sauherad_el_tinn_telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/seljord_eller_grungedal_telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/seljord_telemark_aa371064",
+    "geografi/usikre_eller_samansette_stadopplysningar/seljord_telemark_f0066147",
+    "geografi/usikre_eller_samansette_stadopplysningar/setesdal_a_agder_1eaefcae",
+    "geografi/usikre_eller_samansette_stadopplysningar/setesdal_a_agder_9f260e92",
+    "geografi/usikre_eller_samansette_stadopplysningar/setesdal_aust_agder",
+    "geografi/usikre_eller_samansette_stadopplysningar/skafsa_mo_lardal_telemark_2636af4a",
+    "geografi/usikre_eller_samansette_stadopplysningar/skafsa_mo_lardal_telemark_c890a022",
+    "geografi/usikre_eller_samansette_stadopplysningar/sogn_og_fjordene_sunnfjord",
+    "geografi/usikre_eller_samansette_stadopplysningar/sogndal_rogaland",
+    "geografi/usikre_eller_samansette_stadopplysningar/sunnfjord_sogn_og_fjordane",
+    "geografi/usikre_eller_samansette_stadopplysningar/telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/tjome_el_lista",
+    "geografi/usikre_eller_samansette_stadopplysningar/trolig_fra_tjorsvag_egersund_vest_agder",
+    "geografi/usikre_eller_samansette_stadopplysningar/trolig_lardal_telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/trondheim_sor_trondelag_3118b7bb",
+    "geografi/usikre_eller_samansette_stadopplysningar/trondheim_sor_trondelag_c994607c",
+    "geografi/usikre_eller_samansette_stadopplysningar/truleg_oystre_slidre_opland",
+    "geografi/usikre_eller_samansette_stadopplysningar/truleg_seljord_telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/truleg_telemark",
+    "geografi/usikre_eller_samansette_stadopplysningar/tveitstol_i_aseral_holsa_i_veum",
+    "geografi/usikre_eller_samansette_stadopplysningar/ulvik",
+    "geografi/usikre_eller_samansette_stadopplysningar/uten_lokalitet_vaerdalen",
+    "geografi/usikre_eller_samansette_stadopplysningar/vestfold",
+    "geografi/usikre_eller_samansette_stadopplysningar/vestlandet",
+    "geografi/usikre_eller_samansette_stadopplysningar/vinje_telemark",
+    "geografi/valdres",
+    "geografi/valdres/aurdal",
+    "geografi/valdres/kvale_vestre_slidre",
+    "geografi/valdres/ulnes",
+    "geografi/valdres/utan_naerare_stad",
+    "geografi/valdres/vang",
+    "geografi/vest_agder",
+    "geografi/vest_agder/adneram_ovre_sirdal",
+    "geografi/vest_agder/aseral",
+    "geografi/vest_agder/aseral_setesdal",
+    "geografi/vest_agder/aserall",
+    "geografi/vest_agder/asnal",
+    "geografi/vest_agder/eiken",
+    "geografi/vest_agder/finsland",
+    "geografi/vest_agder/fjotland",
+    "geografi/vest_agder/fjotland_kvinesdal",
+    "geografi/vest_agder/gjovdal",
+    "geografi/vest_agder/haegebostad",
+    "geografi/vest_agder/kristiansand",
+    "geografi/vest_agder/kvinesdal",
+    "geografi/vest_agder/lista",
+    "geografi/vest_agder/lognavatn_aseral",
+    "geografi/vest_agder/lognevasdalen_aserall",
+    "geografi/vest_agder/lognevassdalen_aaseral",
+    "geografi/vest_agder/lognevassdalen_aseral",
+    "geografi/vest_agder/mandalen",
+    "geografi/vest_agder/nes",
+    "geografi/vest_agder/setesdal",
+    "geografi/vest_agder/sirdal",
+    "geografi/vest_agder/utan_naerare_stad",
+    "geografi/vestfold",
+    "geografi/vestfold/andebu",
+    "geografi/vestfold/jarlsberg",
+    "geografi/vestfold/sandefjord",
+    "geografi/vestfold/utan_naerare_stad",
+    "geografi/vestlandet",
+    "geografi/vestlandet/utan_naerare_stad"
+  ]
+}

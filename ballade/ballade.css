@@ -21,3 +21,11 @@
 /* Register skal rulle vassrett på mobil framfor å dele ord midt i. */
 .ballade-register table { min-width: 32rem; overflow-wrap: normal; }
 .ballade-register td:nth-child(2) { white-space: nowrap; }
+
+.geografi-liste { padding-left: 1.4rem; columns: 18rem; column-gap: 2rem; }
+.geografi-liste li { break-inside: avoid; margin-bottom: .6rem; }
+.geografi-oppskrifter { padding-left: 1.4rem; }
+.geografi-oppskrifter li { margin-bottom: 1.2rem; }
+.geografi-oppskrifter p { margin: .25rem 0; }
+.ballade-geografi { margin-top: 1.5rem; }
+.geografi-register h2 small { font-family: system-ui, sans-serif; font-size: .65em; font-weight: normal; }

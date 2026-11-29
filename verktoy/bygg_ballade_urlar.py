@@ -8,6 +8,7 @@ from html import escape
 
 from bs4 import BeautifulSoup, Doctype
 from ballade_tillegg import additions, supplement_register
+from geografi import collect, navigation
 
 root = Path(__file__).resolve().parents[1] / 'ballade'
 data = json.loads((root / 'sok.json').read_text())
@@ -59,6 +60,7 @@ assert routes['tekster_html/a/a047_008.html'] == 'agnete_og_havmannen/variant1'
     for item in data['titles']
 ], ensure_ascii=False, separators=(',', ':')) + '\n')
 (root / 'urlar.json').write_text(json.dumps(routes, ensure_ascii=False, indent=2) + '\n')
+geo_by_source = {row['source']: row for row in collect(root.parent, routes, data['parents'])}
 template = (root / 'index.html').read_text()
 for path, url in routes.items():
     template = template.replace('/ballade/?side=' + path, '/ballade/' + url + '/')
@@ -133,6 +135,8 @@ def render(path):
     if body is doc and doc.head:
         doc.head.decompose()
     content = ''.join(str(child) for child in body.contents if not isinstance(child, Doctype))
+    if path in geo_by_source:
+        content += navigation(geo_by_source[path])
     content += ('<p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a>'
                 '<a href="' + escape(source_url, quote=True) + '">Vis denne sida i historisk utgåve</a></p>')
     own = next((item for item in data['titles'] if item['path'] == path), None)
