@@ -99,3 +99,13 @@ Skriptet oppdaterer `ballade/arkiv/` direkte. Inngangssida `ballade/index.html` 
 `ballade/ballade.js` viser register, balladetekstar og fotnotar frå den historiske kopien innanfor den felles sidemalen. Adressene brukar `/ballade/?side=<arkivsti>`. Den nye visinga fjernar Dokpro-logoen og skriv om interne HTML-lenkjer til same lesar. Den historiske kopien under `/ballade/arkiv/` blir ikkje endra.
 
 Søket omfattar balladetitlar og TSB-nummer, ikkje fulltekst i versa. `ballade/sok.json` gir søkedata og koplingar frå tekst-/fotnotesider til variantlister. Etter oppdateringar av arkivmaterialet kan indeksen byggjast på nytt med `python3 balladearkiv/lag_sok.py` (krev `beautifulsoup4`).
+
+## Balladearkivet: lesbare adresser
+
+Køyr `python3 verktoy/bygg_ballade_urlar.py` etter endringar i arkivregisteret
+eller `ballade/index.html`. Skriptet byggjer `ballade/urlar.json` og statiske
+inngangssider, slik at direkte lenkjer fungerer på statisk hosting.
+Variantnummera følgjer variantlista i arkivet. Dei 32 tekstane som ikkje står
+i søkeindeksen sine variantlister, får tittel og arkivkode i adressa.
+Lesaren brukar den komplette `_fnote.html`-utgåva der ho finst; denne inneheld
+både tekst, fotnotar og ekstra opplysningar. Historiske arkivfiler er urørte.

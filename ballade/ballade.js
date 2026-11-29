@@ -1,4 +1,4 @@
-(() => {
+(async () => {
   const root = new URL('./', document.currentScript.src);
   const archive = new URL('arkiv/', root);
   const front = document.getElementById('ballade-framside');
@@ -8,12 +8,16 @@
   const input = document.getElementById('ballade-sporsmal');
   const crumbs = document.getElementById('brodsmular');
   const params = new URL(location.href).searchParams;
+  const routes = await fetch(new URL('urlar.json', root)).then(r => { if (!r.ok) throw Error('URL-kartet kunne ikkje lastast.'); return r.json(); });
   const route = (path, hash = '') => {
     const url = new URL(root);
-    if (path) url.searchParams.set('side', path);
+    if (path && routes[path]) url.pathname += routes[path] + '/';
     url.hash = hash;
     return url.href;
   };
+  document.querySelectorAll('a[href*="?side="]').forEach(a => {
+    const old = new URL(a.href); a.href = route(old.searchParams.get('side'), old.hash);
+  });
   const normal = s => s.toLowerCase().replace(/æ/g, 'ae').replace(/ø/g, 'o').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ').trim();
   const link = (text, href) => { const a = document.createElement('a'); a.textContent = text; a.href = href; return a; };
   function breadcrumbs(items = []) {
@@ -62,7 +66,10 @@
   async function show(path) {
     front.hidden = true; reader.hidden = false; status.textContent = 'Lastar sida …';
     try {
-      const source = new URL(path, archive);
+      const notePath = path.replace('.html', '_fnote.html');
+      // Footnote files contain the complete text with inline notes and source details.
+      const displayPath = routes[notePath] ? notePath : path;
+      const source = new URL(displayPath, archive);
       if (!source.href.startsWith(archive.href) || !source.pathname.endsWith('.html') || source.search || source.hash) throw Error('Ugyldig arkivadresse.');
       const response = await fetch(source);
       if (!response.ok) throw Error('Denne sida finst ikkje i den lokale arkivkopien.');
@@ -85,7 +92,9 @@
           const url = new URL(value, source);
           if (!['http:', 'https:', 'mailto:'].includes(url.protocol)) { el.removeAttribute(attr); continue; }
           if (attr === 'href' && url.href.startsWith(archive.href) && url.pathname.endsWith('.html')) {
-            el.setAttribute(attr, route(url.pathname.slice(archive.pathname.length), url.hash));
+            const target = url.pathname.slice(archive.pathname.length);
+            if (target === displayPath || target === path) el.setAttribute(attr, url.hash || '#ballade-lesar');
+            else el.setAttribute(attr, route(target, url.hash));
           } else el.setAttribute(attr, url.href);
         }
       });
@@ -112,6 +121,7 @@
       breadcrumbs([{title:'Sida kunne ikkje lastast'}]);
     }
   }
-  if (params.has('side')) show(params.get('side'));
+  const path = document.body.dataset.arkivside;
+  if (path) show(path);
   else if (params.has('q')) { input.value = params.get('q'); search(input.value); }
 })();
