@@ -50,6 +50,9 @@ def main():
             if not candidates & existing:
                 errors.append(f'{relative}: manglar {value}')
     manifest = json.loads((ROOT / 'ballade/genererte-sider.json').read_text())
+    for retired in manifest.get('retired', []):
+        if (ROOT / 'ballade' / retired / 'index.html').exists():
+            errors.append(f'Utgått side ligg att: {retired}')
     expected = set(manifest['pages']) | set(manifest['aliases'])
     for path in (ROOT / 'ballade').rglob('index.html'):
         if path.is_relative_to(ROOT / 'ballade/arkiv') or path == ROOT / 'ballade/index.html':

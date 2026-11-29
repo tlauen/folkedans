@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Bygg alt isolert, valider, og oppdater berre ferdige, endra utdata."""
 import argparse
+import json
 from pathlib import Path
 import shutil
 import subprocess
@@ -34,8 +35,10 @@ def main():
         for script in ['balladearkiv/bygg_lokalt.py', 'balladearkiv/lag_sok.py', 'verktoy/bygg_ballade_urlar.py', 'verktoy/bygg_felles.py', 'verktoy/kontroller.py']:
             subprocess.run([sys.executable, str(stage / script)], cwd=stage, check=True)
         changed = [relative for relative in outputs(stage) if not (ROOT / relative).exists() or (ROOT / relative).read_bytes() != (stage / relative).read_bytes()]
+        retired = json.loads((stage / 'ballade/genererte-sider.json').read_text()).get('retired', [])
+        removed = [ROOT / 'ballade' / name / 'index.html' for name in retired if (ROOT / 'ballade' / name / 'index.html').exists()]
         if args.check:
-            if changed:
+            if changed or removed:
                 raise SystemExit('Genererte filer er utdaterte. Køyr python3 verktoy/bygg.py:\n' + '\n'.join(map(str, changed[:30])))
             print('OK: isolert gjenbygging er byte-identisk.')
             return
@@ -46,6 +49,13 @@ def main():
             temp = destination.with_name(destination.name + '.bygg-tmp')
             shutil.copyfile(stage / relative, temp)
             temp.replace(destination)
+        for file in removed:
+            file.unlink()
+            directory = file.parent
+            while directory != ROOT / 'ballade' and not any(directory.iterdir()):
+                directory.rmdir()
+                directory = directory.parent
+        print(f'Fjerna {len(removed)} utgåtte filer.')
         print(f'Oppdaterte {len(changed)} filer etter vellukka kontroll.')
 
 

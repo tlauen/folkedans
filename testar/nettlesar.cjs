@@ -66,8 +66,8 @@ const csv = require('papaparse').unparse([
       await page.locator('#sok-resultat a').first().click();
       await page.locator('#ballade-lesar h1').waitFor();
     }
-    await page.goto('https://local.test/ballade/register/tekster_html/e/e049_001/');
-    await page.waitForURL('**/ballade/_e049/variant1/');
+    await page.goto('https://local.test/ballade/sivard_snarensvend/variant1/');
+    assert.equal(await page.locator('#ballade-lesar h1').textContent(),'Sivard Snarensvend');
     assert(await page.locator('#ballade-lesar').isVisible());
     // Navigasjon og songoversikt skal finnast også når JavaScript er av.
     const offline = await browser.newContext({javaScriptEnabled:false});
@@ -90,6 +90,6 @@ const csv = require('papaparse').unparse([
       await page.goto('https://local.test/ballade/gruppe/naturmytiske/');
       await page.screenshot({path:process.env.FOLKEDANS_SCREENSHOT,fullPage:true});
     }
-    console.log('OK: ekte nettlesar, desktop og mobil, tabell, søk, vidaresending og HTML utan JavaScript.');
+    console.log('OK: ekte nettlesar, desktop og mobil, tabell, søk, namngitte tillegg og HTML utan JavaScript.');
   } finally { await browser.close(); }
 })().catch(error => { console.error(error); process.exitCode = 1; });

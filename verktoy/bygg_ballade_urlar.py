@@ -7,10 +7,14 @@ from urllib.parse import urljoin, urlsplit
 from html import escape
 
 from bs4 import BeautifulSoup, Doctype
+from ballade_tillegg import additions, supplement_register
 
 root = Path(__file__).resolve().parents[1] / 'ballade'
 data = json.loads((root / 'sok.json').read_text())
 previous_routes = json.loads((root / 'urlar.json').read_text()) if (root / 'urlar.json').exists() else {}
+extra = additions(root.parent)
+extra_by_path = {item['path']: item for item in extra}
+extra_by_text = {path: item for item in extra for text in item['texts'] for path in (text, text.replace('.html', '_fnote.html'))}
 routes = {}
 def slug(text):
     text = text.lower().replace('æ', 'ae').replace('ø', 'o')
@@ -65,6 +69,7 @@ def render(path):
     display_path = notes if notes in routes else path
     source_url = '/ballade/arkiv/' + display_path
     doc = BeautifulSoup((root / 'arkiv' / display_path).read_text(), 'html.parser')
+    supplement_register(doc, path, extra)
     for tag in doc.select('script,style,link,meta,base,iframe,object,embed,form'):
         tag.decompose()
     # Fontformatering høyrer til i CSS; behald all tekst og nestla innhald.
@@ -113,7 +118,10 @@ def render(path):
                     continue
             tag[attr] = url
     heading = doc.find(['h2', 'h1'])
-    title = heading.get_text(strip=True) if heading else doc.title.get_text(strip=True) if doc.title else 'Balladearkivet'
+    title = (extra_by_path.get(path) or extra_by_text.get(path) or {}).get('title') or (heading.get_text(strip=True) if heading else doc.title.get_text(strip=True) if doc.title else 'Balladearkivet')
+    if heading is None and path in extra_by_path:
+        heading = doc.new_tag('h1')
+        (doc.body or doc).insert(0, heading)
     if heading:
         heading.name = 'h1'
         heading.clear()
@@ -153,10 +161,27 @@ print(f'Bygde {len(set(routes.values()))} ferdige HTML-sider.')
 
 # Behald gamle genererte adresser som statiske vidaresendingar.
 current_urls = set(routes.values())
-aliases = {old: routes[source] for source, old in previous_routes.items() if source in routes and old not in current_urls}
+retired = set()
 manifest = root / 'genererte-sider.json'
-if manifest.exists():
-    aliases.update(json.loads(manifest.read_text()).get('aliases', {}))
+previous_manifest = json.loads(manifest.read_text()) if manifest.exists() else {}
+retired.update(previous_manifest.get('retired', []))
+# Desse namnlause adressene skal fjernast, etter eigaren sitt uttrykkjelege ønske.
+retired.update(old for source, old in previous_routes.items() if (source in extra_by_text or source in extra_by_path) and old not in current_urls)
+aliases = {old: routes[source] for source, old in previous_routes.items() if source in routes and old not in current_urls and old not in retired}
+for old, target in previous_manifest.get('aliases', {}).items():
+    if target in retired or old in retired:
+        retired.add(old)
+    else:
+        aliases[old] = target
+for old in sorted(retired):
+    file = root / old / 'index.html'
+    if not old or Path(old).is_absolute() or file.is_relative_to(root / 'arkiv') or '..' in Path(old).parts:
+        raise ValueError('Ugyldig utdatasti: ' + old)
+    file.unlink(missing_ok=True)
+    directory = file.parent
+    while directory != root and directory.exists() and not any(directory.iterdir()):
+        directory.rmdir()
+        directory = directory.parent
 # Følg eventuelle tidlegare vidaresendingar heilt fram til gjeldande adresse.
 for old in aliases:
     target = aliases[old]
@@ -186,5 +211,5 @@ for old, target in aliases.items():
                     '<meta http-equiv="refresh" content="0;url=' + escape(href, quote=True) + '">'
                     '<link rel="canonical" href="' + href + '"><title>Sida har flytta</title>'
                     '</head><body><p><a href="' + href + '">Opne balladeteksten</a></p></body></html>\n')
-manifest.write_text(json.dumps({'pages': sorted(set(routes.values())), 'aliases': aliases}, ensure_ascii=False, indent=2) + '\n')
+manifest.write_text(json.dumps({'pages': sorted(set(routes.values())), 'aliases': aliases, 'retired': sorted(retired)}, ensure_ascii=False, indent=2) + '\n')
 print(f'Bevarte {len(aliases)} gamle adresser som vidaresendingar.')

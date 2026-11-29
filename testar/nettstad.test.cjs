@@ -177,14 +177,47 @@ test('Balladetekst lastar ikkje søkedata før eit søk; feil kan prøvast igjen
   } finally { d.window.close(); }
 });
 
-test('Alle gamle adresser er statiske vidaresendingar til eksisterande sider', () => {
+test('Utgåtte adresser er fjerna og eventuelle vidaresendingar har gyldige mål', () => {
   const manifest = JSON.parse(read('ballade/genererte-sider.json'));
-  assert.equal(Object.keys(manifest.aliases).length, 32);
+  for (const retired of manifest.retired || []) assert(!fs.existsSync(path.join(root,'ballade',retired,'index.html')));
   for (const [old, target] of Object.entries(manifest.aliases)) {
     const d = new JSDOM(read('ballade/' + old + '/index.html'));
     try {
       assert.equal(d.window.document.querySelector('meta[http-equiv="refresh"]').content, '0;url=/ballade/' + target + '/');
       assert(fs.existsSync(path.join(root,'ballade',target,'index.html')));
     } finally { d.window.close(); }
+  }
+});
+
+
+test('Alle seks tidlegare namnlause balladar har titlar, variantlister og registerlenkjer', () => {
+  const extras = JSON.parse(read('verktoy/ballade_tillegg.json'));
+  const index = JSON.parse(read('ballade/sok-titlar.json'));
+  const expectedCounts = {a023:1,c013:1,d046:18,d414:5,e049:2,e133:5};
+  for (const extra of extras) {
+    const item = index.find(item => item.title === extra.title);
+    assert(item, extra.title);
+    assert.equal(item.tsb.toLowerCase(), 'tsb ' + extra.code);
+    const location = item.url.replace(/^\//,'') + 'index.html';
+    const page = new JSDOM(read(location));
+    try {
+      assert.equal(page.window.document.querySelector('#ballade-lesar h1').textContent, extra.title);
+      const variants = [...page.window.document.querySelectorAll('#ballade-lesar table a[href]')];
+      assert.equal(variants.length, expectedCounts[extra.code]);
+      for (const variant of variants) {
+        const sub = new JSDOM(read(variant.getAttribute('href').replace(/^\//,'') + 'index.html'));
+        try { assert.equal(sub.window.document.querySelector('#ballade-lesar h1').textContent, extra.title); }
+        finally { sub.window.close(); }
+      }
+    } finally { page.window.close(); }
+    for (const location of ['alfabetisk','tsb','gruppe/'+extra.group]) {
+      const page = new JSDOM(read('ballade/'+location+'/index.html'));
+      try {
+        const entry = page.window.document.querySelector('#ballade-lesar a[href="'+item.url+'"]');
+        assert(entry, extra.title+' i '+location);
+        assert(entry.closest('tr').textContent.includes(extra.title));
+      } finally { page.window.close(); }
+    }
+    assert(!fs.existsSync(path.join(root,'ballade','_'+extra.code)));
   }
 });

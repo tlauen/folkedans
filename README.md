@@ -135,8 +135,9 @@ berre henta ved opning av eldre `?side=`-lenkjer.
 
 `verktoy/bygg_ballade_urlar.py` byggjer URL-kart og HTML frå
 `ballade/arkiv/` og sidemalen. `ballade/genererte-sider.json` held oversikt over
-sidene og gamle adresser som skal gi statiske vidaresendingar. Gamle bokmerke
-fungerer difor òg utan JavaScript. Variantnummera følgjer lista i arkivet.
+sidene og gamle adresser som skal gi statiske vidaresendingar. Eventuelle vidaresendingar verkar utan JavaScript.
+Dei gamle namnlause adressene for dei seks etterregistrerte balladane er
+fjerna etter eigaren sitt ønske. Variantnummera følgjer lista i arkivet.
 Den komplette `_fnote.html`-utgåva blir brukt der ho finst, med tekst, fotnotar
 og ekstra opplysningar. Manglande historiske hjelpelenkjer blir merkte som
 utilgjengelege i den nye visinga. Originalarkivet blir ikkje endra.
@@ -155,3 +156,13 @@ klikkbare. Lesaren toler dei eldre cellene med HTML-restar etter nettadressa.
 `verktoy/csv-rettingar.json` listar dei fem cellene som òg bør rettast i sjølve
 Google-arket, med noverande og tilrådd verdi. Fleire lenkjer i same celle skal
 stå på kvar si linje. Testane kontrollerer alle dei seks resulterande lenkjene.
+
+## Etterregistrerte balladar
+
+`verktoy/ballade_tillegg.json` gir namn og gruppe til seks balladar som manglar
+i hovudregistra i originalarkivet. Bygginga brukar dei originale variantlistene
+under `lister/tema_titler/`, tek titlane med i alfabetisk register, TSB-register,
+gruppelister, relevante tematiske underlister og søket, og rettar dei tomme
+overskriftene på oppskriftene. Originalmaterialet blir ikkje endra.
+`genererte-sider.json` registrerer òg adresser som uttrykkjeleg er tekne ut;
+bygginga fjernar berre desse genererte HTML-filene.
