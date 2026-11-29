@@ -1,4 +1,4 @@
-(async () => {
+(() => {
   const root = new URL('./', document.currentScript.src);
   const front = document.getElementById('ballade-framside');
   const reader = document.getElementById('ballade-lesar');
@@ -7,62 +7,70 @@
   const input = document.getElementById('ballade-sporsmal');
   const crumbs = document.getElementById('brodsmular');
   const params = new URL(location.href).searchParams;
-  const routes = await fetch(new URL('urlar.json', root)).then(r => { if (!r.ok) throw Error('URL-kartet kunne ikkje lastast.'); return r.json(); });
-  const route = (path, hash = '') => {
-    const url = new URL(root);
-    if (path && routes[path]) url.pathname += routes[path] + '/';
-    url.hash = hash;
-    return url.href;
-  };
-  document.querySelectorAll('a[href*="?side="]').forEach(a => {
-    const old = new URL(a.href); a.href = route(old.searchParams.get('side'), old.hash);
-  });
-  const normal = s => s.toLowerCase().replace(/æ/g, 'ae').replace(/ø/g, 'o').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ').trim();
-  const link = (text, href) => { const a = document.createElement('a'); a.textContent = text; a.href = href; return a; };
-  function breadcrumbs(items = []) {
-    crumbs.replaceChildren();
-    const home = document.createElement('li'); home.append(link('Heim', new URL('../', root))); crumbs.append(home);
-    const main = document.createElement('li');
-    if (items.length) main.append(link('Balladearkivet', root)); else { main.textContent = 'Balladearkivet'; main.setAttribute('aria-current', 'page'); }
-    crumbs.append(main);
-    items.forEach((item, i) => {
-      const li = document.createElement('li');
-      if (item.path && i < items.length - 1) li.append(link(item.title, route(item.path)));
-      else { li.textContent = item.title; li.setAttribute('aria-current', 'page'); }
-      crumbs.append(li);
-    });
+  let index;
+  let searchToken = 0;
+  const normal = s => s.toLowerCase().replace(/æ/g, 'ae').replace(/ø/g, 'o')
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ').trim();
+  function link(text, href) {
+    const a = document.createElement('a'); a.textContent = text; a.href = href; return a;
   }
-  const index = fetch(new URL('sok.json', root)).then(r => { if (!r.ok) throw Error('Søkeindeksen kunne ikkje lastast.'); return r.json(); });
-  // The reader can still display a page if the optional search index fails.
-  index.catch(() => {});
+  function searchIndex() {
+    if (!index) {
+      index = fetch(new URL('sok-titlar.json', root)).then(response => {
+        if (!response.ok) throw Error('Søket kunne ikkje lastast.');
+        return response.json();
+      }).catch(error => { index = null; throw error; });
+    }
+    return index;
+  }
   async function search(query) {
-    if (front) front.hidden = true; reader.hidden = true; results.hidden = false;
-    results.replaceChildren(); breadcrumbs([{title: 'Søk'}]);
+    const token = ++searchToken;
     status.textContent = 'Søkjer …';
     try {
-      const data = await index;
+      const data = await searchIndex();
+      if (token !== searchToken) return;
       const words = normal(query).split(' ').filter(Boolean);
       const compact = normal(query).replace(/\s/g, '');
-      const matches = data.titles.filter(item => {
+      const matches = data.filter(item => {
         const haystack = normal(item.title + ' ' + item.tsb);
-        return !words.length || words.every(word => haystack.includes(word)) || normal(item.tsb).replace(/\s/g, '').includes(compact);
+        return !words.length || words.every(word => haystack.includes(word)) ||
+          normal(item.tsb).replace(/\s/g, '').includes(compact);
       });
-      status.textContent = `${matches.length} av ${data.titles.length} balladetitlar${query ? ` for «${query}»` : ''}.`;
-      if (!matches.length) { results.textContent = 'Ingen treff. Prøv ein del av tittelen eller eit TSB-nummer.'; return; }
       const list = document.createElement('ul'); list.className = 'ballade-resultat';
       for (const item of matches) {
-        const li = document.createElement('li'); li.append(link(item.title, route(item.path)));
-        const meta = document.createElement('small'); meta.textContent = `${item.tsb.toUpperCase()} · ${item.variants}`; li.append(meta); list.append(li);
+        const li = document.createElement('li'); li.append(link(item.title, item.url));
+        const meta = document.createElement('small');
+        meta.textContent = `${item.tsb.toUpperCase()} · ${item.variants}`;
+        li.append(meta); list.append(li);
       }
-      results.append(list);
-    } catch (error) { status.textContent = error.message + ' Du kan framleis bruke registra.'; if (front) front.hidden = false; else reader.hidden = false; }
+      results.replaceChildren(matches.length ? list : document.createTextNode('Ingen treff. Prøv ein del av tittelen eller eit TSB-nummer.'));
+      if (front) front.hidden = true;
+      reader.hidden = true; results.hidden = false;
+      const home = document.createElement('li'); home.append(link('Heim', new URL('../', root)));
+      const archive = document.createElement('li'); archive.append(link('Balladearkivet', root));
+      const current = document.createElement('li'); current.textContent = 'Søk'; current.setAttribute('aria-current', 'page');
+      crumbs.replaceChildren(home, archive, current);
+      status.textContent = `${matches.length} av ${data.length} balladetitlar${query ? ` for «${query}»` : ''}.`;
+    } catch (error) {
+      if (token !== searchToken) return;
+      status.textContent = error.message + ' Du kan framleis lese sida og bruke registra. Prøv søket igjen.';
+    }
   }
   document.getElementById('ballade-sok').addEventListener('submit', e => {
     e.preventDefault(); const query = input.value.trim(); const url = new URL(root);
     url.searchParams.set('q', query); history.pushState(null, '', url); search(query);
   });
   window.addEventListener('popstate', () => location.reload());
-  if (params.has('side') && routes[params.get('side')]) {
-    location.replace(route(params.get('side'), location.hash));
+  if (params.has('side')) {
+    // Berre eldre lenkjer treng det komplette URL-kartet.
+    fetch(new URL('urlar.json', root)).then(response => {
+      if (!response.ok) throw Error('Den eldre lenkja kunne ikkje opnast.');
+      return response.json();
+    }).then(routes => {
+      const key = params.get('side');
+      const target = Object.hasOwn(routes, key) ? routes[key] : null;
+      if (!target) throw Error('Denne eldre arkivadressa er ukjend.');
+      const url = new URL(target + '/', root); url.hash = location.hash; location.replace(url);
+    }).catch(error => { status.textContent = error.message + ' Bruk søket eller registra.'; });
   } else if (params.has('q')) { input.value = params.get('q'); search(input.value); }
 })();

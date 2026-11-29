@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 import re
 import shutil
+import tempfile
 from urllib.parse import urljoin, urlsplit, unquote
 
 ROOT = Path(__file__).resolve().parent
@@ -60,34 +61,42 @@ class Links(HTMLParser):
 def main():
     if not (SOURCE/'arkiv.html').is_file(): raise SystemExit('Finn ikkje arkiv.html i kjeldemappa')
     files = sorted(p for p in SOURCE.rglob('*') if p.is_file())
-    # Preserve the old Wayback build separately before replacing it.
-    if DEST.exists():
-        backup = ROOT/'nettstad-wayback'
-        if (DEST/'.bygd-fra-lokalarkiv').exists():
-            shutil.rmtree(DEST)
-        elif not backup.exists():
-            DEST.rename(backup)
-        else:
-            raise SystemExit('Ukjend eksisterande nettstad; avbryt for å bevare filene')
-    DEST.mkdir()
-    (DEST/'.bygd-fra-lokalarkiv').write_text('Generert av bygg_lokalt.py frå balladearkivet/')
+    if DEST.exists() and not (DEST/'.bygd-fra-lokalarkiv').exists():
+        raise SystemExit('Ukjend eksisterande nettstad; avbryt for å bevare filene')
+    # Bygg og kontroller før den eksisterande kopien blir erstatta.
+    with tempfile.TemporaryDirectory(prefix='.arkiv-bygg-', dir=DEST.parent) as tmp:
+        staging = Path(tmp)/'ny'
+        staging.mkdir()
+        build(files, staging)
+        previous = Path(tmp)/'tidlegare'
+        if DEST.exists():
+            DEST.rename(previous)
+        try:
+            staging.rename(DEST)
+        except BaseException:
+            if previous.exists(): previous.rename(DEST)
+            raise
+
+
+def build(files, output):
+    (output/'.bygd-fra-lokalarkiv').write_text('Generert av bygg_lokalt.py frå balladearkivet/')
     for p in files:
-        rel=p.relative_to(SOURCE); out=DEST/rel;out.parent.mkdir(parents=True,exist_ok=True)
+        rel=p.relative_to(SOURCE); out=output/rel;out.parent.mkdir(parents=True,exist_ok=True)
         if p.suffix.lower() in ('.html','.htm'): out.write_text(convert(decode(p.read_bytes()),rel),encoding='utf-8')
         else: shutil.copy2(p,out)
-    (DEST/'index.html').write_text('<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=arkiv.html"><a href="arkiv.html">Opne Balladearkivet</a>')
+    (output/'index.html').write_text('<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=arkiv.html"><a href="arkiv.html">Opne Balladearkivet</a>')
     missing=[]; external=set(); checked=0
     for p in files:
         if p.suffix.lower() not in ('.html','.htm'): continue
-        rel=p.relative_to(SOURCE); parser=Links();parser.feed((DEST/rel).read_text())
+        rel=p.relative_to(SOURCE); parser=Links();parser.feed((output/rel).read_text())
         for value in parser.links:
             parts=urlsplit(value)
             if parts.scheme or parts.netloc:
                 external.add(value);continue
             if not parts.path:continue
             checked+=1
-            dest=((DEST/rel).parent/unquote(parts.path)).resolve()
-            if not dest.is_relative_to(DEST.resolve()) or not dest.is_file():missing.append({'from':str(rel),'link':value})
+            dest=((output/rel).parent/unquote(parts.path)).resolve()
+            if not dest.is_relative_to(output.resolve()) or not dest.is_file():missing.append({'from':str(rel),'link':value})
     report={'source':'balladearkivet','source_files':len(files),'html_files':sum(p.suffix.lower() in ('.html','.htm') for p in files),'checked_local_links':checked,'missing_links':missing,'external_links':sorted(external)}
     (ROOT/'lokal-kontroll.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
     print(f'{len(files)} kjeldefiler; {checked} lokale lenkjer kontrollerte; {len(missing)} lenkjer til manglande filer; {len(external)} ulike eksterne lenkjer.')

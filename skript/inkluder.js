@@ -1,6 +1,6 @@
 (() => {
   // Endre denne når du har oppdatert topp/kolofon og vil tvinge refresh i Safari
-  const INC_VERSJON = "2026-11-29-ballade";
+  const INC_VERSJON = "2026-11-29-review";
   const DEV_NO_CACHE = false; // set true berre under testing
   const scriptSrc = document.currentScript?.src || "skript/inkluder.js";
   const scriptUrl = new URL(scriptSrc, window.location.href);
@@ -47,8 +47,10 @@
   async function hentTekst(url) {
     // 1) sessionStorage (snøgt)
     if (!DEV_NO_CACHE) {
-      const cached = sessionStorage.getItem(cacheKey(url));
-      if (cached) return cached;
+      try {
+        const cached = sessionStorage.getItem(cacheKey(url));
+        if (cached) return cached;
+      } catch { /* Cache er valfri. */ }
     }
 
     // 2) cache-buster i URL (styrer nettlesar + evt. mellomcache)
@@ -62,7 +64,7 @@
     const txt = await res.text();
 
     if (!DEV_NO_CACHE) {
-      sessionStorage.setItem(cacheKey(url), txt);
+      try { sessionStorage.setItem(cacheKey(url), txt); } catch { /* Cache er valfri. */ }
     }
 
     return txt;
@@ -167,14 +169,16 @@
     if (!mål) return;
 
     try {
-      const html = await hentTekst(fil);
-      mål.innerHTML = html;
-      kjørEksterneScripts(mål);
+      if (!mål.querySelector("header, footer")) {
+        const html = await hentTekst(fil);
+        mål.innerHTML = html;
+        kjørEksterneScripts(mål);
+      }
       if (etterpå) etterpå(mål);
     } catch (e) {
       console.error(e);
       // Valfritt: vis ein liten feilmelding i DOM (utan å øydelegge sida)
-      mål.innerHTML = "";
+      // Behald eventuell ferdigbygd navigasjon ved nettverksfeil.
     }
   }
 
@@ -210,9 +214,13 @@
       merkAktivSide(mål);
       fixRootLinks();
     }),
-    lastInn("#kolofon-include", medProsjektRot("/delar/kolofon.html"))
+    lastInn("#kolofon-include", medProsjektRot("/delar/kolofon.html"), mål => {
+      const årstal = mål.querySelector("#årstal");
+      if (årstal) årstal.textContent = new Date().getFullYear();
+    })
   ]).then(() => {
     // also fix links outside of includes once DOM is ready
-    document.addEventListener('DOMContentLoaded', fixRootLinks);
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fixRootLinks);
+    else fixRootLinks();
   });
 })();

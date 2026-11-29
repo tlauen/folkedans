@@ -6,10 +6,11 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 from html import escape
 
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, Doctype
 
 root = Path(__file__).resolve().parents[1] / 'ballade'
 data = json.loads((root / 'sok.json').read_text())
+previous_routes = json.loads((root / 'urlar.json').read_text()) if (root / 'urlar.json').exists() else {}
 routes = {}
 def slug(text):
     text = text.lower().replace('æ', 'ae').replace('ø', 'o')
@@ -49,6 +50,10 @@ for path, url in list(routes.items()):
     if (root / 'arkiv' / notes).exists():
         routes[notes] = url
 assert routes['tekster_html/a/a047_008.html'] == 'agnete_og_havmannen/variant1'
+(root / 'sok-titlar.json').write_text(json.dumps([
+    {**{key: item[key] for key in ('title', 'tsb', 'variants')}, 'url': '/ballade/' + routes[item['path']] + '/'}
+    for item in data['titles']
+], ensure_ascii=False, separators=(',', ':')) + '\n')
 (root / 'urlar.json').write_text(json.dumps(routes, ensure_ascii=False, indent=2) + '\n')
 template = (root / 'index.html').read_text()
 for path, url in routes.items():
@@ -88,6 +93,15 @@ def render(path):
                     url = '/ballade/' + routes[target] + '/'
                     if parts.fragment:
                         url += '#' + parts.fragment
+            # Manglande historiske støttefiler skal ikkje bli klikkbare 404-lenkjer.
+            if attr == 'href' and not parts.netloc and not parts.scheme:
+                local = root.parent / parts.path.lstrip('/')
+                if not local.exists():
+                    tag.name = 'span'
+                    del tag[attr]
+                    tag['title'] = 'Denne lenkja er ikkje tilgjengeleg i arkivkopien.'
+                    tag.append(' (ikkje tilgjengeleg i arkivkopien)')
+                    continue
             tag[attr] = url
     heading = doc.find(['h2', 'h1'])
     title = heading.get_text(strip=True) if heading else doc.title.get_text(strip=True) if doc.title else 'Balladearkivet'
@@ -101,7 +115,7 @@ def render(path):
     body = doc.body or doc
     if body is doc and doc.head:
         doc.head.decompose()
-    content = ''.join(str(child) for child in body.contents)
+    content = ''.join(str(child) for child in body.contents if not isinstance(child, Doctype))
     content += ('<p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a>'
                 '<a href="' + escape(source_url, quote=True) + '">Vis denne sida i historisk utgåve</a></p>')
     own = next((item for item in data['titles'] if item['path'] == path), None)
@@ -115,6 +129,8 @@ def render(path):
     page = re.sub(r'(<ol id="brodsmular">).*?(</ol>)', lambda m: m[1] + crumbs + m[2], page, flags=re.S)
     page = page.replace('<div id="ballade-lesar" class="ballade-tekst" hidden></div>', '<div id="ballade-lesar" class="ballade-tekst">' + content + '</div>')
     page = re.sub(r'      <div id="ballade-framside">.*?      </div>\n', '', page, flags=re.S)
+    if path.startswith('lister/'):
+        page = page.replace('id="ballade-lesar" class="ballade-tekst"', 'id="ballade-lesar" class="ballade-tekst ballade-register"')
     return '\n'.join(line.rstrip() for line in page.split('\n'))
 
 
@@ -125,3 +141,41 @@ for path, url in routes.items():
     destination.parent.mkdir(parents=True, exist_ok=True)
     destination.write_text(render(path))
 print(f'Bygde {len(set(routes.values()))} ferdige HTML-sider.')
+
+# Behald gamle genererte adresser som statiske vidaresendingar.
+current_urls = set(routes.values())
+aliases = {old: routes[source] for source, old in previous_routes.items() if source in routes and old not in current_urls}
+manifest = root / 'genererte-sider.json'
+if manifest.exists():
+    aliases.update(json.loads(manifest.read_text()).get('aliases', {}))
+# Følg eventuelle tidlegare vidaresendingar heilt fram til gjeldande adresse.
+for old in aliases:
+    target = aliases[old]
+    seen = {old}
+    while target in aliases and target not in seen:
+        seen.add(target)
+        target = aliases[target]
+    if target not in current_urls:
+        raise ValueError(f'Ugyldig vidaresending: {old} -> {target}')
+    aliases[old] = target
+for file in root.rglob('index.html'):
+    if file.is_relative_to(root / 'arkiv') or file == root / 'index.html':
+        continue
+    relative = file.parent.relative_to(root).as_posix()
+    if relative in current_urls:
+        continue
+    old = re.search(r'data-arkivside="([^"]+)"', file.read_text())
+    if old and old[1] in routes:
+        aliases[relative] = routes[old[1]]
+for old, target in aliases.items():
+    if old in current_urls:
+        continue
+    href = '/ballade/' + target + '/'
+    file = root / old / 'index.html'
+    file.parent.mkdir(parents=True, exist_ok=True)
+    file.write_text('<!doctype html>\n<html lang="nn"><head><meta charset="utf-8">'
+                    '<meta http-equiv="refresh" content="0;url=' + escape(href, quote=True) + '">'
+                    '<link rel="canonical" href="' + href + '"><title>Sida har flytta</title>'
+                    '</head><body><p><a href="' + href + '">Opne balladeteksten</a></p></body></html>\n')
+manifest.write_text(json.dumps({'pages': sorted(set(routes.values())), 'aliases': aliases}, ensure_ascii=False, indent=2) + '\n')
+print(f'Bevarte {len(aliases)} gamle adresser som vidaresendingar.')

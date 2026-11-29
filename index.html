@@ -18,7 +18,28 @@
 
 <body>
   <!-- TOPP -->
-  <div id="topp-include"></div>
+  <!-- felles-topp:start -->
+<div id="topp-include"><header>
+<div class="omslag">
+<div class="topp-linje">
+<h1 class="nettstad-tittel">
+<a href="/">folkedans.net</a>
+</h1>
+<p class="undertittel">
+        Ufullstendig oversyn over norske folkedansar.
+      </p>
+<nav aria-label="Hovudmeny" class="toppmeny">
+<a aria-current="page" data-nav="dans" href="/">Dansane</a>
+<a data-nav="innhald" href="/innhald">Songar og nedlastingar</a>
+<a data-nav="ballade" href="/ballade/">Balladearkivet</a>
+<a data-nav="kjelder" href="/kjelder">Kjelder</a>
+<a data-nav="om" href="/om">Om</a>
+</nav>
+</div>
+</div>
+<script data-website-id="154fb5bd-1201-4e36-9041-6ad7eed39fe2" defer="" src="https://cloud.umami.is/script.js"></script>
+</header></div>
+<!-- felles-topp:slutt -->
 
   <!-- HOVUDINNHALD -->
   <main class="omslag">
@@ -53,7 +74,27 @@
   </main>
 
   <!-- KOLOFON -->
-  <div id="kolofon-include"></div>
+  <!-- felles-kolofon:start -->
+<div id="kolofon-include"><footer class="kolofon">
+  <div class="omslag">
+    <p>
+      <span id="årstal">2026</span>
+      <strong>folkedans.net</strong>
+    </p>
+
+    <p class="kolofon-liten">
+      Innhaldet er samla og redigert for formidlingsføremål.
+    </p>
+    <p class="kolofon-liten">
+      Ta kontakt med <u>torbjorn (hjå) lauen (punkt) no</u> om du ser feil eller manglar, eller viss du vil hjelpe til med å fylle ut listene.
+    </p>
+    <p class="kolofon-liten">
+      Sida er bygd med <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>. <a href="https://github.com/tlauen/folkedans" target="_blank">Bidra på GitHub</a> for å hjelpe til med å betre innhaldet og funksjonane.
+    </p>
+  </div>
+</footer>
+</div>
+<!-- felles-kolofon:slutt -->
 
     <!-- Dependencies (defer = blokkerer ikkje rendering) -->
   <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
@@ -64,16 +105,7 @@
   <script src="skript/kjelder/kjelde-ordliste.js" defer></script>
 
   <!-- Kjelder (CSV-listene dine) -->
-  <script defer>
-    window.KJELDER = [
-      { key: "songdans",  namn: "Songdans",      csv: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQS-tb4o4ENb-lgBcP0S__tAJRjBK58CKqEgZIt2dyy0nxMLc-0rtF8EGQBznk2o8ZK-Wztd7ZVcl8C/pub?gid=253840585&single=true&output=csv" },
-      { key: "turdans",   namn: "Turdans",       csv: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQS-tb4o4ENb-lgBcP0S__tAJRjBK58CKqEgZIt2dyy0nxMLc-0rtF8EGQBznk2o8ZK-Wztd7ZVcl8C/pub?gid=657527978&single=true&output=csv" },
-      { key: "songleik",  namn: "Songleik",      csv: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQS-tb4o4ENb-lgBcP0S__tAJRjBK58CKqEgZIt2dyy0nxMLc-0rtF8EGQBznk2o8ZK-Wztd7ZVcl8C/pub?gid=1436690923&single=true&output=csv" },
-      { key: "bygdedans", namn: "Bygdedans",     csv: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQS-tb4o4ENb-lgBcP0S__tAJRjBK58CKqEgZIt2dyy0nxMLc-0rtF8EGQBznk2o8ZK-Wztd7ZVcl8C/pub?gid=1055428972&single=true&output=csv" },
-      { key: "runddans",  namn: "Runddans",      csv: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQS-tb4o4ENb-lgBcP0S__tAJRjBK58CKqEgZIt2dyy0nxMLc-0rtF8EGQBznk2o8ZK-Wztd7ZVcl8C/pub?gid=643872454&single=true&output=csv" },
-      { key: "dans1900",  namn: "1900-talsdans", csv: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQS-tb4o4ENb-lgBcP0S__tAJRjBK58CKqEgZIt2dyy0nxMLc-0rtF8EGQBznk2o8ZK-Wztd7ZVcl8C/pub?gid=347111393&single=true&output=csv" }
-    ];
-  </script>
+  <script src="skript/kjelder/kjelde-lister.js" defer></script>
 
   <!-- Inkluder topp/kolofon -->
   <script src="skript/inkluder.js" defer></script>

@@ -2,55 +2,68 @@
   "songtekstar": [
     {
       "tittel": "Fanitullen",
-      "fil": "song/fanitullen"
+      "fil": "song/fanitullen",
+      "kjelde": "Digte – Moe, Jørgen (1856)"
     },
     {
       "tittel": "Gje meg handa di ven",
-      "fil": "song/gje-meg-handa-di-ven"
+      "fil": "song/gje-meg-handa-di-ven",
+      "kjelde": "Bratland, Sondre (1988)"
     },
     {
       "tittel": "Harald Jakupsson og Valdemarsormen",
-      "fil": "song/harald-jakupsson"
+      "fil": "song/harald-jakupsson",
+      "kjelde": "Lauen, Torbjørn Bergwitz (2021)"
     },
     {
       "tittel": "Møllarvisa",
-      "fil": "song/mollarvisa"
+      "fil": "song/mollarvisa",
+      "kjelde": "Trad."
     },
     {
       "tittel": "Nakba",
-      "fil": "song/nakba"
+      "fil": "song/nakba",
+      "kjelde": "Lauen, Torbjørn Bergwitz (2026)"
     },
     {
       "tittel": "Nordan for Trondhjem",
-      "fil": "song/nordan-for-trondhjem"
+      "fil": "song/nordan-for-trondhjem",
+      "kjelde": "Trad."
     },
     {
       "tittel": "Ole Morske",
-      "fil": "song/ole-morske"
+      "fil": "song/ole-morske",
+      "kjelde": "Trad."
     },
     {
       "tittel": "På Dovrefjell",
-      "fil": "song/dovrefjell"
+      "fil": "song/dovrefjell",
+      "kjelde": "Trad."
     },
     {
       "tittel": "Santa Simeon",
-      "fil": "song/santa-simeon"
+      "fil": "song/santa-simeon",
+      "kjelde": "Trad."
     },
     {
       "tittel": "Soga om Kark",
-      "fil": "song/kark"
+      "fil": "song/kark",
+      "kjelde": "Fiskvik, Sæmund (1974)"
     },
     {
       "tittel": "Stolt Signhild",
-      "fil": "song/stolt-signhild"
+      "fil": "song/stolt-signhild",
+      "kjelde": "Trad."
     },
     {
       "tittel": "Tale ved Kleng Spelemanns grav",
-      "fil": "song/kleng"
+      "fil": "song/kleng",
+      "kjelde": "Sande, Jakob"
     },
     {
       "tittel": "Torjus døter",
-      "fil": "song/torjus-doter"
+      "fil": "song/torjus-doter",
+      "kjelde": "«Torjus døter» nedskriven av Sophus Bugge og «Torkils Døtir» frå Færøyane."
     }
   ],
   "pdfar": [

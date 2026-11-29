@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "bilbokvad-i",
+    "href": "/song/bilbokvad-i",
+    "title": "Bilbokvædi I: Ferdamål",
+    "ferdig": true,
+    "description": "Dvergane kved om tapet av ætteberget, draken som øydela heimen, og dei orda som set ferda i gang."
+  },
+  {
+    "slug": "bilbokvad-ii",
+    "href": "/song/bilbokvad-ii",
+    "title": "Bilbokvædi II: Dvergevise",
+    "ferdig": true,
+    "description": "I Hobbitun blir Bilbo riven ut av kvardagen då dvergar og Gandalv fyller stova hans med song, mat og eventyr."
+  },
+  {
+    "slug": "bilbokvad-iii",
+    "href": "/song/bilbokvad-iii",
+    "title": "Bilbokvædi III: Rimnadalsveg",
+    "ferdig": true,
+    "description": "Om reise frå Hobbitun til Rimnadal, og vidare til Skoddefjella."
+  },
+  {
+    "slug": "bilbokvad-iv",
+    "href": "/song/bilbokvad-iv",
+    "title": "Bilbokvædi IV: Ringmål",
+    "ferdig": true,
+    "description": "Bilbo møter Gollum i djupna under Skoddefjella til ordkamp og gåter, og finn ringen som skal følgje han vidare."
+  },
+  {
+    "slug": "bilbokvad-v",
+    "href": "#",
+    "title": "Bilbokvædi V: Myrkskogvise",
+    "ferdig": false,
+    "description": "I Myrkskogen, der kongroar vaktar og stiane villar, veks Bilbo til i gjerning når dvergane fell i fangenskap."
+  },
+  {
+    "slug": "bilbokvad-vi",
+    "href": "#",
+    "title": "Bilbokvædi VI: Drakemål",
+    "ferdig": false,
+    "description": "Følgjet kjem fram til berget, og Bilbo lurar seg inn og slår av ein prat med Smaug."
+  },
+  {
+    "slug": "bilbokvad-vii",
+    "href": "/song/bilbokvad-vii",
+    "title": "Bilbokvædi VII: Smaugskvadet",
+    "ferdig": true,
+    "description": "Smaug dreg til Langvassby for å brenne ho ned. Der møter han uventa motstand og blir drept av Boge-Bard."
+  },
+  {
+    "slug": "bilbokvad-viii",
+    "href": "#",
+    "title": "Bilbokvædi VIII: Ferdaminne",
+    "ferdig": false,
+    "description": "Heime att minnest Bilbo ferda, slaget og tapet, og let orda bli det som står att når livet stilnar i ro."
+  },
+  {
+    "slug": "ereborkvadet",
+    "href": "/song/ereborkvadet",
+    "title": "Tillegg I: Ereborkvadet",
+    "ferdig": true,
+    "description": "Songen dvergane sjølv syng om Erebor. Henta direkte frå boka."
+  }
+]

@@ -6,7 +6,7 @@ Denne README-en er skriven for at nokon utanfor prosjektet skal forstå korleis 
 
 ## Kva nettsida består av
 
-1. **Statiske HTML-sider** (ingen byggesteg)
+1. **Statiske HTML-sider** (felles innhald og balladearkiv blir generert ved bygging)
 2. **Interaktiv framside** som fyller inn tabellen dynamisk frå CSV-kjelder (Google Sheets)
 3. **Ordliste/metadata** for forkortingar som visast som knappar/bobler i tabellen
 
@@ -56,18 +56,43 @@ Kort sagt:
    - Mellomtitlar blir skrivne som `## Tittel`, med tom linje før og etter. Versnummereringa startar på 1 att etter kvar mellomtittel.
    - Omkvedlinjer med `>` kan òg stå inni eit vers utan tomme linjer rundt. Dei blir viste i kursiv, og verset får framleis berre eitt versnummer.
 
-## Lokal utvikling
+## Lokal utvikling og kontroll
 
-Fordi dette er statisk, kan du køyre ein enkel webserver frå repo-rota:
+Installer byggjeavhengigheiter i eit virtuelt miljø:
 
-```bash
-python3 -m http.server 8000
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+npm ci --ignore-scripts --no-audit --no-fund
 ```
 
-Opne:
+Etter endringar i songmetadata, felles navigasjon eller balladearkivet:
 
-- `http://localhost:8000/`
-- `http://localhost:8000/tiptap-editor.html` (dersom du bruker editoren)
+```sh
+python verktoy/bygg.py
+python -m unittest discover -s testar -p 'test_*.py'
+npm test
+python verktoy/bygg.py --check
+npx playwright install chromium
+npm run test:browser
+```
+
+Byggjekommandoen arbeider i ei mellombels mappe. Arkivkopi, søkedata,
+balladesider, songoversikt, toppmeny og kolofon blir bygde og kontrollerte før
+endra utdata blir kopierte tilbake. `--check` kontrollerer at ei isolert
+nybygging gir byte-identiske filer. Markørfila for den genererte arkivkopien
+er med i Git, slik at bygging òg fungerer i ein fersk klone. Ukjende mapper
+utan markør blir framleis ikkje overskrivne.
+
+Nettsida krev ingen køyrande applikasjonsserver. For lokal vising:
+
+```sh
+python -m http.server 8000
+```
+
+Opne `http://localhost:8000/`. Testane bruker syntetiske data og mellombelse
+filer. GitHub køyrer dei same kontrollane ved push og pull request.
 
 ## Publisering
 
@@ -86,13 +111,11 @@ Sjå [LICENSE](LICENSE).
 
 Alt kjeldemateriale og hjelpeverktøy ligg samla i `balladearkiv/`. Den tilsendte kjelda i `balladearkiv/balladearkivet/` er urørt. Tidlegare nedlastingar, teljing og lokale bygg er bevarte i same mappe. Sjå [rettleiinga](balladearkiv/README.md) og [lenkjekontrollen](balladearkiv/lokal-kontroll.json).
 
-Bygg dei publiserbare arkivsidene frå repo-rota med:
-
-```sh
-python3 balladearkiv/bygg_lokalt.py
-```
-
-Skriptet oppdaterer `ballade/arkiv/` direkte. Inngangssida `ballade/index.html` brukar felles toppmeny og stilark og blir redigert separat. Det trengst ikkje lenger kopiering mellom to prosjekt.
+Bygg heile nettstaden med `python verktoy/bygg.py` frå repo-rota.
+`ballade/index.html` er felles sidemal for balladane. `delar/topp.html` og
+`delar/kolofon.html` er kjeldene til navigasjonen på alle sidene. Endre
+kjeldemalane og bygg på nytt; dei ferdigbygde delane er merkte med kommentarar
+og blir oppdaterte automatisk.
 
 ### Modernisert vising og søk
 
@@ -102,17 +125,33 @@ innhald, brødsmular og lenkjer. Sidene kan lesast utan JavaScript.
 vidare til dei lesbare adressene. Den historiske kopien under `/ballade/arkiv/`
 blir ikkje endra.
 
-Søket omfattar balladetitlar og TSB-nummer, ikkje fulltekst i versa. `ballade/sok.json` gir søkedata og koplingar frå tekst-/fotnotesider til variantlister. Etter oppdateringar av arkivmaterialet kan indeksen byggjast på nytt med `python3 balladearkiv/lag_sok.py` (krev `beautifulsoup4`).
+Søket omfattar balladetitlar og TSB-nummer, ikkje fulltekst i versa.
+`ballade/sok-titlar.json` er ein liten indeks med ferdige lenkjer, som berre
+blir henta når brukaren søkjer. `ballade/sok.json` inneheld metadata til
+byggjeskripta og blir ikkje lasta av nettlesaren. Det komplette URL-kartet blir
+berre henta ved opning av eldre `?side=`-lenkjer.
 
 ## Balladearkivet: lesbare adresser
 
-Køyr `python3 verktoy/bygg_ballade_urlar.py` etter endringar i arkivregisteret
-eller `ballade/index.html`. Skriptet krev `beautifulsoup4` og byggjer `ballade/urlar.json` og ferdige
-HTML-sider for statisk hosting. Innhaldet kjem frå `ballade/arkiv/`, og den
-felles sidemalen kjem frå `ballade/index.html`. Endre desse kjeldene og bygg på
-nytt ved varige innhalds- eller malendringar; dei genererte sidene blir
-overskrivne ved neste bygg.
-Variantnummera følgjer variantlista i arkivet. Dei 32 tekstane som ikkje står
-i søkeindeksen sine variantlister, får tittel og arkivkode i adressa.
-Lesaren brukar den komplette `_fnote.html`-utgåva der ho finst; denne inneheld
-både tekst, fotnotar og ekstra opplysningar. Historiske arkivfiler er urørte.
+`verktoy/bygg_ballade_urlar.py` byggjer URL-kart og HTML frå
+`ballade/arkiv/` og sidemalen. `ballade/genererte-sider.json` held oversikt over
+sidene og gamle adresser som skal gi statiske vidaresendingar. Gamle bokmerke
+fungerer difor òg utan JavaScript. Variantnummera følgjer lista i arkivet.
+Den komplette `_fnote.html`-utgåva blir brukt der ho finst, med tekst, fotnotar
+og ekstra opplysningar. Manglande historiske hjelpelenkjer blir merkte som
+utilgjengelege i den nye visinga. Originalarkivet blir ikkje endra.
+
+## Songoversikt og CSV-lenkjer
+
+Songane blir framleis redigerte i `song/<namn>/tekst.md`. Bygginga hentar
+kjeldemetadata derifrå og legg songoversikta direkte i `innhald/index.html`.
+Nettlesaren treng ikkje hente alle songsidene for å vise oversikta.
+Bilbokvædi-oversikta blir bygd frå `bilbokvadi/songar.json`, med titlar frå
+Markdown-filene for dei ferdige songane.
+
+`skript/kjelder/kjelde-lister.js` er einaste konfigurasjon av CSV-kategoriar.
+Reine tekstfelt blir viste som tekst. URL-ar blir validerte før dei blir
+klikkbare. Lesaren toler dei eldre cellene med HTML-restar etter nettadressa.
+`verktoy/csv-rettingar.json` listar dei fem cellene som òg bør rettast i sjølve
+Google-arket, med noverande og tilrådd verdi. Fleire lenkjer i same celle skal
+stå på kvar si linje. Testane kontrollerer alle dei seks resulterande lenkjene.

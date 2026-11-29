@@ -200,7 +200,7 @@
   }
 
   function lesFrontMatter(rå){
-    const t = String(rå ?? "").replace(/^\uFEFF/, "");
+    const t = String(rå ?? "").replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n");
     const m = t.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
     if (!m) return { meta: {}, kropp: t };
     return { meta: lesYamlLite(m[1]), kropp: m[2] };

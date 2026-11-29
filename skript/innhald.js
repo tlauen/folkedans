@@ -2,7 +2,7 @@
   const ORDLISTE = window.KJELDE_ORDLISTE || {};
 
   // Endre denne når du vil tvinge nettlesaren til å hente ferske filer
-  const VERSJON = "18";
+  const VERSJON = "19";
 
   const el = {
     songListe: document.getElementById("songListe"),
@@ -56,38 +56,6 @@
   function penUrl(fil){
     if (typeof fil !== "string") return fil;
     return fil.replace(/\.html$/i, "");
-  }
-
-  // Faktisk HTML-fil når me skal parse (pretty URLs: song/namen -> song/namen/index.html)
-  function tilHtmlFil(fil){
-    if (typeof fil !== "string") return fil;
-    if (/\.html$/i.test(fil)) return fil;
-    return `${fil}/index.html`;
-  }
-
-  // Hent kjelde frå songtekstfil (best-effort, med caching)
-  async function hentKjeldeFråSongtekst(fil) {
-    try {
-      const url = `${tilHtmlFil(fil)}?v=${encodeURIComponent(VERSJON)}`;
-      const res = await fetch(url, { cache: "force-cache" });
-      if (!res.ok) return "";
-
-      const html = await res.text();
-      const doc = new DOMParser().parseFromString(html, "text/html");
-
-      const el1 = doc.querySelector('#kjelde[data-kjelde]');
-      if (el1?.dataset?.kjelde) return el1.dataset.kjelde.trim();
-
-      const el2 = doc.querySelector("#kjelde");
-      if (el2) {
-        const t = (el2.textContent || "").replace(/\s+/g, " ").trim();
-        return t.replace(/^Kjelde:\s*/i, "").trim();
-      }
-
-      return "";
-    } catch {
-      return "";
-    }
   }
 
   function lagSongElement(item){
@@ -241,18 +209,6 @@
       const song = Array.isArray(data.songtekstar) ? data.songtekstar : [];
       const pdf  = Array.isArray(data.pdfar) ? data.pdfar : [];
 
-      // Fyll inn kjelde for songar der det manglar (best-effort)
-      await Promise.all(song.map(async (s) => {
-        try{
-          if (!s || !s.fil) return;
-          const harKjelde = typeof s.kjelde === "string" && s.kjelde.trim().length > 0;
-          if (harKjelde) return;
-
-          const k = await hentKjeldeFråSongtekst(s.fil);
-          if (k) s.kjelde = k;
-        } catch {}
-      }));
-
       renderListe(el.songListe, song, lagSongElement, el.songStatus, "Ingen songar enno.");
       renderListe(el.pdfListe, pdf, lagPdfElement, el.pdfStatus, "Ingen PDF-ar enno.");
 
@@ -273,5 +229,11 @@
     }
   }
 
-  lastInnhald();
+  document.querySelectorAll('[data-kjelde-kode]').forEach(node => {
+    const code = node.getAttribute('data-kjelde-kode');
+    if (harKjeldeOppslag(code)) node.innerHTML = lagKjeldeKnapp(code);
+  });
+
+  // Ferdigbygd innhald verkar utan JavaScript eller ekstra førespurnader.
+  if (!el.songListe?.children.length || !el.pdfListe?.children.length || el.sokSong || el.sokPdf) lastInnhald();
 })();

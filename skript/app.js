@@ -24,7 +24,7 @@
   }
 
   // Endre for å nullstille cache ved store endringar
-  const VERSJON = "3";
+  const VERSJON = "4";
 
   // Cache-levetid (12 timar)
   const CACHE_TTL_MS = 12 * 60 * 60 * 1000;
@@ -85,7 +85,7 @@
   }
 
   function escAttr(s) {
-    return String(s ?? "").replace(/"/g, "&quot;");
+    return escHtml(s);
   }
 
   // ----------------------------------------
@@ -135,22 +135,30 @@
       data-forkorting="${escHtml(f)}"
       data-tittel="${escHtml(oppslag.tittel || f)}"
       data-tekst="${escHtml(oppslag.tekst || "")}"
-      data-url="${escHtml(oppslag.url || "")}"
+      data-url="${escHtml(tryggUrl(oppslag.url))}"
     >${escHtml(f)}</button>`;
   }
 
   // Støttar fleire lenker per celle:
   // - linjeskift (tilrådd)
   // - eller "url1, url2" (komma før URL)
+  function tryggUrl(verdi) {
+    try {
+      const url = new URL(String(verdi || "").trim());
+      return ["http:", "https:"].includes(url.protocol) ? url.href : "";
+    } catch { return ""; }
+  }
+
+  function delLenkjer(verdi) {
+    // Eldre CSV-celler har HTML-restar etter URL-en. Les berre URL-ane.
+    return [...new Set((String(verdi || "").replace(/,\s*(?=https?:\/\/)/gi, "\n").match(/https?:\/\/[^\s"'<>]+/gi) || [])
+      .map(url => tryggUrl(url.replaceAll("&amp;", "&"))).filter(Boolean))];
+  }
+
   function lagLinkknappar(verdi, etikett) {
-    if (!verdi) return "";
-    return verdi
-      .toString()
-      .split(/\r?\n|,\s*(?=https?:\/\/)/)
-      .map(v => v.trim())
-      .filter(Boolean)
-      .map(url => `<a class="linkknapp" href="${escAttr(url)}" target="_blank" rel="noopener noreferrer">${etikett}</a>`)
-      .join("");
+    return delLenkjer(verdi).map(url =>
+      `<a class="linkknapp" href="${escAttr(url)}" target="_blank" rel="noopener noreferrer">${etikett}</a>`
+    ).join("");
   }
 
   function parseFørsteHeltal(verdi) {
@@ -164,30 +172,6 @@
     if (!Number.isFinite(n)) return null;
     const x = Math.trunc(n);
     return x % 2 === 0 ? x + 1 : x;
-  }
-
-  function finnRettleiingNbMeta(verdi) {
-    const s = (verdi ?? "").toString().trim();
-    if (!s) return null;
-
-    function finnUrn(str) {
-      return str.match(/URN:[^\/?#]+/i)?.[0] || null;
-    }
-
-    // Vanleg tilfelle: CSV inneheld forkorting (t.d. "NF:S")
-    const direkte = ORDLISTE[s];
-    if (direkte?.nb) return direkte;
-
-    // Alternativ: CSV inneheld nb.no-URL (evt utan/med page=...)
-    // Støttar både /items/... og /maken/item/... (og evt andre nb.no-mønster)
-    if (!s.includes("nb.no")) return null;
-    const urn = finnUrn(s);
-    if (!urn) return null;
-
-    for (const v of Object.values(ORDLISTE)) {
-      if (v?.nb && v.nb.includes(urn)) return v;
-    }
-    return null;
   }
 
   function lagNbUrlMedPage(nbBaseUrl, pageParam) {
@@ -204,60 +188,6 @@
       const sep = nbBaseUrl.includes("?") ? "&" : "?";
       return `${utanPage}${sep}page=${pageParam}`;
     }
-  }
-
-  function finnNbUrlForRettleiing(rwRettleiingVerdi, sidetal) {
-    const raw = (rwRettleiingVerdi ?? "").toString();
-    if (!raw.trim()) return null;
-
-    const sidetalNum = parseFørsteHeltal(sidetal);
-    if (!Number.isFinite(sidetalNum)) return null;
-
-    const delar = raw
-      .split(/\r?\n|,\s*(?=https?:\/\/)/)
-      .map(v => v.trim())
-      .filter(Boolean);
-
-    function finnUrn(str) {
-      return (str ?? "").toString().match(/URN:[^\/?#]+/i)?.[0] || null;
-    }
-
-    for (const seg of delar) {
-      const meta = finnRettleiingNbMeta(seg);
-      if (meta?.nb) {
-        const start = Number(meta.start ?? 0);
-        const pageParam = tilOddTal(sidetalNum + start);
-        const nbUrl = lagNbUrlMedPage(meta.nb, pageParam);
-        if (nbUrl) return nbUrl;
-      }
-
-      // Dersom CSV brukar ein kjelde-/forkortingskode (t.d. "DT:F") i Rettleiing,
-      // så kan vi framleis lage page-param basert på ORDLISTE[seg].url (dersom den
-      // peikar til nb.no-items).
-      const direkte = ORDLISTE[seg];
-      if (direkte?.url && direkte.url.includes("nb.no") && (direkte.url.includes("/items/") || direkte.url.includes("/maken/item/"))) {
-        const start = Number(direkte.start ?? 0);
-        const pageParam = tilOddTal(sidetalNum + start);
-        const nbUrl = lagNbUrlMedPage(direkte.url, pageParam);
-        if (nbUrl) return nbUrl;
-      }
-
-      // Fallback: dersom CSV inneheld ei nb.no-URL som har URN,
-      // rekne ut page= (start=0) sjølv om vi manglar mapping.
-      if (seg.includes("nb.no") && finnUrn(seg)) {
-        const pageParam = tilOddTal(sidetalNum);
-        const nbUrl = lagNbUrlMedPage(seg, pageParam);
-        if (nbUrl) return nbUrl;
-      }
-
-      // Fallback v2: nb.no-URL utan URN (t.d. /items/<id>) — legg på page basert på sidetal.
-      if (seg.includes("nb.no") && (seg.includes("/items/") || seg.includes("/maken/item/"))) {
-        const pageParam = tilOddTal(sidetalNum);
-        const nbUrl = lagNbUrlMedPage(seg, pageParam);
-        if (nbUrl) return nbUrl;
-      }
-    }
-    return null;
   }
 
   function finnNbUrlForKjelde(kjeldeVerdi, sidetal) {
@@ -279,44 +209,22 @@
     return lagNbUrlMedPage(nbBaseUrl, pageParam);
   }
 
-  function lagRettleiingAndreLenker(verdi) {
-    const raw = (verdi ?? "").toString();
-    if (!raw.trim()) return "";
-
-    const delar = raw
-      .split(/\r?\n|,\s*(?=https?:\/\/)/)
-      .map(v => v.trim())
-      .filter(Boolean);
-
-    const lenkjer = [];
-
-    for (const seg of delar) {
-      // Hopp over nb.no-lenker; desse blir flytta til Sidetal-lenka.
-      if (seg.includes("nb.no")) continue;
-      const direkte = ORDLISTE[seg];
-      if (direkte?.url?.includes("nb.no")) continue;
-
-      const oppslag = ORDLISTE[seg];
-      if (oppslag?.url) {
-        lenkjer.push(
-          `<a class="linkknapp" href="${escAttr(oppslag.url)}" target="_blank" rel="noopener noreferrer">Rettleiing</a>`
-        );
-        continue;
-      }
-
-      // Dersom CSV inneheld URL direkte, bruk den (dersom den ikkje var nb.no).
-      if (/^https?:\/\//i.test(seg)) {
-        lenkjer.push(
-          `<a class="linkknapp" href="${escAttr(seg)}" target="_blank" rel="noopener noreferrer">Rettleiing</a>`
-        );
-      }
-    }
-
-    return lenkjer.join("");
+  function lagRettleiingAndreLenker(verdi, erstattaUrl) {
+    const sameDokument = (a, b) => {
+      if (!a || !b) return false;
+      const A = new URL(a), B = new URL(b);
+      for (const url of [A, B]) { url.searchParams.delete("page"); url.hash = ""; }
+      return A.href === B.href;
+    };
+    const lenkjer = String(verdi || "").split(/\r?\n|,\s*(?=https?:\/\/)/)
+      .flatMap(seg => delLenkjer(ORDLISTE[seg.trim()]?.url || seg));
+    return [...new Set(lenkjer)].filter(url => !sameDokument(url, erstattaUrl))
+      .map(url => `<a class="linkknapp" href="${escAttr(url)}" target="_blank" rel="noopener noreferrer">Rettleiing</a>`).join("");
   }
 
-  function renderLenkjer(rad, kjeldeHarNb) {
-    const rettleiingAndre = kjeldeHarNb ? "" : lagRettleiingAndreLenker(rad[KOLONNE.rettleiing]);
+  function renderLenkjer(rad) {
+    const rettleiingAndre = lagRettleiingAndreLenker(rad[KOLONNE.rettleiing],
+      finnNbUrlForKjelde(String(rad[KOLONNE.kjelde] || "").trim(), rad[KOLONNE.sidetal]));
     const lyd = lagLinkknappar(rad[KOLONNE.lyd], "Lyd");
     const film = lagLinkknappar(rad[KOLONNE.film], "Film");
     const alle = [rettleiingAndre, lyd, film].filter(Boolean).join("");
@@ -526,10 +434,9 @@
       underkategori: r.underkategori || "",
       tradisjon: r.tradisjon || "",
       kjelde_html: renderKjeldeCelle(r.kjelde),
-      _kjeldeHarNb: Boolean((ORDLISTE[r.kjelde]?.nb ?? "").toString().trim()),
       sidetal_vis: (() => {
-        const nbUrl = r._rå && r._rå[KOLONNE.kjelde] ? finnNbUrlForKjelde(r.kjelde, r.sidetal) : finnNbUrlForKjelde(r.kjelde, r.sidetal);
-        if (!nbUrl) return r.sidetal || "";
+        const nbUrl = finnNbUrlForKjelde(r.kjelde, r.sidetal);
+        if (!nbUrl) return escHtml(r.sidetal || "");
         const sid = escHtml(r.sidetal || "");
         return `<a
           class="linkknapp sidetal-link"
@@ -540,7 +447,7 @@
           aria-label="Opne rettleiing på nb.no for sidetal ${sid}"
         >${sid}</a>`;
       })(),
-      lenkjer_html: renderLenkjer(r._rå, Boolean((ORDLISTE[r.kjelde]?.nb ?? "").toString().trim())),
+      lenkjer_html: renderLenkjer(r._rå),
       vers_vis: r.vers || "",
       brigde: renderBrigde(r.brigde)
     }));
@@ -575,6 +482,7 @@
         { title: "Brigde", data: "brigde" }
       ],
       columnDefs: [
+        { targets: [0, 1, 2, 3, 7], render: jQuery.fn.dataTable.render.text() },
         { targets: [4, 5, 6], render: (d) => d },     // HTML
         { targets: [5, 7], type: "tal-tomt-nedst" }   // numerisk + tomt nederst
       ],
@@ -634,6 +542,7 @@
 
       // La nettlesaren få teikne UI før parse (litt betre oppleving)
       await new Promise(requestAnimationFrame);
+      if (token !== aktivLastToken) return;
 
       const rader = parseCsvTilRader(text);
       minneCache.set(url, { csvText: text, rader });
@@ -646,6 +555,7 @@
       setStatus(fråCache ? "Klar." : "Klar.");
 
     } catch (e) {
+      if (token !== aktivLastToken) return;
       console.error(e);
       setStatus(`Feil: ${e.message}`, true);
       initEllerOppdaterTabell([]);
@@ -670,10 +580,10 @@
     lukkBoble();
 
     const rect = ankerEl.getBoundingClientRect();
-    const tryggUrl = (url || "").trim();
+    const kjeldeUrl = tryggUrl(url);
 
-    const lenkjeHtml = tryggUrl
-      ? `<a href="${escHtml(tryggUrl)}" target="_blank" rel="noopener noreferrer">Opne kjelde</a>`
+    const lenkjeHtml = kjeldeUrl
+      ? `<a href="${escHtml(kjeldeUrl)}" target="_blank" rel="noopener noreferrer">Opne kjelde</a>`
       : "";
 
     bobleEl = document.createElement("div");
