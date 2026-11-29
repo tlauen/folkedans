@@ -1,0 +1,53 @@
+{
+  "source": "balladearkivet",
+  "source_files": 9091,
+  "html_files": 9081,
+  "checked_local_links": 39255,
+  "missing_links": [
+    {
+      "from": "ballader_om_ball_eng/om_ballader_eng.html",
+      "link": "../stylesheets/digital2.css"
+    },
+    {
+      "from": "ballader_om_ball_eng/om_ballader_eng.html",
+      "link": "../om_balladedatabasen.html"
+    },
+    {
+      "from": "ballader_om_ball_eng/om_ballader_eng.html",
+      "link": "/perl/ballader/ballader_register.prl"
+    },
+    {
+      "from": "ballader_om_ball_eng/om_ballader_eng.html",
+      "link": "/der/ballader_felt.html"
+    },
+    {
+      "from": "ballader_om_ball_eng/om_ballader_eng.html",
+      "link": "../hjelp-ballader.html"
+    },
+    {
+      "from": "ballader_om_ball_eng/om_ballader_eng.html",
+      "link": "../kontakt-ballader.html"
+    },
+    {
+      "from": "om_ballpro/balpro.html",
+      "link": "..bilder/bull_rust20.gif"
+    },
+    {
+      "from": "om_ballpro/balpro.html",
+      "link": "origina.html"
+    },
+    {
+      "from": "om_ballpro/balpro.html",
+      "link": "konvert.html"
+    },
+    {
+      "from": "om_ballpro/balpro.html",
+      "link": "melodi.html"
+    }
+  ],
+  "external_links": [
+    "http://www.dokpro.uio.no/",
+    "https://www.dokpro.uio.no/",
+    "mailto:c.e.ore@dokpro.uio.no"
+  ]
+}

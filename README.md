@@ -82,6 +82,14 @@ Sjå [LICENSE](LICENSE).
 
 ## Balladearkivet
 
-`ballade/index.html` er inngangssida på `/ballade/`. `ballade/arkiv/` inneheld den lokale kopien av Balladearkivet 1997, med opphavleg utsjånad. Dei 9 092 filene er kopierte frå `../balladearkiv/nettstad/` (utan byggjemarkøren); kjelda er den tilsendte mappa `../balladearkiv/balladearkivet/`, og lenkjer og teiknsett er tilpassa av `bygg_lokalt.py` i det prosjektet. Dei ti kjende manglande støttefil-lenkjene er dokumenterte i `../balladearkiv/lokal-kontroll.json`.
+`ballade/index.html` er inngangssida på `/ballade/`. `ballade/arkiv/` inneheld den publiserbare kopien av Balladearkivet 1997, med opphavleg utsjånad.
 
-Inngangssida brukar felles toppmeny og stilark. Arkivsidene brukar relative lenkjer og kan også lesast direkte frå disk. Endringar i kjeldematerialet må byggjast i balladearkiv-prosjektet før den genererte arkivmappa blir kopiert på nytt. Oppdatering av `ballade/index.html` blir gjort her.
+Alt kjeldemateriale og hjelpeverktøy ligg samla i `balladearkiv/`. Den tilsendte kjelda i `balladearkiv/balladearkivet/` er urørt. Tidlegare nedlastingar, teljing og lokale bygg er bevarte i same mappe. Sjå [rettleiinga](balladearkiv/README.md) og [lenkjekontrollen](balladearkiv/lokal-kontroll.json).
+
+Bygg dei publiserbare arkivsidene frå repo-rota med:
+
+```sh
+python3 balladearkiv/bygg_lokalt.py
+```
+
+Skriptet oppdaterer `ballade/arkiv/` direkte. Inngangssida `ballade/index.html` brukar felles toppmeny og stilark og blir redigert separat. Det trengst ikkje lenger kopiering mellom to prosjekt.

@@ -24,3 +24,8 @@ node_modules/
 
 # macOS misc
 *.swp
+
+# Genererte Python-filer og lokal byggjemarkør
+__pycache__/
+*.pyc
+ballade/arkiv/.bygd-fra-lokalarkiv
