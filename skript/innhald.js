@@ -2,7 +2,7 @@
   const ORDLISTE = window.KJELDE_ORDLISTE || {};
 
   // Endre denne når du vil tvinge nettlesaren til å hente ferske filer
-  const VERSJON = "17";
+  const VERSJON = "18";
 
   const el = {
     songListe: document.getElementById("songListe"),
