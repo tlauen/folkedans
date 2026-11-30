@@ -5,6 +5,7 @@
 (() => {
   'use strict';
   const endpoint = 'https://folkedans-redaksjon.vercel.app/api/audio';
+  let titles = [];
   let state = {enabled:false,recordings:[],ballads:[]}, fingerprint = '', request = 0;
   const el = (tag, text) => { const n=document.createElement(tag); if(text!==undefined)n.textContent=text;return n; };
   const link = (text,url) => {const a=el('a',text);a.href=url;return a;};
@@ -23,12 +24,21 @@
     if(!recordings.length)return;
     const audioOnly=section.dataset.lydOnly;
     const title=audioOnly==='Lydopptak'?'Høyr balladane':audioOnly?'Høyr '+audioOnly:'Høyr balladen';
+    section.id=section.id || 'lydopptak';
     section.append(el('h2',title));
     if(audioOnly && audioOnly!=='Lydopptak')section.append(el('p','TSB '+section.dataset.lydTsb+' · Berre lydopptak – ingen tekstoppskrift i arkivet.'));
     section.append(el('p','Opptaka er kopla etter TSB-nummeret hos Folkemusikkarkivet i Telemark. Same balladetype kan ha ulike titlar og tekstvariantar.'));
+    const groups=new Map();
+    for(const r of recordings){const tsb=code(r.tsb);if(!groups.has(tsb))groups.set(tsb,[]);groups.get(tsb).push(r);}
+    for(const [tsb,items] of groups){
+    const ballad=titles.find(b=>code(b.tsb)===tsb) || state.ballads.find(b=>code(b.tsb)===tsb);
+    const group=el('section');group.className='lyd-gruppe';group.id='lyd-'+tsb;
+    if(audioOnly==='Lydopptak'){
+      const heading=el('h3');heading.append(ballad?link(ballad.title,ballad.url):document.createTextNode(items[0].title));heading.append(' · TSB '+tsb);group.append(heading);
+    }
     const list=el('ul');list.className='lyd-liste';
-    for(const r of recordings){
-      const li=el('li');li.append(el('h3',r.title));li.append(el('p',r.singer+' · '+r.place+' · TSB '+r.tsb));
+    for(const r of items){
+      const li=el('li');li.append(el(audioOnly==='Lydopptak'?'h4':'h3',r.title));li.append(el('p',r.singer+' · '+r.place+' · TSB '+r.tsb));
       const p=el('p');p.className='lyd-kopling';p.textContent=r.record_url?'Knytt til ei bestemt tekstoppskrift (redaksjonelt vurdert).':'Lydopptak av same balladetype – ikkje stadfesta som denne tekstvarianten.';li.append(p);
       const player=el('audio');player.controls=true;player.preload='none';player.src=r.file_url;player.setAttribute('aria-label',r.title+' med '+r.singer);
       const error=el('p','Lydfila kunne ikkje spelast av. Prøv originalopptaket hos kjeldearkivet.');error.hidden=true;error.setAttribute('role','status');player.addEventListener('error',()=>{if(player.getAttribute('src'))error.hidden=false;});
@@ -38,7 +48,31 @@
       if(r.record_url)li.append(link('Sjå den tilknytte tekstoppskrifta',r.record_url));
       list.append(li);
     }
-    section.append(list);section.hidden=false;
+    group.append(list);section.append(group);
+    }
+    section.hidden=false;
+  }
+  function decorateLinks(){
+    document.querySelectorAll('[data-lyd-icon]').forEach(n=>{
+      if(!state.enabled || !state.recordings.some(r=>code(r.tsb)===n.dataset.lydIcon))n.remove();
+    });
+    if(!state.enabled)return;
+    const available=new Set(state.recordings.map(r=>code(r.tsb)));
+    const ballads=[...titles,...state.ballads];
+    document.querySelectorAll('#ballade-lesar a[href], #sok-resultat a[href]').forEach(a=>{
+      if(a.hasAttribute('data-lyd-icon') || a.closest('.ballade-lydopptak'))return;
+      const url=new URL(a.href,location.href);
+      if(url.origin!==location.origin)return;
+      const row=a.closest('tr');
+      const rowCode=row && Array.from(row.querySelectorAll('th,td')).map(cell=>code(cell.textContent)).find(value=>/^[A-F]\d{3}$/.test(value));
+      const b=ballads.find(b=>url.pathname===b.url || url.pathname.startsWith(b.url+'oppskrift'))
+        || (rowCode && ballads.find(b=>code(b.tsb)===rowCode));
+      if(!b || !available.has(code(b.tsb)))return;
+      if(a.nextElementSibling?.hasAttribute('data-lyd-icon'))return;
+      const icon=link('',b.url+'#lydopptak');icon.dataset.lydIcon=code(b.tsb);
+      icon.innerHTML='<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 5 6 9H3v6h3l5 4Z"/><path d="M15 8a6 6 0 0 1 0 8M18 5a10 10 0 0 1 0 14"/></svg>';
+      icon.setAttribute('aria-label','Høyr lydopptak av '+b.title);icon.title='Lydopptak tilgjengeleg';a.after(icon);
+    });
   }
   function registerExtras(){
     document.querySelectorAll('[data-lyd-extra]').forEach(n=>n.remove());
@@ -55,7 +89,7 @@
   function apply(next){
     const key=JSON.stringify(next);if(key===fingerprint)return;fingerprint=key;state=next;
     document.querySelectorAll('.ballade-lydopptak').forEach(render);
-    registerExtras();
+    registerExtras();decorateLinks();
     const only=document.querySelector('[data-lyd-only]');
     if(only){const visible=!only.hidden;const unavailable=document.querySelector('[data-lyd-unavailable]');if(unavailable)unavailable.hidden=visible;
       const heading=document.querySelector('#ballade-lesar > h1');if(heading)heading.textContent=visible?only.dataset.lydOnly:'Lydtillegget er ikkje tilgjengeleg';
@@ -75,7 +109,12 @@
     searchRows:()=>state.enabled?state.ballads.map(b=>({title:b.title,sourceTitle:b.title,tsb:b.tsb,url:b.url,audioOnly:true,bin:'',variant:'',text:'',refrain:'',raw:'',collector:'',collectorGroup:'',singer:state.recordings.filter(r=>r.tsb===b.tsb).map(r=>r.singer).join(' · '),date:'',reference:'Folkemusikkarkivet i Telemark',region:'Telemark',period:'uavklart'})):[],
     refresh
   };
-  window.balladeAudio.ready=refresh();
+  const catalogue=Promise.all(['/ballade/sok.json','/ballade/urlar.json'].map(url=>fetch(url).then(r=>{if(!r.ok)throw Error('Registeret kunne ikkje lastast');return r.json();})))
+    .then(([index,routes])=>{titles=index.titles.filter(b=>routes[b.path]).map(b=>({...b,url:'/ballade/'+routes[b.path]+'/'}));})
+    .catch(()=>{});
+  window.balladeAudio.ready=catalogue.then(refresh);
+  const observer=new MutationObserver(()=>decorateLinks());
+  for(const id of ['ballade-lesar','sok-resultat']){const root=document.getElementById(id);if(root)observer.observe(root,{childList:true,subtree:true});}
   setInterval(refresh,30000);
   window.addEventListener('focus',refresh);
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
