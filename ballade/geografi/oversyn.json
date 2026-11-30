@@ -81,7 +81,7 @@
     {
       "name": "Aust-Agder",
       "url": "/ballade/geografi/aust_agder/",
-      "count": 154,
+      "count": 163,
       "places": [
         {
           "name": "(Hovden), Bykle",
@@ -89,34 +89,14 @@
           "count": 4
         },
         {
-          "name": "Austad i Bygland",
-          "url": "/ballade/geografi/aust_agder/austad_i_bygland/",
-          "count": 1
-        },
-        {
-          "name": "Austad, Bygland",
-          "url": "/ballade/geografi/aust_agder/austad_bygland/",
-          "count": 3
-        },
-        {
-          "name": "Austad, Bygland, Setesdal",
-          "url": "/ballade/geografi/aust_agder/austad_bygland_setesdal/",
-          "count": 3
-        },
-        {
-          "name": "Austad, Setesdal",
-          "url": "/ballade/geografi/aust_agder/austad_setesdal/",
-          "count": 1
+          "name": "Austad",
+          "url": "/ballade/geografi/setesdal/austad/",
+          "count": 18
         },
         {
           "name": "Bygland",
           "url": "/ballade/geografi/aust_agder/bygland/",
           "count": 34
-        },
-        {
-          "name": "Bygland, (Austad)",
-          "url": "/ballade/geografi/aust_agder/bygland_austad/",
-          "count": 1
         },
         {
           "name": "Bygland, Setedsdal",
@@ -780,23 +760,8 @@
     {
       "name": "Setesdal",
       "url": "/ballade/geografi/setesdal/",
-      "count": 29,
+      "count": 23,
       "places": [
-        {
-          "name": "Austad",
-          "url": "/ballade/geografi/setesdal/austad/",
-          "count": 2
-        },
-        {
-          "name": "Austad, Byggland",
-          "url": "/ballade/geografi/setesdal/austad_byggland/",
-          "count": 1
-        },
-        {
-          "name": "Austad, Bygland",
-          "url": "/ballade/geografi/setesdal/austad_bygland/",
-          "count": 3
-        },
         {
           "name": "Bygland",
           "url": "/ballade/geografi/setesdal/bygland/",
@@ -1980,13 +1945,8 @@
     {
       "name": "Stader utan oppgitt fylke eller område",
       "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/",
-      "count": 73,
+      "count": 70,
       "places": [
-        {
-          "name": "Austad",
-          "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/austad/",
-          "count": 3
-        },
         {
           "name": "Brunkeberg",
           "url": "/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/brunkeberg/",
