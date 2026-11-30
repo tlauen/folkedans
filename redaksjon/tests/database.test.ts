@@ -369,6 +369,22 @@ test(
       ]);
       changes.push(results[0].id);
       assert.equal(results[0].id, results[1].id);
+      await transaction((db) =>
+        db.query("UPDATE changes SET dedupe_key=NULL WHERE id=$1", [
+          results[0].id,
+        ]),
+      );
+      assert.equal(
+        (await createProposal(input, email, "test")).id,
+        results[0].id,
+      );
+      const documented = await createProposal(
+        { ...input, evidence: "Ny dokumentasjon som skal takast vare på." },
+        email,
+        "test",
+      );
+      changes.push(documented.id);
+      assert.notEqual(documented.id, results[0].id);
       const older = await createProposal(
         {
           ...input,
@@ -542,6 +558,77 @@ test(
           [first, second],
         ]);
         await db.query("DELETE FROM entities WHERE id=$1", [entity]);
+      });
+    }
+  },
+);
+
+test(
+  "database: nye oppføringar får offentleg adresse og knytt kreditering",
+  { skip: process.env.RUN_DATABASE_TESTS !== "1" },
+  async () => {
+    const prefix = randomUUID(),
+      email = prefix + "@example.org";
+    let change = "",
+      entity = "";
+    try {
+      await transaction((db) =>
+        db.query(
+          "INSERT INTO editors(email,name,role,can_publish) VALUES($1,'Syntetisk ny oppføring','admin',true)",
+          [email],
+        ),
+      );
+      const input = {
+        kind: "place",
+        action: "create",
+        entity_id: null,
+        target_id: null,
+        payload: {
+          label: "Syntetisk ny stad " + prefix,
+          aliases: [],
+          details: {},
+        },
+        selected_links: [],
+        base_versions: {},
+        reason: "Syntetisk test av ny oppføring.",
+        evidence: "",
+        contact_name: "Kreditert testnamn",
+        contact_email: "private@example.org",
+        wants_credit: true,
+      };
+      change = (await createProposal(input, email, "test")).id;
+      await incorporate(change, email);
+      const stored = (
+        await rows<{ payload: { created_entity_id: string } }>(
+          "SELECT payload FROM changes WHERE id=$1",
+          [change],
+        )
+      )[0];
+      entity = stored.payload.created_entity_id;
+      assert.ok(entity);
+      assert.match(
+        (await getEntity(entity))!.public_path,
+        /^\/ballade\/geografi\/redigert\//,
+      );
+      const exported = await exportPublic();
+      const decision = exported.decisions.find((p) => p.id === change)!;
+      assert.ok(decision.entity_ids.includes(entity));
+      assert.equal(decision.credit, "Kreditert testnamn");
+      assert.equal(
+        JSON.stringify(exported).includes("private@example.org"),
+        false,
+      );
+      await undo(change, email, "Syntetisk oppheving av ny oppføring.");
+      assert.equal((await getEntity(entity))!.active, false);
+    } finally {
+      await transaction(async (db) => {
+        if (change) {
+          await db.query("DELETE FROM audit WHERE change_id=$1", [change]);
+          await db.query("DELETE FROM changes WHERE id=$1", [change]);
+        }
+        if (entity)
+          await db.query("DELETE FROM entities WHERE id=$1", [entity]);
+        await db.query("DELETE FROM editors WHERE email=$1", [email]);
       });
     }
   },

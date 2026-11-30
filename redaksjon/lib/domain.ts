@@ -55,7 +55,10 @@ export type Proposal = {
   action: "edit" | "merge" | "split" | "create";
   entity_id: string | null;
   target_id: string | null;
-  payload: Partial<Entity> & { merge_sources?: string[] };
+  payload: Partial<Entity> & {
+    merge_sources?: string[];
+    created_entity_id?: string;
+  };
   selected_links: string[];
   base_versions: Record<string, number>;
   reason: string;
@@ -199,9 +202,12 @@ export function changeEntityIds(
 ) {
   return [
     ...new Set(
-      [p.entity_id, ...(p.payload.merge_sources || []), p.target_id].filter(
-        (id): id is string => Boolean(id),
-      ),
+      [
+        p.entity_id,
+        ...(p.payload.merge_sources || []),
+        p.target_id,
+        p.payload.created_entity_id,
+      ].filter((id): id is string => Boolean(id)),
     ),
   ];
 }

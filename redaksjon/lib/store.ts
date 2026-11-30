@@ -148,6 +148,8 @@ export async function createProposal(
               payload: p.payload,
               selected_links: p.selected_links,
               base_versions: p.base_versions,
+              reason: p.reason,
+              evidence: p.evidence,
             }),
         )
         .digest("hex")
@@ -166,6 +168,31 @@ export async function createProposal(
         )
       ).rows[0];
       if (existing) return existing.id;
+      // Gjenbruk også identiske saker frå før dublettnøkkelen vart innført.
+      const legacy = (
+        await db.query<{ id: string }>(
+          `SELECT id FROM changes WHERE author_id=$1 AND kind=$2 AND action=$3 AND entity_id IS NOT DISTINCT FROM $4 AND target_id IS NOT DISTINCT FROM $5 AND payload=$6::jsonb AND selected_links=$7::jsonb AND base_versions=$8::jsonb AND reason=$9 AND evidence=$10 AND status<>'superseded' ORDER BY (status IN ('live','publishing','queued','published')) DESC,created_at LIMIT 1`,
+          [
+            user!.id,
+            p.kind,
+            p.action,
+            p.entity_id,
+            p.target_id,
+            p.payload,
+            JSON.stringify(p.selected_links),
+            p.base_versions,
+            p.reason,
+            p.evidence,
+          ],
+        )
+      ).rows[0];
+      if (legacy) {
+        await db.query("UPDATE changes SET dedupe_key=$2 WHERE id=$1", [
+          legacy.id,
+          dedupeKey,
+        ]);
+        return legacy.id;
+      }
     }
     if (!user) {
       const bucket = Math.floor(Date.now() / 3600000);
@@ -334,6 +361,11 @@ export async function incorporate(id: string, email: string) {
         ],
       );
     }
+    if (newId)
+      await db.query(
+        "UPDATE changes SET payload=jsonb_set(payload,'{created_entity_id}',to_jsonb($2::text)) WHERE id=$1",
+        [id, newId],
+      );
     if (p.action === "edit")
       await db.query(
         "UPDATE entities SET label=$2,aliases=$3,details=$4,version=version+1,edited=true WHERE id=$1",
