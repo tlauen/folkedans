@@ -16,7 +16,9 @@ export default async function History() {
             <strong>{e.event}</strong>
             <p>
               {e.name || "Bidragsytar"} ·{" "}
-              {new Date(e.created_at).toLocaleString("nn-NO")}
+              {new Date(e.created_at).toLocaleString("nn-NO", {
+                timeZone: "Europe/Oslo",
+              })}
             </p>
             <p>{e.note}</p>
             {e.change_id && (

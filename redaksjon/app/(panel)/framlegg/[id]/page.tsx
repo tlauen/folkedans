@@ -86,7 +86,9 @@ export default async function Case({
           Endringa er publisert i Balladearkivet.
           {p.published_at &&
             " Kontrollert " +
-              new Date(p.published_at).toLocaleString("nn-NO") +
+              new Date(p.published_at).toLocaleString("nn-NO", {
+                timeZone: "Europe/Oslo",
+              }) +
               "."}
         </p>
       )}
@@ -290,7 +292,9 @@ export default async function Case({
               <strong>{statuses[a.event] || a.event}</strong>
               <p>
                 {a.name || "Bidragsytar"} ·{" "}
-                {new Date(a.created_at).toLocaleString("nn-NO")}
+                {new Date(a.created_at).toLocaleString("nn-NO", {
+                  timeZone: "Europe/Oslo",
+                })}
               </p>
               <p className="preserve-lines">{a.note}</p>
             </li>

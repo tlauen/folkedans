@@ -70,10 +70,14 @@ export default async function Publish() {
                         : "Bygging og kontroll"}
                 </strong>
                 <p>
-                  {new Date(b.created_at).toLocaleString("nn-NO")}
+                  {new Date(b.created_at).toLocaleString("nn-NO", {
+                    timeZone: "Europe/Oslo",
+                  })}
                   {b.live_at &&
                     " · Stadfesta ute " +
-                      new Date(b.live_at).toLocaleString("nn-NO")}
+                      new Date(b.live_at).toLocaleString("nn-NO", {
+                        timeZone: "Europe/Oslo",
+                      })}
                 </p>
                 {b.error && <p>{b.error}</p>}
                 <a

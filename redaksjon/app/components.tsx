@@ -49,7 +49,10 @@ export function ChangeList({ items }: { items: Proposal[] }) {
                   : p.action === "create"
                     ? "Ny oppføring"
                     : "Endra opplysningar"}{" "}
-              · {new Date(p.created_at).toLocaleDateString("nn-NO")}
+              ·{" "}
+              {new Date(p.created_at).toLocaleDateString("nn-NO", {
+                timeZone: "Europe/Oslo",
+              })}
             </small>
           </span>
           <span>{kindNames[p.kind]}</span>
