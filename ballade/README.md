@@ -76,7 +76,7 @@ I grensesnittet tyder «oppskrift» ei konkret nedskriving. «Variant» kan fram
 
 Lesefunksjonane omfattar:
 
-- Samanlikning av to oppskrifter, med søk etter tittel, TSB eller BIN på begge sider. På mobil blir oppskriftene viste i faner.
+- Samanlikning av to oppskrifter. Førstevalet er neste nummererte oppskrift med same TSB-kode; etter den siste kjem den første. Dersom det berre finst éi oppskrift, blir dette opplyst utan å velje ein annan ballade. Lista utan søkjeord viser alle oppskriftene av same ballade i nummerrekkjefølgje. Ein kan søkje etter tittel, TSB eller BIN på begge sider. På mobil blir oppskriftene viste i faner.
 - Fullskjermlesing, med Escape for å lukke og fokus tilbake til opningsknappen.
 - Utskrift eller lagring som PDF, med merknader og kjeldereferanse.
 - Kopiering av kjeldereferanse med tittel, BIN, TSB, signatur der han finst, og sideadresse. Dersom utklippstavla ikkje er tilgjengeleg, blir referansen vist for manuell kopiering.

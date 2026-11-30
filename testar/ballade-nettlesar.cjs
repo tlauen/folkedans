@@ -82,6 +82,7 @@ const rows = JSON.parse(fs.readFileSync(path.join(root, 'ballade/sok-oppskrifter
       await page.goto('https://local.test' + rows[0].url);
       await page.getByRole('button',{name:'Samanlikn oppskrifter',exact:true}).click();
       await page.locator('#samanlikn-panel-0 .ballade-oppskrift').waitFor();
+      assert.equal(new URL(page.url()).searchParams.get('samanlikn'), '0001,0005', 'Oppskrift 7 skal føreslå oppskrift 8 i A004');
       if (viewport.width === 390) {
         assert(!await page.locator('#samanlikn-panel-1').isVisible());
         await page.getByRole('tab',{name:'Høgre oppskrift',exact:true}).click();
@@ -109,6 +110,22 @@ const rows = JSON.parse(fs.readFileSync(path.join(root, 'ballade/sok-oppskrifter
       assert.equal(await page.evaluate(() => document.body.scrollWidth > innerWidth), false);
       await page.screenshot({path:'/tmp/folkedans-ballade-sok-' + viewport.width + '.png',fullPage:true});
     }
+    // Bruk nummerrekkjefølgja i balladelista, ikkje BIN-/filrekkjefølgja.
+    for (const [url, expected] of [
+      ['/ballade/agnete_og_havmannen/oppskrift10/', '0445,0446'],
+      ['/ballade/agnete_og_havmannen/oppskrift33/', '0455,0443'],
+      ['/ballade/krakevisa/oppskrift61/', '3250,3241']
+    ]) {
+      await page.goto('https://local.test' + url);
+      await page.getByRole('button',{name:'Samanlikn oppskrifter',exact:true}).click();
+      await page.waitForURL(url=>url.searchParams.get('samanlikn')===expected);
+      await page.locator('#samanlikn-panel-0 .ballade-oppskrift').waitFor();
+    }
+    assert.equal(await page.locator('#samanlikn-val-0 option').count(),131,'Alle oppskrifter av Kråkevisa skal kunne veljast utan søk');
+    await page.goto('https://local.test/ballade/vinna_moy_med_runer/oppskrift1/');
+    await page.getByRole('button',{name:'Samanlikn oppskrifter',exact:true}).click();
+    await page.getByText('Det finst berre éi oppskrift av denne balladen i arkivet.',{exact:true}).waitFor();
+    assert.equal(new URL(page.url()).pathname,'/ballade/vinna_moy_med_runer/oppskrift1/');
     await page.goto('https://local.test/ballade/?q=xyz-ingen-treff');
     await page.getByText('Ingen treff. Prøv færre ord eller fjern eit filter.').waitFor();
     await page.goto('https://local.test/ballade/?samanlikn=0001,ugyldig');

@@ -246,7 +246,15 @@
       status.textContent = 'Lastar oppskrifter …';
       try {
         const data = await searchIndex();
-        const other = data.find(row => row.tsb === source.dataset.tsb && row.bin !== source.dataset.bin) || data.find(row => row.bin !== source.dataset.bin);
+        const sameBallad = data.filter(row => row.tsb === source.dataset.tsb)
+          .sort((a, b) => Number(a.variant) - Number(b.variant));
+        const current = sameBallad.findIndex(row => row.bin === source.dataset.bin);
+        if (current < 0) throw Error('Oppskrifta manglar i søkjeindeksen.');
+        if (sameBallad.length < 2) {
+          status.textContent = 'Det finst berre éi oppskrift av denne balladen i arkivet.';
+          return;
+        }
+        const other = sameBallad[(current + 1) % sameBallad.length];
         const url = new URL(root); url.searchParams.set('samanlikn', source.dataset.bin + ',' + other.bin);
         location.assign(url);
       } catch { status.textContent = 'Oppskriftene kunne ikkje lastast. Prøv igjen.'; }
@@ -302,12 +310,13 @@
         const help = el('p', undefined, 'liste-meta'); help.setAttribute('role', 'status');
         function options() {
           const words = wordsFor(field.value);
-          const matches = data.filter(row => words.length ? words.every(word => row.titleKey.includes(word)) : row.tsb === selected[n].tsb);
-          const visible = matches.slice(0, 60);
+          const matches = data.filter(row => words.length ? words.every(word => row.titleKey.includes(word)) : row.tsb === selected[n].tsb)
+            .sort((a, b) => a.tsb.localeCompare(b.tsb) || Number(a.variant) - Number(b.variant));
+          const visible = words.length ? matches.slice(0, 60) : [...matches];
           if (!visible.some(row => row.bin === selected[n].bin)) visible.unshift(selected[n]);
-          select.replaceChildren(...visible.map(row => { const option = el('option', `${row.title} · ${row.tsb} · BIN ${row.bin} · ${row.date || 'udatert'} · ${row.raw}`); option.value = row.bin; return option; }));
+          select.replaceChildren(...visible.map(row => { const option = el('option', `${row.title} · oppskrift ${row.variant} · ${row.tsb} · BIN ${row.bin} · ${row.date || 'udatert'} · ${row.raw}`); option.value = row.bin; return option; }));
           select.value = selected[n].bin;
-          help.textContent = `${matches.length} treff${matches.length > 60 ? ' – viser dei første 60. Skriv meir for å avgrense.' : ''}. Utan søkjeord blir oppskrifter med same TSB viste.`;
+          help.textContent = `${matches.length} treff${words.length && matches.length > 60 ? ' – viser dei første 60. Skriv meir for å avgrense.' : ''}. Utan søkjeord blir oppskrifter med same TSB viste.`;
         }
         field.addEventListener('input', options); options();
         const body = el('div', 'Lastar teksten …', 'samanlikn-tekst');
@@ -322,7 +331,7 @@
             const source = doc.querySelector('.ballade-oppskrift');
             if (!source) throw Error('Oppskrifta manglar tekst.');
             if (mine !== loadToken || token !== compareToken) return;
-            const heading = el('h2'); heading.append(link(`BIN ${row.bin} · TSB ${row.tsb}`, row.url));
+            const heading = el('h2'); heading.append(link(`Oppskrift ${row.variant} · BIN ${row.bin} · TSB ${row.tsb}`, row.url));
             body.replaceChildren(heading, prefixAnchors(source, 'side-' + n + '-'), el('p', row.reference || 'Kjeldetilvising ikkje oppgitt'));
           } catch (error) {
             if (mine !== loadToken || token !== compareToken) return;
