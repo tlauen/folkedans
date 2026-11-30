@@ -34,17 +34,9 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             <p className="tagline">
               Ufullstendig oversyn over norske folkedansar.
             </p>
-            <nav aria-label="Hovudmeny">
-              <a href="https://folkedans.net/">Dansane</a>
-              <a href="https://folkedans.net/innhald/">
-                Songar og nedlastingar
-              </a>
-              <a href="https://folkedans.net/ballade/" className="current">
-                Balladearkivet
-              </a>
-              <a href="https://folkedans.net/kjelder/">Kjelder</a>
-              <a href="https://folkedans.net/om/">Om</a>
-            </nav>
+            <a className="button" href="https://folkedans.net/">
+              ← Tilbake til nettsida
+            </a>
           </div>
         </header>
         <div id="hovudinnhald">{children}</div>

@@ -85,18 +85,6 @@ p {
   margin: 0;
   flex: 1;
 }
-.site-header nav {
-  display: flex;
-  gap: 8px 24px;
-  flex-wrap: wrap;
-  width: 100%;
-}
-.site-header nav a {
-  text-decoration: none;
-  min-height: 32px;
-  display: flex;
-  align-items: center;
-}
 .current {
   font-weight: 700;
 }
@@ -489,10 +477,6 @@ footer p {
   }
   .top-line {
     gap: 8px;
-  }
-  .site-header nav {
-    gap: 4px 16px;
-    font-size: 15px;
   }
   .steps {
     font-size: 14px;
