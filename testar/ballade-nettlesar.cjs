@@ -51,7 +51,7 @@ const rows = JSON.parse(fs.readFileSync(path.join(root, 'ballade/sok-oppskrifter
       assert((await page.locator('#sok-status').textContent()).includes('opp­skrifter'.replace('­','')));
       const searchURL = page.url();
       await page.locator('.ballade-resultat > li > a').first().click();
-      assert(await page.locator('.ballade-oppskrift mark').count() > 0);
+      await page.locator('.ballade-oppskrift mark').first().waitFor();
       await page.getByRole('button',{name:'Gå til første teksttreff'}).click();
       assert.equal(await page.evaluate(() => document.activeElement.tagName), 'MARK');
       await page.getByRole('link',{name:'← Tilbake til søket'}).click();
