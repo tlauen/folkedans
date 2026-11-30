@@ -77,6 +77,27 @@ export async function entityLinks(id: string) {
     [id],
   );
 }
+export async function contributionRecord(url: string) {
+  const record = (
+    await rows<{ id: string; title: string; url: string }>(
+      "SELECT id,title,url FROM records WHERE url=$1",
+      [url],
+    )
+  )[0];
+  if (!record) return null;
+  const entries = await rows<{
+    id: string;
+    kind: Kind;
+    label: string;
+    role: string;
+    raw: string;
+  }>(
+    `SELECT e.id,e.kind,e.label,l.role,l.raw FROM record_links l
+     JOIN entities e ON e.id=l.entity_id WHERE l.record_id=$1 AND e.active ORDER BY l.role`,
+    [record.id],
+  );
+  return { ...record, entries };
+}
 export async function listChanges(status = "", kind?: Kind) {
   return rows<Proposal>(
     `SELECT * FROM changes WHERE ($1 IN ('','all') OR ($1='open' AND status IN ('new','reviewing','needs_info','approved','queued','publishing','failed','undo_queued','undo_publishing')) OR status=$1) AND ($2::text IS NULL OR kind=$2) ORDER BY created_at DESC LIMIT 200`,

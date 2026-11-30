@@ -112,3 +112,9 @@ mark { background: #ffe7a0; color: #202b27; border-radius: 2px; }
 .redaksjonelle-namneformer { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 0; list-style: none; }
 .redaksjonelle-namneformer li { padding: .3rem .65rem; border: 1px solid var(--farge-border-sterk); border-radius: .4rem; font-size: .9rem; background: var(--farge-bakgrunn, #faf8f3); max-width: 100%; box-sizing: border-box; }
 .redaksjonell-grunngjeving p { margin-block: .6rem; }
+
+.ballade-bidra { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem 1rem; margin-block: 1.5rem; }
+.ballade-bidra-knapp { display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; padding: .6rem 1rem; border: 1px solid var(--farge-accent); border-radius: .4rem; font-weight: 600; text-decoration: none; }
+.ballade-bidra-knapp:hover { background: var(--farge-accent); color: white; }
+.ballade-bidra span { font-size: .9rem; max-width: 55ch; }
+@media print { .ballade-bidra { display: none; } }

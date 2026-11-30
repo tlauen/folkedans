@@ -22,11 +22,13 @@ export default function ProposalForm({
   entity,
   kind,
   direct = false,
+  initialEvidence = "",
   links = [],
 }: {
   entity?: Entity;
   kind: Kind;
   direct?: boolean;
+  initialEvidence?: string;
   links?: RecordLink[];
 }) {
   const router = useRouter();
@@ -44,7 +46,7 @@ export default function ProposalForm({
     ),
     [selected, setSelected] = useState<string[]>([]),
     [reason, setReason] = useState(""),
-    [evidence, setEvidence] = useState(""),
+    [evidence, setEvidence] = useState(initialEvidence),
     [name, setName] = useState(""),
     [email, setEmail] = useState(""),
     [credit, setCredit] = useState(false);

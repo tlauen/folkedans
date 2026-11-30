@@ -3,7 +3,7 @@ import json
 import re
 import unicodedata
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import urljoin, urlsplit, urlencode
 from html import escape
 
 from bs4 import BeautifulSoup, Doctype
@@ -167,6 +167,9 @@ def render(path):
         bin_match = re.search(r'BIN:\s*(\d+)', (root / 'arkiv' / path).read_text())
         content = ('<div class="ballade-oppskrift" data-bin="' + bin_match[1] + '" data-tsb="' + row['tsb'] + '" lang="' + escape(assessment['language'], quote=True) + '">' + content + '</div>')
         content += '<p class="ballade-referanse">Balladearkivet 1997 · BIN ' + bin_match[1] + ' · TSB ' + row['tsb'] + '</p>'
+        contribute_url = 'https://folkedans-redaksjon.vercel.app/bidra?' + urlencode({'oppskrift': row['url']})
+        content += ('<p class="ballade-bidra"><a class="ballade-bidra-knapp" href="' + escape(contribute_url, quote=True)
+                    + '">Føreslå ei endring</a><span>Hjelp oss med opplysningar om personar, kjelder eller stad. Redaksjonen vurderer framlegget.</span></p>')
         content += navigation(geo_by_source[path])
         content += person_navigation(root.parent, geo_by_source[path])
     if path not in geo_by_source:

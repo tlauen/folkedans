@@ -2,8 +2,13 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { configured } from "@/lib/db";
 import { catalog } from "@/lib/catalog";
-import { listEntities, getEntity, entityLinks } from "@/lib/store";
-import { kinds, kindNames, type Kind } from "@/lib/domain";
+import {
+  listEntities,
+  getEntity,
+  entityLinks,
+  contributionRecord,
+} from "@/lib/store";
+import { kinds, kindNames, roleNames, type Kind } from "@/lib/domain";
 import { PageTitle, Footer } from "@/app/components";
 import ProposalForm from "@/app/proposal-form";
 export const dynamic = "force-dynamic";
@@ -15,11 +20,15 @@ export default async function Page({
     q?: string;
     id?: string;
     ny?: string;
+    oppskrift?: string;
   }>;
 }) {
   const p = await searchParams;
   const kind = kinds.includes(p.kind as Kind) ? (p.kind as Kind) : "person";
   const ready = configured();
+  const record =
+    p.oppskrift && ready ? await contributionRecord(p.oppskrift) : null;
+  if (p.oppskrift && ready && !record) notFound();
   const entity = p.id
     ? ready
       ? await getEntity(p.id)
@@ -49,11 +58,63 @@ export default async function Page({
             innlogging og lagring ventar på tilkopling til databasen.
           </p>
         )}
+        {record && (
+          <section className="card" aria-label="Oppskrifta bidraget gjeld">
+            <p className="eyebrow">Gjeld denne oppskrifta</p>
+            <h2>
+              <a href={"https://folkedans.net" + record.url}>
+                {record.title} · oppskrift{" "}
+                {/oppskrift(\d+)/.exec(record.url)?.[1]}
+              </a>
+            </h2>
+            {!entity && !p.ny && (
+              <>
+                <p>Kva opplysningar vil du føreslå ei endring i?</p>
+                <div className="case-list">
+                  {record.entries.map((e) => (
+                    <Link
+                      className="case-row"
+                      key={e.role}
+                      href={
+                        "/bidra?" +
+                        new URLSearchParams({
+                          id: e.id,
+                          kind: e.kind,
+                          oppskrift: record.url,
+                        })
+                      }
+                    >
+                      <span>
+                        <small>{roleNames[e.role]}</small>
+                        <strong>{e.label}</strong>
+                        <small>Originaltekst: {e.raw}</small>
+                      </span>
+                      <span>Føreslå endring →</span>
+                    </Link>
+                  ))}
+                </div>
+              </>
+            )}
+          </section>
+        )}
         {entity || p.ny ? (
           <>
-            <Link href={"/bidra?kind=" + kind}>← Vel ei anna oppføring</Link>
+            <Link
+              href={
+                record
+                  ? "/bidra?" + new URLSearchParams({ oppskrift: record.url })
+                  : "/bidra?kind=" + kind
+              }
+            >
+              ← Vel ei anna oppføring
+            </Link>
             {ready ? (
               <ProposalForm
+                initialEvidence={
+                  record
+                    ? "Gjeld oppskrifta: https://folkedans.net" + record.url
+                    : ""
+                }
                 entity={entity || undefined}
                 kind={entity?.kind || kind}
                 links={entity ? await entityLinks(entity.id) : []}
@@ -62,7 +123,7 @@ export default async function Page({
               <h2>{entity?.label || "Ny oppføring"}</h2>
             )}
           </>
-        ) : (
+        ) : record ? null : (
           <>
             <nav className="tabs" aria-label="Type oppføring">
               {kinds.map((k) => (
