@@ -44,6 +44,10 @@ const csv = require('papaparse').unparse([
         await page.locator('nav.toppmeny').waitFor();
         assert.equal(await page.locator('#årstal').textContent(),String(new Date().getFullYear()));
         assert.equal(await page.evaluate(() => document.body.scrollWidth > innerWidth), false, url);
+        if(url.startsWith('/ballade/')) {
+          const padding=await page.locator('main.omslag').evaluate(n=>parseFloat(getComputedStyle(n).paddingLeft));
+          assert(viewport.width>=800 ? padding>=48 : padding<=20,'Sidemarg desktop/mobil: '+url);
+        }
         assert(!requests.slice(firstRequest).some(url => /sok(?:-titlar)?\.json|urlar\.json/.test(url)), url);
         if (['/ballade/oppskrivarar/','/ballade/songarar/','/ballade/kjelder/'].includes(url)) {
           assert(await page.locator('#register-liste li').count() > 10);
