@@ -5,14 +5,17 @@ const {test}=require('node:test');
 const path=require('node:path');
 const root=path.resolve(__dirname,'..');
 for(const route of ['lydopptak','alfabetisk','tsb','gruppe/naturmytiske'])test('Lydgrupper og brytar: '+route,async()=>{
-  let enabled=true;
+  let enabled=false;
+  const requests=[];
   const recordings=['A039','D294','D294'].map((tsb,i)=>({tsb,title:'Test '+i,singer:'Test',place:'Test',file_url:'https://example.org/a.mp3',source_page:'https://example.org',source_url:'https://example.org'}));
   const dom=new JSDOM(fs.readFileSync(path.join(root,'ballade',route,'index.html'),'utf8'),{url:'https://local.test/ballade/'+route+'/',runScripts:'outside-only'});
   const w=dom.window;
   try {
     w.HTMLMediaElement.prototype.pause=function(){};w.HTMLMediaElement.prototype.load=function(){};
-    w.fetch=async url=>({ok:true,json:async()=>String(url).includes('/api/audio')?{enabled,recordings,ballads:[{title:'Signelita',tsb:'D294',url:'/ballade/signelita/'}]}:JSON.parse(fs.readFileSync(root+url,'utf8'))});
+    w.fetch=async url=>{requests.push(url);return {ok:true,json:async()=>String(url).includes('/api/audio')?{enabled,recordings,ballads:[{title:'Signelita',tsb:'D294',url:'/ballade/signelita/'}]}:JSON.parse(fs.readFileSync(root+url,'utf8'))};};
     w.eval(fs.readFileSync(path.join(root,'ballade/lyd.js'),'utf8'));await w.balladeAudio.ready;
+    assert.equal(requests.length,1,'Avslått lyd skal berre kontrollere lydtenesta');
+    enabled=true;await w.balladeAudio.refresh();
     if(route==='lydopptak'){
       assert.equal(w.document.querySelectorAll('.lyd-gruppe').length,2);
       assert.equal(w.document.querySelectorAll('#lyd-D294 audio').length,2);

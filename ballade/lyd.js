@@ -5,7 +5,7 @@
 (() => {
   'use strict';
   const endpoint = 'https://folkedans-redaksjon.vercel.app/api/audio';
-  let titles = [];
+  let titles = [], catalogue;
   let state = {enabled:false,recordings:[],ballads:[]}, fingerprint = '', request = 0;
   const el = (tag, text) => { const n=document.createElement(tag); if(text!==undefined)n.textContent=text;return n; };
   const link = (text,url) => {const a=el('a',text);a.href=url;return a;};
@@ -101,6 +101,7 @@
     const mine=++request;
     const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),6000);
     try{const response=await fetch(endpoint,{cache:'no-store',credentials:'omit',signal:controller.signal});if(!response.ok)throw Error('Lydtenesta svarar ikkje');const data=await response.json();
+      if(data.enabled && Array.isArray(data.recordings) && data.recordings.length)await loadCatalogue();
       if(mine===request)apply(data.enabled && Array.isArray(data.recordings) && Array.isArray(data.ballads)?data:{enabled:false,recordings:[],ballads:[]});
     }catch{if(mine===request)apply({enabled:false,recordings:[],ballads:[]});}finally{clearTimeout(timeout);}
   }
@@ -109,10 +110,13 @@
     searchRows:()=>state.enabled?state.ballads.map(b=>({title:b.title,sourceTitle:b.title,tsb:b.tsb,url:b.url,audioOnly:true,bin:'',variant:'',text:'',refrain:'',raw:'',collector:'',collectorGroup:'',singer:state.recordings.filter(r=>r.tsb===b.tsb).map(r=>r.singer).join(' · '),date:'',reference:'Folkemusikkarkivet i Telemark',region:'Telemark',period:'uavklart'})):[],
     refresh
   };
-  const catalogue=Promise.all(['/ballade/sok.json','/ballade/urlar.json'].map(url=>fetch(url).then(r=>{if(!r.ok)throw Error('Registeret kunne ikkje lastast');return r.json();})))
+  function loadCatalogue(){
+    if(!catalogue)catalogue=Promise.all(['/ballade/sok.json','/ballade/urlar.json'].map(url=>fetch(url).then(r=>{if(!r.ok)throw Error('Registeret kunne ikkje lastast');return r.json();})))
     .then(([index,routes])=>{titles=index.titles.filter(b=>routes[b.path]).map(b=>({...b,url:'/ballade/'+routes[b.path]+'/'}));})
-    .catch(()=>{});
-  window.balladeAudio.ready=catalogue.then(refresh);
+    .catch(()=>{catalogue=null;});
+    return catalogue;
+  }
+  window.balladeAudio.ready=refresh();
   const observer=new MutationObserver(()=>decorateLinks());
   for(const id of ['ballade-lesar','sok-resultat']){const root=document.getElementById(id);if(root)observer.observe(root,{childList:true,subtree:true});}
   setInterval(refresh,30000);
