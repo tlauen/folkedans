@@ -1,5 +1,6 @@
 "use client";
-import { useState } from "react";
+import { useId, useState } from "react";
+import DetailFields from "@/app/detail-fields";
 import { useRouter } from "next/navigation";
 import { detailsFields, type Entity } from "@/lib/domain";
 import { sendProposal } from "@/app/actions";
@@ -20,6 +21,7 @@ export default function MergeForm({
   links: LinkInfo[];
 }) {
   const router = useRouter();
+  const labelId = useId();
   const [targetId, setTargetId] = useState(entities[0].id),
     [label, setLabel] = useState(entities[0].label),
     [details, setDetails] = useState(entities[0].details),
@@ -142,27 +144,24 @@ export default function MergeForm({
               blir behalden. Byter du oppføring ovanfor, blir felta henta frå
               henne.
             </p>
-            <label>
+            <label htmlFor={labelId}>
               Namn på staden
               <input
+                id={labelId}
+                aria-describedby={labelId + "-help"}
                 required
                 maxLength={300}
                 value={label}
                 onChange={(e) => setLabel(e.target.value)}
               />
             </label>
-            {detailsFields.place.map(([key, title]) => (
-              <label key={key}>
-                {title}
-                <input
-                  maxLength={3000}
-                  value={details[key] || ""}
-                  onChange={(e) =>
-                    setDetails({ ...details, [key]: e.target.value })
-                  }
-                />
-              </label>
-            ))}
+            <p className="hint" id={labelId + "-help"}>
+              Namnet som skal visast i registeret, til dømes «Austad». Kommune,
+              distrikt og fylke har eigne felt. Dei gamle namneformene blir
+              tekne vare på.
+            </p>
+            <DetailFields kind="place" value={details} onChange={setDetails} />
+
             <details>
               <summary>
                 Namneformer som blir tekne vare på ({aliases.length})
@@ -178,6 +177,11 @@ export default function MergeForm({
             <legend>Fagleg grunnlag</legend>
             <label>
               Kvifor er dette same stad?
+              <span className="hint">
+                Forklar kva som viser at dei valde oppføringane viser til éin
+                stad. Nemn gjerne skilnader i skrivemåte eller geografiske
+                opplysningar. Minst ti teikn.
+              </span>
               <textarea
                 required
                 minLength={10}
@@ -189,6 +193,11 @@ export default function MergeForm({
             </label>
             <label>
               Dokumentasjon og kjelder
+              <span className="hint">
+                Valfritt. Kjeldene som underbyggjer samanslåinga, til dømes ei
+                lokalhistorisk bok med sidetal eller ei lenkje til eit kart
+                eller ein katalog.
+              </span>
               <textarea
                 maxLength={10000}
                 rows={3}

@@ -1,5 +1,6 @@
 "use client";
-import { useState } from "react";
+import { useId, useState } from "react";
+import DetailFields from "./detail-fields";
 import { useRouter } from "next/navigation";
 import { sendProposal } from "./actions";
 import {
@@ -28,6 +29,7 @@ export default function ProposalForm({
   links?: RecordLink[];
 }) {
   const router = useRouter();
+  const labelId = useId();
   const [step, setStep] = useState(1),
     [error, setError] = useState(""),
     [busy, setBusy] = useState(false),
@@ -180,38 +182,39 @@ export default function ProposalForm({
             </>
           ) : (
             <>
-              <label>
+              <label htmlFor={labelId}>
                 {action === "split"
                   ? "Namn på den nye oppføringa"
                   : "Namn / føretrekt skrivemåte"}
                 <input
+                  id={labelId}
+                  aria-describedby={labelId + "-help"}
                   required={step === 1}
                   maxLength={300}
                   value={label}
                   onChange={(e) => setLabel(e.target.value)}
                 />
               </label>
+              <p className="hint" id={labelId + "-help"}>
+                {kind === "place"
+                  ? "Namnet som skal visast i registeret, til dømes «Austad». Kommune og distrikt har eigne felt nedanfor."
+                  : kind === "person"
+                    ? "Det fulle namnet personen skal førast under. Forkortingar og andre namneformer skriv du i neste felt."
+                    : "Namnet eller tittelen kjelda skal visast med i registeret. Arkiv, samling og utgåve har eigne felt nedanfor."}
+              </p>
               <label>
                 Andre namn og skrivemåtar
-                <span className="hint">Éin namnevariant per linje.</span>
+                <span className="hint">
+                  Valfritt. Andre skrivemåtar, forkortingar eller eldre namn.
+                  Skriv éin variant per linje.
+                </span>
                 <textarea
                   value={aliases}
                   onChange={(e) => setAliases(e.target.value)}
                   rows={3}
                 />
               </label>
-              {detailsFields[kind].map(([key, title]) => (
-                <label key={key}>
-                  {title}
-                  <input
-                    maxLength={3000}
-                    value={details[key] || ""}
-                    onChange={(e) =>
-                      setDetails({ ...details, [key]: e.target.value })
-                    }
-                  />
-                </label>
-              ))}
+              <DetailFields kind={kind} value={details} onChange={setDetails} />
             </>
           )}
           {action === "split" && (
@@ -264,7 +267,9 @@ export default function ProposalForm({
           <label>
             Dokumentasjon og kjelder{" "}
             <span className="hint">
-              Til dømes ei kataloglenkje, boktittel og sidetal.
+              Valfritt. Kjeldene som underbyggjer endringa, til dømes ei
+              kataloglenkje, boktittel og sidetal. Forklar gjerne kva kjelda
+              viser.
             </span>
             <textarea
               maxLength={10000}

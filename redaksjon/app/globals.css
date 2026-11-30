@@ -638,3 +638,18 @@ footer p {
     width: 100%;
   }
 }
+.detail-field {
+  margin-bottom: 20px;
+  max-width: 720px;
+}
+.detail-field > label {
+  margin-bottom: 0;
+}
+.detail-field > .hint {
+  margin: 6px 0 0;
+}
+.field-optional {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--muted);
+}
