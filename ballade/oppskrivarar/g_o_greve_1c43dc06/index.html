@@ -10,7 +10,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&amp;display=swap" rel="stylesheet"/>
 <link href="/stilar/hovud.css" rel="stylesheet"/>
-<link href="/ballade/ballade.css?v=20261129-4" rel="stylesheet"/>
+<link href="/ballade/ballade.css?v=20261130-1" rel="stylesheet"/>
 </head>
 <body>
 <!-- felles-topp:start -->
@@ -39,13 +39,36 @@
 <nav aria-label="Brødsmular" class="brodsmular"><ol id="brodsmular"><li><a href="/">Heim</a></li><li><a href="/ballade/">Balladearkivet</a></li><li><a href="/ballade/oppskrivarar/">Oppskrivarar og innsamlarar</a></li><li aria-current="page">G.O.Greve</li></ol></nav>
 <article class="kort">
 <form class="ballade-sok" id="ballade-sok" role="search">
-<label for="ballade-sporsmal">Søk etter balladetittel eller TSB-nummer</label>
-<input autocomplete="off" id="ballade-sporsmal" name="q" placeholder="Til dømes Bendik eller A 047" type="search"/>
+<label for="ballade-sporsmal">Søk i Balladearkivet</label>
+<input autocomplete="off" id="ballade-sporsmal" name="q" placeholder="Tittel, verseline, omkvede eller TSB-nummer" type="search"/>
 <button type="submit">Søk</button>
 </form>
+<details id="ballade-filter">
+<summary>Avgrens søket</summary>
+<div class="ballade-filterfelt">
+<label>Søk i<select form="ballade-sok" id="sok-felt" name="felt">
+<option value="alle">Alt: titlar, tekst og kjeldeopplysningar</option>
+<option value="tittel">Titlar og TSB-nummer</option>
+<option value="tekst">Balladetekstar og merknader</option>
+<option value="omkvede">Merkt omkvede</option>
+</select></label>
+<label>Balladegruppe<select form="ballade-sok" id="sok-gruppe" name="gruppe"><option value="">Alle grupper</option>
+<option value="A">Naturmytiske balladar (A)</option><option value="B">Legendeviser (B)</option>
+<option value="C">Historiske balladar (C)</option><option value="D">Riddarballadar (D)</option>
+<option value="E">Kjempe- og trollballadar (E)</option><option value="F">Skjemteballadar (F)</option>
+</select></label>
+<label>Fylke eller område<select form="ballade-sok" id="sok-stad" name="stad"><option value="">Alle stader</option></select></label>
+<label>Oppskrivar eller innsamlar<select form="ballade-sok" id="sok-samlar" name="samlar"><option value="">Alle oppskrivarar</option></select></label>
+<label>Tidsperiode<select form="ballade-sok" id="sok-tid" name="tid"><option value="">Alle periodar</option></select></label>
+</div>
+<p class="liste-meta">Stad følgjer geografiregisteret. Tidsfilteret brukar berre eintydige årstal og uttrykkjelege tiår; andre dateringar ligg under «Uavklart datering». Omkvedesøket omfattar berre omkvede som er merkte i kjelda.</p>
+<button form="ballade-sok" type="submit">Bruk filter</button>
+</details>
+<p><a hidden="" href="/ballade/" id="sok-nullstill">Nullstill søk og filter</a></p>
+<noscript><p>Tekstsøk og samanlikning krev JavaScript. Du kan framleis lese tekstane og bruke alle registra nedanfor.</p></noscript>
 <p aria-live="polite" id="sok-status" role="status"></p>
 <section aria-label="Søkeresultat" hidden="" id="sok-resultat"></section>
-<div class="ballade-tekst geografi-register" id="ballade-lesar"><h1>G.O.Greve</h1><p>6 oppskrifter. Dei opphavlege opplysningane står under kvar variant.</p><h2><a href="/ballade/dei_to_sostre/">Dei to søstre</a> <small>TSB A038</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a038_062.html"><a href="/ballade/dei_to_sostre/variant51/">Variant 51</a><p class="liste-meta">År: 1870-åra · Etter: Tor Sveinsson Sopanstad · Oppskrivar: G.O.Greve</p><p class="liste-meta">Kjeldetilvising: NFS G. O. Greve 2, 44-45.</p><p class="liste-meta">Stad i kjelda: Høydalsmo, Lårdal, Telemark</p></li></ul><h2><a href="/ballade/den_lauskjopte_moya/">Den lauskjøpte møya</a> <small>TSB D391</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d391_004.html"><a href="/ballade/den_lauskjopte_moya/variant3/">Variant 3</a><p class="liste-meta">År: udatert · Etter: ukjent sanger · Oppskrivar: G.O.Greve</p><p class="liste-meta">Kjeldetilvising: NFS G.O.Greve 2, s.18-19,</p><p class="liste-meta">Stad i kjelda: uten lokalisering</p></li></ul><h2><a href="/ballade/grisilla_doyr_grisilla_og_riddeval/">Grisilla døyr.  Grisilla og Riddeval</a> <small>TSB D288</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d288_013.html"><a href="/ballade/grisilla_doyr_grisilla_og_riddeval/variant4/">Variant 4</a><p class="liste-meta">År: udatert · Etter: Birgit Halvorsdatter Veus · Oppskrivar: G.O.Greve</p><p class="liste-meta">Kjeldetilvising: NFS G.O. Greve 2, s.31-33.</p><p class="liste-meta">Stad i kjelda: Åmotsdal, Seljord, Telemark</p></li></ul><h2><a href="/ballade/lindormen_tsb_e156/">Lindormen</a> <small>TSB E156</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e156_014.html"><a href="/ballade/lindormen_tsb_e156/variant3/">Variant 3</a><p class="liste-meta">År: udatert · Etter: ukjent sanger · Oppskrivar: G.O.Greve</p><p class="liste-meta">Kjeldetilvising: NFS G.O.Greve 2, s. 36-39</p><p class="liste-meta">Stad i kjelda: uten lokalitet</p></li></ul><h2><a href="/ballade/sigurd_svein/">Sigurd Svein</a> <small>TSB E050</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e050_047.html"><a href="/ballade/sigurd_svein/variant100/">Variant 100</a><p class="liste-meta">År: udatert · Etter: ukjent sanger · Oppskrivar: G.O.Greve</p><p class="liste-meta">Kjeldetilvising: NFS G.O.Greve 2, s. 3.</p><p class="liste-meta">Stad i kjelda: uten lokalisering</p></li></ul><h2><a href="/ballade/unge_ramund/">Unge Råmund</a> <small>TSB E139</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e139_027.html"><a href="/ballade/unge_ramund/variant14/">Variant 14</a><p class="liste-meta">År: udatert · Etter: ukjent sanger · Oppskrivar: G.O.Greve</p><p class="liste-meta">Kjeldetilvising: NFS G.O.Greve 2, s. 24-25 (Renskrift)</p><p class="liste-meta">Stad i kjelda: uten lokalisering</p></li></ul></div>
+<div class="ballade-tekst geografi-register" id="ballade-lesar"><h1>G.O.Greve</h1><p>6 oppskrifter. Dei opphavlege opplysningane står under kvar variant.</p><p>Namneformer i kjelda: G.O.Greve.</p><h2><a href="/ballade/dei_to_sostre/">Dei to søstre</a> <small>TSB A038</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a038_062.html"><a href="/ballade/dei_to_sostre/variant51/">Variant 51</a><p class="liste-meta">År: 1870-åra · Etter: Tor Sveinsson Sopanstad · Oppskrivar: G.O.Greve</p><p class="liste-meta">Kjeldetilvising: NFS G. O. Greve 2, 44-45.</p><p class="liste-meta">Stad i kjelda: Høydalsmo, Lårdal, Telemark</p></li></ul><h2><a href="/ballade/den_lauskjopte_moya/">Den lauskjøpte møya</a> <small>TSB D391</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d391_004.html"><a href="/ballade/den_lauskjopte_moya/variant3/">Variant 3</a><p class="liste-meta">År: udatert · Etter: ukjent sanger · Oppskrivar: G.O.Greve</p><p class="liste-meta">Kjeldetilvising: NFS G.O.Greve 2, s.18-19,</p><p class="liste-meta">Stad i kjelda: uten lokalisering</p></li></ul><h2><a href="/ballade/grisilla_doyr_grisilla_og_riddeval/">Grisilla døyr.  Grisilla og Riddeval</a> <small>TSB D288</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d288_013.html"><a href="/ballade/grisilla_doyr_grisilla_og_riddeval/variant4/">Variant 4</a><p class="liste-meta">År: udatert · Etter: Birgit Halvorsdatter Veus · Oppskrivar: G.O.Greve</p><p class="liste-meta">Kjeldetilvising: NFS G.O. Greve 2, s.31-33.</p><p class="liste-meta">Stad i kjelda: Åmotsdal, Seljord, Telemark</p></li></ul><h2><a href="/ballade/lindormen_tsb_e156/">Lindormen</a> <small>TSB E156</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e156_014.html"><a href="/ballade/lindormen_tsb_e156/variant3/">Variant 3</a><p class="liste-meta">År: udatert · Etter: ukjent sanger · Oppskrivar: G.O.Greve</p><p class="liste-meta">Kjeldetilvising: NFS G.O.Greve 2, s. 36-39</p><p class="liste-meta">Stad i kjelda: uten lokalitet</p></li></ul><h2><a href="/ballade/sigurd_svein/">Sigurd Svein</a> <small>TSB E050</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e050_047.html"><a href="/ballade/sigurd_svein/variant100/">Variant 100</a><p class="liste-meta">År: udatert · Etter: ukjent sanger · Oppskrivar: G.O.Greve</p><p class="liste-meta">Kjeldetilvising: NFS G.O.Greve 2, s. 3.</p><p class="liste-meta">Stad i kjelda: uten lokalisering</p></li></ul><h2><a href="/ballade/unge_ramund/">Unge Råmund</a> <small>TSB E139</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e139_027.html"><a href="/ballade/unge_ramund/variant14/">Variant 14</a><p class="liste-meta">År: udatert · Etter: ukjent sanger · Oppskrivar: G.O.Greve</p><p class="liste-meta">Kjeldetilvising: NFS G.O.Greve 2, s. 24-25 (Renskrift)</p><p class="liste-meta">Stad i kjelda: uten lokalisering</p></li></ul></div>
 
 </article>
 </main>
@@ -71,7 +94,7 @@
 </div>
 <!-- felles-kolofon:slutt -->
 <script src="/skript/inkluder.js"></script>
-<script defer="" src="/ballade/ballade.js?v=20261129-5"></script>
+<script defer="" src="/ballade/ballade.js?v=20261130-1"></script>
 </body>
 </html>
 

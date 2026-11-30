@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/stilar/hovud.css">
-  <link rel="stylesheet" href="/ballade/ballade.css?v=20261129-4">
+  <link rel="stylesheet" href="/ballade/ballade.css?v=20261130-1">
 </head>
 <body>
   <!-- felles-topp:start -->
@@ -38,13 +38,36 @@
     <nav class="brodsmular" aria-label="Brødsmular"><ol id="brodsmular"><li><a href="/">Heim</a></li><li><a href="/ballade/">Balladearkivet</a></li><li><a href="/ballade/torekall/">Torekall</a></li><li aria-current="page">Torekall vinn att hamaren sin.Torekall</li></ol></nav>
     <article class="kort">
       <form class="ballade-sok" id="ballade-sok" role="search">
-        <label for="ballade-sporsmal">Søk etter balladetittel eller TSB-nummer</label>
-        <input type="search" id="ballade-sporsmal" name="q" placeholder="Til dømes Bendik eller A 047" autocomplete="off">
+        <label for="ballade-sporsmal">Søk i Balladearkivet</label>
+        <input type="search" id="ballade-sporsmal" name="q" placeholder="Tittel, verseline, omkvede eller TSB-nummer" autocomplete="off">
         <button type="submit">Søk</button>
       </form>
+      <details id="ballade-filter">
+        <summary>Avgrens søket</summary>
+        <div class="ballade-filterfelt">
+          <label>Søk i<select id="sok-felt" name="felt" form="ballade-sok">
+            <option value="alle">Alt: titlar, tekst og kjeldeopplysningar</option>
+            <option value="tittel">Titlar og TSB-nummer</option>
+            <option value="tekst">Balladetekstar og merknader</option>
+            <option value="omkvede">Merkt omkvede</option>
+          </select></label>
+          <label>Balladegruppe<select id="sok-gruppe" name="gruppe" form="ballade-sok"><option value="">Alle grupper</option>
+            <option value="A">Naturmytiske balladar (A)</option><option value="B">Legendeviser (B)</option>
+            <option value="C">Historiske balladar (C)</option><option value="D">Riddarballadar (D)</option>
+            <option value="E">Kjempe- og trollballadar (E)</option><option value="F">Skjemteballadar (F)</option>
+          </select></label>
+          <label>Fylke eller område<select id="sok-stad" name="stad" form="ballade-sok"><option value="">Alle stader</option></select></label>
+          <label>Oppskrivar eller innsamlar<select id="sok-samlar" name="samlar" form="ballade-sok"><option value="">Alle oppskrivarar</option></select></label>
+          <label>Tidsperiode<select id="sok-tid" name="tid" form="ballade-sok"><option value="">Alle periodar</option></select></label>
+        </div>
+        <p class="liste-meta">Stad følgjer geografiregisteret. Tidsfilteret brukar berre eintydige årstal og uttrykkjelege tiår; andre dateringar ligg under «Uavklart datering». Omkvedesøket omfattar berre omkvede som er merkte i kjelda.</p>
+        <button type="submit" form="ballade-sok">Bruk filter</button>
+      </details>
+      <p><a href="/ballade/" id="sok-nullstill" hidden>Nullstill søk og filter</a></p>
+      <noscript><p>Tekstsøk og samanlikning krev JavaScript. Du kan framleis lese tekstane og bruke alle registra nedanfor.</p></noscript>
       <p id="sok-status" role="status" aria-live="polite"></p>
       <section id="sok-resultat" hidden aria-label="Søkeresultat"></section>
-      <div id="ballade-lesar" class="ballade-tekst"><div class="ballade-rulle"><table>
+      <div id="ballade-lesar" class="ballade-tekst"><div class="ballade-oppskrift" data-bin="2664" data-tsb="E126"><div class="ballade-rulle"><table>
 
 <p>[BIN: 2664]<h1>Torekall vinn att hamaren sin.Torekall</h1>
 (fleire alternative titlar)<p>Oppskrift <dato>funnet 1877</dato> av <samlar>ukjent</samlar> etter <kjelde>ukjent sanger</kjelde>, <stad>Ulnes, Valdres</stad> .<p>
@@ -68,7 +91,7 @@
 </td>
 </tr>
 </p></p></p></table></div><p><a name="sluttnote"><h2>Ekstra opplysninger</h2></a>Orig. ms. <signatur> Prenta: M.Moe og Ivar Mortensson: Norske Fornkvæde og Folkeviser (1877).</signatur> <otittel></otittel> <br/><br/>Merknader til Torekallvisa II:<br/><br/>Denne visa paa i alt 17 vers høyrer sikkert til dei eldste folkevisone vaare. Ho har emnet sitt heilt fraa den gamle gudelæra, for denne Torekall er nok ingen annan enn guden Tor. Det som for oss har serlig interesse, er at visa er fraa Val- dres; ho skal vera funni i Ulnes ein gong kring 1877, og vart daa send til Moltke Moe, som alt daa - i studentdagane sine - hadde teke til aa<br/>samle folketradisjon i bygdene. (Denne interessa hadde han vel etter faren, Jørgen Moe). Professor Liestøl seier om dette:"Denne merkelige vise finst berre i ei oppskrift i eit lite hefte paa 6 blad som Moltke Moe i student- dagane fekk tilsendt fraa Valdres. Ho er skriven paa hallingmaal med ei hand ifraa ikring 1750. Visa er uheil", (dvs. at sume vers er borte). x)<br/><br/>"Grunnlaget for visa maa, beinveges eller omveges, vera det gamle eddakvadet Trymskvida eller Hamarsheimt."<br/><br/>I Trymskvida faar ein veta at Tor hadde lagt seg til aa sova, og imedan vart hamaren hans borte. Loke faar faa laane fjørhamen til frøya og flyg til Jotunheimen, og der faar han veta at det er Trym (Gremmil) som har stole hamaren, og Tor skal ikkje faa han att utan at Trym faar Frøya til kone. Daa finn dei paa aa kleda Tor til brur og fer so til Jotunheimen att. Trym blir glad, og dei held bryllaup. Men bruri er ikkje "smaamett", ho et opp ein heil ukse og drikk tre kaggar mjød, og daa dei so hentar hamaren, slær Tor i hel trym og heile jøtunætti.<br/><br/>I Torekallvisa er det omlag same hendingsgangen: Loke lyt fara til Gremmeligard (Jotunheim), og Gremmil (Trym) fortel at han har gøymt hamaren "aatte alner og nie famnar" nedi jordi. Og "inkje faar han att hamaren sin og inkje meire han sjaa, - minder han fløt og fører her heim si yngste syster mjaa." So langt etter Liestøl.<br/><br/>Ho "Syster" (Frøya) vil sølvsagt ikkje fara, og so pyntar dei Torekall til brur, - "deb vesle brure" heiter det litt skalkvore. I bryllaupet forsyner denne "vesle" bruri seg bra: "Uksekroppen so aat ho upp og tvo punds kjel med kaal, og alle dei brød som baka var av femtan skjeppor saad". Visa slutter med at jutulen seier "i sitt velde": "E alder ha sett so liti ei brur/ ha ete meire um kvelde." -<br/><br/>Korleis det daa gjekk vidare, kan me berre tenkja oss til. fekk han Tor fyrst tak i hamaren sin, so veit me han greidde opp, - venteleg noko liknande som fortalt i Hamarsheimt.<br/><br/>Det er ikkje berre slutten som vantart, men truleg eit par andre staderm kring vers II t.d. Dette og sumt anna tyder paa at denne oppskrifti ifraa Ulnes - som Moltke Moe og Liestøl tidfester til kring 1750 - maa vera avskrift berre av ei endaa mykje eldre vise.<br/><br/>Tilslutt eit par ord om namnet "Torekall", treng vel ikkje plent tyde "gamle" Tor (som Liestøl seier), men likso gjerne ein mannsperson i det heile;smlkn. "budei-kall", "svein-kall", "tun-kall" o.l.; likeeins kall som det mannlege parnamn til kjelle. I alle høve kan me ikkje tenkja oss denne Torekall so gamal at han ikkje skulle ha den fulle mannskraf lenger. - Sume vil paastaa at namnet Torekall maa vera ihopsett av Tore og ikkje Tor til fyrstelekk. Men denne -e i Torekall er berre bindevokal, paa same vis som me seier "Knutemann", "Oddemann" o.l. (i samansetjing med einstavings-namn).<br/><br/>x) At det her staar "paa hallingmaal", treng ein ikkje leggja for mykje brett paa; valdresmaal og hallingmaal var so like at ordformene i visa likso gjerne kan kallast valdresmaal. Valdres og Hallingdal har mykje sams tradisjon elles og.
-</p><p class="ballade-geografi">Geografisk register: <a href="/ballade/geografi/valdres/">Valdres</a> / <a href="/ballade/geografi/valdres/ulnes/">Ulnes</a></p><p class="ballade-personregister">Register: Oppskrivarar: <a href="/ballade/oppskrivarar/ukjent_229bb48d/">ukjent</a> · Samlingar, bøker: <a href="/ballade/kjelder/andre_kjeldetilvisingar_3a87ca4d/">Andre kjeldetilvisingar</a> · Songarar: <a href="/ballade/songarar/ukjent_sanger_16451e74/">ukjent sanger</a></p><p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a><a href="/ballade/arkiv/tekster_html/e/e126_014_fnote.html">Vis denne sida i historisk utgåve</a></p></div>
+</p></div><p class="ballade-referanse">Balladearkivet 1997 · BIN 2664 · TSB E126</p><p class="ballade-geografi">Geografisk register: <a href="/ballade/geografi/valdres/">Valdres</a> / <a href="/ballade/geografi/valdres/ulnes/">Ulnes</a></p><p class="ballade-personregister">Register: Oppskrivarar: <a href="/ballade/oppskrivarar/ukjent_229bb48d/">ukjent</a> · Samlingar, bøker: <a href="/ballade/kjelder/andre_kjeldetilvisingar_3a87ca4d/">Andre kjeldetilvisingar</a> · Songarar: <a href="/ballade/songarar/ukjent_sanger_16451e74/">ukjent sanger</a></p><p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a><a href="/ballade/arkiv/tekster_html/e/e126_014_fnote.html">Vis denne sida i historisk utgåve</a></p></div>
     </article>
   </main>
   <!-- felles-kolofon:start -->
@@ -93,6 +116,6 @@
 </div>
 <!-- felles-kolofon:slutt -->
   <script src="/skript/inkluder.js"></script>
-  <script src="/ballade/ballade.js?v=20261129-5" defer></script>
+  <script src="/ballade/ballade.js?v=20261130-1" defer></script>
 </body>
 </html>

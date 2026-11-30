@@ -14,6 +14,21 @@ def label(value):
     return re.sub(r'\s+', ' ', value).strip(' ,.;') or 'Ikkje oppgitt'
 
 
+# Dokumentert i originaloppskrift a004_002: SAMLAR «Sophus Bugge»,
+# SIGNATUR «NFS S. Bugge I, s. 244 (Renskrift)». Berre eksakte former.
+COLLECTOR_ALIASES = {'S. Bugge': 'Sophus Bugge', 'S.Bugge': 'Sophus Bugge'}
+COLLECTOR_EVIDENCE = 'tekster_html/a/a004_002.html'
+
+
+def collector_name(value):
+    name = label(value)
+    return COLLECTOR_ALIASES.get(name, name)
+
+
+def collector_entry(value):
+    return entry('collector', collector_name(value))
+
+
 def source_group(value):
     if not value:
         return 'Ikkje oppgitt'
@@ -49,5 +64,5 @@ def add_reference(root, row):
 def navigation(root, row):
     add_reference(root, row)
     return '<p class="ballade-personregister">Register: ' + ' · '.join(
-        escape(ROLES[role][1].split(' og ')[0]) + ': <a href="' + entry(role, row[role])[1] + '">' + escape(entry(role, row[role])[0]) + '</a>'
+        escape(ROLES[role][1].split(' og ')[0]) + ': <a href="' + (collector_entry(row[role]) if role == 'collector' else entry(role, row[role]))[1] + '">' + escape((collector_entry(row[role]) if role == 'collector' else entry(role, row[role]))[0]) + '</a>'
         for role in ROLES) + '</p>'

@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/stilar/hovud.css">
-  <link rel="stylesheet" href="/ballade/ballade.css?v=20261129-4">
+  <link rel="stylesheet" href="/ballade/ballade.css?v=20261130-1">
 </head>
 <body>
   <!-- felles-topp:start -->
@@ -38,13 +38,36 @@
     <nav class="brodsmular" aria-label="Brødsmular"><ol id="brodsmular"><li><a href="/">Heim</a></li><li><a href="/ballade/">Balladearkivet</a></li><li><a href="/ballade/lindormen_tsb_e156/">Lindormen</a></li><li aria-current="page">Lindormen</li></ol></nav>
     <article class="kort">
       <form class="ballade-sok" id="ballade-sok" role="search">
-        <label for="ballade-sporsmal">Søk etter balladetittel eller TSB-nummer</label>
-        <input type="search" id="ballade-sporsmal" name="q" placeholder="Til dømes Bendik eller A 047" autocomplete="off">
+        <label for="ballade-sporsmal">Søk i Balladearkivet</label>
+        <input type="search" id="ballade-sporsmal" name="q" placeholder="Tittel, verseline, omkvede eller TSB-nummer" autocomplete="off">
         <button type="submit">Søk</button>
       </form>
+      <details id="ballade-filter">
+        <summary>Avgrens søket</summary>
+        <div class="ballade-filterfelt">
+          <label>Søk i<select id="sok-felt" name="felt" form="ballade-sok">
+            <option value="alle">Alt: titlar, tekst og kjeldeopplysningar</option>
+            <option value="tittel">Titlar og TSB-nummer</option>
+            <option value="tekst">Balladetekstar og merknader</option>
+            <option value="omkvede">Merkt omkvede</option>
+          </select></label>
+          <label>Balladegruppe<select id="sok-gruppe" name="gruppe" form="ballade-sok"><option value="">Alle grupper</option>
+            <option value="A">Naturmytiske balladar (A)</option><option value="B">Legendeviser (B)</option>
+            <option value="C">Historiske balladar (C)</option><option value="D">Riddarballadar (D)</option>
+            <option value="E">Kjempe- og trollballadar (E)</option><option value="F">Skjemteballadar (F)</option>
+          </select></label>
+          <label>Fylke eller område<select id="sok-stad" name="stad" form="ballade-sok"><option value="">Alle stader</option></select></label>
+          <label>Oppskrivar eller innsamlar<select id="sok-samlar" name="samlar" form="ballade-sok"><option value="">Alle oppskrivarar</option></select></label>
+          <label>Tidsperiode<select id="sok-tid" name="tid" form="ballade-sok"><option value="">Alle periodar</option></select></label>
+        </div>
+        <p class="liste-meta">Stad følgjer geografiregisteret. Tidsfilteret brukar berre eintydige årstal og uttrykkjelege tiår; andre dateringar ligg under «Uavklart datering». Omkvedesøket omfattar berre omkvede som er merkte i kjelda.</p>
+        <button type="submit" form="ballade-sok">Bruk filter</button>
+      </details>
+      <p><a href="/ballade/" id="sok-nullstill" hidden>Nullstill søk og filter</a></p>
+      <noscript><p>Tekstsøk og samanlikning krev JavaScript. Du kan framleis lese tekstane og bruke alle registra nedanfor.</p></noscript>
       <p id="sok-status" role="status" aria-live="polite"></p>
       <section id="sok-resultat" hidden aria-label="Søkeresultat"></section>
-      <div id="ballade-lesar" class="ballade-tekst"><div class="ballade-rulle"><table>
+      <div id="ballade-lesar" class="ballade-tekst"><div class="ballade-oppskrift" data-bin="2928" data-tsb="E156"><div class="ballade-rulle"><table>
 
 <p>[BIN: 2928]<h1>Lindormen</h1>
 Oppskrift <dato>1882</dato> av <samlar>Moltke Moe</samlar> etter <kjelde>Tarkjell Oftelid</kjelde>, <stad>Høydalsmo, Telemark</stad> .<p>
@@ -76,7 +99,7 @@ Oppskrift <dato>1882</dato> av <samlar>Moltke Moe</samlar> etter <kjelde>Tarkjel
 </td>
 </tr>
 </p></p></table></div><p><a name="sluttnote"><h2>Ekstra opplysninger</h2></a>Orig. ms. <signatur>NFS Moltke Moe 75, s. 56-60</signatur> overskrift <otittel>Ormen frå Island</otittel> (Landstad nr. 11).<br/><br/>Foran oppskrifta står: NB. Optegneren er ivrig landsmålsmand; enkelte af de "stumme" d'er tør komme derfra, om de end nærmest ser ud til at være fremkomne ved påvirkning af en Dansk Text. Ved vers 3 og 4 står: I opskriften fandtes disse to vers i et. klamren af mig. Ved vers 7 og 8 står: Opskriften giver disse to vers i et. Klamren tilsat af mig. Ved vers 10 står: Str. 10 står i opskriften efter strr. 11 og 12.<br/><br/>Ved vers 11 står: I opskr.:<br/><br/>"Du må hava hjartai utav stål<br/> å hendanne utav hare grå steine".<br/><br/><br/>Ved vers 12 står: Så opskr.; bør vel hede (med udeladelse af de to første linjer):<br/><br/>"Ja velt deg no fyst uti kjøru,<br/>å so uti fjørusand,<br/>de vi eg for sanningje seia,<br/>æ bete hell brynje å brand."<br/><br/><br/>Ved vers 13 og 14 står: Opskriften gir disse to vers i et. Klamren er af mig.<br/><br/>Ved vers 15 står: Så opskr.; bør vel hede omtr.:<br/>So slost dei av dei daganne<br/>dei slost uti dagann tvo,<br/>soli fekk kje på -<br/>fer røkjen av ormeblo.<br/><br/>Ved vers 18 og 19 står: I opskriften et vers; klamren tilsat af mig. Ved vers 20 står: (Fra 21,2 skrevet af en anden usikrere hånd). Klamren af mig.<br/><br/>Ved vers 21 står: Så opskr.; har måske hett:<br/>"Nei eg heve festa -<br/>ho æ so vent eit viv;<br/>kvar gong -<br/>so ventar ho koma mi."
-</p><p class="ballade-geografi">Geografisk register: <a href="/ballade/geografi/telemark/">Telemark</a> / <a href="/ballade/geografi/telemark/hoydalsmo/">Høydalsmo</a></p><p class="ballade-personregister">Register: Oppskrivarar: <a href="/ballade/oppskrivarar/moltke_moe_617dde8f/">Moltke Moe</a> · Samlingar, bøker: <a href="/ballade/kjelder/nfs_m_moe_d3b7ca2d/">NFS – M. Moe</a> · Songarar: <a href="/ballade/songarar/tarkjell_oftelid_8f617f12/">Tarkjell Oftelid</a></p><p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a><a href="/ballade/arkiv/tekster_html/e/e156_011_fnote.html">Vis denne sida i historisk utgåve</a></p></div>
+</p></div><p class="ballade-referanse">Balladearkivet 1997 · BIN 2928 · TSB E156</p><p class="ballade-geografi">Geografisk register: <a href="/ballade/geografi/telemark/">Telemark</a> / <a href="/ballade/geografi/telemark/hoydalsmo/">Høydalsmo</a></p><p class="ballade-personregister">Register: Oppskrivarar: <a href="/ballade/oppskrivarar/moltke_moe_617dde8f/">Moltke Moe</a> · Samlingar, bøker: <a href="/ballade/kjelder/nfs_m_moe_d3b7ca2d/">NFS – M. Moe</a> · Songarar: <a href="/ballade/songarar/tarkjell_oftelid_8f617f12/">Tarkjell Oftelid</a></p><p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a><a href="/ballade/arkiv/tekster_html/e/e156_011_fnote.html">Vis denne sida i historisk utgåve</a></p></div>
     </article>
   </main>
   <!-- felles-kolofon:start -->
@@ -101,6 +124,6 @@ Oppskrift <dato>1882</dato> av <samlar>Moltke Moe</samlar> etter <kjelde>Tarkjel
 </div>
 <!-- felles-kolofon:slutt -->
   <script src="/skript/inkluder.js"></script>
-  <script src="/ballade/ballade.js?v=20261129-5" defer></script>
+  <script src="/ballade/ballade.js?v=20261130-1" defer></script>
 </body>
 </html>

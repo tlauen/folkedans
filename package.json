@@ -3,7 +3,8 @@
   "private": true,
   "scripts": {
     "test": "node --test testar/nettstad.test.cjs",
-    "test:browser": "node testar/nettlesar.cjs"
+    "test:browser": "node testar/nettlesar.cjs",
+    "test:ballade": "node testar/ballade-nettlesar.cjs"
   },
   "devDependencies": {
     "datatables.net": "1.13.8",

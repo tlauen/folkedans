@@ -10,7 +10,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&amp;display=swap" rel="stylesheet"/>
 <link href="/stilar/hovud.css" rel="stylesheet"/>
-<link href="/ballade/ballade.css?v=20261129-4" rel="stylesheet"/>
+<link href="/ballade/ballade.css?v=20261130-1" rel="stylesheet"/>
 </head>
 <body>
 <!-- felles-topp:start -->
@@ -39,10 +39,33 @@
 <nav aria-label="Brødsmular" class="brodsmular"><ol id="brodsmular"><li><a href="/">Heim</a></li><li><a href="/ballade/">Balladearkivet</a></li><li><a href="/ballade/songarar/">Songarar og tradisjonsberarar</a></li><li aria-current="page">Joronn Bjønnemyr</li></ol></nav>
 <article class="kort">
 <form class="ballade-sok" id="ballade-sok" role="search">
-<label for="ballade-sporsmal">Søk etter balladetittel eller TSB-nummer</label>
-<input autocomplete="off" id="ballade-sporsmal" name="q" placeholder="Til dømes Bendik eller A 047" type="search"/>
+<label for="ballade-sporsmal">Søk i Balladearkivet</label>
+<input autocomplete="off" id="ballade-sporsmal" name="q" placeholder="Tittel, verseline, omkvede eller TSB-nummer" type="search"/>
 <button type="submit">Søk</button>
 </form>
+<details id="ballade-filter">
+<summary>Avgrens søket</summary>
+<div class="ballade-filterfelt">
+<label>Søk i<select form="ballade-sok" id="sok-felt" name="felt">
+<option value="alle">Alt: titlar, tekst og kjeldeopplysningar</option>
+<option value="tittel">Titlar og TSB-nummer</option>
+<option value="tekst">Balladetekstar og merknader</option>
+<option value="omkvede">Merkt omkvede</option>
+</select></label>
+<label>Balladegruppe<select form="ballade-sok" id="sok-gruppe" name="gruppe"><option value="">Alle grupper</option>
+<option value="A">Naturmytiske balladar (A)</option><option value="B">Legendeviser (B)</option>
+<option value="C">Historiske balladar (C)</option><option value="D">Riddarballadar (D)</option>
+<option value="E">Kjempe- og trollballadar (E)</option><option value="F">Skjemteballadar (F)</option>
+</select></label>
+<label>Fylke eller område<select form="ballade-sok" id="sok-stad" name="stad"><option value="">Alle stader</option></select></label>
+<label>Oppskrivar eller innsamlar<select form="ballade-sok" id="sok-samlar" name="samlar"><option value="">Alle oppskrivarar</option></select></label>
+<label>Tidsperiode<select form="ballade-sok" id="sok-tid" name="tid"><option value="">Alle periodar</option></select></label>
+</div>
+<p class="liste-meta">Stad følgjer geografiregisteret. Tidsfilteret brukar berre eintydige årstal og uttrykkjelege tiår; andre dateringar ligg under «Uavklart datering». Omkvedesøket omfattar berre omkvede som er merkte i kjelda.</p>
+<button form="ballade-sok" type="submit">Bruk filter</button>
+</details>
+<p><a hidden="" href="/ballade/" id="sok-nullstill">Nullstill søk og filter</a></p>
+<noscript><p>Tekstsøk og samanlikning krev JavaScript. Du kan framleis lese tekstane og bruke alle registra nedanfor.</p></noscript>
 <p aria-live="polite" id="sok-status" role="status"></p>
 <section aria-label="Søkeresultat" hidden="" id="sok-resultat"></section>
 <div class="ballade-tekst geografi-register" id="ballade-lesar"><h1>Joronn Bjønnemyr</h1><p>11 oppskrifter. Dei opphavlege opplysningane står under kvar variant.</p><h2><a href="/ballade/alibrand_og_lindelin/">Alibrand og Lindelin</a> <small>TSB D255</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d255_001.html"><a href="/ballade/alibrand_og_lindelin/variant8/">Variant 8</a><p class="liste-meta">År: 1863 · Etter: Joronn Bjønnemyr · Oppskrivar: Sophus Bugge</p><p class="liste-meta">Kjeldetilvising: NFS S. Bugge o, s. 33 a-33.</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul><h2><a href="/ballade/dalebu_jonson/">Dalebu Jonson</a> <small>TSB D061</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d061_001.html"><a href="/ballade/dalebu_jonson/variant1/">Variant 1</a><p class="liste-meta">År: udatert · Etter: Joronn Bjønnemyr · Oppskrivar: Sophus Bugge</p><p class="liste-meta">Kjeldetilvising: NFS S.Bugge p, 16a - 19a.</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul><h2><a href="/ballade/dei_to_sostre/">Dei to søstre</a> <small>TSB A038</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a038_034.html"><a href="/ballade/dei_to_sostre/variant21/">Variant 21</a><p class="liste-meta">År: 1863 · Etter: Joronn Bjønnemyr · Oppskrivar: Sophus Bugge</p><p class="liste-meta">Kjeldetilvising: NFS S. Bugge 8, 418-421</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul><h2><a href="/ballade/dei_tri_villkari/">Dei tri villkåri</a> <small>TSB D404</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d404_009.html"><a href="/ballade/dei_tri_villkari/variant5/">Variant 5</a><p class="liste-meta">År: udatert · Etter: Joronn Bjønnemyr · Oppskrivar: S. Bugge</p><p class="liste-meta">Kjeldetilvising: NFS S. Bugge p, s. 14-16a</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul><h2><a href="/ballade/den_falske_terna/">Den falske terna</a> <small>TSB D118</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d118_003.html"><a href="/ballade/den_falske_terna/variant1/">Variant 1</a><p class="liste-meta">År: 1863 · Etter: Joronn Bjønnemyr · Oppskrivar: Sophus Bugge</p><p class="liste-meta">Kjeldetilvising: NFS Sophus Bugge o, s. 20-22.</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul><h2><a href="/ballade/gjodalin_stikk_herre_per/">Gjødalin stikk Herre Per</a> <small>TSB D169</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d169_021.html"><a href="/ballade/gjodalin_stikk_herre_per/variant8/">Variant 8</a><p class="liste-meta">År: 1863 · Etter: Joronn Bjønnemyr · Oppskrivar: Sophus Bugge</p><p class="liste-meta">Kjeldetilvising: NFS Sophus Bugge o, 28 a -29. Merknader og rettingar: Over e i karske i str. 8.1 står -an Str. 16. over då --- då står no --- no.</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul><h2><a href="/ballade/gudmund_og_signeliti/">Gudmund og Signeliti</a> <small>TSB A050</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a050_076.html"><a href="/ballade/gudmund_og_signeliti/variant14/">Variant 14</a><p class="liste-meta">År: 1863 · Etter: Joronn Bjønnemyr · Oppskrivar: Sophus Bugge</p><p class="liste-meta">Kjeldetilvising: NFS S. Bugge o, 12 a</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul><h2><a href="/ballade/krist_gjev_eg_var_der_soli_renn/">Krist gjev eg var der soli renn</a> <small>TSB D069</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d069_009.html"><a href="/ballade/krist_gjev_eg_var_der_soli_renn/variant4/">Variant 4</a><p class="liste-meta">År: 1863 · Etter: Joronn Bjønnemyr · Oppskrivar: Sophus Bugge</p><p class="liste-meta">Kjeldetilvising: NFS S. Bugge o, s. 38a-39a.</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul><h2><a href="/ballade/krakevisa/">Kråkevisa</a> <small>TSB F058</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/f/f058_102.html"><a href="/ballade/krakevisa/variant58/">Variant 58</a><p class="liste-meta">År: 1863 · Etter: Joronn Bjønnemyr · Oppskrivar: Sophus Bugge</p><p class="liste-meta">Kjeldetilvising: NFS Sophus Bugge o, s. 33-34a.</p><p class="liste-meta">Stad i kjelda: Telemark</p></li></ul><h2><a href="/ballade/mollardottera/">Møllardottera</a> <small>TSB F017</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/f/f017_028.html"><a href="/ballade/mollardottera/variant37/">Variant 37</a><p class="liste-meta">År: 1863 · Etter: Joronn Bjønnemyr · Oppskrivar: Sophus Bugge</p><p class="liste-meta">Kjeldetilvising: NFS Sophus Bugge o, s. 35.</p><p class="liste-meta">Stad i kjelda: Telemark</p></li></ul><h2><a href="/ballade/rikeball_og_gudbjorg/">Rikeball og Gudbjørg</a> <small>TSB A041</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a041_015.html"><a href="/ballade/rikeball_og_gudbjorg/variant64/">Variant 64</a><p class="liste-meta">År: 1863 · Etter: Joronn Bjønnemyr · Oppskrivar: Sophus Bugge</p><p class="liste-meta">Kjeldetilvising: NFS S. Bugge o, 5.</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul></div>
@@ -71,7 +94,7 @@
 </div>
 <!-- felles-kolofon:slutt -->
 <script src="/skript/inkluder.js"></script>
-<script defer="" src="/ballade/ballade.js?v=20261129-5"></script>
+<script defer="" src="/ballade/ballade.js?v=20261130-1"></script>
 </body>
 </html>
 

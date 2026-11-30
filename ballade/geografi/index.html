@@ -10,7 +10,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&amp;display=swap" rel="stylesheet"/>
 <link href="/stilar/hovud.css" rel="stylesheet"/>
-<link href="/ballade/ballade.css?v=20261129-4" rel="stylesheet"/>
+<link href="/ballade/ballade.css?v=20261130-1" rel="stylesheet"/>
 </head>
 <body>
 <!-- felles-topp:start -->
@@ -39,10 +39,33 @@
 <nav aria-label="Brødsmular" class="brodsmular"><ol id="brodsmular"><li><a href="/">Heim</a></li><li><a href="/ballade/">Balladearkivet</a></li><li aria-current="page">Geografisk register</li></ol></nav>
 <article class="kort">
 <form class="ballade-sok" id="ballade-sok" role="search">
-<label for="ballade-sporsmal">Søk etter balladetittel eller TSB-nummer</label>
-<input autocomplete="off" id="ballade-sporsmal" name="q" placeholder="Til dømes Bendik eller A 047" type="search"/>
+<label for="ballade-sporsmal">Søk i Balladearkivet</label>
+<input autocomplete="off" id="ballade-sporsmal" name="q" placeholder="Tittel, verseline, omkvede eller TSB-nummer" type="search"/>
 <button type="submit">Søk</button>
 </form>
+<details id="ballade-filter">
+<summary>Avgrens søket</summary>
+<div class="ballade-filterfelt">
+<label>Søk i<select form="ballade-sok" id="sok-felt" name="felt">
+<option value="alle">Alt: titlar, tekst og kjeldeopplysningar</option>
+<option value="tittel">Titlar og TSB-nummer</option>
+<option value="tekst">Balladetekstar og merknader</option>
+<option value="omkvede">Merkt omkvede</option>
+</select></label>
+<label>Balladegruppe<select form="ballade-sok" id="sok-gruppe" name="gruppe"><option value="">Alle grupper</option>
+<option value="A">Naturmytiske balladar (A)</option><option value="B">Legendeviser (B)</option>
+<option value="C">Historiske balladar (C)</option><option value="D">Riddarballadar (D)</option>
+<option value="E">Kjempe- og trollballadar (E)</option><option value="F">Skjemteballadar (F)</option>
+</select></label>
+<label>Fylke eller område<select form="ballade-sok" id="sok-stad" name="stad"><option value="">Alle stader</option></select></label>
+<label>Oppskrivar eller innsamlar<select form="ballade-sok" id="sok-samlar" name="samlar"><option value="">Alle oppskrivarar</option></select></label>
+<label>Tidsperiode<select form="ballade-sok" id="sok-tid" name="tid"><option value="">Alle periodar</option></select></label>
+</div>
+<p class="liste-meta">Stad følgjer geografiregisteret. Tidsfilteret brukar berre eintydige årstal og uttrykkjelege tiår; andre dateringar ligg under «Uavklart datering». Omkvedesøket omfattar berre omkvede som er merkte i kjelda.</p>
+<button form="ballade-sok" type="submit">Bruk filter</button>
+</details>
+<p><a hidden="" href="/ballade/" id="sok-nullstill">Nullstill søk og filter</a></p>
+<noscript><p>Tekstsøk og samanlikning krev JavaScript. Du kan framleis lese tekstane og bruke alle registra nedanfor.</p></noscript>
 <p aria-live="polite" id="sok-status" role="status"></p>
 <section aria-label="Søkeresultat" hidden="" id="sok-resultat"></section>
 <div class="ballade-tekst geografi-register" id="ballade-lesar"><h1>Geografisk register</h1><p>Finn oppskrifter etter stadopplysningane i kjelda. Same ballade kan vere skriven opp fleire stader; dette viser ikkje nødvendigvis kvar balladen oppstod.</p><p>Fylkesnamn og område følgjer arkivet, ikkje dagens kommunegrenser. Ukjende, usikre og samansette stadopplysningar står særskilt. Stader utan oppgitt område blir ikkje automatisk plasserte i eit fylke.</p><p>Registeret omfattar alle 3 714 oppskriftene.</p><h2>Fylke og oppgitte område</h2><ul class="geografi-liste"><li><a href="/ballade/geografi/akershus/">Akershus</a> <span class="muted">(18 oppskrifter)</span></li><li><a href="/ballade/geografi/aust_agder/">Aust-Agder</a> <span class="muted">(154 oppskrifter)</span></li><li><a href="/ballade/geografi/buskerud/">Buskerud</a> <span class="muted">(13 oppskrifter)</span></li><li><a href="/ballade/geografi/dalane/">Dalane</a> <span class="muted">(2 oppskrifter)</span></li><li><a href="/ballade/geografi/finnmark/">Finnmark</a> <span class="muted">(1 oppskrift)</span></li><li><a href="/ballade/geografi/gudbrandsdalen/">Gudbrandsdalen</a> <span class="muted">(5 oppskrifter)</span></li><li><a href="/ballade/geografi/hallingdal/">Hallingdal</a> <span class="muted">(2 oppskrifter)</span></li><li><a href="/ballade/geografi/hardanger/">Hardanger</a> <span class="muted">(4 oppskrifter)</span></li><li><a href="/ballade/geografi/hedmark/">Hedmark</a> <span class="muted">(31 oppskrifter)</span></li><li><a href="/ballade/geografi/hordaland/">Hordaland</a> <span class="muted">(33 oppskrifter)</span></li><li><a href="/ballade/geografi/jaeren/">Jæren</a> <span class="muted">(1 oppskrift)</span></li><li><a href="/ballade/geografi/kristiania/">Kristiania</a> <span class="muted">(3 oppskrifter)</span></li><li><a href="/ballade/geografi/more_og_romsdal/">Møre og Romsdal</a> <span class="muted">(6 oppskrifter)</span></li><li><a href="/ballade/geografi/nord_trondelag/">Nord-Trøndelag</a> <span class="muted">(3 oppskrifter)</span></li><li><a href="/ballade/geografi/nordhordland/">Nordhordland</a> <span class="muted">(6 oppskrifter)</span></li><li><a href="/ballade/geografi/nordland/">Nordland</a> <span class="muted">(4 oppskrifter)</span></li><li><a href="/ballade/geografi/oppland/">Oppland</a> <span class="muted">(37 oppskrifter)</span></li><li><a href="/ballade/geografi/rogaland/">Rogaland</a> <span class="muted">(11 oppskrifter)</span></li><li><a href="/ballade/geografi/setesdal/">Setesdal</a> <span class="muted">(29 oppskrifter)</span></li><li><a href="/ballade/geografi/sogn_og_fjordane/">Sogn og Fjordane</a> <span class="muted">(6 oppskrifter)</span></li><li><a href="/ballade/geografi/solor/">Solør</a> <span class="muted">(4 oppskrifter)</span></li><li><a href="/ballade/geografi/sunnfjord/">Sunnfjord</a> <span class="muted">(2 oppskrifter)</span></li><li><a href="/ballade/geografi/sunnhordland/">Sunnhordland</a> <span class="muted">(1 oppskrift)</span></li><li><a href="/ballade/geografi/sor_trondelag/">Sør-Trøndelag</a> <span class="muted">(2 oppskrifter)</span></li><li><a href="/ballade/geografi/telemark/">Telemark</a> <span class="muted">(2715 oppskrifter)</span></li><li><a href="/ballade/geografi/troms/">Troms</a> <span class="muted">(1 oppskrift)</span></li><li><a href="/ballade/geografi/usa/">USA</a> <span class="muted">(2 oppskrifter)</span></li><li><a href="/ballade/geografi/valdres/">Valdres</a> <span class="muted">(7 oppskrifter)</span></li><li><a href="/ballade/geografi/vest_agder/">Vest-Agder</a> <span class="muted">(85 oppskrifter)</span></li><li><a href="/ballade/geografi/vestfold/">Vestfold</a> <span class="muted">(9 oppskrifter)</span></li><li><a href="/ballade/geografi/vestlandet/">Vestlandet</a> <span class="muted">(1 oppskrift)</span></li><li><a href="/ballade/geografi/osterdalen/">Østerdalen</a> <span class="muted">(1 oppskrift)</span></li><li><a href="/ballade/geografi/ostfold/">Østfold</a> <span class="muted">(13 oppskrifter)</span></li></ul><h2>Andre stadopplysningar</h2><ul class="geografi-liste"><li><a href="/ballade/geografi/stader_utan_oppgitt_fylke_eller_omrade/">Stader utan oppgitt fylke eller område</a> <span class="muted">(73 oppskrifter)</span></li><li><a href="/ballade/geografi/ukjend_stad/">Ukjend stad</a> <span class="muted">(331 oppskrifter)</span></li><li><a href="/ballade/geografi/usikre_eller_samansette_stadopplysningar/">Usikre eller samansette stadopplysningar</a> <span class="muted">(98 oppskrifter)</span></li></ul></div>
@@ -71,7 +94,7 @@
 </div>
 <!-- felles-kolofon:slutt -->
 <script src="/skript/inkluder.js"></script>
-<script defer="" src="/ballade/ballade.js?v=20261129-5"></script>
+<script defer="" src="/ballade/ballade.js?v=20261130-1"></script>
 </body>
 </html>
 

@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/stilar/hovud.css">
-  <link rel="stylesheet" href="/ballade/ballade.css?v=20261129-4">
+  <link rel="stylesheet" href="/ballade/ballade.css?v=20261130-1">
 </head>
 <body>
   <!-- felles-topp:start -->
@@ -38,13 +38,36 @@
     <nav class="brodsmular" aria-label="Brødsmular"><ol id="brodsmular"><li><a href="/">Heim</a></li><li><a href="/ballade/">Balladearkivet</a></li><li><a href="/ballade/rikeball_og_gudbjorg/">Rikeball og Gudbjørg</a></li><li aria-current="page">Rikeball og Gudbjørg.Veneros og Ølberg</li></ol></nav>
     <article class="kort">
       <form class="ballade-sok" id="ballade-sok" role="search">
-        <label for="ballade-sporsmal">Søk etter balladetittel eller TSB-nummer</label>
-        <input type="search" id="ballade-sporsmal" name="q" placeholder="Til dømes Bendik eller A 047" autocomplete="off">
+        <label for="ballade-sporsmal">Søk i Balladearkivet</label>
+        <input type="search" id="ballade-sporsmal" name="q" placeholder="Tittel, verseline, omkvede eller TSB-nummer" autocomplete="off">
         <button type="submit">Søk</button>
       </form>
+      <details id="ballade-filter">
+        <summary>Avgrens søket</summary>
+        <div class="ballade-filterfelt">
+          <label>Søk i<select id="sok-felt" name="felt" form="ballade-sok">
+            <option value="alle">Alt: titlar, tekst og kjeldeopplysningar</option>
+            <option value="tittel">Titlar og TSB-nummer</option>
+            <option value="tekst">Balladetekstar og merknader</option>
+            <option value="omkvede">Merkt omkvede</option>
+          </select></label>
+          <label>Balladegruppe<select id="sok-gruppe" name="gruppe" form="ballade-sok"><option value="">Alle grupper</option>
+            <option value="A">Naturmytiske balladar (A)</option><option value="B">Legendeviser (B)</option>
+            <option value="C">Historiske balladar (C)</option><option value="D">Riddarballadar (D)</option>
+            <option value="E">Kjempe- og trollballadar (E)</option><option value="F">Skjemteballadar (F)</option>
+          </select></label>
+          <label>Fylke eller område<select id="sok-stad" name="stad" form="ballade-sok"><option value="">Alle stader</option></select></label>
+          <label>Oppskrivar eller innsamlar<select id="sok-samlar" name="samlar" form="ballade-sok"><option value="">Alle oppskrivarar</option></select></label>
+          <label>Tidsperiode<select id="sok-tid" name="tid" form="ballade-sok"><option value="">Alle periodar</option></select></label>
+        </div>
+        <p class="liste-meta">Stad følgjer geografiregisteret. Tidsfilteret brukar berre eintydige årstal og uttrykkjelege tiår; andre dateringar ligg under «Uavklart datering». Omkvedesøket omfattar berre omkvede som er merkte i kjelda.</p>
+        <button type="submit" form="ballade-sok">Bruk filter</button>
+      </details>
+      <p><a href="/ballade/" id="sok-nullstill" hidden>Nullstill søk og filter</a></p>
+      <noscript><p>Tekstsøk og samanlikning krev JavaScript. Du kan framleis lese tekstane og bruke alle registra nedanfor.</p></noscript>
       <p id="sok-status" role="status" aria-live="polite"></p>
       <section id="sok-resultat" hidden aria-label="Søkeresultat"></section>
-      <div id="ballade-lesar" class="ballade-tekst"><div class="ballade-rulle"><table>
+      <div id="ballade-lesar" class="ballade-tekst"><div class="ballade-oppskrift" data-bin="0331" data-tsb="A041"><div class="ballade-rulle"><table>
 
 <p>[BIN: 0331]<h1>Rikeball og Gudbjørg.Veneros og Ølberg</h1>
 (fleire alternative titlar)<p>Oppskrift <dato>udatert</dato> av <samlar>Sophus Bugge</samlar> etter <kjelde>Ingebjørg Troddedalen</kjelde>, <stad>Mo, Telemark</stad> .<p>
@@ -105,7 +128,7 @@
 </td>
 </tr>
 </p></p></p></table></div><p><a name="sluttnote"><h2>Ekstra opplysninger</h2></a>Orig. ms. <signatur>NFS S. Bugge 4, 62-66.(Renskrift)</signatur> Som overskrift staar omkveda: <otittel>Riboll aa Gullbor.</otittel>
-</p><p class="ballade-geografi">Geografisk register: <a href="/ballade/geografi/telemark/">Telemark</a> / <a href="/ballade/geografi/telemark/mo/">MO</a></p><p class="ballade-personregister">Register: Oppskrivarar: <a href="/ballade/oppskrivarar/sophus_bugge_6305bdc3/">Sophus Bugge</a> · Samlingar, bøker: <a href="/ballade/kjelder/nfs_s_bugge_88f07d37/">NFS – S. Bugge</a> · Songarar: <a href="/ballade/songarar/ingebjorg_troddedalen_bb5d1304/">Ingebjørg Troddedalen</a></p><p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a><a href="/ballade/arkiv/tekster_html/a/a041_010_fnote.html">Vis denne sida i historisk utgåve</a></p></div>
+</p></div><p class="ballade-referanse">Balladearkivet 1997 · BIN 0331 · TSB A041</p><p class="ballade-geografi">Geografisk register: <a href="/ballade/geografi/telemark/">Telemark</a> / <a href="/ballade/geografi/telemark/mo/">MO</a></p><p class="ballade-personregister">Register: Oppskrivarar: <a href="/ballade/oppskrivarar/sophus_bugge_6305bdc3/">Sophus Bugge</a> · Samlingar, bøker: <a href="/ballade/kjelder/nfs_s_bugge_88f07d37/">NFS – S. Bugge</a> · Songarar: <a href="/ballade/songarar/ingebjorg_troddedalen_bb5d1304/">Ingebjørg Troddedalen</a></p><p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a><a href="/ballade/arkiv/tekster_html/a/a041_010_fnote.html">Vis denne sida i historisk utgåve</a></p></div>
     </article>
   </main>
   <!-- felles-kolofon:start -->
@@ -130,6 +153,6 @@
 </div>
 <!-- felles-kolofon:slutt -->
   <script src="/skript/inkluder.js"></script>
-  <script src="/ballade/ballade.js?v=20261129-5" defer></script>
+  <script src="/ballade/ballade.js?v=20261130-1" defer></script>
 </body>
 </html>

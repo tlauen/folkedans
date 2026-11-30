@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/stilar/hovud.css">
-  <link rel="stylesheet" href="/ballade/ballade.css?v=20261129-4">
+  <link rel="stylesheet" href="/ballade/ballade.css?v=20261130-1">
 </head>
 <body>
   <!-- felles-topp:start -->
@@ -38,13 +38,36 @@
     <nav class="brodsmular" aria-label="Brødsmular"><ol id="brodsmular"><li><a href="/">Heim</a></li><li><a href="/ballade/">Balladearkivet</a></li><li><a href="/ballade/brudgommen_kjem_i_siste_liten/">Brudgommen kjem i siste liten</a></li><li aria-current="page">Lovmann og Tor.Brudgommen kjem i siste liten</li></ol></nav>
     <article class="kort">
       <form class="ballade-sok" id="ballade-sok" role="search">
-        <label for="ballade-sporsmal">Søk etter balladetittel eller TSB-nummer</label>
-        <input type="search" id="ballade-sporsmal" name="q" placeholder="Til dømes Bendik eller A 047" autocomplete="off">
+        <label for="ballade-sporsmal">Søk i Balladearkivet</label>
+        <input type="search" id="ballade-sporsmal" name="q" placeholder="Tittel, verseline, omkvede eller TSB-nummer" autocomplete="off">
         <button type="submit">Søk</button>
       </form>
+      <details id="ballade-filter">
+        <summary>Avgrens søket</summary>
+        <div class="ballade-filterfelt">
+          <label>Søk i<select id="sok-felt" name="felt" form="ballade-sok">
+            <option value="alle">Alt: titlar, tekst og kjeldeopplysningar</option>
+            <option value="tittel">Titlar og TSB-nummer</option>
+            <option value="tekst">Balladetekstar og merknader</option>
+            <option value="omkvede">Merkt omkvede</option>
+          </select></label>
+          <label>Balladegruppe<select id="sok-gruppe" name="gruppe" form="ballade-sok"><option value="">Alle grupper</option>
+            <option value="A">Naturmytiske balladar (A)</option><option value="B">Legendeviser (B)</option>
+            <option value="C">Historiske balladar (C)</option><option value="D">Riddarballadar (D)</option>
+            <option value="E">Kjempe- og trollballadar (E)</option><option value="F">Skjemteballadar (F)</option>
+          </select></label>
+          <label>Fylke eller område<select id="sok-stad" name="stad" form="ballade-sok"><option value="">Alle stader</option></select></label>
+          <label>Oppskrivar eller innsamlar<select id="sok-samlar" name="samlar" form="ballade-sok"><option value="">Alle oppskrivarar</option></select></label>
+          <label>Tidsperiode<select id="sok-tid" name="tid" form="ballade-sok"><option value="">Alle periodar</option></select></label>
+        </div>
+        <p class="liste-meta">Stad følgjer geografiregisteret. Tidsfilteret brukar berre eintydige årstal og uttrykkjelege tiår; andre dateringar ligg under «Uavklart datering». Omkvedesøket omfattar berre omkvede som er merkte i kjelda.</p>
+        <button type="submit" form="ballade-sok">Bruk filter</button>
+      </details>
+      <p><a href="/ballade/" id="sok-nullstill" hidden>Nullstill søk og filter</a></p>
+      <noscript><p>Tekstsøk og samanlikning krev JavaScript. Du kan framleis lese tekstane og bruke alle registra nedanfor.</p></noscript>
       <p id="sok-status" role="status" aria-live="polite"></p>
       <section id="sok-resultat" hidden aria-label="Søkeresultat"></section>
-      <div id="ballade-lesar" class="ballade-tekst"><div class="ballade-rulle"><table>
+      <div id="ballade-lesar" class="ballade-tekst"><div class="ballade-oppskrift" data-bin="1299" data-tsb="D045"><div class="ballade-rulle"><table>
 
 <p>[BIN: 1299]<h1>Lovmann og Tor.Brudgommen kjem i siste liten</h1>
 (fleire alternative titlar)<p>Oppskrift <dato>1909</dato> av <samlar>Knut Liestøl</samlar> etter <kjelde>Marit Ljosland</kjelde>, <stad>Åseral, Vest-Agder</stad> .<p>
@@ -72,7 +95,7 @@
 </td>
 </tr>
 </p></p></p></table></div><p><a name="sluttnote"><h2>Ekstra opplysninger</h2></a>Orig. ms. <signatur>NFS K. Liestøl 5, s. 28-33.</signatur> Overskrift Lommann <otittel></otittel> <br/><br/>Merknader og rettingar: Under overskrifta står: Syv IV 68, side 635; omkvedet i strofe 1 so maatt ho visst verder mi er stroke ut og retta til dansar I vel mit skjøn unga liv som står under oppskrifta; strofe 2, line 2: over på det niende står vel uti aarene ni;5.1:brødre de ganger er retta til brødre ganger;x) 10.2: over meg at står fysst; str.11,2: med er retta til me; 12.2: over lina står hennes bror nemnet vantar og styrde sin gangar paa sann; 15.2: over ska du faa står so gjev eg deg atta; 16.2: over graae står gode; 17.2: line 2 manglar; 18.2 og 19.1: over unge brur står fæstemø; 19.2: var er retta til blev; 20.2: over deg står eg og over Lommann står Tore: 21.1: saa blev der er retta til der blev; under oppskrifta står 3 strofer, den 1.ste skal truleg inn mellom str. 13 og 14 og den den 2dre mellom 17 og 18, båe stader er markert i originalen; den 3de str. er variant til str. 20;var.til siste prosatekst: so drog kvær heimatt mæ unge brud sin. Skam saa faa de vive som I meg bad aa live. Hr. L(ommann) lukte den dør saa bratt "Staa ute hr. Tore hav tusan god natt."<br/><br/>Tolv tunnu mjø aa toll tunnu most<br/>so gjev eg hr. Tore i bryddaupskost.<br/><br/>x) Str. 7,2: men alli er retta til alle.
-</p><p class="ballade-geografi">Geografisk register: <a href="/ballade/geografi/vest_agder/">Vest-Agder</a> / <a href="/ballade/geografi/vest_agder/aseral/">Åseral</a></p><p class="ballade-personregister">Register: Oppskrivarar: <a href="/ballade/oppskrivarar/knut_liestol_497a898b/">Knut Liestøl</a> · Samlingar, bøker: <a href="/ballade/kjelder/nfs_andre_tilvisingar_3ea8aab2/">NFS – andre tilvisingar</a> · Songarar: <a href="/ballade/songarar/marit_ljosland_02aa4e91/">Marit Ljosland</a></p><p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a><a href="/ballade/arkiv/tekster_html/d/d045_017_fnote.html">Vis denne sida i historisk utgåve</a></p></div>
+</p></div><p class="ballade-referanse">Balladearkivet 1997 · BIN 1299 · TSB D045</p><p class="ballade-geografi">Geografisk register: <a href="/ballade/geografi/vest_agder/">Vest-Agder</a> / <a href="/ballade/geografi/vest_agder/aseral/">Åseral</a></p><p class="ballade-personregister">Register: Oppskrivarar: <a href="/ballade/oppskrivarar/knut_liestol_497a898b/">Knut Liestøl</a> · Samlingar, bøker: <a href="/ballade/kjelder/nfs_andre_tilvisingar_3ea8aab2/">NFS – andre tilvisingar</a> · Songarar: <a href="/ballade/songarar/marit_ljosland_02aa4e91/">Marit Ljosland</a></p><p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a><a href="/ballade/arkiv/tekster_html/d/d045_017_fnote.html">Vis denne sida i historisk utgåve</a></p></div>
     </article>
   </main>
   <!-- felles-kolofon:start -->
@@ -97,6 +120,6 @@
 </div>
 <!-- felles-kolofon:slutt -->
   <script src="/skript/inkluder.js"></script>
-  <script src="/ballade/ballade.js?v=20261129-5" defer></script>
+  <script src="/ballade/ballade.js?v=20261130-1" defer></script>
 </body>
 </html>

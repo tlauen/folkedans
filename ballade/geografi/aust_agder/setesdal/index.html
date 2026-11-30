@@ -10,7 +10,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&amp;display=swap" rel="stylesheet"/>
 <link href="/stilar/hovud.css" rel="stylesheet"/>
-<link href="/ballade/ballade.css?v=20261129-4" rel="stylesheet"/>
+<link href="/ballade/ballade.css?v=20261130-1" rel="stylesheet"/>
 </head>
 <body>
 <!-- felles-topp:start -->
@@ -39,10 +39,33 @@
 <nav aria-label="Brødsmular" class="brodsmular"><ol id="brodsmular"><li><a href="/">Heim</a></li><li><a href="/ballade/">Balladearkivet</a></li><li><a href="/ballade/geografi/">Geografisk register</a></li><li><a href="/ballade/geografi/aust_agder/">Aust-Agder</a></li><li aria-current="page">Setesdal</li></ol></nav>
 <article class="kort">
 <form class="ballade-sok" id="ballade-sok" role="search">
-<label for="ballade-sporsmal">Søk etter balladetittel eller TSB-nummer</label>
-<input autocomplete="off" id="ballade-sporsmal" name="q" placeholder="Til dømes Bendik eller A 047" type="search"/>
+<label for="ballade-sporsmal">Søk i Balladearkivet</label>
+<input autocomplete="off" id="ballade-sporsmal" name="q" placeholder="Tittel, verseline, omkvede eller TSB-nummer" type="search"/>
 <button type="submit">Søk</button>
 </form>
+<details id="ballade-filter">
+<summary>Avgrens søket</summary>
+<div class="ballade-filterfelt">
+<label>Søk i<select form="ballade-sok" id="sok-felt" name="felt">
+<option value="alle">Alt: titlar, tekst og kjeldeopplysningar</option>
+<option value="tittel">Titlar og TSB-nummer</option>
+<option value="tekst">Balladetekstar og merknader</option>
+<option value="omkvede">Merkt omkvede</option>
+</select></label>
+<label>Balladegruppe<select form="ballade-sok" id="sok-gruppe" name="gruppe"><option value="">Alle grupper</option>
+<option value="A">Naturmytiske balladar (A)</option><option value="B">Legendeviser (B)</option>
+<option value="C">Historiske balladar (C)</option><option value="D">Riddarballadar (D)</option>
+<option value="E">Kjempe- og trollballadar (E)</option><option value="F">Skjemteballadar (F)</option>
+</select></label>
+<label>Fylke eller område<select form="ballade-sok" id="sok-stad" name="stad"><option value="">Alle stader</option></select></label>
+<label>Oppskrivar eller innsamlar<select form="ballade-sok" id="sok-samlar" name="samlar"><option value="">Alle oppskrivarar</option></select></label>
+<label>Tidsperiode<select form="ballade-sok" id="sok-tid" name="tid"><option value="">Alle periodar</option></select></label>
+</div>
+<p class="liste-meta">Stad følgjer geografiregisteret. Tidsfilteret brukar berre eintydige årstal og uttrykkjelege tiår; andre dateringar ligg under «Uavklart datering». Omkvedesøket omfattar berre omkvede som er merkte i kjelda.</p>
+<button form="ballade-sok" type="submit">Bruk filter</button>
+</details>
+<p><a hidden="" href="/ballade/" id="sok-nullstill">Nullstill søk og filter</a></p>
+<noscript><p>Tekstsøk og samanlikning krev JavaScript. Du kan framleis lese tekstane og bruke alle registra nedanfor.</p></noscript>
 <p aria-live="polite" id="sok-status" role="status"></p>
 <section aria-label="Søkeresultat" hidden="" id="sok-resultat"></section>
 <div class="ballade-tekst geografi-register" id="ballade-lesar"><h1>Setesdal</h1><p><a href="/ballade/geografi/aust_agder/">Aust-Agder</a> · 14 oppskrifter · 8 balladetypar.</p><p>Stadtekstane frå kjelda er viste under kvar oppskrift. Stavemåtar og teiknsetjing kan vere samordna i overskrifta.</p><h2><a href="/ballade/beiarblakken/">Beiarblakken</a> <small>TSB A039</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a039_040.html"><a href="/ballade/beiarblakken/variant41/">Variant 41</a><p class="liste-meta">År: udatert · Etter: ukjent sanger · Oppskrivar: Gerhard August Schneider,</p><p class="liste-meta">Stad i kjelda: Setesdal, Aust-Agder</p></li></ul><h2><a href="/ballade/frgvin_margreta/">Fr£gvin Margreta</a> <small>TSB C022</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/c/c022_001.html"><a href="/ballade/frgvin_margreta/variant2/">Variant 2</a><p class="liste-meta">År: 1899-1900 · Etter: Targjei Lanjei · Oppskrivar: Johannes Skar</p><p class="liste-meta">Stad i kjelda: Setesdal, Aust-Agder</p></li></ul><h2><a href="/ballade/gudmund_og_signeliti/">Gudmund og Signeliti</a> <small>TSB A050</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a050_047.html"><a href="/ballade/gudmund_og_signeliti/variant39/">Variant 39</a><p class="liste-meta">År: udatert, · Etter: ukjent sanger · Oppskrivar: Johannes Skar</p><p class="liste-meta">Stad i kjelda: Setesdal, Aust-Agder</p></li></ul><h2><a href="/ballade/krakevisa/">Kråkevisa</a> <small>TSB F058</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/f/f058_006.html"><a href="/ballade/krakevisa/variant54/">Variant 54</a><p class="liste-meta">År: udatert · Etter: ukjent sanger · Oppskrivar: Johs. Skar</p><p class="liste-meta">Stad i kjelda: Setesdal, Aust-Agder</p></li><li data-oppskrift="tekster_html/f/f058_088.html"><a href="/ballade/krakevisa/variant102/">Variant 102</a><p class="liste-meta">År: udatert · Etter: Joraan · Oppskrivar: ukjent samler</p><p class="liste-meta">Stad i kjelda: Sætesdal, Aust-Agder</p></li></ul><h2><a href="/ballade/margit_og_jon_i_vaddelio/">Margit og Jon i Vaddelio</a> <small>TSB A057</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a057_004.html"><a href="/ballade/margit_og_jon_i_vaddelio/variant6/">Variant 6</a><p class="liste-meta">År: udatert · Etter: ukjent sanger · Oppskrivar: Johannes Skar,</p><p class="liste-meta">Stad i kjelda: Setesdal, Aust-Agder</p></li><li data-oppskrift="tekster_html/a/a057_005.html"><a href="/ballade/margit_og_jon_i_vaddelio/variant8/">Variant 8</a><p class="liste-meta">År: udatert · Etter: ukjent sanger · Oppskrivar: Johannes Skar,</p><p class="liste-meta">Stad i kjelda: Setesdal, Aust-Agder</p></li></ul><h2><a href="/ballade/rikeball_og_gudbjorg/">Rikeball og Gudbjørg</a> <small>TSB A041</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a041_033.html"><a href="/ballade/rikeball_og_gudbjorg/variant31/">Variant 31</a><p class="liste-meta">År: 1860-åra · Etter: ukjent sanger · Oppskrivar: August Schneider</p><p class="liste-meta">Stad i kjelda: Setesdal, Aust-Agder</p></li><li data-oppskrift="tekster_html/a/a041_066.html"><a href="/ballade/rikeball_og_gudbjorg/variant45/">Variant 45</a><p class="liste-meta">År: udatert · Etter: ukjent sanger · Oppskrivar: J. Skar</p><p class="liste-meta">Stad i kjelda: Setesdal, Aust-Agder</p></li><li data-oppskrift="tekster_html/a/a041_034.html"><a href="/ballade/rikeball_og_gudbjorg/variant59/">Variant 59</a><p class="liste-meta">År: 1860-åra · Etter: ukjent sanger · Oppskrivar: August Schneider,</p><p class="liste-meta">Stad i kjelda: Setesdal, Aust-Agder</p></li><li data-oppskrift="tekster_html/a/a041_032.html"><a href="/ballade/rikeball_og_gudbjorg/variant86/">Variant 86</a><p class="liste-meta">År: udatert, · Etter: ukjent sanger · Oppskrivar: Johannes Skar</p><p class="liste-meta">Stad i kjelda: Setesdal, Aust-Agder</p></li></ul><h2><a href="/ballade/sigurd_svein/">Sigurd Svein</a> <small>TSB E050</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e050_087.html"><a href="/ballade/sigurd_svein/variant79/">Variant 79</a><p class="liste-meta">År: udatert, · Etter: ukjend · Oppskrivar: Joh. Skar</p><p class="liste-meta">Stad i kjelda: Setesdal, A-Agder</p></li><li data-oppskrift="tekster_html/e/e050_065.html"><a href="/ballade/sigurd_svein/variant89/">Variant 89</a><p class="liste-meta">År: 1918 · Etter: ukjent sanger · Oppskrivar: Torleiv Hanaas</p><p class="liste-meta">Stad i kjelda: Sætesdal, A.-Agder</p></li></ul><h2><a href="/ballade/stolt_margit_og_iven_erningson/">Stolt Margit og Iven Erningson</a> <small>TSB D168</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d168_014.html"><a href="/ballade/stolt_margit_og_iven_erningson/variant12/">Variant 12</a><p class="liste-meta">År: udatert · Etter: ukjent sanger · Oppskrivar: Johannes Skar</p><p class="liste-meta">Stad i kjelda: Sætesdal, Aust-Agder</p></li></ul></div>
@@ -71,7 +94,7 @@
 </div>
 <!-- felles-kolofon:slutt -->
 <script src="/skript/inkluder.js"></script>
-<script defer="" src="/ballade/ballade.js?v=20261129-5"></script>
+<script defer="" src="/ballade/ballade.js?v=20261130-1"></script>
 </body>
 </html>
 

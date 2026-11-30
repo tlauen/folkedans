@@ -10,7 +10,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&amp;display=swap" rel="stylesheet"/>
 <link href="/stilar/hovud.css" rel="stylesheet"/>
-<link href="/ballade/ballade.css?v=20261129-4" rel="stylesheet"/>
+<link href="/ballade/ballade.css?v=20261130-1" rel="stylesheet"/>
 </head>
 <body>
 <!-- felles-topp:start -->
@@ -39,10 +39,33 @@
 <nav aria-label="Brødsmular" class="brodsmular"><ol id="brodsmular"><li><a href="/">Heim</a></li><li><a href="/ballade/">Balladearkivet</a></li><li><a href="/ballade/songarar/">Songarar og tradisjonsberarar</a></li><li aria-current="page">Hallvard Kaldbast</li></ol></nav>
 <article class="kort">
 <form class="ballade-sok" id="ballade-sok" role="search">
-<label for="ballade-sporsmal">Søk etter balladetittel eller TSB-nummer</label>
-<input autocomplete="off" id="ballade-sporsmal" name="q" placeholder="Til dømes Bendik eller A 047" type="search"/>
+<label for="ballade-sporsmal">Søk i Balladearkivet</label>
+<input autocomplete="off" id="ballade-sporsmal" name="q" placeholder="Tittel, verseline, omkvede eller TSB-nummer" type="search"/>
 <button type="submit">Søk</button>
 </form>
+<details id="ballade-filter">
+<summary>Avgrens søket</summary>
+<div class="ballade-filterfelt">
+<label>Søk i<select form="ballade-sok" id="sok-felt" name="felt">
+<option value="alle">Alt: titlar, tekst og kjeldeopplysningar</option>
+<option value="tittel">Titlar og TSB-nummer</option>
+<option value="tekst">Balladetekstar og merknader</option>
+<option value="omkvede">Merkt omkvede</option>
+</select></label>
+<label>Balladegruppe<select form="ballade-sok" id="sok-gruppe" name="gruppe"><option value="">Alle grupper</option>
+<option value="A">Naturmytiske balladar (A)</option><option value="B">Legendeviser (B)</option>
+<option value="C">Historiske balladar (C)</option><option value="D">Riddarballadar (D)</option>
+<option value="E">Kjempe- og trollballadar (E)</option><option value="F">Skjemteballadar (F)</option>
+</select></label>
+<label>Fylke eller område<select form="ballade-sok" id="sok-stad" name="stad"><option value="">Alle stader</option></select></label>
+<label>Oppskrivar eller innsamlar<select form="ballade-sok" id="sok-samlar" name="samlar"><option value="">Alle oppskrivarar</option></select></label>
+<label>Tidsperiode<select form="ballade-sok" id="sok-tid" name="tid"><option value="">Alle periodar</option></select></label>
+</div>
+<p class="liste-meta">Stad følgjer geografiregisteret. Tidsfilteret brukar berre eintydige årstal og uttrykkjelege tiår; andre dateringar ligg under «Uavklart datering». Omkvedesøket omfattar berre omkvede som er merkte i kjelda.</p>
+<button form="ballade-sok" type="submit">Bruk filter</button>
+</details>
+<p><a hidden="" href="/ballade/" id="sok-nullstill">Nullstill søk og filter</a></p>
+<noscript><p>Tekstsøk og samanlikning krev JavaScript. Du kan framleis lese tekstane og bruke alle registra nedanfor.</p></noscript>
 <p aria-live="polite" id="sok-status" role="status"></p>
 <section aria-label="Søkeresultat" hidden="" id="sok-resultat"></section>
 <div class="ballade-tekst geografi-register" id="ballade-lesar"><h1>Hallvard Kaldbast</h1><p>11 oppskrifter. Dei opphavlege opplysningane står under kvar variant.</p><h2><a href="/ballade/gonge_rolv/">Gonge-Rolv</a> <small>TSB E148</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e148_001.html"><a href="/ballade/gonge_rolv/variant1/">Variant 1</a><p class="liste-meta">År: 1913 · Etter: Hallvard Kaldbast · Oppskrivar: R. Berge</p><p class="liste-meta">Kjeldetilvising: TFM R. Berge CCXLIV, s. 99f</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul><h2><a href="/ballade/gatene/">Gåtene</a> <small>TSB E052</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e052_036.html"><a href="/ballade/gatene/variant4/">Variant 4</a><p class="liste-meta">År: 1911 · Etter: Hallvard Kaldbast · Oppskrivar: Rikard Berge</p><p class="liste-meta">Kjeldetilvising: TFM Rikard Berge CCXLIV, s.12f. (NFS, kopi)</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul><h2><a href="/ballade/han_darall/">Han Darall</a> <small>TSB F076</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/f/f076_011.html"><a href="/ballade/han_darall/variant4/">Variant 4</a><p class="liste-meta">År: 1912 · Etter: Hallvard Kaldbast · Oppskrivar: Rikard Berge</p><p class="liste-meta">Kjeldetilvising: TFM R. Berge CCXLIV, s. 45f. (NFS, kopi)</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li><li data-oppskrift="tekster_html/f/f076_010.html"><a href="/ballade/han_darall/variant20/">Variant 20</a><p class="liste-meta">År: 1912 · Etter: Hallvard Kaldbast · Oppskrivar: Rikard Berge</p><p class="liste-meta">Kjeldetilvising: TFM Rikard Berge CCXLIV, s. 40. (NFS, kopi)</p><p class="liste-meta">Stad i kjelda: MO, Telemark</p></li></ul><h2><a href="/ballade/herr_magnus_og_havfrua/">Herr Magnus og havfrua</a> <small>TSB A059</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a059_007.html"><a href="/ballade/herr_magnus_og_havfrua/variant1/">Variant 1</a><p class="liste-meta">År: 1911 · Etter: Hallvard Kaldbast · Oppskrivar: R. Berge</p><p class="liste-meta">Kjeldetilvising: TFM R. Berge CCXLIV, s. 10-11 (NFS, kopi)</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul><h2><a href="/ballade/rikeball_og_gudbjorg/">Rikeball og Gudbjørg</a> <small>TSB A041</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a041_077.html"><a href="/ballade/rikeball_og_gudbjorg/variant37/">Variant 37</a><p class="liste-meta">År: 1911 · Etter: Hallvard Kaldbast · Oppskrivar: Rikard Berge</p><p class="liste-meta">Kjeldetilvising: TFM Rikard Berge CCXLIV, s. 5-7.(NFS, kopi)</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul><h2><a href="/ballade/steinfinn_fefinnson/">Steinfinn Fefinnson</a> <small>TSB E147</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e147_007.html"><a href="/ballade/steinfinn_fefinnson/variant4/">Variant 4</a><p class="liste-meta">År: 1913 · Etter: Hallvard Kaldbast · Oppskrivar: Rikard Berge</p><p class="liste-meta">Kjeldetilvising: TFM R. Berge CCXLIV, s. 95-99 (NFS, kopi)</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul><h2><a href="/ballade/unge_ramund/">Unge Råmund</a> <small>TSB E139</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e139_019.html"><a href="/ballade/unge_ramund/variant5/">Variant 5</a><p class="liste-meta">År: 1913 · Etter: Hallvard Kaldbast · Oppskrivar: Rikard Berge</p><p class="liste-meta">Kjeldetilvising: TFM R. Berge CCXLIV 67, s. 69 (Renskrift) (NFS, kopi)</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul><h2><a href="/ballade/valiknut_snekkjelita/">Valiknut  (Snekkjelita)</a> <small>TSB F016</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/f/f016_006.html"><a href="/ballade/valiknut_snekkjelita/variant7/">Variant 7</a><p class="liste-meta">År: 1912 · Etter: Hallvard Kaldbast · Oppskrivar: Rikard Berge</p><p class="liste-meta">Kjeldetilvising: TFM Rikard Berge CCXLIV, s. 40 (NFS, kopi)</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li><li data-oppskrift="tekster_html/f/f016_008.html"><a href="/ballade/valiknut_snekkjelita/variant8/">Variant 8</a><p class="liste-meta">År: 1912 · Etter: Hallvard Kaldbast · Oppskrivar: Rikard Berge</p><p class="liste-meta">Kjeldetilvising: TFM Rikard Berge CCXLIV, s. 40 (NFS, kopi)</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul><h2><a href="/ballade/asmund_fregdegjeva/">Åsmund Fregdegjeva</a> <small>TSB E145</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e145_030.html"><a href="/ballade/asmund_fregdegjeva/variant78/">Variant 78</a><p class="liste-meta">År: 1911 · Etter: Hallvard Kaldbast · Oppskrivar: Rikard Berge</p><p class="liste-meta">Kjeldetilvising: TFM Rikard Berge CCXLIV, s.14, (NFS, kopi)</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul></div>
@@ -71,7 +94,7 @@
 </div>
 <!-- felles-kolofon:slutt -->
 <script src="/skript/inkluder.js"></script>
-<script defer="" src="/ballade/ballade.js?v=20261129-5"></script>
+<script defer="" src="/ballade/ballade.js?v=20261130-1"></script>
 </body>
 </html>
 

@@ -10,7 +10,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&amp;display=swap" rel="stylesheet"/>
 <link href="/stilar/hovud.css" rel="stylesheet"/>
-<link href="/ballade/ballade.css?v=20261129-4" rel="stylesheet"/>
+<link href="/ballade/ballade.css?v=20261130-1" rel="stylesheet"/>
 </head>
 <body>
 <!-- felles-topp:start -->
@@ -39,10 +39,33 @@
 <nav aria-label="Brødsmular" class="brodsmular"><ol id="brodsmular"><li><a href="/">Heim</a></li><li><a href="/ballade/">Balladearkivet</a></li><li><a href="/ballade/songarar/">Songarar og tradisjonsberarar</a></li><li aria-current="page">Guro Fossjord</li></ol></nav>
 <article class="kort">
 <form class="ballade-sok" id="ballade-sok" role="search">
-<label for="ballade-sporsmal">Søk etter balladetittel eller TSB-nummer</label>
-<input autocomplete="off" id="ballade-sporsmal" name="q" placeholder="Til dømes Bendik eller A 047" type="search"/>
+<label for="ballade-sporsmal">Søk i Balladearkivet</label>
+<input autocomplete="off" id="ballade-sporsmal" name="q" placeholder="Tittel, verseline, omkvede eller TSB-nummer" type="search"/>
 <button type="submit">Søk</button>
 </form>
+<details id="ballade-filter">
+<summary>Avgrens søket</summary>
+<div class="ballade-filterfelt">
+<label>Søk i<select form="ballade-sok" id="sok-felt" name="felt">
+<option value="alle">Alt: titlar, tekst og kjeldeopplysningar</option>
+<option value="tittel">Titlar og TSB-nummer</option>
+<option value="tekst">Balladetekstar og merknader</option>
+<option value="omkvede">Merkt omkvede</option>
+</select></label>
+<label>Balladegruppe<select form="ballade-sok" id="sok-gruppe" name="gruppe"><option value="">Alle grupper</option>
+<option value="A">Naturmytiske balladar (A)</option><option value="B">Legendeviser (B)</option>
+<option value="C">Historiske balladar (C)</option><option value="D">Riddarballadar (D)</option>
+<option value="E">Kjempe- og trollballadar (E)</option><option value="F">Skjemteballadar (F)</option>
+</select></label>
+<label>Fylke eller område<select form="ballade-sok" id="sok-stad" name="stad"><option value="">Alle stader</option></select></label>
+<label>Oppskrivar eller innsamlar<select form="ballade-sok" id="sok-samlar" name="samlar"><option value="">Alle oppskrivarar</option></select></label>
+<label>Tidsperiode<select form="ballade-sok" id="sok-tid" name="tid"><option value="">Alle periodar</option></select></label>
+</div>
+<p class="liste-meta">Stad følgjer geografiregisteret. Tidsfilteret brukar berre eintydige årstal og uttrykkjelege tiår; andre dateringar ligg under «Uavklart datering». Omkvedesøket omfattar berre omkvede som er merkte i kjelda.</p>
+<button form="ballade-sok" type="submit">Bruk filter</button>
+</details>
+<p><a hidden="" href="/ballade/" id="sok-nullstill">Nullstill søk og filter</a></p>
+<noscript><p>Tekstsøk og samanlikning krev JavaScript. Du kan framleis lese tekstane og bruke alle registra nedanfor.</p></noscript>
 <p aria-live="polite" id="sok-status" role="status"></p>
 <section aria-label="Søkeresultat" hidden="" id="sok-resultat"></section>
 <div class="ballade-tekst geografi-register" id="ballade-lesar"><h1>Guro Fossjord</h1><p>10 oppskrifter. Dei opphavlege opplysningane står under kvar variant.</p><h2><a href="/ballade/bendik_og_arolilja/">Bendik og Årolilja</a> <small>TSB D432</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d432_008.html"><a href="/ballade/bendik_og_arolilja/variant34/">Variant 34</a><p class="liste-meta">År: 1913 · Etter: Guro Fossjord · Oppskrivar: Rikard Berge</p><p class="liste-meta">Kjeldetilvising: TFM Rikard Berge CCXLV, s. 102f.(NFS, kopi)</p><p class="liste-meta">Stad i kjelda: Kviteseid ?, Telemark</p></li></ul><h2><a href="/ballade/dalebu_jonson/">Dalebu Jonson</a> <small>TSB D061</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d061_013.html"><a href="/ballade/dalebu_jonson/variant33/">Variant 33</a><p class="liste-meta">År: 1913 · Etter: Guro Fossjord · Oppskrivar: Rikard Berge</p><p class="liste-meta">Kjeldetilvising: TFM R.Berge CCXLV, s. 124-125. (NFS, kopi).</p><p class="liste-meta">Stad i kjelda: Kviteseid, Telemark</p></li></ul><h2><a href="/ballade/den_farlege_moya/">Den farlege møya</a> <small>TSB E064</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e064_050.html"><a href="/ballade/den_farlege_moya/variant66/">Variant 66</a><p class="liste-meta">År: 1913 · Etter: Guro Fossjord · Oppskrivar: Rikard Berge</p><p class="liste-meta">Kjeldetilvising: TFM R. Berge CCXLV, s. 124. (NFS, kopi)</p><p class="liste-meta">Stad i kjelda: Kviteseid?, Telemark</p></li></ul><h2><a href="/ballade/den_vonde_stjukmori/">Den vonde stjukmori</a> <small>TSB A068</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a068_059.html"><a href="/ballade/den_vonde_stjukmori/variant25/">Variant 25</a><p class="liste-meta">År: 1913 · Etter: Guro Fossjord · Oppskrivar: Rikard Berge</p><p class="liste-meta">Kjeldetilvising: TFM R. Berge CCXLV 245, s. 152f. (NFS, kopi) (Renskrift)</p><p class="liste-meta">Stad i kjelda: Flatdal, Seljord, Telemark</p></li></ul><h2><a href="/ballade/fanteguten/">Fanteguten</a> <small>TSB F026</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/f/f026_017.html"><a href="/ballade/fanteguten/variant43/">Variant 43</a><p class="liste-meta">År: 1913 · Etter: Guro Fossjord · Oppskrivar: Rikard Berge</p><p class="liste-meta">Kjeldetilvising: TFM Rikard Berge CCXLV, s. 120. (NFS, kopi)</p><p class="liste-meta">Stad i kjelda: Kviteseid, Telemark</p></li></ul><h2><a href="/ballade/hemingen_og_gygri/">Hemingen og gygri</a> <small>TSB E144</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e144_004.html"><a href="/ballade/hemingen_og_gygri/variant36/">Variant 36</a><p class="liste-meta">År: 1913 · Etter: Guro Fossjord · Oppskrivar: Rikard Berge</p><p class="liste-meta">Kjeldetilvising: TFM R. Berge CCXLV, s.124 (NFS, kopi)</p><p class="liste-meta">Stad i kjelda: Kvitseid? Telemark</p></li></ul><h2><a href="/ballade/mollardottera/">Møllardottera</a> <small>TSB F017</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/f/f017_004.html"><a href="/ballade/mollardottera/variant31/">Variant 31</a><p class="liste-meta">År: 1913 · Etter: Guro Fossjord · Oppskrivar: Rikard Berge</p><p class="liste-meta">Kjeldetilvising: TFM Rikard Berge CCXLV, s.108.(NFS, kopi)</p><p class="liste-meta">Stad i kjelda: Kviteseid, Telemark</p></li></ul><h2><a href="/ballade/rikeball_og_gudbjorg/">Rikeball og Gudbjørg</a> <small>TSB A041</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a041_081.html"><a href="/ballade/rikeball_og_gudbjorg/variant75/">Variant 75</a><p class="liste-meta">År: 1913 · Etter: Guro Fossjord · Oppskrivar: Rikard Berge</p><p class="liste-meta">Kjeldetilvising: TFM Rikard Berge CCXLV, s. 125. (NFS, kopi)</p><p class="liste-meta">Stad i kjelda: Kviteseid?, Telemark</p></li></ul><h2><a href="/ballade/tjuvane/">Tjuvane</a> <small>TSB F075</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/f/f075_011.html"><a href="/ballade/tjuvane/variant11/">Variant 11</a><p class="liste-meta">År: 1913 · Etter: Guro Fossjord · Oppskrivar: Rikard Berge</p><p class="liste-meta">Kjeldetilvising: TFM Rikard Berge CCXLV, s. 153. (NFS, kopi)</p><p class="liste-meta">Stad i kjelda: Seljord ?, Telemark</p></li></ul><h2><a href="/ballade/tosstein_tala_te_staven_sin/">Tosstein tala te staven sin</a> <small>TSB F057</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/f/f057_005.html"><a href="/ballade/tosstein_tala_te_staven_sin/variant21/">Variant 21</a><p class="liste-meta">År: 1913 · Etter: Guro Fossjord · Oppskrivar: Rikard Berge</p><p class="liste-meta">Kjeldetilvising: TFM Rikard Berge CCXLV, s. 111.(NFS, kopi)</p><p class="liste-meta">Stad i kjelda: Kviteseid, Telemark</p></li></ul></div>
@@ -71,7 +94,7 @@
 </div>
 <!-- felles-kolofon:slutt -->
 <script src="/skript/inkluder.js"></script>
-<script defer="" src="/ballade/ballade.js?v=20261129-5"></script>
+<script defer="" src="/ballade/ballade.js?v=20261130-1"></script>
 </body>
 </html>
 

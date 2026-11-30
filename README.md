@@ -190,3 +190,39 @@ fylkesnamn og uttrykkjelege område frå kjelda er brukte; ukjende, usikre og
 samansette stadopplysningar har eigne samlingar. `geografi/oversyn.json` held
 oversikt over utdata og teljingar. Testane kontrollerer at kvar oppskrift finst
 nøyaktig éin gong i stadlistene, og at originale stadtekstar blir bevarte.
+
+
+### Tekstsøk og lesefunksjonar i Balladearkivet
+
+Søk omfattar alle 3 714 oppskriftene med tilhøyrande merknader. Vel mellom alt,
+tittel/TSB/BIN, tekst/merknader og eksplisitt merkt omkvede. Alle søkjeord må
+finnast; diakritikk og æ/ae, ø/o blir jamstilte berre i søkjeforma. Kjeldeteksten
+blir aldri endra. Søk kan kombinerast med balladegruppe, geografiregisterets område,
+oppskrivar og hundreår. Berre eintydige årstal og uttrykkjelege tiår blir plasserte
+på hundreår; andre dateringar har valet «Uavklart datering». Stadfilteret er ei
+registervising utan kart. Søk, filter og sidetal ligg i URL-en. Resultat blir viste
+med 25 oppskrifter per side, treffutdrag og lenkje tilbake frå oppskrifta.
+
+`verktoy/bygg_balladesok.py` byggjer `ballade/sok-oppskrifter.json` frå den
+historiske arkivkopien. Indeksen blir henta først ved søk, opning av filter eller
+samanlikning. Vanleg lesing og register krev ikkje indeksen. Omkvedesøk finn berre
+tekst merkt med REFRENG eller den historiske feilskrivinga REFENG; umerkte omkvede
+kan finnast i vanleg tekstsøk. Indeksen er avleidd søkjedata, ikkje ei ny tekstutgåve.
+
+På oppskriftssidene finst fullskjermlesing (Escape lukkar), utskrift/PDF med alle
+merknader og kjeldereferanse, og kopiering av referanse med BIN, TSB, signatur og
+rein sideadresse. Utan tilgang til utklippstavla blir referansen vist i eit
+tekstfelt for manuell kopiering. Samanlikning tek to BIN-nummer i ein delbar URL,
+viser heile oppskrifter med merknader og lar begge sider byte til andre variantar.
+På mobil har samanlikninga tastaturstyrte faner. Funksjonane endrar ikkje kjeldene.
+
+Innsamlarregisteret samlar berre dokumenterte, eksplisitte alias. Første kopling er
+S. Bugge/S.Bugge → Sophus Bugge, dokumentert ved oppskrift `a004_002` som har fullt
+namn i SAMLAR og forkorting i SIGNATUR. Grunnlaget er lenkja frå personoppføringa;
+alle rå namneformer og gamle registeradresser er bevarte. Usikre og samansette namn
+blir ikkje automatisk kopla. Alias ligg i `verktoy/personregister.py`.
+
+Ekstra nettlesarkontroll: `npm run test:ballade` (Chromium frå Playwright, eller
+`FOLKEDANS_BROWSER` med sti til lokal nettlesar). Kontrollerer tekst/omkvedesøk,
+kombinerte filter, paginering, retur, samanlikning og gjenopning frå URL, mobil,
+tastatur, fullskjerm, kjeldereferanse, utskriftsvising og ny prøving etter nettverksfeil.

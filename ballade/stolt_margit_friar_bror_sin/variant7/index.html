@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/stilar/hovud.css">
-  <link rel="stylesheet" href="/ballade/ballade.css?v=20261129-4">
+  <link rel="stylesheet" href="/ballade/ballade.css?v=20261130-1">
 </head>
 <body>
   <!-- felles-topp:start -->
@@ -38,13 +38,36 @@
     <nav class="brodsmular" aria-label="Brødsmular"><ol id="brodsmular"><li><a href="/">Heim</a></li><li><a href="/ballade/">Balladearkivet</a></li><li><a href="/ballade/stolt_margit_friar_bror_sin/">Stolt Margit friar bror sin</a></li><li aria-current="page">Stolt Margit friar bror sin.Syster frier bror</li></ol></nav>
     <article class="kort">
       <form class="ballade-sok" id="ballade-sok" role="search">
-        <label for="ballade-sporsmal">Søk etter balladetittel eller TSB-nummer</label>
-        <input type="search" id="ballade-sporsmal" name="q" placeholder="Til dømes Bendik eller A 047" autocomplete="off">
+        <label for="ballade-sporsmal">Søk i Balladearkivet</label>
+        <input type="search" id="ballade-sporsmal" name="q" placeholder="Tittel, verseline, omkvede eller TSB-nummer" autocomplete="off">
         <button type="submit">Søk</button>
       </form>
+      <details id="ballade-filter">
+        <summary>Avgrens søket</summary>
+        <div class="ballade-filterfelt">
+          <label>Søk i<select id="sok-felt" name="felt" form="ballade-sok">
+            <option value="alle">Alt: titlar, tekst og kjeldeopplysningar</option>
+            <option value="tittel">Titlar og TSB-nummer</option>
+            <option value="tekst">Balladetekstar og merknader</option>
+            <option value="omkvede">Merkt omkvede</option>
+          </select></label>
+          <label>Balladegruppe<select id="sok-gruppe" name="gruppe" form="ballade-sok"><option value="">Alle grupper</option>
+            <option value="A">Naturmytiske balladar (A)</option><option value="B">Legendeviser (B)</option>
+            <option value="C">Historiske balladar (C)</option><option value="D">Riddarballadar (D)</option>
+            <option value="E">Kjempe- og trollballadar (E)</option><option value="F">Skjemteballadar (F)</option>
+          </select></label>
+          <label>Fylke eller område<select id="sok-stad" name="stad" form="ballade-sok"><option value="">Alle stader</option></select></label>
+          <label>Oppskrivar eller innsamlar<select id="sok-samlar" name="samlar" form="ballade-sok"><option value="">Alle oppskrivarar</option></select></label>
+          <label>Tidsperiode<select id="sok-tid" name="tid" form="ballade-sok"><option value="">Alle periodar</option></select></label>
+        </div>
+        <p class="liste-meta">Stad følgjer geografiregisteret. Tidsfilteret brukar berre eintydige årstal og uttrykkjelege tiår; andre dateringar ligg under «Uavklart datering». Omkvedesøket omfattar berre omkvede som er merkte i kjelda.</p>
+        <button type="submit" form="ballade-sok">Bruk filter</button>
+      </details>
+      <p><a href="/ballade/" id="sok-nullstill" hidden>Nullstill søk og filter</a></p>
+      <noscript><p>Tekstsøk og samanlikning krev JavaScript. Du kan framleis lese tekstane og bruke alle registra nedanfor.</p></noscript>
       <p id="sok-status" role="status" aria-live="polite"></p>
       <section id="sok-resultat" hidden aria-label="Søkeresultat"></section>
-      <div id="ballade-lesar" class="ballade-tekst"><div class="ballade-rulle"><table>
+      <div id="ballade-lesar" class="ballade-tekst"><div class="ballade-oppskrift" data-bin="2282" data-tsb="E032"><div class="ballade-rulle"><table>
 
 <p>[BIN: 2282]<h1>Stolt Margit friar bror sin.Syster frier bror</h1>
 (fleire alternative titlar)<p>Oppskrift <dato>1856</dato> av <samlar>Sophus Bugge</samlar> etter <kjelde>Signe Storgård</kjelde>, <stad>Lårdal, Telemark</stad> .<p>
@@ -71,7 +94,7 @@
 </td>
 </tr>
 </p></p></p></table></div><p><a name="sluttnote"><h2>Ekstra opplysninger</h2></a>Orig.ms. <signatur>NFS Sophus Bugge 1, s. 49-51</signatur> <br/><br/>Rettingar og merknader: 1.1 sin streka ut; 2.2 men streka ut; str. 5 streka ut; 6.1 den streka ut og vår sette inn; 7.1 æ höyr streka ut; tallmerknader i margen viser at str. 11 skal stå som str. 12, str. 12 skal stå som str. 13, str. 13 skal stå som str. 11; 16.2 eg streka ut; 19.1 da retta til du og dei streka ut. Reinskrift NFS Sophus Bugge 1, s. 74-75 med overskrift Söster sin Broders Befrier. I. (meddelt af Signe Storgård) II, 68.12. Reinskrift og orig.ms er identiske med desse unntaka: 1.1 reinskrifta lik det retta orig. ms; reinskrifta har denne merknaden til 1.4 Signe mente, at sjöl var d.s.s. sjov, men tavliur skjönte hun ikke.; 2.1 reinskrifta har en; 3.1 reinskrifta har d i broder i klamme; 3.2 reinskrifta har greivens; reinskrifta har ikkje resten av linjen er uleselig. orig.ms; 6.2 reinskrifta har veggjinn; 7.1 reinskrifta har Æ veggjinn; 10.2 reinskrifta har spende; reinskrifta har samme stroferekkjefylgja som det retta orig.ms; 13.2 reinskrifta har um og dæn; 12.2 reinskrifta har væl; 16.1 reinskrifta har e; 17.2 reinskrifta har um; 18.1 reinskrifta har um; 19.1 reinskrifta har vell; 19.2 reinskrifta har væl.
-</p><p class="ballade-geografi">Geografisk register: <a href="/ballade/geografi/telemark/">Telemark</a> / <a href="/ballade/geografi/telemark/lardal/">Lårdal</a></p><p class="ballade-personregister">Register: Oppskrivarar: <a href="/ballade/oppskrivarar/sophus_bugge_6305bdc3/">Sophus Bugge</a> · Samlingar, bøker: <a href="/ballade/kjelder/nfs_s_bugge_88f07d37/">NFS – S. Bugge</a> · Songarar: <a href="/ballade/songarar/signe_storgard_7339b417/">Signe Storgård</a></p><p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a><a href="/ballade/arkiv/tekster_html/e/e032_003_fnote.html">Vis denne sida i historisk utgåve</a></p></div>
+</p></div><p class="ballade-referanse">Balladearkivet 1997 · BIN 2282 · TSB E032</p><p class="ballade-geografi">Geografisk register: <a href="/ballade/geografi/telemark/">Telemark</a> / <a href="/ballade/geografi/telemark/lardal/">Lårdal</a></p><p class="ballade-personregister">Register: Oppskrivarar: <a href="/ballade/oppskrivarar/sophus_bugge_6305bdc3/">Sophus Bugge</a> · Samlingar, bøker: <a href="/ballade/kjelder/nfs_s_bugge_88f07d37/">NFS – S. Bugge</a> · Songarar: <a href="/ballade/songarar/signe_storgard_7339b417/">Signe Storgård</a></p><p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a><a href="/ballade/arkiv/tekster_html/e/e032_003_fnote.html">Vis denne sida i historisk utgåve</a></p></div>
     </article>
   </main>
   <!-- felles-kolofon:start -->
@@ -96,6 +119,6 @@
 </div>
 <!-- felles-kolofon:slutt -->
   <script src="/skript/inkluder.js"></script>
-  <script src="/ballade/ballade.js?v=20261129-5" defer></script>
+  <script src="/ballade/ballade.js?v=20261130-1" defer></script>
 </body>
 </html>

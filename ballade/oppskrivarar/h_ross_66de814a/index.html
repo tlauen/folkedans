@@ -10,7 +10,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&amp;display=swap" rel="stylesheet"/>
 <link href="/stilar/hovud.css" rel="stylesheet"/>
-<link href="/ballade/ballade.css?v=20261129-4" rel="stylesheet"/>
+<link href="/ballade/ballade.css?v=20261130-1" rel="stylesheet"/>
 </head>
 <body>
 <!-- felles-topp:start -->
@@ -39,13 +39,36 @@
 <nav aria-label="Brødsmular" class="brodsmular"><ol id="brodsmular"><li><a href="/">Heim</a></li><li><a href="/ballade/">Balladearkivet</a></li><li><a href="/ballade/oppskrivarar/">Oppskrivarar og innsamlarar</a></li><li aria-current="page">H.Ross</li></ol></nav>
 <article class="kort">
 <form class="ballade-sok" id="ballade-sok" role="search">
-<label for="ballade-sporsmal">Søk etter balladetittel eller TSB-nummer</label>
-<input autocomplete="off" id="ballade-sporsmal" name="q" placeholder="Til dømes Bendik eller A 047" type="search"/>
+<label for="ballade-sporsmal">Søk i Balladearkivet</label>
+<input autocomplete="off" id="ballade-sporsmal" name="q" placeholder="Tittel, verseline, omkvede eller TSB-nummer" type="search"/>
 <button type="submit">Søk</button>
 </form>
+<details id="ballade-filter">
+<summary>Avgrens søket</summary>
+<div class="ballade-filterfelt">
+<label>Søk i<select form="ballade-sok" id="sok-felt" name="felt">
+<option value="alle">Alt: titlar, tekst og kjeldeopplysningar</option>
+<option value="tittel">Titlar og TSB-nummer</option>
+<option value="tekst">Balladetekstar og merknader</option>
+<option value="omkvede">Merkt omkvede</option>
+</select></label>
+<label>Balladegruppe<select form="ballade-sok" id="sok-gruppe" name="gruppe"><option value="">Alle grupper</option>
+<option value="A">Naturmytiske balladar (A)</option><option value="B">Legendeviser (B)</option>
+<option value="C">Historiske balladar (C)</option><option value="D">Riddarballadar (D)</option>
+<option value="E">Kjempe- og trollballadar (E)</option><option value="F">Skjemteballadar (F)</option>
+</select></label>
+<label>Fylke eller område<select form="ballade-sok" id="sok-stad" name="stad"><option value="">Alle stader</option></select></label>
+<label>Oppskrivar eller innsamlar<select form="ballade-sok" id="sok-samlar" name="samlar"><option value="">Alle oppskrivarar</option></select></label>
+<label>Tidsperiode<select form="ballade-sok" id="sok-tid" name="tid"><option value="">Alle periodar</option></select></label>
+</div>
+<p class="liste-meta">Stad følgjer geografiregisteret. Tidsfilteret brukar berre eintydige årstal og uttrykkjelege tiår; andre dateringar ligg under «Uavklart datering». Omkvedesøket omfattar berre omkvede som er merkte i kjelda.</p>
+<button form="ballade-sok" type="submit">Bruk filter</button>
+</details>
+<p><a hidden="" href="/ballade/" id="sok-nullstill">Nullstill søk og filter</a></p>
+<noscript><p>Tekstsøk og samanlikning krev JavaScript. Du kan framleis lese tekstane og bruke alle registra nedanfor.</p></noscript>
 <p aria-live="polite" id="sok-status" role="status"></p>
 <section aria-label="Søkeresultat" hidden="" id="sok-resultat"></section>
-<div class="ballade-tekst geografi-register" id="ballade-lesar"><h1>H.Ross</h1><p>8 oppskrifter. Dei opphavlege opplysningane står under kvar variant.</p><h2><a href="/ballade/kongen_drep_si_eiga_dotter/">Kongen drep si eiga dotter</a> <small>TSB D344</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d344_004.html"><a href="/ballade/kongen_drep_si_eiga_dotter/variant1/">Variant 1</a><p class="liste-meta">År: 1870-åra · Etter: Magrit Borgje · Oppskrivar: H.Ross</p><p class="liste-meta">Kjeldetilvising: NFS Hans Ross II, s.21-23</p><p class="liste-meta">Stad i kjelda: Moland, Fyresdal, Telemark</p></li></ul><h2><a href="/ballade/ridder_stig_kastar_runer_i_miss/">Ridder Stig kastar runer i miss</a> <small>TSB A004</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a004_013.html"><a href="/ballade/ridder_stig_kastar_runer_i_miss/variant2/">Variant 2</a><p class="liste-meta">År: 1877 · Etter: Birgit Krossli (Lintveit) · Oppskrivar: H.Ross</p><p class="liste-meta">Kjeldetilvising: NFS Moltke Moe (etter H.Ross) 75, s. 38-39.</p><p class="liste-meta">Stad i kjelda: Morgedal, Kviteseid, Telemark</p></li></ul><h2><a href="/ballade/sigurd_svein/">Sigurd Svein</a> <small>TSB E050</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e050_063.html"><a href="/ballade/sigurd_svein/variant69/">Variant 69</a><p class="liste-meta">År: 1874 · Etter: Hermod Dalen · Oppskrivar: H.Ross</p><p class="liste-meta">Kjeldetilvising: NFS H.Ross 8, s.75.</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li><li data-oppskrift="tekster_html/e/e050_066.html"><a href="/ballade/sigurd_svein/variant84/">Variant 84</a><p class="liste-meta">År: udatert · Etter: Torbjørn Ljosstog · Oppskrivar: H.Ross</p><p class="liste-meta">Kjeldetilvising: NFS H.Ross 10-12, s.123.</p><p class="liste-meta">Stad i kjelda: Skåmedal, Bygland, Setesdal, A-Agder</p></li><li data-oppskrift="tekster_html/e/e050_064.html"><a href="/ballade/sigurd_svein/variant103/">Variant 103</a><p class="liste-meta">År: udatert · Etter: ukjent sanger · Oppskrivar: H.Ross</p><p class="liste-meta">Kjeldetilvising: NFS H.Ross 8, s.8. (=8-9, s.33)</p><p class="liste-meta">Stad i kjelda: Heskestad i Dalarne, Rogaland</p></li><li data-oppskrift="tekster_html/e/e050_067.html"><a href="/ballade/sigurd_svein/variant104/">Variant 104</a><p class="liste-meta">År: udatert · Etter: Torbjørg Knudsdotter Ose · Oppskrivar: H.Ross</p><p class="liste-meta">Kjeldetilvising: NFS H. Ross 10-12, s.123.</p><p class="liste-meta">Stad i kjelda: Austad, Bygland, Setesdal, A-Agder</p></li></ul><h2><a href="/ballade/skippar_og_moy/">Skippar og møy</a> <small>TSB D426</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d426_027.html"><a href="/ballade/skippar_og_moy/variant5/">Variant 5</a><p class="liste-meta">År: udatert · Etter: Margit Borgje · Oppskrivar: H.Ross</p><p class="liste-meta">Kjeldetilvising: NFS H.Ross 4-7, s. 3-5-7-9-11-13.</p><p class="liste-meta">Stad i kjelda: vest i Moland, Fyresdal, Telemark</p></li></ul><h2><a href="/ballade/steinfinn_fefinnson/">Steinfinn Fefinnson</a> <small>TSB E147</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e147_001.html"><a href="/ballade/steinfinn_fefinnson/variant2/">Variant 2</a><p class="liste-meta">År: udatert · Etter: Hermo Dalen · Oppskrivar: H.Ross</p><p class="liste-meta">Kjeldetilvising: NFS H. Ross III, s. 37-41.</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul></div>
+<div class="ballade-tekst geografi-register" id="ballade-lesar"><h1>H.Ross</h1><p>8 oppskrifter. Dei opphavlege opplysningane står under kvar variant.</p><p>Namneformer i kjelda: H.Ross.</p><h2><a href="/ballade/kongen_drep_si_eiga_dotter/">Kongen drep si eiga dotter</a> <small>TSB D344</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d344_004.html"><a href="/ballade/kongen_drep_si_eiga_dotter/variant1/">Variant 1</a><p class="liste-meta">År: 1870-åra · Etter: Magrit Borgje · Oppskrivar: H.Ross</p><p class="liste-meta">Kjeldetilvising: NFS Hans Ross II, s.21-23</p><p class="liste-meta">Stad i kjelda: Moland, Fyresdal, Telemark</p></li></ul><h2><a href="/ballade/ridder_stig_kastar_runer_i_miss/">Ridder Stig kastar runer i miss</a> <small>TSB A004</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a004_013.html"><a href="/ballade/ridder_stig_kastar_runer_i_miss/variant2/">Variant 2</a><p class="liste-meta">År: 1877 · Etter: Birgit Krossli (Lintveit) · Oppskrivar: H.Ross</p><p class="liste-meta">Kjeldetilvising: NFS Moltke Moe (etter H.Ross) 75, s. 38-39.</p><p class="liste-meta">Stad i kjelda: Morgedal, Kviteseid, Telemark</p></li></ul><h2><a href="/ballade/sigurd_svein/">Sigurd Svein</a> <small>TSB E050</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e050_063.html"><a href="/ballade/sigurd_svein/variant69/">Variant 69</a><p class="liste-meta">År: 1874 · Etter: Hermod Dalen · Oppskrivar: H.Ross</p><p class="liste-meta">Kjeldetilvising: NFS H.Ross 8, s.75.</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li><li data-oppskrift="tekster_html/e/e050_066.html"><a href="/ballade/sigurd_svein/variant84/">Variant 84</a><p class="liste-meta">År: udatert · Etter: Torbjørn Ljosstog · Oppskrivar: H.Ross</p><p class="liste-meta">Kjeldetilvising: NFS H.Ross 10-12, s.123.</p><p class="liste-meta">Stad i kjelda: Skåmedal, Bygland, Setesdal, A-Agder</p></li><li data-oppskrift="tekster_html/e/e050_064.html"><a href="/ballade/sigurd_svein/variant103/">Variant 103</a><p class="liste-meta">År: udatert · Etter: ukjent sanger · Oppskrivar: H.Ross</p><p class="liste-meta">Kjeldetilvising: NFS H.Ross 8, s.8. (=8-9, s.33)</p><p class="liste-meta">Stad i kjelda: Heskestad i Dalarne, Rogaland</p></li><li data-oppskrift="tekster_html/e/e050_067.html"><a href="/ballade/sigurd_svein/variant104/">Variant 104</a><p class="liste-meta">År: udatert · Etter: Torbjørg Knudsdotter Ose · Oppskrivar: H.Ross</p><p class="liste-meta">Kjeldetilvising: NFS H. Ross 10-12, s.123.</p><p class="liste-meta">Stad i kjelda: Austad, Bygland, Setesdal, A-Agder</p></li></ul><h2><a href="/ballade/skippar_og_moy/">Skippar og møy</a> <small>TSB D426</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d426_027.html"><a href="/ballade/skippar_og_moy/variant5/">Variant 5</a><p class="liste-meta">År: udatert · Etter: Margit Borgje · Oppskrivar: H.Ross</p><p class="liste-meta">Kjeldetilvising: NFS H.Ross 4-7, s. 3-5-7-9-11-13.</p><p class="liste-meta">Stad i kjelda: vest i Moland, Fyresdal, Telemark</p></li></ul><h2><a href="/ballade/steinfinn_fefinnson/">Steinfinn Fefinnson</a> <small>TSB E147</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e147_001.html"><a href="/ballade/steinfinn_fefinnson/variant2/">Variant 2</a><p class="liste-meta">År: udatert · Etter: Hermo Dalen · Oppskrivar: H.Ross</p><p class="liste-meta">Kjeldetilvising: NFS H. Ross III, s. 37-41.</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul></div>
 
 </article>
 </main>
@@ -71,7 +94,7 @@
 </div>
 <!-- felles-kolofon:slutt -->
 <script src="/skript/inkluder.js"></script>
-<script defer="" src="/ballade/ballade.js?v=20261129-5"></script>
+<script defer="" src="/ballade/ballade.js?v=20261130-1"></script>
 </body>
 </html>
 

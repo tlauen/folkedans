@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/stilar/hovud.css">
-  <link rel="stylesheet" href="/ballade/ballade.css?v=20261129-4">
+  <link rel="stylesheet" href="/ballade/ballade.css?v=20261130-1">
 </head>
 <body>
   <!-- felles-topp:start -->
@@ -38,13 +38,36 @@
     <nav class="brodsmular" aria-label="Brødsmular"><ol id="brodsmular"><li><a href="/">Heim</a></li><li><a href="/ballade/">Balladearkivet</a></li><li><a href="/ballade/bendik_og_arolilja/">Bendik og Årolilja</a></li><li aria-current="page">Bendik og Årolilja</li></ol></nav>
     <article class="kort">
       <form class="ballade-sok" id="ballade-sok" role="search">
-        <label for="ballade-sporsmal">Søk etter balladetittel eller TSB-nummer</label>
-        <input type="search" id="ballade-sporsmal" name="q" placeholder="Til dømes Bendik eller A 047" autocomplete="off">
+        <label for="ballade-sporsmal">Søk i Balladearkivet</label>
+        <input type="search" id="ballade-sporsmal" name="q" placeholder="Tittel, verseline, omkvede eller TSB-nummer" autocomplete="off">
         <button type="submit">Søk</button>
       </form>
+      <details id="ballade-filter">
+        <summary>Avgrens søket</summary>
+        <div class="ballade-filterfelt">
+          <label>Søk i<select id="sok-felt" name="felt" form="ballade-sok">
+            <option value="alle">Alt: titlar, tekst og kjeldeopplysningar</option>
+            <option value="tittel">Titlar og TSB-nummer</option>
+            <option value="tekst">Balladetekstar og merknader</option>
+            <option value="omkvede">Merkt omkvede</option>
+          </select></label>
+          <label>Balladegruppe<select id="sok-gruppe" name="gruppe" form="ballade-sok"><option value="">Alle grupper</option>
+            <option value="A">Naturmytiske balladar (A)</option><option value="B">Legendeviser (B)</option>
+            <option value="C">Historiske balladar (C)</option><option value="D">Riddarballadar (D)</option>
+            <option value="E">Kjempe- og trollballadar (E)</option><option value="F">Skjemteballadar (F)</option>
+          </select></label>
+          <label>Fylke eller område<select id="sok-stad" name="stad" form="ballade-sok"><option value="">Alle stader</option></select></label>
+          <label>Oppskrivar eller innsamlar<select id="sok-samlar" name="samlar" form="ballade-sok"><option value="">Alle oppskrivarar</option></select></label>
+          <label>Tidsperiode<select id="sok-tid" name="tid" form="ballade-sok"><option value="">Alle periodar</option></select></label>
+        </div>
+        <p class="liste-meta">Stad følgjer geografiregisteret. Tidsfilteret brukar berre eintydige årstal og uttrykkjelege tiår; andre dateringar ligg under «Uavklart datering». Omkvedesøket omfattar berre omkvede som er merkte i kjelda.</p>
+        <button type="submit" form="ballade-sok">Bruk filter</button>
+      </details>
+      <p><a href="/ballade/" id="sok-nullstill" hidden>Nullstill søk og filter</a></p>
+      <noscript><p>Tekstsøk og samanlikning krev JavaScript. Du kan framleis lese tekstane og bruke alle registra nedanfor.</p></noscript>
       <p id="sok-status" role="status" aria-live="polite"></p>
       <section id="sok-resultat" hidden aria-label="Søkeresultat"></section>
-      <div id="ballade-lesar" class="ballade-tekst"><div class="ballade-rulle"><table>
+      <div id="ballade-lesar" class="ballade-tekst"><div class="ballade-oppskrift" data-bin="2134" data-tsb="D432"><div class="ballade-rulle"><table>
 
 <p>[BIN: 2134]<h1>Bendik og Årolilja</h1>
 Oppskrift <dato>1891</dato> av <samlar>Moltke Moe</samlar> etter <kjelde>Hæge Bjönnemyr</kjelde>, <stad>Mo, Telemark</stad> .<p>
@@ -54,7 +77,7 @@ Oppskrift <dato>1891</dato> av <samlar>Moltke Moe</samlar> etter <kjelde>Hæge B
 </td>
 </tr>
 </p></p></table></div><p><a name="sluttnote"><h2>Ekstra opplysninger</h2></a>Orig. ms. <signatur>NFS Moltke Moe 27, s. 37-38.</signatur> Overskrift <otittel>Af Bendiks vise</otittel> <br/><br/>Over oppskrifta står: (Hæge Bj. efter mor si) "Eg minnest ikkji mei hell bare seiste versi, å dæ æ når dei hevner att'e Bendiks dø"<br/>Over v. 2 står: Dette er Syv IV, nr. 26 (vers113). Joronn brugte snart den danske vises efterslæng, snart den norske: "Årolilja læti ho liv for elsko."<br/>Senere kom Hæge på fölg. vers af Bendiksvisen, som Hæge mener er den samme, som det forannævnte vers hörer til:<br/>Etter oppskrifta står: (Joronn sang med Bendikversen de to förste vers "Eg likje deg når eg sit'e sjå deg - som eg sat uti solskin bjarte;" (derimod ikke verset ore epti der dyp di kviste) ligeså verset "eg tikji hjartai i meg brenn'e, når eg ser dine tårine renn'e.)<br/>"Ho låg i "löyndelofti", Årolilja; å so minnest eg detti:<br/><br/>"Hvem som trør den löynlege stige (tostavels.)<br/>han skal misse sitt liv."<br/>Dæ va kunggen, som sa detti.<br/>
-</p><p class="ballade-geografi">Geografisk register: <a href="/ballade/geografi/telemark/">Telemark</a> / <a href="/ballade/geografi/telemark/mo/">MO</a></p><p class="ballade-personregister">Register: Oppskrivarar: <a href="/ballade/oppskrivarar/moltke_moe_617dde8f/">Moltke Moe</a> · Samlingar, bøker: <a href="/ballade/kjelder/nfs_m_moe_d3b7ca2d/">NFS – M. Moe</a> · Songarar: <a href="/ballade/songarar/haege_bjonnemyr_01db4440/">Hæge Bjönnemyr</a></p><p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a><a href="/ballade/arkiv/tekster_html/d/d432_003_fnote.html">Vis denne sida i historisk utgåve</a></p></div>
+</p></div><p class="ballade-referanse">Balladearkivet 1997 · BIN 2134 · TSB D432</p><p class="ballade-geografi">Geografisk register: <a href="/ballade/geografi/telemark/">Telemark</a> / <a href="/ballade/geografi/telemark/mo/">MO</a></p><p class="ballade-personregister">Register: Oppskrivarar: <a href="/ballade/oppskrivarar/moltke_moe_617dde8f/">Moltke Moe</a> · Samlingar, bøker: <a href="/ballade/kjelder/nfs_m_moe_d3b7ca2d/">NFS – M. Moe</a> · Songarar: <a href="/ballade/songarar/haege_bjonnemyr_01db4440/">Hæge Bjönnemyr</a></p><p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a><a href="/ballade/arkiv/tekster_html/d/d432_003_fnote.html">Vis denne sida i historisk utgåve</a></p></div>
     </article>
   </main>
   <!-- felles-kolofon:start -->
@@ -79,6 +102,6 @@ Oppskrift <dato>1891</dato> av <samlar>Moltke Moe</samlar> etter <kjelde>Hæge B
 </div>
 <!-- felles-kolofon:slutt -->
   <script src="/skript/inkluder.js"></script>
-  <script src="/ballade/ballade.js?v=20261129-5" defer></script>
+  <script src="/ballade/ballade.js?v=20261130-1" defer></script>
 </body>
 </html>

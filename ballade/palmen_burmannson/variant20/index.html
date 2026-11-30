@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/stilar/hovud.css">
-  <link rel="stylesheet" href="/ballade/ballade.css?v=20261129-4">
+  <link rel="stylesheet" href="/ballade/ballade.css?v=20261130-1">
 </head>
 <body>
   <!-- felles-topp:start -->
@@ -38,13 +38,36 @@
     <nav class="brodsmular" aria-label="Brødsmular"><ol id="brodsmular"><li><a href="/">Heim</a></li><li><a href="/ballade/">Balladearkivet</a></li><li><a href="/ballade/palmen_burmannson/">Palmen Burmannson</a></li><li aria-current="page">Palmen Burmannson</li></ol></nav>
     <article class="kort">
       <form class="ballade-sok" id="ballade-sok" role="search">
-        <label for="ballade-sporsmal">Søk etter balladetittel eller TSB-nummer</label>
-        <input type="search" id="ballade-sporsmal" name="q" placeholder="Til dømes Bendik eller A 047" autocomplete="off">
+        <label for="ballade-sporsmal">Søk i Balladearkivet</label>
+        <input type="search" id="ballade-sporsmal" name="q" placeholder="Tittel, verseline, omkvede eller TSB-nummer" autocomplete="off">
         <button type="submit">Søk</button>
       </form>
+      <details id="ballade-filter">
+        <summary>Avgrens søket</summary>
+        <div class="ballade-filterfelt">
+          <label>Søk i<select id="sok-felt" name="felt" form="ballade-sok">
+            <option value="alle">Alt: titlar, tekst og kjeldeopplysningar</option>
+            <option value="tittel">Titlar og TSB-nummer</option>
+            <option value="tekst">Balladetekstar og merknader</option>
+            <option value="omkvede">Merkt omkvede</option>
+          </select></label>
+          <label>Balladegruppe<select id="sok-gruppe" name="gruppe" form="ballade-sok"><option value="">Alle grupper</option>
+            <option value="A">Naturmytiske balladar (A)</option><option value="B">Legendeviser (B)</option>
+            <option value="C">Historiske balladar (C)</option><option value="D">Riddarballadar (D)</option>
+            <option value="E">Kjempe- og trollballadar (E)</option><option value="F">Skjemteballadar (F)</option>
+          </select></label>
+          <label>Fylke eller område<select id="sok-stad" name="stad" form="ballade-sok"><option value="">Alle stader</option></select></label>
+          <label>Oppskrivar eller innsamlar<select id="sok-samlar" name="samlar" form="ballade-sok"><option value="">Alle oppskrivarar</option></select></label>
+          <label>Tidsperiode<select id="sok-tid" name="tid" form="ballade-sok"><option value="">Alle periodar</option></select></label>
+        </div>
+        <p class="liste-meta">Stad følgjer geografiregisteret. Tidsfilteret brukar berre eintydige årstal og uttrykkjelege tiår; andre dateringar ligg under «Uavklart datering». Omkvedesøket omfattar berre omkvede som er merkte i kjelda.</p>
+        <button type="submit" form="ballade-sok">Bruk filter</button>
+      </details>
+      <p><a href="/ballade/" id="sok-nullstill" hidden>Nullstill søk og filter</a></p>
+      <noscript><p>Tekstsøk og samanlikning krev JavaScript. Du kan framleis lese tekstane og bruke alle registra nedanfor.</p></noscript>
       <p id="sok-status" role="status" aria-live="polite"></p>
       <section id="sok-resultat" hidden aria-label="Søkeresultat"></section>
-      <div id="ballade-lesar" class="ballade-tekst"><div class="ballade-rulle"><table>
+      <div id="ballade-lesar" class="ballade-tekst"><div class="ballade-oppskrift" data-bin="1556" data-tsb="D163"><div class="ballade-rulle"><table>
 
 <p>[BIN: 1556]<h1>Palmen Burmannson</h1>
 Oppskrift <dato>udatert</dato> av <samlar>M.B.Landstad</samlar> etter <kjelde></kjelde>, <stad>Telemark</stad> .<p>
@@ -73,7 +96,7 @@ Oppskrift <dato>udatert</dato> av <samlar>M.B.Landstad</samlar> etter <kjelde></
 </td>
 </tr>
 </p></p></table></div><p><a name="sluttnote"><h2>Ekstra opplysninger</h2></a>Orig. ms. <signatur>NFS M.B.Landstad 13, s. 41ff</signatur> Overskrift <otittel>Palmer Burmandsson</otittel> <br/>Under overskrifta staar: (skal have været trykt).<br/><br/><br/>Merknader: Merknad til Palmer i overskrifta: Udtales ogsaa Palmen. Visen synes ikke at være fuldstændig. Hans Reise til Ne Landi synes at have havt en anden hensigt, end at bortføre Ingeborg, men den melder ikke videre derom, end at hans Morbroder bad ham vende om igjen.<br/>Videre staar: Om Digteren har tænkt paa en Søn af den Burmand som<br/>kæmpede mod Olger Danske skal man lade være usagt. "Burmand falder<br/>i Folden ud" Nu maa den stærke Kæmpe finde sig i at man opkalder stude efter ham.<br/>Merknader: I str. 4,3 staar Hofdreng og Hofdrengjine. Til fæhyring i str. 5,3 staar: Fæ-kyring: Qvægvogter, Hyrde, heder heller paa thellem. Juring, som formodentlig er samme Ord, idet "Ky" er bleven til "Ju". Str. 5,4: til ottor staar ut af- (utette?). Merknad til Smaadreng i str. 12: Smaadrengen var vel ingen anden end den liden Fæhyring som vilde skuffe Ingeborg,<br/>og foranledige hende til at reise Palmer imøde i den Tanke at det var hendes Fader og Festmand Olaf. Det fortjener at bemærke at Navnerne i disse Kæmpeviser ere ( for de meste) aldeles norske. Str. 13,4: Høy hel Haand, skal maaskee være "Hauk hel Hund" eller, te " hot hel Hand". Str. 15,2 etter Skaam staar Vande. Merknad til str.17: Et foregivende hvorved hun rimeligviis haabede at blive den paatrængende Beiler kvid.<br/><br/>I tillegg til desse Strofene som alt er skrivne ned, staar det ei mengd Strofer rundt om i Margen paa baae Sider. Eg har prøvd aa skrive dei ned i den Rekkefølge dei staar. Ved sida av str. 1-2 staar desse 7 Strofene:<br/><br/>Dæ va tilegt om Maandags Morgon<br/>daa Klerkjen han gjæl uti Engje<br/>dæ va <namn>Palmen Burmandsson</namn> <br/>han klæder sæg for sine Sengje.<br/> <refreng>- Uti Rind Øi -</refreng> <br/><br/>Dæ va <namn>P(almen) B(urmandsson)</namn> <br/>han klæder seg for sin Seng<br/>saa gjeng han i Høiunloft<br/>for sine Hofm(end) ind.<br/><br/>Her site de alle mine gode Hofmend<br/>de drikke Mjød af Skaalir<br/>hev de einki set noko vene Viv<br/>saa vide de om Landi hev fari.<br/><br/>Med <namn>Lunde</namn> Kyrkje i <namn>Skaane</namn> <br/>etc.<br/><br/>Han tok paa sæg den røde Guldkros1)<br/>aa Gulli turt han inkje laane<br/>saa rei en sæg te <namn>Sællands</namn> By2)<br/>i Hallen her utta fe <namn>Skaane</namn> 3).<br/>1): sprette Guldkr(ossen) for sit Bryst<br/>2): tek han Vegin fra Ladholms By<br/>3): om Hallen og ind til Skaane<br/><br/>Og det var <namn>P(almen) B(urmandsson)</namn> <br/>han ville einki atte vende<br/>saa gjester han Bisp sin Moibr(or)<br/>han ha einki skjyllare Frende.<br/><br/>Høyrer du <namn>P(almen) B(urmandsson)</namn> <br/>du vender din Gangar omkring<br/>her er saa sterke Vakter for <namn>Ingeborgs</namn> Gar<br/>du kjæm aller livande ind.<br/><br/>Ved sida av strofene 8-12 står desse strofene:<br/><br/>Han rængde ein Guldring af sin Arm<br/>han sagde Fæhyring saa ung<br/>hossi stænde dæ te i Fru <namn>I(ngeborgs)</namn> Gaard<br/>han væge vel femten Pund.<br/><br/>Mæ <namn>Sællands</namn> By4) uti <namn>Skaane</namn> <br/>der messar dei Klerkane5) ni<br/>aa møt der idag6) <namn>P(almen) Burmandson</namn> <br/>saa seer du dit veve Viv7).<br/>4: Lende Kj(yrkje)<br/>5: Bispane<br/>6: er daa P(almen) med Kyrkja<br/>7: ei Brur saa bold<br/><br/>Mæ <namn>S(ællands)</namn> By uti <namn>Skaane</namn> <br/>der messar dei Klerkane tolv<br/>aa møt der idag <namn>P(almen) B(urmandson)</namn> <br/>no stænde ho Brur saa bold.<br/><br/>Dæ va Frua <namn>I(ngeborg)</namn> <br/>ho skulle af Gare rie<br/>aa <namn>P(almen)</namn> han tok i Beygsel aa Tygyl<br/>aa ba ho ville holle aa bie.<br/><br/>Dæ va Fr(ua) <namn>I(ngeborg)</namn> <br/>ho glaaper seg burt i Leiti<br/>no seer eg min sæle Faeren<br/>han kjæme fraa Krigen heim.<br/><br/>Enki er det min sæle F(aeren)<br/>som eg ser burt i leite rie<br/>men det er <namn>P(almen) B(urmand)s(on)</namn> <br/>han vil meg slet enki svike.<br/><br/>Ved sida av strofene 16-20 står:<br/><br/>Aa dæ va <namn>P(almen) B(urmandson)</namn> <br/>han ha sæg ein Gangar saa sprek<br/>han lyfte henar saa lysteleg<br/>uppaa sin Gangare spak8).<br/>8) bak<br/><br/>Han rei igjennom den grøne Lund<br/>aa gjennem de grøne Enge<br/>aa enddaa kom han te sin Moders Gaar<br/>for Folkje dei gjæk ti sengje.<br/><br/>Aa Sengjene var no reide<br/>aa Rettine dei va sette<br/>aa godt va dæ sova i <namn>I(ngeborgs)</namn> Fang<br/>kom dæ inkje ana ette.<br/><br/>Aa no vi me burt aa læggje kon<br/>aa Drengjene dei sko vaka<br/>aa ingjen sko no vækkje kon<br/>før dei heyrer Brynjune brakar.<br/><br/>Aa sæt dei no mine Hestar<br/>aa sæt dei no væl uti9) Hagar<br/>aa gleym no inkje <namn>I(ngeborgs)</namn> Brureklær<br/>som hæg upi høge Loftssvalar.<br/>9) su<br/><br/>Til sist står desse strofene:<br/><br/>Aa dæ va <namn>Olaf</namn> henars Fæstarmand<br/>han kom sæg rians i Gaar<br/>ute sto <namn>Palmen</namn> Systarne tvo<br/>aa dei va sveipt i Maar.<br/><br/>Høyrer dei <namn>P(almen)</namn> Systarne tvo<br/>hot æg spyre dæg<br/>hæv dei inkje seet <namn>P(almen)</namn> din Bror<br/>alt mæ si Fæstarmøy.<br/><br/>Te svara etc.<br/><br/>De va <namn>P(almen) B(urmandson)</namn> <br/>han hoggje den fyste Flok<br/>daa hoggje han <namn>I(ngeborgs)</namn> Brøane sjau<br/>aa alle ha gule Lok.<br/><br/>Aa dæ va <namn>P(almen) B(urmandson)</namn> <br/>han hoggje den andre Skare<br/>daa hoggje han <namn>Olaf</namn> henars Fæstarmand<br/>aa <namn>Olaf</namn> henars sæele Far.<br/><br/>Aa høyre du <namn>P(almen) B(urmandson)</namn> <br/>du maa vel stille dit Svær<br/>no hoggje du Kongjen min Far<br/>aa bære saa va han værd.<br/><br/>Aa dæ va <namn>P(almen) B(urmandson)</namn> <br/>den Ti han nævnet var<br/>det vil jeg for Sanning seje<br/>daa fæk han sit dødelege Saar.<br/><br/>Dæ va <namn>P(almen) B(urmandson)</namn> <br/>han døde for Hanen gol<br/>aa dæ va Fruga <namn>I(ngeborg)</namn> <br/>ho døde før uprandt Sol.<br/>
-</p><p class="ballade-geografi">Geografisk register: <a href="/ballade/geografi/telemark/">Telemark</a> / <a href="/ballade/geografi/telemark/utan_naerare_stad/">Utan nærare stad</a></p><p class="ballade-personregister">Register: Oppskrivarar: <a href="/ballade/oppskrivarar/m_b_landstad_420c89be/">M.B.Landstad</a> · Samlingar, bøker: <a href="/ballade/kjelder/nfs_m_b_landstad_e0fca082/">NFS – M. B. Landstad</a> · Songarar: <a href="/ballade/songarar/ikkje_oppgitt_46b9bee2/">Ikkje oppgitt</a></p><p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a><a href="/ballade/arkiv/tekster_html/d/d163_001_fnote.html">Vis denne sida i historisk utgåve</a></p></div>
+</p></div><p class="ballade-referanse">Balladearkivet 1997 · BIN 1556 · TSB D163</p><p class="ballade-geografi">Geografisk register: <a href="/ballade/geografi/telemark/">Telemark</a> / <a href="/ballade/geografi/telemark/utan_naerare_stad/">Utan nærare stad</a></p><p class="ballade-personregister">Register: Oppskrivarar: <a href="/ballade/oppskrivarar/m_b_landstad_420c89be/">M.B.Landstad</a> · Samlingar, bøker: <a href="/ballade/kjelder/nfs_m_b_landstad_e0fca082/">NFS – M. B. Landstad</a> · Songarar: <a href="/ballade/songarar/ikkje_oppgitt_46b9bee2/">Ikkje oppgitt</a></p><p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a><a href="/ballade/arkiv/tekster_html/d/d163_001_fnote.html">Vis denne sida i historisk utgåve</a></p></div>
     </article>
   </main>
   <!-- felles-kolofon:start -->
@@ -98,6 +121,6 @@ Oppskrift <dato>udatert</dato> av <samlar>M.B.Landstad</samlar> etter <kjelde></
 </div>
 <!-- felles-kolofon:slutt -->
   <script src="/skript/inkluder.js"></script>
-  <script src="/ballade/ballade.js?v=20261129-5" defer></script>
+  <script src="/ballade/ballade.js?v=20261130-1" defer></script>
 </body>
 </html>

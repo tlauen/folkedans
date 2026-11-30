@@ -161,7 +161,7 @@ test('Balladetekst lastar ikkje søkedata før eit søk; feil kan prøvast igjen
     d.window.fetch = async url => {
       requests.push(new URL(url).pathname);
       if (fail) return {ok:false};
-      return {ok:true,json:async()=>JSON.parse(read('ballade/sok-titlar.json'))};
+      return {ok:true,json:async()=>JSON.parse(read('ballade/sok-oppskrifter.json'))};
     };
     script(d.window, 'ballade/ballade.js'); await tick();
     assert.equal(requests.length, 0);
@@ -173,7 +173,7 @@ test('Balladetekst lastar ikkje søkedata før eit søk; feil kan prøvast igjen
     fail = false; submit();
     await until(() => d.window.document.querySelector('#sok-resultat a'));
     assert(d.window.document.querySelector('#sok-resultat').textContent.includes('Agnete'));
-    assert(requests.every(url => url === '/ballade/sok-titlar.json'));
+    assert(requests.every(url => url === '/ballade/sok-oppskrifter.json'));
   } finally { d.window.close(); }
 });
 
@@ -219,5 +219,21 @@ test('Alle seks tidlegare namnlause balladar har titlar, variantlister og regist
       } finally { page.window.close(); }
     }
     assert(!fs.existsSync(path.join(root,'ballade','_'+extra.code)));
+  }
+});
+
+
+test('TSB- og BIN-prefiks fungerer i tittelsøket og får rett oppskrift', async () => {
+  const row = JSON.parse(read('ballade/sok-oppskrifter.json')).find(row => row.bin === '0001');
+  for (const query of ['BIN 0001', 'BIN: 1', 'TSB: A 004', 'A 004']) {
+    const d = dom(read('ballade/index.html'), '/ballade/?felt=tittel&q=' + encodeURIComponent(query));
+    try {
+      d.window.fetch = async () => ({ok:true,json:async()=>[row]});
+      script(d.window, 'ballade/ballade.js');
+      await until(() => d.window.document.querySelector('.ballade-resultat > li > a'));
+      const a = d.window.document.querySelector('.ballade-resultat > li > a');
+      assert.equal(new URL(a.href).pathname, row.url, query);
+      assert(d.window.document.querySelector('#sok-status').textContent.startsWith('1 av 1'), query);
+    } finally { d.window.close(); }
   }
 });

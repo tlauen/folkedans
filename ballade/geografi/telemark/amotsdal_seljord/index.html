@@ -10,7 +10,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&amp;display=swap" rel="stylesheet"/>
 <link href="/stilar/hovud.css" rel="stylesheet"/>
-<link href="/ballade/ballade.css?v=20261129-4" rel="stylesheet"/>
+<link href="/ballade/ballade.css?v=20261130-1" rel="stylesheet"/>
 </head>
 <body>
 <!-- felles-topp:start -->
@@ -39,10 +39,33 @@
 <nav aria-label="Brødsmular" class="brodsmular"><ol id="brodsmular"><li><a href="/">Heim</a></li><li><a href="/ballade/">Balladearkivet</a></li><li><a href="/ballade/geografi/">Geografisk register</a></li><li><a href="/ballade/geografi/telemark/">Telemark</a></li><li aria-current="page">Åmotsdal, Seljord</li></ol></nav>
 <article class="kort">
 <form class="ballade-sok" id="ballade-sok" role="search">
-<label for="ballade-sporsmal">Søk etter balladetittel eller TSB-nummer</label>
-<input autocomplete="off" id="ballade-sporsmal" name="q" placeholder="Til dømes Bendik eller A 047" type="search"/>
+<label for="ballade-sporsmal">Søk i Balladearkivet</label>
+<input autocomplete="off" id="ballade-sporsmal" name="q" placeholder="Tittel, verseline, omkvede eller TSB-nummer" type="search"/>
 <button type="submit">Søk</button>
 </form>
+<details id="ballade-filter">
+<summary>Avgrens søket</summary>
+<div class="ballade-filterfelt">
+<label>Søk i<select form="ballade-sok" id="sok-felt" name="felt">
+<option value="alle">Alt: titlar, tekst og kjeldeopplysningar</option>
+<option value="tittel">Titlar og TSB-nummer</option>
+<option value="tekst">Balladetekstar og merknader</option>
+<option value="omkvede">Merkt omkvede</option>
+</select></label>
+<label>Balladegruppe<select form="ballade-sok" id="sok-gruppe" name="gruppe"><option value="">Alle grupper</option>
+<option value="A">Naturmytiske balladar (A)</option><option value="B">Legendeviser (B)</option>
+<option value="C">Historiske balladar (C)</option><option value="D">Riddarballadar (D)</option>
+<option value="E">Kjempe- og trollballadar (E)</option><option value="F">Skjemteballadar (F)</option>
+</select></label>
+<label>Fylke eller område<select form="ballade-sok" id="sok-stad" name="stad"><option value="">Alle stader</option></select></label>
+<label>Oppskrivar eller innsamlar<select form="ballade-sok" id="sok-samlar" name="samlar"><option value="">Alle oppskrivarar</option></select></label>
+<label>Tidsperiode<select form="ballade-sok" id="sok-tid" name="tid"><option value="">Alle periodar</option></select></label>
+</div>
+<p class="liste-meta">Stad følgjer geografiregisteret. Tidsfilteret brukar berre eintydige årstal og uttrykkjelege tiår; andre dateringar ligg under «Uavklart datering». Omkvedesøket omfattar berre omkvede som er merkte i kjelda.</p>
+<button form="ballade-sok" type="submit">Bruk filter</button>
+</details>
+<p><a hidden="" href="/ballade/" id="sok-nullstill">Nullstill søk og filter</a></p>
+<noscript><p>Tekstsøk og samanlikning krev JavaScript. Du kan framleis lese tekstane og bruke alle registra nedanfor.</p></noscript>
 <p aria-live="polite" id="sok-status" role="status"></p>
 <section aria-label="Søkeresultat" hidden="" id="sok-resultat"></section>
 <div class="ballade-tekst geografi-register" id="ballade-lesar"><h1>Åmotsdal, Seljord</h1><p><a href="/ballade/geografi/telemark/">Telemark</a> · 15 oppskrifter · 12 balladetypar.</p><p>Stadtekstane frå kjelda er viste under kvar oppskrift. Stavemåtar og teiknsetjing kan vere samordna i overskrifta.</p><h2><a href="/ballade/den_farlege_moya/">Den farlege møya</a> <small>TSB E064</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e064_064.html"><a href="/ballade/den_farlege_moya/variant62/">Variant 62</a><p class="liste-meta">År: 1917 · Etter: Anne Svinom · Oppskrivar: Rikard Berge</p><p class="liste-meta">Stad i kjelda: Åmotsdal, Seljord, Telemark</p></li></ul><h2><a href="/ballade/den_vonde_stjukmori/">Den vonde stjukmori</a> <small>TSB A068</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a068_029.html"><a href="/ballade/den_vonde_stjukmori/variant6/">Variant 6</a><p class="liste-meta">År: 1878 · Etter: Gonild Løkkjinne · Oppskrivar: Moltke Moe</p><p class="liste-meta">Stad i kjelda: Åmotsdal, Seljord, Telemark</p></li><li data-oppskrift="tekster_html/a/a068_067.html"><a href="/ballade/den_vonde_stjukmori/variant31/">Variant 31</a><p class="liste-meta">År: 1917 · Etter: Else Dale · Oppskrivar: Rikard Berge</p><p class="liste-meta">Stad i kjelda: Åmotsdal, Seljord, Telemark</p></li></ul><h2><a href="/ballade/draugen/">Draugen</a> <small>TSB A069</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a069_003.html"><a href="/ballade/draugen/variant1/">Variant 1</a><p class="liste-meta">År: 1878 · Etter: Gonild Løkkjinne · Oppskrivar: Moltke Moe</p><p class="liste-meta">Stad i kjelda: Åmotsdal, Seljord, Telemark</p></li><li data-oppskrift="tekster_html/a/a069_025.html"><a href="/ballade/draugen/variant15/">Variant 15</a><p class="liste-meta">År: 1917 · Etter: Else Dale · Oppskrivar: Rikard Berge</p><p class="liste-meta">Stad i kjelda: Åmotsdal, Seljord, Telemark</p></li></ul><h2><a href="/ballade/draumkvedet/">Draumkvedet</a> <small>TSB B031</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/b/b031_021.html"><a href="/ballade/draumkvedet/variant50/">Variant 50</a><p class="liste-meta">År: 1853 · Etter: Krestens(e) Eivindsdotter Trae · Oppskrivar: Olea Cröger</p><p class="liste-meta">Stad i kjelda: Åmotsdal, Seljord, Telemark</p></li></ul><h2><a href="/ballade/grisilla_doyr_grisilla_og_riddeval/">Grisilla døyr.  Grisilla og Riddeval</a> <small>TSB D288</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d288_007.html"><a href="/ballade/grisilla_doyr_grisilla_og_riddeval/variant3/">Variant 3</a><p class="liste-meta">År: udatert · Etter: Birgit Halvorsdatter Veus · Oppskrivar: Sophus Bugge</p><p class="liste-meta">Stad i kjelda: Åmotsdal, Seljord, Telemark</p></li><li data-oppskrift="tekster_html/d/d288_013.html"><a href="/ballade/grisilla_doyr_grisilla_og_riddeval/variant4/">Variant 4</a><p class="liste-meta">År: udatert · Etter: Birgit Halvorsdatter Veus · Oppskrivar: G.O.Greve</p><p class="liste-meta">Stad i kjelda: Åmotsdal, Seljord, Telemark</p></li></ul><h2><a href="/ballade/kong_endel/">Kong Endel</a> <small>TSB D397</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d397_008.html"><a href="/ballade/kong_endel/variant8/">Variant 8</a><p class="liste-meta">År: udatert · Etter: Else Li · Oppskrivar: S.Bugge</p><p class="liste-meta">Stad i kjelda: Åmotsdal, Seljord, Telemark</p></li></ul><h2><a href="/ballade/krist_gjev_eg_var_der_soli_renn/">Krist gjev eg var der soli renn</a> <small>TSB D069</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d069_026.html"><a href="/ballade/krist_gjev_eg_var_der_soli_renn/variant22/">Variant 22</a><p class="liste-meta">År: 1917 · Etter: Jon Sollid · Oppskrivar: Rikard Berge</p><p class="liste-meta">Stad i kjelda: Åmotsdal, Seljord, Telemark</p></li></ul><h2><a href="/ballade/rikeball_og_gudbjorg/">Rikeball og Gudbjørg</a> <small>TSB A041</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a041_084.html"><a href="/ballade/rikeball_og_gudbjorg/variant65/">Variant 65</a><p class="liste-meta">År: 1917 · Etter: Anne Svinom · Oppskrivar: Rikard Berge</p><p class="liste-meta">Stad i kjelda: Åmotsdal, Seljord, Telemark</p></li></ul><h2><a href="/ballade/roland_og_magnus_kongjen/">Roland og Magnus kongjen</a> <small>TSB E029</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e029_042.html"><a href="/ballade/roland_og_magnus_kongjen/variant46/">Variant 46</a><p class="liste-meta">År: 1917 · Etter: Anne Svinom · Oppskrivar: Rikard Berge</p><p class="liste-meta">Stad i kjelda: Åmotsdal, Seljord, Telemark</p></li></ul><h2><a href="/ballade/sigurd_svein/">Sigurd Svein</a> <small>TSB E050</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e050_007.html"><a href="/ballade/sigurd_svein/variant14/">Variant 14</a><p class="liste-meta">År: udatert · Etter: Birgjit Halvorsdatter Veus · Oppskrivar: S.Bugge</p><p class="liste-meta">Stad i kjelda: Åmotsdal, Seljord, Telemark</p></li></ul><h2><a href="/ballade/skippar_og_moy/">Skippar og møy</a> <small>TSB D426</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d426_045.html"><a href="/ballade/skippar_og_moy/variant66/">Variant 66</a><p class="liste-meta">År: 1917 · Etter: Jon Sollid · Oppskrivar: Rikard Berge</p><p class="liste-meta">Stad i kjelda: Åmotsdal, Seljord, Telemark</p></li></ul><h2><a href="/ballade/asmund_fregdegjeva/">Åsmund Fregdegjeva</a> <small>TSB E145</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e145_026.html"><a href="/ballade/asmund_fregdegjeva/variant71/">Variant 71</a><p class="liste-meta">År: 1917 · Etter: Anne Svinom · Oppskrivar: Rikard Berge</p><p class="liste-meta">Stad i kjelda: Åmotsdal, Seljord, Telemark</p></li></ul></div>
@@ -71,7 +94,7 @@
 </div>
 <!-- felles-kolofon:slutt -->
 <script src="/skript/inkluder.js"></script>
-<script defer="" src="/ballade/ballade.js?v=20261129-5"></script>
+<script defer="" src="/ballade/ballade.js?v=20261130-1"></script>
 </body>
 </html>
 

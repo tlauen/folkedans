@@ -10,7 +10,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&amp;display=swap" rel="stylesheet"/>
 <link href="/stilar/hovud.css" rel="stylesheet"/>
-<link href="/ballade/ballade.css?v=20261129-4" rel="stylesheet"/>
+<link href="/ballade/ballade.css?v=20261130-1" rel="stylesheet"/>
 </head>
 <body>
 <!-- felles-topp:start -->
@@ -39,10 +39,33 @@
 <nav aria-label="Brødsmular" class="brodsmular"><ol id="brodsmular"><li><a href="/">Heim</a></li><li><a href="/ballade/">Balladearkivet</a></li><li><a href="/ballade/songarar/">Songarar og tradisjonsberarar</a></li><li aria-current="page">Gro Sjåheim</li></ol></nav>
 <article class="kort">
 <form class="ballade-sok" id="ballade-sok" role="search">
-<label for="ballade-sporsmal">Søk etter balladetittel eller TSB-nummer</label>
-<input autocomplete="off" id="ballade-sporsmal" name="q" placeholder="Til dømes Bendik eller A 047" type="search"/>
+<label for="ballade-sporsmal">Søk i Balladearkivet</label>
+<input autocomplete="off" id="ballade-sporsmal" name="q" placeholder="Tittel, verseline, omkvede eller TSB-nummer" type="search"/>
 <button type="submit">Søk</button>
 </form>
+<details id="ballade-filter">
+<summary>Avgrens søket</summary>
+<div class="ballade-filterfelt">
+<label>Søk i<select form="ballade-sok" id="sok-felt" name="felt">
+<option value="alle">Alt: titlar, tekst og kjeldeopplysningar</option>
+<option value="tittel">Titlar og TSB-nummer</option>
+<option value="tekst">Balladetekstar og merknader</option>
+<option value="omkvede">Merkt omkvede</option>
+</select></label>
+<label>Balladegruppe<select form="ballade-sok" id="sok-gruppe" name="gruppe"><option value="">Alle grupper</option>
+<option value="A">Naturmytiske balladar (A)</option><option value="B">Legendeviser (B)</option>
+<option value="C">Historiske balladar (C)</option><option value="D">Riddarballadar (D)</option>
+<option value="E">Kjempe- og trollballadar (E)</option><option value="F">Skjemteballadar (F)</option>
+</select></label>
+<label>Fylke eller område<select form="ballade-sok" id="sok-stad" name="stad"><option value="">Alle stader</option></select></label>
+<label>Oppskrivar eller innsamlar<select form="ballade-sok" id="sok-samlar" name="samlar"><option value="">Alle oppskrivarar</option></select></label>
+<label>Tidsperiode<select form="ballade-sok" id="sok-tid" name="tid"><option value="">Alle periodar</option></select></label>
+</div>
+<p class="liste-meta">Stad følgjer geografiregisteret. Tidsfilteret brukar berre eintydige årstal og uttrykkjelege tiår; andre dateringar ligg under «Uavklart datering». Omkvedesøket omfattar berre omkvede som er merkte i kjelda.</p>
+<button form="ballade-sok" type="submit">Bruk filter</button>
+</details>
+<p><a hidden="" href="/ballade/" id="sok-nullstill">Nullstill søk og filter</a></p>
+<noscript><p>Tekstsøk og samanlikning krev JavaScript. Du kan framleis lese tekstane og bruke alle registra nedanfor.</p></noscript>
 <p aria-live="polite" id="sok-status" role="status"></p>
 <section aria-label="Søkeresultat" hidden="" id="sok-resultat"></section>
 <div class="ballade-tekst geografi-register" id="ballade-lesar"><h1>Gro Sjåheim</h1><p>8 oppskrifter. Dei opphavlege opplysningane står under kvar variant.</p><h2><a href="/ballade/alv_ligg_sjuk/">Alv ligg sjuk</a> <small>TSB D284</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d284_003.html"><a href="/ballade/alv_ligg_sjuk/variant7/">Variant 7</a><p class="liste-meta">År: 1890 · Etter: Gro Sjåheim · Oppskrivar: Moltke Moe</p><p class="liste-meta">Kjeldetilvising: NFS Moltke Moe 25, s.34-36</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul><h2><a href="/ballade/bendik_og_arolilja/">Bendik og Årolilja</a> <small>TSB D432</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d432_036.html"><a href="/ballade/bendik_og_arolilja/variant42/">Variant 42</a><p class="liste-meta">År: 1889 · Etter: Gro Sjåheim · Oppskrivar: Moltke Moe</p><p class="liste-meta">Kjeldetilvising: NFS Moltke Moe, 25, s. 5.</p><p class="liste-meta">Stad i kjelda: Åsgrend i Mo, Telemark</p></li></ul><h2><a href="/ballade/dalebu_jonson/">Dalebu Jonson</a> <small>TSB D061</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d061_002.html"><a href="/ballade/dalebu_jonson/variant23/">Variant 23</a><p class="liste-meta">År: 1889 · Etter: Gro Sjåheim · Oppskrivar: Moltke Moe</p><p class="liste-meta">Kjeldetilvising: NFS M.Moe 25, s. 4f.</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul><h2><a href="/ballade/dei_to_sostre/">Dei to søstre</a> <small>TSB A038</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a038_052.html"><a href="/ballade/dei_to_sostre/variant41/">Variant 41</a><p class="liste-meta">År: 1890 · Etter: Gro Sjåheim · Oppskrivar: Moltke Moe</p><p class="liste-meta">Kjeldetilvising: NFS M.Moe 25,36-38</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul><h2><a href="/ballade/draumkvedet/">Draumkvedet</a> <small>TSB B031</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/b/b031_005.html"><a href="/ballade/draumkvedet/variant41/">Variant 41</a><p class="liste-meta">År: 1890 · Etter: Gro Sjåheim · Oppskrivar: Moltke Moe</p><p class="liste-meta">Kjeldetilvising: NFS M. Moe 25, s. 168.</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li><li data-oppskrift="tekster_html/b/b031_014.html"><a href="/ballade/draumkvedet/variant43/">Variant 43</a><p class="liste-meta">År: 1890 · Etter: Gro Sjåheim · Oppskrivar: Moltke Moe</p><p class="liste-meta">Kjeldetilvising: NFS M.Moe 25, s. 168.</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul><h2><a href="/ballade/kong_valdemar_og_hans_syster/">Kong Valdemar og hans syster</a> <small>TSB D346</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d346_005.html"><a href="/ballade/kong_valdemar_og_hans_syster/variant1/">Variant 1</a><p class="liste-meta">År: 1889 · Etter: Gro Sjåheim · Oppskrivar: Moltke Moe</p><p class="liste-meta">Kjeldetilvising: NFS Moltke Moe 25, s. 5-12</p><p class="liste-meta">Stad i kjelda: Åsgrend, Mo, Telemark</p></li></ul><h2><a href="/ballade/rosengard_og_venelita/">Rosengård og Venelita</a> <small>TSB D046</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d046_008.html"><a href="/ballade/rosengard_og_venelita/variant4/">Variant 4</a><p class="liste-meta">År: 1890 · Etter: Gro Sjåheim · Oppskrivar: Moltke Moe</p><p class="liste-meta">Kjeldetilvising: NFS Moltke Moe 25, s. 39-42.</p><p class="liste-meta">Stad i kjelda: Mo, Telemark</p></li></ul></div>
@@ -71,7 +94,7 @@
 </div>
 <!-- felles-kolofon:slutt -->
 <script src="/skript/inkluder.js"></script>
-<script defer="" src="/ballade/ballade.js?v=20261129-5"></script>
+<script defer="" src="/ballade/ballade.js?v=20261130-1"></script>
 </body>
 </html>
 

@@ -10,7 +10,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&amp;display=swap" rel="stylesheet"/>
 <link href="/stilar/hovud.css" rel="stylesheet"/>
-<link href="/ballade/ballade.css?v=20261129-4" rel="stylesheet"/>
+<link href="/ballade/ballade.css?v=20261130-1" rel="stylesheet"/>
 </head>
 <body>
 <!-- felles-topp:start -->
@@ -39,10 +39,33 @@
 <nav aria-label="Brødsmular" class="brodsmular"><ol id="brodsmular"><li><a href="/">Heim</a></li><li><a href="/ballade/">Balladearkivet</a></li><li><a href="/ballade/songarar/">Songarar og tradisjonsberarar</a></li><li aria-current="page">Olav Glosimot</li></ol></nav>
 <article class="kort">
 <form class="ballade-sok" id="ballade-sok" role="search">
-<label for="ballade-sporsmal">Søk etter balladetittel eller TSB-nummer</label>
-<input autocomplete="off" id="ballade-sporsmal" name="q" placeholder="Til dømes Bendik eller A 047" type="search"/>
+<label for="ballade-sporsmal">Søk i Balladearkivet</label>
+<input autocomplete="off" id="ballade-sporsmal" name="q" placeholder="Tittel, verseline, omkvede eller TSB-nummer" type="search"/>
 <button type="submit">Søk</button>
 </form>
+<details id="ballade-filter">
+<summary>Avgrens søket</summary>
+<div class="ballade-filterfelt">
+<label>Søk i<select form="ballade-sok" id="sok-felt" name="felt">
+<option value="alle">Alt: titlar, tekst og kjeldeopplysningar</option>
+<option value="tittel">Titlar og TSB-nummer</option>
+<option value="tekst">Balladetekstar og merknader</option>
+<option value="omkvede">Merkt omkvede</option>
+</select></label>
+<label>Balladegruppe<select form="ballade-sok" id="sok-gruppe" name="gruppe"><option value="">Alle grupper</option>
+<option value="A">Naturmytiske balladar (A)</option><option value="B">Legendeviser (B)</option>
+<option value="C">Historiske balladar (C)</option><option value="D">Riddarballadar (D)</option>
+<option value="E">Kjempe- og trollballadar (E)</option><option value="F">Skjemteballadar (F)</option>
+</select></label>
+<label>Fylke eller område<select form="ballade-sok" id="sok-stad" name="stad"><option value="">Alle stader</option></select></label>
+<label>Oppskrivar eller innsamlar<select form="ballade-sok" id="sok-samlar" name="samlar"><option value="">Alle oppskrivarar</option></select></label>
+<label>Tidsperiode<select form="ballade-sok" id="sok-tid" name="tid"><option value="">Alle periodar</option></select></label>
+</div>
+<p class="liste-meta">Stad følgjer geografiregisteret. Tidsfilteret brukar berre eintydige årstal og uttrykkjelege tiår; andre dateringar ligg under «Uavklart datering». Omkvedesøket omfattar berre omkvede som er merkte i kjelda.</p>
+<button form="ballade-sok" type="submit">Bruk filter</button>
+</details>
+<p><a hidden="" href="/ballade/" id="sok-nullstill">Nullstill søk og filter</a></p>
+<noscript><p>Tekstsøk og samanlikning krev JavaScript. Du kan framleis lese tekstane og bruke alle registra nedanfor.</p></noscript>
 <p aria-live="polite" id="sok-status" role="status"></p>
 <section aria-label="Søkeresultat" hidden="" id="sok-resultat"></section>
 <div class="ballade-tekst geografi-register" id="ballade-lesar"><h1>Olav Glosimot</h1><p>11 oppskrifter. Dei opphavlege opplysningane står under kvar variant.</p><h2><a href="/ballade/dei_to_sostre/">Dei to søstre</a> <small>TSB A038</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a038_090.html"><a href="/ballade/dei_to_sostre/variant2/">Variant 2</a><p class="liste-meta">År: 1840-åra · Etter: Olav Glosimot · Oppskrivar: Olav Grasberg</p><p class="liste-meta">Kjeldetilvising: UBO ms.fol.1803 g (A), s.8-13 i Landstads samlingar</p><p class="liste-meta">Stad i kjelda: Seljord, Telemark</p></li></ul><h2><a href="/ballade/gjodalin_stikk_herre_per/">Gjødalin stikk Herre Per</a> <small>TSB D169</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d169_006.html"><a href="/ballade/gjodalin_stikk_herre_per/variant3/">Variant 3</a><p class="liste-meta">År: 1840-årene · Etter: Olav Glosimot · Oppskrivar: M. B. Landstad</p><p class="liste-meta">Kjeldetilvising: UBO fol. 1803 c, 7-10</p><p class="liste-meta">Stad i kjelda: Seljord, Telemark</p></li></ul><h2><a href="/ballade/haugebonden/">Haugebonden</a> <small>TSB A073</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a073_002.html"><a href="/ballade/haugebonden/variant78/">Variant 78</a><p class="liste-meta">År: 1840-åra · Etter: Olav Glosimot · Oppskrivar: Olea Crøger</p><p class="liste-meta">Kjeldetilvising: UBO No. Musikksaml. eske 203, ms. III.</p><p class="liste-meta">Stad i kjelda: Seljord, Telemark</p></li><li data-oppskrift="tekster_html/a/a073_004.html"><a href="/ballade/haugebonden/variant79/">Variant 79</a><p class="liste-meta">År: 1840-åra · Etter: Olav Glosimot · Oppskrivar: Olea Crøger</p><p class="liste-meta">Kjeldetilvising: UBO No. Musikksamling, eske 578, ms. 6875c, nr. 20 (Renskrift)</p><p class="liste-meta">Stad i kjelda: Seljord, Telemark</p></li></ul><h2><a href="/ballade/hemnarsverdet/">Hemnarsverdet</a> <small>TSB E048</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/e/e048_002.html"><a href="/ballade/hemnarsverdet/variant2/">Variant 2</a><p class="liste-meta">År: 1840-åra · Etter: Olav Glosimot · Oppskrivar: Olea Cröger</p><p class="liste-meta">Kjeldetilvising: UBO ms 644 kvart, s.63-66,</p><p class="liste-meta">Stad i kjelda: Seljord, Telemark</p></li></ul><h2><a href="/ballade/herr_byrting_og_alvekvinna/">Herr Byrting og alvekvinna</a> <small>TSB A049</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a049_001.html"><a href="/ballade/herr_byrting_og_alvekvinna/variant2/">Variant 2</a><p class="liste-meta">År: 1840-åra · Etter: Olav Glosimot · Oppskrivar: Olav Grasberg</p><p class="liste-meta">Kjeldetilvising: UBO Landstad fol. 1803 g (A) 4-8</p><p class="liste-meta">Stad i kjelda: Seljord, Telemark</p></li></ul><h2><a href="/ballade/herr_strage/">Herr Strage</a> <small>TSB D279</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d279_002.html"><a href="/ballade/herr_strage/variant1/">Variant 1</a><p class="liste-meta">År: udatert · Etter: Olav Glosimot · Oppskrivar: Olav Grasberg</p><p class="liste-meta">Kjeldetilvising: UBO ms. fol. 1803 g (A), s. 1-4, Landstads samling</p><p class="liste-meta">Stad i kjelda: Seljord, Telemark</p></li></ul><h2><a href="/ballade/krist_gjev_eg_var_der_soli_renn/">Krist gjev eg var der soli renn</a> <small>TSB D069</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d069_002.html"><a href="/ballade/krist_gjev_eg_var_der_soli_renn/variant25/">Variant 25</a><p class="liste-meta">År: udatert, · Etter: Olav Glosimot · Oppskrivar: L. M. Lindeman</p><p class="liste-meta">Kjeldetilvising: UBO No. Musikksaml. eske 203, ms. III nr. 136.</p><p class="liste-meta">Stad i kjelda: Seljord, Telemark</p></li></ul><h2><a href="/ballade/liti_kjersti_og_bergekongen/">Liti Kjersti og bergekongen</a> <small>TSB A054</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a054_022.html"><a href="/ballade/liti_kjersti_og_bergekongen/variant25/">Variant 25</a><p class="liste-meta">År: 1840-åra · Etter: Olav Glosimot · Oppskrivar: Magnus Brostrup Landstad</p><p class="liste-meta">Kjeldetilvising: UBO M. B. Landstad 1803 c 80</p><p class="liste-meta">Stad i kjelda: Seljord, Telemark</p></li><li data-oppskrift="tekster_html/a/a054_021.html"><a href="/ballade/liti_kjersti_og_bergekongen/variant27/">Variant 27</a><p class="liste-meta">År: 1840-åra · Etter: Olav Glosimot · Oppskrivar: Olea Crøger</p><p class="liste-meta">Kjeldetilvising: UBO Olea Crøger 644 kvart, 56</p><p class="liste-meta">Stad i kjelda: Seljord, Telemark</p></li></ul><h2><a href="/ballade/unge_herr_peder_pa_sjoen/">Unge herr Peder på sjøen</a> <small>TSB D361</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d361_004.html"><a href="/ballade/unge_herr_peder_pa_sjoen/variant9/">Variant 9</a><p class="liste-meta">År: 1840 · Etter: Olav Glosimot · Oppskrivar: M.B.Landstad</p><p class="liste-meta">Kjeldetilvising: UBO fol. 1803 c, s.63-66, M.B. Landstads manuskript.</p><p class="liste-meta">Stad i kjelda: Seljord, Telemark</p></li></ul></div>
@@ -71,7 +94,7 @@
 </div>
 <!-- felles-kolofon:slutt -->
 <script src="/skript/inkluder.js"></script>
-<script defer="" src="/ballade/ballade.js?v=20261129-5"></script>
+<script defer="" src="/ballade/ballade.js?v=20261130-1"></script>
 </body>
 </html>
 

@@ -10,7 +10,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&amp;display=swap" rel="stylesheet"/>
 <link href="/stilar/hovud.css" rel="stylesheet"/>
-<link href="/ballade/ballade.css?v=20261129-4" rel="stylesheet"/>
+<link href="/ballade/ballade.css?v=20261130-1" rel="stylesheet"/>
 </head>
 <body>
 <!-- felles-topp:start -->
@@ -39,10 +39,33 @@
 <nav aria-label="Brødsmular" class="brodsmular"><ol id="brodsmular"><li><a href="/">Heim</a></li><li><a href="/ballade/">Balladearkivet</a></li><li><a href="/ballade/songarar/">Songarar og tradisjonsberarar</a></li><li aria-current="page">Hæge Kiland</li></ol></nav>
 <article class="kort">
 <form class="ballade-sok" id="ballade-sok" role="search">
-<label for="ballade-sporsmal">Søk etter balladetittel eller TSB-nummer</label>
-<input autocomplete="off" id="ballade-sporsmal" name="q" placeholder="Til dømes Bendik eller A 047" type="search"/>
+<label for="ballade-sporsmal">Søk i Balladearkivet</label>
+<input autocomplete="off" id="ballade-sporsmal" name="q" placeholder="Tittel, verseline, omkvede eller TSB-nummer" type="search"/>
 <button type="submit">Søk</button>
 </form>
+<details id="ballade-filter">
+<summary>Avgrens søket</summary>
+<div class="ballade-filterfelt">
+<label>Søk i<select form="ballade-sok" id="sok-felt" name="felt">
+<option value="alle">Alt: titlar, tekst og kjeldeopplysningar</option>
+<option value="tittel">Titlar og TSB-nummer</option>
+<option value="tekst">Balladetekstar og merknader</option>
+<option value="omkvede">Merkt omkvede</option>
+</select></label>
+<label>Balladegruppe<select form="ballade-sok" id="sok-gruppe" name="gruppe"><option value="">Alle grupper</option>
+<option value="A">Naturmytiske balladar (A)</option><option value="B">Legendeviser (B)</option>
+<option value="C">Historiske balladar (C)</option><option value="D">Riddarballadar (D)</option>
+<option value="E">Kjempe- og trollballadar (E)</option><option value="F">Skjemteballadar (F)</option>
+</select></label>
+<label>Fylke eller område<select form="ballade-sok" id="sok-stad" name="stad"><option value="">Alle stader</option></select></label>
+<label>Oppskrivar eller innsamlar<select form="ballade-sok" id="sok-samlar" name="samlar"><option value="">Alle oppskrivarar</option></select></label>
+<label>Tidsperiode<select form="ballade-sok" id="sok-tid" name="tid"><option value="">Alle periodar</option></select></label>
+</div>
+<p class="liste-meta">Stad følgjer geografiregisteret. Tidsfilteret brukar berre eintydige årstal og uttrykkjelege tiår; andre dateringar ligg under «Uavklart datering». Omkvedesøket omfattar berre omkvede som er merkte i kjelda.</p>
+<button form="ballade-sok" type="submit">Bruk filter</button>
+</details>
+<p><a hidden="" href="/ballade/" id="sok-nullstill">Nullstill søk og filter</a></p>
+<noscript><p>Tekstsøk og samanlikning krev JavaScript. Du kan framleis lese tekstane og bruke alle registra nedanfor.</p></noscript>
 <p aria-live="polite" id="sok-status" role="status"></p>
 <section aria-label="Søkeresultat" hidden="" id="sok-resultat"></section>
 <div class="ballade-tekst geografi-register" id="ballade-lesar"><h1>Hæge Kiland</h1><p>6 oppskrifter. Dei opphavlege opplysningane står under kvar variant.</p><h2><a href="/ballade/bror_kjenner_att_syster/">Bror kjenner att syster</a> <small>TSB D090</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d090_007.html"><a href="/ballade/bror_kjenner_att_syster/variant6/">Variant 6</a><p class="liste-meta">År: 1907 · Etter: Hæge Kiland · Oppskrivar: Catharinus Elling</p><p class="liste-meta">Kjeldetilvising: NFS C. Elling 5, s. 38-40 og 51-53.</p><p class="liste-meta">Stad i kjelda: Vrådal i Kviteseid, Telemark</p></li></ul><h2><a href="/ballade/gudmund_og_signeliti/">Gudmund og Signeliti</a> <small>TSB A050</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/a/a050_073.html"><a href="/ballade/gudmund_og_signeliti/variant6/">Variant 6</a><p class="liste-meta">År: 1914 · Etter: Hæge Kiland · Oppskrivar: Torleiv Hannaas</p><p class="liste-meta">Kjeldetilvising: BFS T. Hannaas 396, s. 81f</p><p class="liste-meta">Stad i kjelda: Vrådal, Kviteseid, Telemark</p></li><li data-oppskrift="tekster_html/a/a050_074.html"><a href="/ballade/gudmund_og_signeliti/variant8/">Variant 8</a><p class="liste-meta">År: 1907 · Etter: Hæge Kiland · Oppskrivar: C. Elling</p><p class="liste-meta">Kjeldetilvising: NFS C. Elling 1, 42</p><p class="liste-meta">Stad i kjelda: Vrådal, Kviteseid, Telemark</p></li></ul><h2><a href="/ballade/kvinnemordaren/">Kvinnemordaren</a> <small>TSB D411</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d411_019.html"><a href="/ballade/kvinnemordaren/variant1/">Variant 1</a><p class="liste-meta">År: udatert · Etter: Hæge Kiland · Oppskrivar: C. Elling</p><p class="liste-meta">Kjeldetilvising: NFS C. Elling 2, s. 22-33, (1908)</p><p class="liste-meta">Stad i kjelda: Vrådal, Kvitseid, Telemark</p></li></ul><h2><a href="/ballade/palmen_burmannson/">Palmen Burmannson</a> <small>TSB D163</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d163_023.html"><a href="/ballade/palmen_burmannson/variant9/">Variant 9</a><p class="liste-meta">År: 1907 · Etter: Hæge Kiland · Oppskrivar: Catharinus Elling</p><p class="liste-meta">Kjeldetilvising: NFS C. Elling 1, s. 2-17.</p><p class="liste-meta">Stad i kjelda: Vrådal, Kviteseid, Telemark</p></li></ul><h2><a href="/ballade/rosengard_og_venelita/">Rosengård og Venelita</a> <small>TSB D046</small></h2><ul class="geografi-oppskrifter"><li data-oppskrift="tekster_html/d/d046_003.html"><a href="/ballade/rosengard_og_venelita/variant3/">Variant 3</a><p class="liste-meta">År: 1907 · Etter: Hæge Kiland · Oppskrivar: Catharinus Elling</p><p class="liste-meta">Kjeldetilvising: NFS C. Elling I, s. 33-44.</p><p class="liste-meta">Stad i kjelda: Vraadal, Kviteseid, Telemark</p></li></ul></div>
@@ -71,7 +94,7 @@
 </div>
 <!-- felles-kolofon:slutt -->
 <script src="/skript/inkluder.js"></script>
-<script defer="" src="/ballade/ballade.js?v=20261129-5"></script>
+<script defer="" src="/ballade/ballade.js?v=20261130-1"></script>
 </body>
 </html>
 

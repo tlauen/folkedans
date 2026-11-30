@@ -137,6 +137,10 @@ def render(path):
         doc.head.decompose()
     content = ''.join(str(child) for child in body.contents if not isinstance(child, Doctype))
     if path in geo_by_source:
+        row = geo_by_source[path]
+        bin_match = re.search(r'BIN:\s*(\d+)', (root / 'arkiv' / path).read_text())
+        content = ('<div class="ballade-oppskrift" data-bin="' + bin_match[1] + '" data-tsb="' + row['tsb'] + '">' + content + '</div>')
+        content += '<p class="ballade-referanse">Balladearkivet 1997 · BIN ' + bin_match[1] + ' · TSB ' + row['tsb'] + '</p>'
         content += navigation(geo_by_source[path])
         content += person_navigation(root.parent, geo_by_source[path])
     content += ('<p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a>'

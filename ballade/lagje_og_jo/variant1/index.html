@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/stilar/hovud.css">
-  <link rel="stylesheet" href="/ballade/ballade.css?v=20261129-4">
+  <link rel="stylesheet" href="/ballade/ballade.css?v=20261130-1">
 </head>
 <body>
   <!-- felles-topp:start -->
@@ -38,13 +38,36 @@
     <nav class="brodsmular" aria-label="Brødsmular"><ol id="brodsmular"><li><a href="/">Heim</a></li><li><a href="/ballade/">Balladearkivet</a></li><li><a href="/ballade/lagje_og_jo/">Lagje og Jo</a></li><li aria-current="page">Lagje og Jo</li></ol></nav>
     <article class="kort">
       <form class="ballade-sok" id="ballade-sok" role="search">
-        <label for="ballade-sporsmal">Søk etter balladetittel eller TSB-nummer</label>
-        <input type="search" id="ballade-sporsmal" name="q" placeholder="Til dømes Bendik eller A 047" autocomplete="off">
+        <label for="ballade-sporsmal">Søk i Balladearkivet</label>
+        <input type="search" id="ballade-sporsmal" name="q" placeholder="Tittel, verseline, omkvede eller TSB-nummer" autocomplete="off">
         <button type="submit">Søk</button>
       </form>
+      <details id="ballade-filter">
+        <summary>Avgrens søket</summary>
+        <div class="ballade-filterfelt">
+          <label>Søk i<select id="sok-felt" name="felt" form="ballade-sok">
+            <option value="alle">Alt: titlar, tekst og kjeldeopplysningar</option>
+            <option value="tittel">Titlar og TSB-nummer</option>
+            <option value="tekst">Balladetekstar og merknader</option>
+            <option value="omkvede">Merkt omkvede</option>
+          </select></label>
+          <label>Balladegruppe<select id="sok-gruppe" name="gruppe" form="ballade-sok"><option value="">Alle grupper</option>
+            <option value="A">Naturmytiske balladar (A)</option><option value="B">Legendeviser (B)</option>
+            <option value="C">Historiske balladar (C)</option><option value="D">Riddarballadar (D)</option>
+            <option value="E">Kjempe- og trollballadar (E)</option><option value="F">Skjemteballadar (F)</option>
+          </select></label>
+          <label>Fylke eller område<select id="sok-stad" name="stad" form="ballade-sok"><option value="">Alle stader</option></select></label>
+          <label>Oppskrivar eller innsamlar<select id="sok-samlar" name="samlar" form="ballade-sok"><option value="">Alle oppskrivarar</option></select></label>
+          <label>Tidsperiode<select id="sok-tid" name="tid" form="ballade-sok"><option value="">Alle periodar</option></select></label>
+        </div>
+        <p class="liste-meta">Stad følgjer geografiregisteret. Tidsfilteret brukar berre eintydige årstal og uttrykkjelege tiår; andre dateringar ligg under «Uavklart datering». Omkvedesøket omfattar berre omkvede som er merkte i kjelda.</p>
+        <button type="submit" form="ballade-sok">Bruk filter</button>
+      </details>
+      <p><a href="/ballade/" id="sok-nullstill" hidden>Nullstill søk og filter</a></p>
+      <noscript><p>Tekstsøk og samanlikning krev JavaScript. Du kan framleis lese tekstane og bruke alle registra nedanfor.</p></noscript>
       <p id="sok-status" role="status" aria-live="polite"></p>
       <section id="sok-resultat" hidden aria-label="Søkeresultat"></section>
-      <div id="ballade-lesar" class="ballade-tekst"><div class="ballade-rulle"><table>
+      <div id="ballade-lesar" class="ballade-tekst"><div class="ballade-oppskrift" data-bin="3012" data-tsb="F011"><div class="ballade-rulle"><table>
 
 <p>[BIN: 3012]<h1>Lagje og Jo</h1>
 Oppskrift <dato>først på 1800-tallet / 1814</dato> av <samlar>ukjent samler /pastor Drejer</samlar> etter <kjelde>ukjent sanger</kjelde>, <stad>uten lokalitet / Værdalen</stad> .<p>
@@ -78,7 +101,7 @@ Oppskrift <dato>først på 1800-tallet / 1814</dato> av <samlar>ukjent samler /p
 </td>
 </tr>
 </p></p></table></div><p><a name="sluttnote"><h2>Ekstra opplysninger</h2></a>Orig. ms. <signatur></signatur> overskrift <otittel>Lagje og Jo</otittel> <br/><br/>Over oppskrifta står: Av ordbokredaktør cand. philol. Gunnar Pedersen.<br/>Det fins ikkje mange folkeviseoppskrifter frå Trøndelag. Men av visa om Lagje og Jo har vi to. Begge er oppskrivne først på 1800-tallet. Den eine er frå Oppdal. Ho vart prenta alt i 1823, og vart seinare oppteken - med melodi - i M. B. Landstads "Norske Folkeviser" 1853. Den andre er "optegnet før 1814 af pastor Drejer i Værdalen" - som det står over ei avskrift. Denne oppskrifta har ikkje vori prenta før. Originalmanuskriptet fins i København; men Norsk Folkeminnesamling i Oslo har to avskrifter, og det er dei som er lagde til grunn for den teksta som blir prenta her. Melodien er den som Landstad har i "Norske Folkeviser". Under visa står: Forklaringer: Vers 13, line 1, Det andra drog ind; da Hr. Lagje kom, er ikkje godt å få noka meining i; teksta frå Oppdal har her: Da annar Bue til Lage kom . . . V. 16 Svæl sverd. V. 20 utmjukast audmjukast (her har den eine avskrifta utmjulest, som må vera feilskrift). V. 21 schjaa hjå hos. V. 24 Du læs saa, d. e. du berre læss slå (men det blir ikkje noko alvor med deg).<br/>Mellomslengen Som de va no van skal takast opp att i kvart vers. I siste verset har Oppdalsteksta i staden: Aa skratta aa loe. Etterslengen Aa om de skal koste... høyrer og med til alle versa så nær som nr. 2.<br/>Målet i visa har nokre svensk- og danskfarga vendingar; men i hovuddraga er det norsk. Vi finn t. d. hokjønnsformer som Brura di, si Kappe, Senga, ei fleirtalsform som Dyra, ei notidsform som kjæm, fortidsformer som sala, dansa, kasta, ran, rei, og elles norske ord og former som dau, Stejn, trøit, sæj, qvar, schjaa, følgje. Nedskrivaren har og prøvd å gjeva att trøndsk uttale i ord som Gaal, blainna, Mand, tæinte, heinne, haugga, schjet. Det er ikkje akkurat moderne lydskrift; men ein ein skjønar da kva han har prøvd å få fram. Formene æk, mæk, dæk, sæk med k er merkelege. Det er lite truleg at den gamalnorske uttalen med k i desse orda kan ha haldi seg i Verdalsmålet heilt til ikring 1800. Derimot kan det nok tenkjas at folk har lagt vinn på å uttala ein kraftig g når dei song, slik at Drejer har teki det for ein k. Vi kan og merkja oss dativforma i Vreja.<br/><br/>Visa er venteleg dikta i Danmark; men ho har vori kjend både i Noreg, Sverige og på Island, i mange ulike variantar. Dei to trønderske tekstene står kvarandre svært nær, og skil seg ut frå dei andre norske med di dei har mange drag sams med den svenske utforminga av visa. Her kan vi ikkje gå nærare inn på dette; men det er kanskje verdt å nemna at verset I Vreja Hr. Lagje to fat - - fins berre Drejers tekst og i svenske varianter. Danske granskarar meiner denne likskapen kjem av at dei trøndske tekstene har vorti påverka av svenske flygeblad der denne visa var prenta. Dette treng sjølvsagt ikkje tyda at desse flygeblada har funni vegen til Trøndelag. Trønder som kunne den norske visa frå før, kan t. d. ha høyrt den svenske teksta av jamter; og så har dei sidan blanda inn noko frå den i den norske.<br/>Etter emnet er visa ei riddarvise. Personane høyrer til riddarstandet, næraste krinsen kring kongen. Etter gamal riddarsed blir tvistemålet avgjort i tvikamp med blanke sverd. Men til skilnad frå andre riddarviser har denne fått ei skjemtsam form. Det er vel det som er grunnen til den store utbreiinga. Folk har lika den grove humoren; og det har nok sett ein ekstra spiss på moroa at dei samstundes fekk driva litt gjøn med dei høge herrane, som truleg ikkje var serleg høgt elska i noko av landa.
-</p><p class="ballade-geografi">Geografisk register: <a href="/ballade/geografi/usikre_eller_samansette_stadopplysningar/">Usikre eller samansette stadopplysningar</a> / <a href="/ballade/geografi/usikre_eller_samansette_stadopplysningar/uten_lokalitet_vaerdalen/">uten lokalitet / Værdalen</a></p><p class="ballade-personregister">Register: Oppskrivarar: <a href="/ballade/oppskrivarar/ukjent_samler_pastor_drejer_93f1814f/">ukjent samler /pastor Drejer</a> · Samlingar, bøker: <a href="/ballade/kjelder/ikkje_oppgitt_46b9bee2/">Ikkje oppgitt</a> · Songarar: <a href="/ballade/songarar/ukjent_sanger_16451e74/">ukjent sanger</a></p><p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a><a href="/ballade/arkiv/tekster_html/f/f011_026_fnote.html">Vis denne sida i historisk utgåve</a></p></div>
+</p></div><p class="ballade-referanse">Balladearkivet 1997 · BIN 3012 · TSB F011</p><p class="ballade-geografi">Geografisk register: <a href="/ballade/geografi/usikre_eller_samansette_stadopplysningar/">Usikre eller samansette stadopplysningar</a> / <a href="/ballade/geografi/usikre_eller_samansette_stadopplysningar/uten_lokalitet_vaerdalen/">uten lokalitet / Værdalen</a></p><p class="ballade-personregister">Register: Oppskrivarar: <a href="/ballade/oppskrivarar/ukjent_samler_pastor_drejer_93f1814f/">ukjent samler /pastor Drejer</a> · Samlingar, bøker: <a href="/ballade/kjelder/ikkje_oppgitt_46b9bee2/">Ikkje oppgitt</a> · Songarar: <a href="/ballade/songarar/ukjent_sanger_16451e74/">ukjent sanger</a></p><p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a><a href="/ballade/arkiv/tekster_html/f/f011_026_fnote.html">Vis denne sida i historisk utgåve</a></p></div>
     </article>
   </main>
   <!-- felles-kolofon:start -->
@@ -103,6 +126,6 @@ Oppskrift <dato>først på 1800-tallet / 1814</dato> av <samlar>ukjent samler /p
 </div>
 <!-- felles-kolofon:slutt -->
   <script src="/skript/inkluder.js"></script>
-  <script src="/ballade/ballade.js?v=20261129-5" defer></script>
+  <script src="/ballade/ballade.js?v=20261130-1" defer></script>
 </body>
 </html>

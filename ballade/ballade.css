@@ -29,3 +29,68 @@
 .geografi-oppskrifter p { margin: .25rem 0; }
 .ballade-geografi { margin-top: 1.5rem; }
 .geografi-register h2 small { font-family: system-ui, sans-serif; font-size: .65em; font-weight: normal; }
+
+/* Søk og lesing */
+#ballade-filter { border-block: 1px solid var(--farge-border-sterk); padding: .8rem 0; }
+#ballade-filter summary { cursor: pointer; font-weight: 600; }
+.ballade-filterfelt { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; margin-block: 1rem; }
+.ballade-filterfelt label, .ballade-samanlikn-panel > label { display: block; font-weight: 600; }
+.ballade-filterfelt select { display: block; width: 100%; margin-top: .3rem; }
+.ballade-filterfelt select, .ballade-samanlikn-panel select, .ballade-samanlikn-panel input,
+.ballade-handlingar button, #ballade-filter button, .ballade-samanlikn-faner button, .samanlikn-tekst button, .ballade-fullskjerm > button {
+  font: inherit; padding: .6rem .7rem; border: 1px solid var(--farge-border-sterk); border-radius: 5px; background: var(--farge-kort, #fff); color: var(--farge-tekst, #202b27); min-height: 44px;
+}
+button { cursor: pointer; }
+:where(button, select, input, summary, a):focus-visible { outline: 3px solid var(--farge-accent); outline-offset: 3px; }
+.ballade-handlingar { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin-block: 1rem 1.5rem; }
+.ballade-oppskrift { max-width: 75ch; font-size: 1.07rem; line-height: 1.7; }
+.ballade-oppskrift table { width: auto; }
+.ballade-oppskrift .ballade-rulle { overflow-x: visible; }
+.ballade-oppskrift td:first-child { padding-left: 0; }
+.ballade-resultat { list-style: none; padding: 0; }
+.ballade-resultat li { padding-block: .9rem; border-bottom: 1px solid var(--farge-border-sterk); }
+.ballade-resultat li > a { font-weight: 600; }
+.ballade-resultat p { margin: .5rem 0 0; }
+.ballade-sider { display: flex; justify-content: space-between; gap: 1rem; align-items: center; margin-block: 1.5rem; }
+.ballade-sider a { padding: .5rem; }
+mark { background: #ffe7a0; color: #202b27; border-radius: 2px; }
+.ballade-samanlikning { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.5rem; }
+.ballade-samanlikn-panel { min-width: 0; border-top: 2px solid var(--farge-border-sterk); padding-top: 1rem; }
+.ballade-samanlikn-panel > input, .ballade-samanlikn-panel > select { display: block; width: 100%; min-width: 0; box-sizing: border-box; margin: .4rem 0 1rem; }
+.ballade-samanlikn-panel h1 { font-size: 1.6rem; }
+.ballade-samanlikn-panel h2 { font-size: 1.1rem; }
+.ballade-samanlikn-faner { display: none; }
+.ballade-samanlikn-faner button[aria-selected="true"] { background: var(--farge-accent); color: #fff; }
+.ballade-dialog-open { overflow: hidden; }
+.ballade-fullskjerm { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; border: 0; box-sizing: border-box; padding: 1.5rem max(1rem, calc((100vw - 80ch) / 2)); background: var(--farge-bakgrunn, #faf8f3); color: var(--farge-tekst, #202b27); }
+.ballade-fullskjerm > button { position: sticky; top: 0; z-index: 1; margin-bottom: 1rem; }
+.ballade-fullskjerm .ballade-oppskrift { margin-inline: auto; }
+.ballade-utskriftsreferanse { display: none; }
+.referanse-kopi { width: 100%; min-height: 7rem; font: inherit; box-sizing: border-box; }
+@media (max-width: 700px) {
+  .ballade-samanlikning { display: block; }
+  .ballade-samanlikn-panel:not(.aktiv) { display: none; }
+  .ballade-samanlikn-faner { display: flex; flex-wrap: wrap; gap: .5rem; margin-block: 1rem; }
+  .ballade-handlingar button { flex: 1 1 11rem; }
+}
+@media print {
+  #topp-include, #kolofon-include, .brodsmular, #ballade-sok, #ballade-filter, #sok-status,
+  #sok-nullstill, .ballade-handlingar, .ballade-verktoy, .ballade-geografi, .ballade-personregister,
+  .referanse-kopi, .ballade-samanlikn-faner, .ballade-samanlikn-panel > label,
+  .ballade-samanlikn-panel > input, .ballade-samanlikn-panel > select, .ballade-samanlikn-panel > .liste-meta { display: none !important; }
+  body, main.omslag, article.kort { background: white; color: black; margin: 0; padding: 0; max-width: none; border: 0; box-shadow: none; }
+  .ballade-oppskrift { font-size: 11pt; max-width: none; }
+  .ballade-utskriftsreferanse { display: block; border-top: 1px solid #888; font-size: 9pt; padding-top: .5rem; overflow-wrap: anywhere; }
+  .ballade-rulle { overflow: visible; }
+  .ballade-oppskrift tr { break-inside: avoid; }
+  mark { background: none; color: inherit; }
+  .ballade-samanlikn-panel { display: block !important; }
+}
+@page { margin: 16mm; }
+@media print {
+  .ballade-oppskrift { line-height: 1.5; }
+  .ballade-oppskrift h1 { font-size: 20pt; }
+  .ballade-oppskrift h2 { break-after: avoid; }
+  .ballade-oppskrift a, .ballade-oppskrift h2 { color: black; }
+  .ballade-referanse { display: none; }
+}

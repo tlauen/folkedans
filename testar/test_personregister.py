@@ -5,7 +5,8 @@ from collections import Counter
 import unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'verktoy'))
-from personregister import entry, source_group
+from personregister import entry, source_group, collector_entry, COLLECTOR_ALIASES, COLLECTOR_EVIDENCE
+from geografi import field
 
 
 class RegisterTest(unittest.TestCase):
@@ -13,6 +14,18 @@ class RegisterTest(unittest.TestCase):
         self.assertNotEqual(entry('collector', 'S. Bugge'), entry('collector', 'Sophus Bugge'))
         self.assertNotEqual(entry('singer', 'Anne Li og Liv Huse'), entry('singer', 'Anne Li'))
         self.assertNotEqual(entry('singer', 'Anne'), entry('singer', 'Ånne'))
+
+    def test_dokumenterte_alias_og_kjeldegrunnlag(self):
+        root = Path(__file__).resolve().parents[1]
+        text = (root / 'ballade/arkiv' / COLLECTOR_EVIDENCE).read_text()
+        notes = (root / 'ballade/arkiv' / COLLECTOR_EVIDENCE.replace('.html', '_fnote.html')).read_text()
+        self.assertEqual(field(text, 'samlar'), 'Sophus Bugge')
+        self.assertIn('S. Bugge', field(notes, 'signatur'))
+        for alias in COLLECTOR_ALIASES:
+            self.assertEqual(collector_entry(alias), collector_entry('Sophus Bugge'))
+            self.assertTrue((root / entry('collector', alias)[1].lstrip('/') / 'index.html').exists())
+        self.assertNotEqual(collector_entry('Sophus Bugge?'), collector_entry('Sophus Bugge'))
+        self.assertNotEqual(collector_entry('Sophus Bugge / Olav Glasberg'), collector_entry('Sophus Bugge'))
 
     def test_alle_oppskrifter_er_med_ein_gong(self):
         root = Path(__file__).resolve().parents[1]
