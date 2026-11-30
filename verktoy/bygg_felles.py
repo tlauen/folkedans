@@ -7,7 +7,7 @@ from pathlib import Path
 
 from bs4 import BeautifulSoup
 import yaml
-from delingsmetadata import add_metadata
+from delingsmetadata import add_metadata, add_share_image
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -126,11 +126,11 @@ def main():
         if relative.startswith(('balladearkiv/', 'ballade/arkiv/', 'node_modules/', 'delar/')):
             continue
         html = path.read_text()
-        if 'id="topp-include"' not in html:
-            continue
-        html = includes(html, relative, top, footer)
-        path.write_text(add_metadata(html, relative))
-        count += 1
+        if 'id="topp-include"' in html:
+            html = includes(html, relative, top, footer)
+            count += 1
+        html = add_metadata(html, relative)
+        path.write_text(add_share_image(html, relative))
     print(f'Bygde kjeldemetadata for {len(data["songtekstar"])} songar og felles navigasjon på {count} sider.')
 
 

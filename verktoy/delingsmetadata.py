@@ -1,4 +1,4 @@
-"""Delingsopplysningar for dei to framsidene, utan førebelse bilete."""
+"""Delingstekstar for framsidene og valde bilete for heile nettstaden."""
 from html import escape
 import re
 
@@ -37,9 +37,35 @@ def add_metadata(html, page):
 
 def archive_template(html):
     """Framsida er òg sidemal: andre arkivsider skal ikkje arve delingskortet."""
+    html = re.sub(IMAGE_BLOCK, '', html, flags=re.S)
     if not re.search(BLOCK, html, flags=re.S):
         return html
     html = re.sub(BLOCK, '', html, flags=re.S)
     return html.replace('  <title>Balladearkivet – folkedans.net</title>\n',
                         '  <title>Balladearkivet – folkedans.net</title>\n'
                         f'  <meta name="description" content="{ARKIVOMTALE}">\n')
+
+
+IMAGE_BLOCK = r'  <!-- delingsbilete:start -->\n.*?  <!-- delingsbilete:slutt -->\n'
+
+
+def add_share_image(html, page):
+    """Vel arkivbiletet under /ballade/ og nettstadbiletet elles."""
+    if '</head>' not in html:
+        return html
+    head, body = html.split('</head>', 1)
+    head = re.sub(IMAGE_BLOCK, '', head, flags=re.S)
+    head = re.sub(r'^[ \t]*<meta name="twitter:card"[^>]*>\n', '', head, flags=re.M)
+    archive = page.startswith('ballade/') or page == 'ballade.html'
+    filename = 'lenkebilete-ballade.png' if archive else 'lenkebilete-folkedans-net.png'
+    image_url = 'https://folkedans.net/ballade/bilete/' + filename
+    alt = ('Balladearkivet på folkedans.net' if archive else 'Folkedans.net') + ' – historisk illustrasjon av dansarar.'
+    tags = '  <!-- delingsbilete:start -->\n'
+    for key, value in [('og:image', image_url), ('og:image:secure_url', image_url),
+                       ('og:image:type', 'image/png'), ('og:image:width', '1200'),
+                       ('og:image:height', '630'), ('og:image:alt', alt)]:
+        tags += f'  <meta property="{key}" content="{escape(value, quote=True)}">\n'
+    for key, value in [('twitter:card', 'summary_large_image'), ('twitter:image', image_url), ('twitter:image:alt', alt)]:
+        tags += f'  <meta name="{key}" content="{escape(value, quote=True)}">\n'
+    tags += '  <!-- delingsbilete:slutt -->\n'
+    return head + tags + '</head>' + body
