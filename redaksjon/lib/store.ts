@@ -1,0 +1,527 @@
+import { createHash, createHmac, randomBytes, randomUUID } from "node:crypto";
+import type { PoolClient } from "pg";
+import { rows, transaction } from "./db.ts";
+import {
+  proposalInput,
+  mayEdit,
+  mayPublish,
+  publicCredit,
+  type Entity,
+  type Editor,
+  type Kind,
+  type Proposal,
+} from "./domain.ts";
+export class AppError extends Error {
+  status: number;
+  constructor(message: string, status = 400) {
+    super(message);
+    this.status = status;
+  }
+}
+export async function editorFor(email: string) {
+  return (
+    (
+      await rows<Editor>(
+        "SELECT * FROM editors WHERE email=$1 AND active=true",
+        [email.toLowerCase()],
+      )
+    )[0] || null
+  );
+}
+async function actor(
+  db: PoolClient,
+  email: string,
+  kind?: Kind,
+  publishing = false,
+) {
+  const user = (
+    await db.query<Editor>(
+      "SELECT * FROM editors WHERE email=$1 AND active=true FOR SHARE",
+      [email.toLowerCase()],
+    )
+  ).rows[0];
+  if (
+    !user ||
+    (kind && !(publishing ? mayPublish(user, kind) : mayEdit(user, kind)))
+  )
+    throw new AppError("Du har ikkje tilgang til denne handlinga.", 403);
+  return user;
+}
+export async function listEntities(q: string, kind?: Kind, page = 1) {
+  const values = [`%${q.trim()}%`, kind || null, (Math.max(1, page) - 1) * 40];
+  return rows<Entity>(
+    `SELECT e.*,count(l.record_id)::int AS count FROM entities e LEFT JOIN record_links l ON l.entity_id=e.id
+ WHERE e.active AND ($2::text IS NULL OR e.kind=$2) AND (e.label ILIKE $1 OR e.aliases::text ILIKE $1)
+ GROUP BY e.id ORDER BY e.label LIMIT 40 OFFSET $3`,
+    values,
+  );
+}
+export async function getEntity(id: string) {
+  return (
+    (await rows<Entity>("SELECT * FROM entities WHERE id=$1", [id]))[0] || null
+  );
+}
+export async function entityLinks(id: string) {
+  return rows<{
+    record_id: string;
+    role: string;
+    raw: string;
+    title: string;
+    url: string;
+    metadata: Record<string, string>;
+  }>(
+    `SELECT l.record_id,l.role,l.raw,r.title,r.url,r.metadata FROM record_links l JOIN records r ON r.id=l.record_id WHERE l.entity_id=$1 ORDER BY r.title,l.role`,
+    [id],
+  );
+}
+export async function listChanges(status = "", kind?: Kind) {
+  return rows<Proposal>(
+    `SELECT * FROM changes WHERE ($1='' OR status=$1) AND ($2::text IS NULL OR kind=$2) ORDER BY created_at DESC LIMIT 200`,
+    [status, kind || null],
+  );
+}
+export async function getChange(id: string) {
+  if (!/^[0-9a-f-]{36}$/.test(id)) return null;
+  return (
+    (await rows<Proposal>("SELECT * FROM changes WHERE id=$1", [id]))[0] || null
+  );
+}
+export async function auditLog(id?: string, domains?: Kind[], admin = false) {
+  return rows<{
+    id: string;
+    change_id: string;
+    event: string;
+    note: string;
+    created_at: string;
+    name: string;
+  }>(
+    `SELECT a.id,a.change_id,a.event,a.note,a.created_at,e.name FROM audit a LEFT JOIN editors e ON e.id=a.actor_id WHERE ($1::uuid IS NULL OR change_id=$1) AND ($3::boolean OR (a.change_id IS NOT NULL AND EXISTS(SELECT 1 FROM changes c WHERE c.id=a.change_id AND c.kind=ANY($2::text[])))) ORDER BY a.id DESC LIMIT 100`,
+    [id || null, domains || ["person", "source", "place"], admin],
+  );
+}
+async function versions(
+  db: PoolClient,
+  ids: string[],
+  base: Record<string, number>,
+  kind: Kind,
+) {
+  const found = (
+    await db.query<Entity>(
+      "SELECT * FROM entities WHERE id=ANY($1::text[]) ORDER BY id FOR UPDATE",
+      [ids],
+    )
+  ).rows;
+  if (found.length !== new Set(ids).size)
+    throw new AppError("Ei av oppføringane finst ikkje lenger.");
+  for (const e of found) {
+    if (!e.active || e.kind !== kind)
+      throw new AppError("Oppføringane må vere aktive og av same type.");
+    if (base[e.id] !== e.version)
+      throw new AppError(
+        "Oppføringa er endra sidan du opna skjemaet. Last sida på nytt og vurder endringa.",
+        409,
+      );
+  }
+  return found;
+}
+export async function createProposal(
+  input: unknown,
+  email: string | null,
+  rateKey: string,
+) {
+  const parsed = proposalInput.safeParse(input);
+  if (!parsed.success) throw new AppError(parsed.error.issues[0].message);
+  const p = parsed.data;
+  const follow = randomBytes(32).toString("hex");
+  const followHash = createHash("sha256").update(follow).digest("hex");
+  const id = await transaction(async (db) => {
+    let user: Editor | null = null;
+    if (email) user = await actor(db, email, p.kind);
+    if (!user) {
+      const bucket = Math.floor(Date.now() / 3600000);
+      const key = createHmac(
+        "sha256",
+        process.env.NEON_AUTH_COOKIE_SECRET || "local-only",
+      )
+        .update(rateKey)
+        .digest("hex");
+      const used = (
+        await db.query<{ uses: number }>(
+          `INSERT INTO rate_limits VALUES ($1,$2,1) ON CONFLICT(key,bucket) DO UPDATE SET uses=rate_limits.uses+1 RETURNING uses`,
+          [key, bucket],
+        )
+      ).rows[0].uses;
+      if (used > 5)
+        throw new AppError(
+          "Du har sendt fleire framlegg på kort tid. Prøv igjen seinare.",
+          429,
+        );
+      await db.query("DELETE FROM rate_limits WHERE bucket<$1", [bucket - 48]);
+    }
+    const ids = [p.entity_id, p.target_id].filter((x): x is string =>
+      Boolean(x),
+    );
+    if (ids.length) await versions(db, ids, p.base_versions, p.kind);
+    if (p.action === "split") {
+      const links = (
+        await db.query(
+          "SELECT record_id,role FROM record_links WHERE entity_id=$1",
+          [p.entity_id],
+        )
+      ).rows;
+      const allowed = new Set(links.map((l) => l.record_id + "|" + l.role));
+      if (p.selected_links.some((key) => !allowed.has(key)))
+        throw new AppError(
+          "Ei av dei valde oppskriftene høyrer ikkje til oppføringa.",
+        );
+    }
+    const out = await db.query<{ id: string }>(
+      `INSERT INTO changes(kind,action,entity_id,target_id,payload,selected_links,base_versions,reason,evidence,contact_name,contact_email,wants_credit,author_id,reviewer_id,status,decision,follow_hash)
+ VALUES($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$13,$14,$15,$16) RETURNING id`,
+      [
+        p.kind,
+        p.action,
+        p.entity_id,
+        p.target_id,
+        p.payload,
+        JSON.stringify(p.selected_links),
+        p.base_versions,
+        p.reason,
+        p.evidence,
+        p.contact_name,
+        p.contact_email,
+        p.wants_credit,
+        user?.id || null,
+        user ? "approved" : "new",
+        user ? p.reason : "",
+        followHash,
+      ],
+    );
+    await db.query(
+      "INSERT INTO audit(change_id,actor_id,event,note) VALUES($1,$2,$3,$4)",
+      [
+        out.rows[0].id,
+        user?.id || null,
+        user ? "Direkte redaksjonsendring" : "Framlegg motteke",
+        p.reason,
+      ],
+    );
+    return out.rows[0].id;
+  });
+  return { id, follow };
+}
+export async function review(
+  id: string,
+  email: string,
+  status: string,
+  decision: string,
+) {
+  if (!["reviewing", "needs_info", "approved", "rejected"].includes(status))
+    throw new AppError("Ugyldig avgjerd.");
+  if (decision.trim().length < 10)
+    throw new AppError("Skriv ei kort fagleg grunngjeving.");
+  await transaction(async (db) => {
+    const p = (
+      await db.query<Proposal>("SELECT * FROM changes WHERE id=$1 FOR UPDATE", [
+        id,
+      ])
+    ).rows[0];
+    if (!p) throw new AppError("Saka finst ikkje.", 404);
+    const user = await actor(db, email, p.kind as Kind);
+    if (["published", "reverted"].includes(p.status))
+      throw new AppError("Denne avgjerda er allereie teken inn i registeret.");
+    if (status === "approved")
+      await versions(
+        db,
+        [p.entity_id, p.target_id].filter((x): x is string => Boolean(x)),
+        p.base_versions,
+        p.kind as Kind,
+      );
+    await db.query(
+      "UPDATE changes SET status=$2,decision=$3,reviewer_id=$4 WHERE id=$1",
+      [id, status, decision.trim(), user.id],
+    );
+    await db.query(
+      "INSERT INTO audit(change_id,actor_id,event,note) VALUES($1,$2,$3,$4)",
+      [id, user.id, status, decision.trim()],
+    );
+  });
+}
+async function snapshot(db: PoolClient, ids: string[]) {
+  const entities = (
+    await db.query<Entity>(
+      "SELECT * FROM entities WHERE id=ANY($1::text[]) ORDER BY id",
+      [ids],
+    )
+  ).rows;
+  const links = (
+    await db.query(
+      "SELECT * FROM record_links WHERE entity_id=ANY($1::text[]) ORDER BY record_id,role",
+      [ids],
+    )
+  ).rows;
+  return { entities, links };
+}
+export async function incorporate(id: string, email: string) {
+  await transaction(async (db) => {
+    await db.query("SELECT pg_advisory_xact_lock(81754291)");
+    const p = (
+      await db.query<Proposal>("SELECT * FROM changes WHERE id=$1 FOR UPDATE", [
+        id,
+      ])
+    ).rows[0];
+    if (!p || p.status !== "approved")
+      throw new AppError(
+        "Berre godkjende endringar kan takast inn i registeret.",
+      );
+    const user = await actor(db, email, p.kind as Kind, true);
+    const ids = [p.entity_id, p.target_id].filter((x): x is string =>
+      Boolean(x),
+    );
+    const old = await versions(db, ids, p.base_versions, p.kind as Kind);
+    const before = await snapshot(db, ids);
+    let newId: string | null = null;
+    if (p.action === "create" || p.action === "split") {
+      newId = randomUUID();
+      await db.query(
+        `INSERT INTO entities(id,kind,label,aliases,details,edited) VALUES($1,$2,$3,$4,$5,true)`,
+        [
+          newId,
+          p.kind,
+          p.payload.label,
+          JSON.stringify(p.payload.aliases),
+          p.payload.details,
+        ],
+      );
+    }
+    if (p.action === "edit")
+      await db.query(
+        "UPDATE entities SET label=$2,aliases=$3,details=$4,version=version+1,edited=true WHERE id=$1",
+        [
+          p.entity_id,
+          p.payload.label,
+          JSON.stringify(p.payload.aliases),
+          p.payload.details,
+        ],
+      );
+    if (p.action === "merge") {
+      const source = old.find((e) => e.id === p.entity_id)!,
+        target = old.find((e) => e.id === p.target_id)!;
+      const aliases = [
+        ...new Set([...target.aliases, ...source.aliases, source.label]),
+      ];
+      await db.query(
+        "UPDATE record_links SET entity_id=$2 WHERE entity_id=$1",
+        [source.id, target.id],
+      );
+      await db.query(
+        "UPDATE entities SET active=false,merged_into=$2,version=version+1,edited=true WHERE id=$1",
+        [source.id, target.id],
+      );
+      await db.query(
+        "UPDATE entities SET aliases=$2,version=version+1,edited=true WHERE id=$1",
+        [target.id, JSON.stringify(aliases)],
+      );
+    }
+    if (p.action === "split") {
+      for (const key of p.selected_links) {
+        const [record, role] = key.split("|");
+        const result = await db.query(
+          "UPDATE record_links SET entity_id=$4 WHERE record_id=$1 AND role=$2 AND entity_id=$3",
+          [record, role, p.entity_id, newId],
+        );
+        if (result.rowCount !== 1)
+          throw new AppError(
+            "Ei oppskrift er flytta sidan framlegget vart laga.",
+            409,
+          );
+      }
+      await db.query(
+        "UPDATE entities SET version=version+1,edited=true WHERE id=$1",
+        [p.entity_id],
+      );
+    }
+    const after = await snapshot(db, [...ids, ...(newId ? [newId] : [])]);
+    await db.query("UPDATE changes SET status=$2 WHERE id=$1", [
+      id,
+      "published",
+    ]);
+    await db.query(
+      "INSERT INTO audit(change_id,actor_id,event,before_state,after_state,note) VALUES($1,$2,$3,$4,$5,$6)",
+      [id, user.id, "Register oppdatert", before, after, p.decision],
+    );
+  });
+}
+export async function undo(id: string, email: string, reason: string) {
+  if (reason.trim().length < 10)
+    throw new AppError("Grunngi kvifor avgjerda skal opphevast.");
+  await transaction(async (db) => {
+    await db.query("SELECT pg_advisory_xact_lock(81754291)");
+    const p = (
+      await db.query<Proposal>("SELECT * FROM changes WHERE id=$1 FOR UPDATE", [
+        id,
+      ])
+    ).rows[0];
+    if (!p || p.status !== "published")
+      throw new AppError("Avgjerda kan ikkje opphevast.");
+    const user = await actor(db, email, p.kind as Kind, true);
+    const a = (
+      await db.query(
+        "SELECT * FROM audit WHERE change_id=$1 AND event=$2 ORDER BY id DESC LIMIT 1",
+        [id, "Register oppdatert"],
+      )
+    ).rows[0];
+    const before = a.before_state as {
+        entities: Entity[];
+        links: { record_id: string; role: string; entity_id: string }[];
+      },
+      after = a.after_state as typeof before;
+    const current = (
+      await db.query<Entity>(
+        "SELECT * FROM entities WHERE id=ANY($1::text[]) ORDER BY id FOR UPDATE",
+        [after.entities.map((e) => e.id)],
+      )
+    ).rows;
+    if (
+      after.entities.some(
+        (e) => current.find((c) => c.id === e.id)?.version !== e.version,
+      )
+    )
+      throw new AppError(
+        "Seinare endringar byggjer på denne avgjerda. Ho må vurderast manuelt.",
+        409,
+      );
+    const links = (
+      await db.query(
+        "SELECT record_id,role,entity_id FROM record_links WHERE entity_id=ANY($1::text[])",
+        [after.entities.map((e) => e.id)],
+      )
+    ).rows;
+    const key = (l: { record_id: string; role: string; entity_id: string }) =>
+      `${l.record_id}|${l.role}|${l.entity_id}`;
+    if (
+      JSON.stringify(links.map(key).sort()) !==
+      JSON.stringify(after.links.map(key).sort())
+    )
+      throw new AppError(
+        "Koplingane er endra seinare; automatisk oppheving er stoppa.",
+        409,
+      );
+    for (const e of before.entities)
+      await db.query(
+        "UPDATE entities SET label=$2,aliases=$3,details=$4,active=$5,merged_into=$6,version=version+1,edited=true WHERE id=$1",
+        [
+          e.id,
+          e.label,
+          JSON.stringify(e.aliases),
+          e.details,
+          e.active,
+          e.merged_into,
+        ],
+      );
+    for (const l of before.links)
+      await db.query(
+        "UPDATE record_links SET entity_id=$3 WHERE record_id=$1 AND role=$2",
+        [l.record_id, l.role, l.entity_id],
+      );
+    for (const e of after.entities.filter(
+      (e) => !before.entities.some((b) => b.id === e.id),
+    ))
+      await db.query(
+        "UPDATE entities SET active=false,version=version+1,edited=true WHERE id=$1",
+        [e.id],
+      );
+    await db.query("UPDATE changes SET status=$2 WHERE id=$1", [
+      id,
+      "reverted",
+    ]);
+    await db.query(
+      "INSERT INTO audit(change_id,actor_id,event,note) VALUES($1,$2,$3,$4)",
+      [id, user.id, "Avgjerd oppheva", reason.trim()],
+    );
+  });
+}
+export async function saveEditor(
+  email: string,
+  input: {
+    email: string;
+    name: string;
+    domains: Kind[];
+    can_publish: boolean;
+    active: boolean;
+  },
+) {
+  await transaction(async (db) => {
+    const user = await actor(db, email);
+    if (user.role !== "admin")
+      throw new AppError("Berre administrator kan endre tilgang.", 403);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.email) || !input.name.trim())
+      throw new AppError("Oppgi namn og gyldig e-post.");
+    if (
+      !input.domains.length ||
+      input.domains.some((k) => !["person", "source", "place"].includes(k))
+    )
+      throw new AppError("Vel minst eitt fagområde.");
+    if (input.email.trim().toLowerCase() === user.email)
+      throw new AppError(
+        "Du kan ikkje endre din eigen administratortilgang her.",
+      );
+    await db.query(
+      `INSERT INTO editors(email,name,domains,can_publish,active) VALUES($1,$2,$3,$4,$5)
+ ON CONFLICT(email) DO UPDATE SET name=excluded.name,domains=excluded.domains,can_publish=excluded.can_publish,active=excluded.active`,
+      [
+        input.email.trim().toLowerCase(),
+        input.name.trim(),
+        input.domains,
+        input.can_publish,
+        input.active,
+      ],
+    );
+    await db.query("INSERT INTO audit(actor_id,event,note) VALUES($1,$2,$3)", [
+      user.id,
+      "Redaktørtilgang endra",
+      input.email.toLowerCase(),
+    ]);
+  });
+}
+export async function exportPublic() {
+  return transaction(async (db) => {
+    await db.query("SET TRANSACTION ISOLATION LEVEL REPEATABLE READ READ ONLY");
+    const read = async <T extends import("pg").QueryResultRow>(sql: string) =>
+      (await db.query<T>(sql)).rows;
+    const entities = await read<Entity>(
+      "SELECT * FROM entities WHERE edited ORDER BY id",
+    );
+    const links = await read<{
+      record_url: string;
+      role: string;
+      entity_id: string;
+    }>(
+      `SELECT r.url AS record_url,l.role,l.entity_id FROM record_links l JOIN records r ON r.id=l.record_id WHERE l.entity_id<>l.original_entity_id ORDER BY r.url,l.role`,
+    );
+    const changes = await read<Proposal>(
+      "SELECT * FROM changes WHERE status='published' ORDER BY created_at",
+    );
+    return {
+      schema_version: 1,
+      entities: entities.map(
+        ({ id, kind, label, aliases, details, active, merged_into }) => ({
+          id,
+          kind,
+          label,
+          aliases,
+          details,
+          active,
+          merged_into,
+        }),
+      ),
+      links,
+      decisions: changes.map((p) => ({
+        id: p.id,
+        reason: p.decision,
+        evidence: p.evidence,
+        credit: publicCredit(p.contact_name, p.wants_credit),
+      })),
+    };
+  });
+}

@@ -1,0 +1,118 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import {
+  mayEdit,
+  mayPublish,
+  publicCredit,
+  proposalInput,
+  type Editor,
+} from "../lib/domain.ts";
+const editor: Editor = {
+  id: "one",
+  email: "editor@example.org",
+  name: "Fagredaktør",
+  role: "editor",
+  domains: ["source"],
+  can_publish: false,
+  active: true,
+};
+const valid = {
+  kind: "person",
+  action: "edit",
+  entity_id: "bugge",
+  target_id: null,
+  payload: {
+    label: "Sophus Bugge",
+    aliases: ["S. Bugge", "S.Bugge"],
+    details: { roller: "Oppskrivar" },
+  },
+  selected_links: [],
+  base_versions: { bugge: 1 },
+  reason: "Namneformene viser til same innsamlar.",
+  evidence: "Katalog og sidetal",
+  contact_name: "",
+  contact_email: "",
+  wants_credit: false,
+};
+test("fagområde og publiseringsrett blir handheva kvar for seg", () => {
+  assert.equal(mayEdit(editor, "source"), true);
+  assert.equal(mayEdit(editor, "person"), false);
+  assert.equal(mayPublish(editor, "source"), false);
+  assert.equal(mayPublish({ ...editor, can_publish: true }, "source"), true);
+  assert.equal(mayPublish({ ...editor, can_publish: true }, "place"), false);
+  assert.equal(
+    mayEdit({ ...editor, active: false, role: "admin" }, "source"),
+    false,
+  );
+});
+test("administrator har alle fagområde, men må vere aktiv", () => {
+  assert.equal(mayPublish({ ...editor, role: "admin" }, "place"), true);
+  assert.equal(
+    mayPublish({ ...editor, role: "admin", active: false }, "place"),
+    false,
+  );
+});
+test("anonyme bidrag krev ikkje kontaktopplysningar", () => {
+  assert.equal(proposalInput.safeParse(valid).success, true);
+});
+test("kreditering krev uttrykkeleg samtykke og namn", () => {
+  assert.equal(publicCredit("Privat bidragsytar", false), null);
+  assert.equal(publicCredit("  Namn  ", true), "Namn");
+  assert.equal(
+    proposalInput.safeParse({ ...valid, wants_credit: true }).success,
+    false,
+  );
+  assert.equal(
+    proposalInput.safeParse({
+      ...valid,
+      wants_credit: true,
+      contact_name: "Kjelde",
+    }).success,
+    true,
+  );
+});
+test("ugyldig e-post og ukjende metadata blir avviste", () => {
+  assert.equal(
+    proposalInput.safeParse({ ...valid, contact_email: "ikkje epost" }).success,
+    false,
+  );
+  assert.equal(
+    proposalInput.safeParse({
+      ...valid,
+      payload: { ...valid.payload, details: { contact_email: "privat" } },
+    }).success,
+    false,
+  );
+});
+test("samanslåing krev eit anna mål, og deling krev oppskrifter", () => {
+  assert.equal(
+    proposalInput.safeParse({ ...valid, action: "merge", target_id: "bugge" })
+      .success,
+    false,
+  );
+  assert.equal(
+    proposalInput.safeParse({
+      ...valid,
+      action: "merge",
+      target_id: "sophus",
+      base_versions: { bugge: 1, sophus: 2 },
+    }).success,
+    true,
+  );
+  assert.equal(
+    proposalInput.safeParse({ ...valid, action: "split" }).success,
+    false,
+  );
+});
+test("alle typar krev fagleg grunngjeving", () => {
+  for (const kind of ["person", "source", "place"])
+    assert.equal(
+      proposalInput.safeParse({
+        ...valid,
+        kind,
+        reason: "Rett",
+        payload: { ...valid.payload, details: {} },
+      }).success,
+      false,
+    );
+});

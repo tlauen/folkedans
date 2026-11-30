@@ -1,0 +1,24 @@
+# Vercel køyrer berre redaksjonsappen; arkivet held fram på GitHub Pages.
+/.git/
+/.github/
+/.vercel/
+/ballade/
+/balladearkiv/
+/bilbokvadi/
+/bilete/
+/delar/
+/innhald/
+/kjelder/
+/node_modules/
+/om/
+/pdf/
+/skript/
+/song/
+/stilar/
+/testar/
+/verktoy/
+**/node_modules/
+**/.next/
+**/.vercel/
+**/.env*
+**/*.tsbuildinfo

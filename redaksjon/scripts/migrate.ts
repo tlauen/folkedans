@@ -1,0 +1,43 @@
+import { readFile } from "node:fs/promises";
+import pg from "pg";
+if (!process.env.DATABASE_URL || !process.env.ADMIN_EMAIL)
+  throw Error("DATABASE_URL og ADMIN_EMAIL må vere sette.");
+const email = process.env.ADMIN_EMAIL.trim().toLowerCase();
+if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email))
+  throw Error("Ugyldig administratore-post.");
+const db = new pg.Client({ connectionString: process.env.DATABASE_URL });
+await db.connect();
+try {
+  await db.query("BEGIN");
+  await db.query(
+    await readFile(new URL("../data/schema.sql", import.meta.url), "utf8"),
+  );
+  const seed = JSON.parse(
+    await readFile(new URL("../data/arkiv.json", import.meta.url), "utf8"),
+  );
+  await db.query(
+    `INSERT INTO entities(id,kind,label,aliases,details,public_path) SELECT id,kind,label,aliases,details,public_path FROM jsonb_to_recordset($1::jsonb) AS x(id text,kind text,label text,aliases jsonb,details jsonb,public_path text) ON CONFLICT DO NOTHING`,
+    [JSON.stringify(seed.entities)],
+  );
+  await db.query(
+    `INSERT INTO records(id,title,url,metadata) SELECT x->>'id',x->>'title',x->>'url',x FROM jsonb_array_elements($1::jsonb) x ON CONFLICT DO NOTHING`,
+    [JSON.stringify(seed.records)],
+  );
+  await db.query(
+    `INSERT INTO record_links(record_id,role,entity_id,original_entity_id,raw) SELECT record_id,role,entity_id,entity_id,raw FROM jsonb_to_recordset($1::jsonb) AS x(record_id text,role text,entity_id text,raw text) ON CONFLICT DO NOTHING`,
+    [JSON.stringify(seed.links)],
+  );
+  await db.query(
+    `INSERT INTO editors(email,name,role,can_publish) VALUES($1,'Administrator','admin',true) ON CONFLICT(email) DO NOTHING`,
+    [email],
+  );
+  await db.query("COMMIT");
+  console.log(
+    "Databaseskjema og offentlege arkivopplysningar er klare. Eksisterande endringar er tekne vare på.",
+  );
+} catch (e) {
+  await db.query("ROLLBACK");
+  throw e;
+} finally {
+  await db.end();
+}

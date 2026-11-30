@@ -1,0 +1,389 @@
+"use client";
+import { useState } from "react";
+import { useRouter } from "next/navigation";
+import { sendProposal } from "./actions";
+import {
+  detailsFields,
+  kindNames,
+  roleNames,
+  type Entity,
+  type Kind,
+} from "@/lib/domain";
+type RecordLink = {
+  record_id: string;
+  role: string;
+  raw: string;
+  title: string;
+  url: string;
+};
+export default function ProposalForm({
+  entity,
+  kind,
+  direct = false,
+  links = [],
+}: {
+  entity?: Entity;
+  kind: Kind;
+  direct?: boolean;
+  links?: RecordLink[];
+}) {
+  const router = useRouter();
+  const [step, setStep] = useState(1),
+    [error, setError] = useState(""),
+    [busy, setBusy] = useState(false),
+    [action, setAction] = useState(entity ? "edit" : "create"),
+    [target, setTarget] = useState<Entity | null>(null),
+    [results, setResults] = useState<Entity[]>([]);
+  const [label, setLabel] = useState(entity?.label || ""),
+    [aliases, setAliases] = useState(entity?.aliases.join("\n") || ""),
+    [details, setDetails] = useState<Record<string, string>>(
+      entity?.details || {},
+    ),
+    [selected, setSelected] = useState<string[]>([]),
+    [reason, setReason] = useState(""),
+    [evidence, setEvidence] = useState(""),
+    [name, setName] = useState(""),
+    [email, setEmail] = useState(""),
+    [credit, setCredit] = useState(false);
+  async function search(q: string) {
+    try {
+      const response = await fetch(
+        "/api/oppforingar?kind=" + kind + "&q=" + encodeURIComponent(q),
+      );
+      if (!response.ok) throw Error();
+      setResults(await response.json());
+    } catch {
+      setError("Søket er mellombels utilgjengeleg. Prøv igjen.");
+    }
+  }
+  function input() {
+    return {
+      kind,
+      action,
+      entity_id: entity?.id || null,
+      target_id: action === "merge" ? target?.id || null : null,
+      payload: {
+        label,
+        aliases: aliases
+          .split("\n")
+          .map((s) => s.trim())
+          .filter(Boolean),
+        details,
+      },
+      selected_links: action === "split" ? selected : [],
+      base_versions: {
+        ...(entity ? { [entity.id]: entity.version } : {}),
+        ...(action === "merge" && target
+          ? { [target.id]: target.version }
+          : {}),
+      },
+      reason,
+      evidence,
+      contact_name: name,
+      contact_email: email,
+      wants_credit: credit,
+    };
+  }
+  async function submit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    setError("");
+    if (step === 1) {
+      if (action === "merge" && !target) {
+        setError("Vel oppføringa som skal behaldast.");
+        return;
+      }
+      if (action === "split" && !selected.length) {
+        setError("Vel minst éi oppskrift som skal flyttast.");
+        return;
+      }
+      setStep(2);
+      return;
+    }
+    setBusy(true);
+    try {
+      const result = await sendProposal(input(), direct);
+      if (result.ok)
+        router.push((direct ? "/framlegg/" : "/bidra/sak/") + result.value.id);
+      else setError(result.error);
+    } catch {
+      setError("Framlegget kunne ikkje sendast. Prøv igjen.");
+    } finally {
+      setBusy(false);
+    }
+  }
+  return (
+    <form onSubmit={submit} className="editor-form">
+      <ol className="steps" aria-label="Steg">
+        <li aria-current={step === 1 ? "step" : undefined}>1. Opplysningar</li>
+        <li aria-current={step === 2 ? "step" : undefined}>
+          2. Sjå over og send
+        </li>
+      </ol>
+      {error && (
+        <p role="alert" className="error">
+          {error}
+        </p>
+      )}
+      <div hidden={step !== 1}>
+        <fieldset>
+          <legend>
+            {direct ? "Kva vil du endre?" : "Kva vil du bidra med?"}
+          </legend>
+          {entity ? (
+            <label>
+              Type endring
+              <select
+                value={action}
+                onChange={(e) => {
+                  setAction(e.target.value);
+                  setTarget(null);
+                }}
+              >
+                <option value="edit">Rett opplysningar</option>
+                <option value="merge">Slå saman med ei anna oppføring</option>
+                <option value="split">Del opp ei oppføring</option>
+              </select>
+            </label>
+          ) : (
+            <p>Ny oppføring i {kindNames[kind].toLowerCase()}.</p>
+          )}
+          {action === "merge" ? (
+            <>
+              <p>
+                Oppskriftene til <strong>{entity?.label}</strong> blir knytte
+                til oppføringa du vel nedanfor. Dei gamle namneformene blir
+                tekne vare på.
+              </p>
+              <label>
+                Søk etter oppføringa som skal behaldast
+                <input type="search" onChange={(e) => search(e.target.value)} />
+              </label>
+              <div className="search-results">
+                {results
+                  .filter((e) => e.id !== entity?.id)
+                  .map((e) => (
+                    <button
+                      type="button"
+                      key={e.id}
+                      aria-pressed={target?.id === e.id}
+                      onClick={() => setTarget(e)}
+                    >
+                      {e.label} <small>{e.count} oppskrifter</small>
+                    </button>
+                  ))}
+              </div>
+              {target && (
+                <p className="notice">
+                  Behald: <strong>{target.label}</strong>
+                </p>
+              )}
+            </>
+          ) : (
+            <>
+              <label>
+                {action === "split"
+                  ? "Namn på den nye oppføringa"
+                  : "Namn / føretrekt skrivemåte"}
+                <input
+                  required={step === 1}
+                  maxLength={300}
+                  value={label}
+                  onChange={(e) => setLabel(e.target.value)}
+                />
+              </label>
+              <label>
+                Andre namn og skrivemåtar
+                <span className="hint">Éin namnevariant per linje.</span>
+                <textarea
+                  value={aliases}
+                  onChange={(e) => setAliases(e.target.value)}
+                  rows={3}
+                />
+              </label>
+              {detailsFields[kind].map(([key, title]) => (
+                <label key={key}>
+                  {title}
+                  <input
+                    maxLength={3000}
+                    value={details[key] || ""}
+                    onChange={(e) =>
+                      setDetails({ ...details, [key]: e.target.value })
+                    }
+                  />
+                </label>
+              ))}
+            </>
+          )}
+          {action === "split" && (
+            <fieldset>
+              <legend>Oppskrifter som skal flyttast</legend>
+              <p>Vel berre oppskriftene som høyrer til den nye oppføringa.</p>
+              {links.map((l) => {
+                const key = l.record_id + "|" + l.role;
+                return (
+                  <label className="check" key={key}>
+                    <input
+                      type="checkbox"
+                      checked={selected.includes(key)}
+                      onChange={(e) =>
+                        setSelected(
+                          e.target.checked
+                            ? [...selected, key]
+                            : selected.filter((v) => v !== key),
+                        )
+                      }
+                    />
+                    <span>
+                      {l.title}
+                      <small>
+                        {roleNames[l.role]} · Originaltekst: {l.raw}
+                      </small>
+                    </span>
+                  </label>
+                );
+              })}
+            </fieldset>
+          )}
+        </fieldset>
+        <fieldset>
+          <legend>Kvifor er dette rett?</legend>
+          <label>
+            Grunngjeving{" "}
+            <span className="hint">
+              Kva bør rettast, og kvifor? Minst ti teikn.
+            </span>
+            <textarea
+              required={step === 1}
+              minLength={10}
+              maxLength={10000}
+              value={reason}
+              onChange={(e) => setReason(e.target.value)}
+              rows={4}
+            />
+          </label>
+          <label>
+            Dokumentasjon og kjelder{" "}
+            <span className="hint">
+              Til dømes ei kataloglenkje, boktittel og sidetal.
+            </span>
+            <textarea
+              maxLength={10000}
+              value={evidence}
+              onChange={(e) => setEvidence(e.target.value)}
+              rows={3}
+            />
+          </label>
+        </fieldset>
+        {!direct && (
+          <fieldset>
+            <legend>Namn, kontakt og kreditering</legend>
+            <p>
+              Desse felta er valfrie. Du kan bidra utan å oppgi namn eller
+              e-post.
+            </p>
+            <label>
+              Namn
+              <input
+                required={credit && step === 1}
+                autoComplete="name"
+                maxLength={150}
+                value={name}
+                onChange={(e) => setName(e.target.value)}
+              />
+            </label>
+            <label>
+              E-post
+              <span className="hint">
+                Kan redaktøren kontakte deg? E-postadressa blir ikkje vist
+                offentleg.
+              </span>
+              <input
+                type="email"
+                autoComplete="email"
+                maxLength={254}
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+              />
+            </label>
+            <label className="check">
+              <input
+                type="checkbox"
+                checked={credit}
+                onChange={(e) => setCredit(e.target.checked)}
+              />
+              <span>
+                Eg ønskjer å bli kreditert med namn som kjelde for endringa.
+              </span>
+            </label>
+            <p className="hint">
+              Kontaktopplysningane blir lagra saman med saka og er berre
+              tilgjengelege for redaksjonen. Namnet blir berre teke med i
+              offentleg eksport dersom du kryssar av ovanfor.
+            </p>
+          </fieldset>
+        )}
+        <button className="primary" type="submit">
+          Sjå over framlegget →
+        </button>
+      </div>
+      {step === 2 && (
+        <section>
+          <h2>Sjå over {direct ? "endringa" : "framlegget"}</h2>
+          <dl>
+            <dt>Oppføring</dt>
+            <dd>{entity?.label || label}</dd>
+            <dt>Endring</dt>
+            <dd>
+              {action === "merge"
+                ? "Slå saman med " + target?.label
+                : action === "split"
+                  ? "Del ut " + label + " (" + selected.length + " oppskrifter)"
+                  : label}
+            </dd>
+            <dt>Andre namn</dt>
+            <dd className="preserve">{aliases || "Ingen"}</dd>
+            {Object.entries(details).map(([key, value]) => (
+              <div key={key}>
+                <dt>
+                  {detailsFields[kind].find(([k]) => k === key)?.[1] || key}
+                </dt>
+                <dd>{value || "Ikkje oppgitt"}</dd>
+              </div>
+            ))}
+            <dt>Grunngjeving</dt>
+            <dd className="preserve">{reason}</dd>
+            <dt>Dokumentasjon</dt>
+            <dd className="preserve">{evidence || "Ikkje oppgitt"}</dd>
+            {!direct && (
+              <>
+                <dt>Kontakt</dt>
+                <dd>
+                  {name || "Utan namn"} {email && "· " + email}
+                </dd>
+                <dt>Offentleg kreditering</dt>
+                <dd>{credit ? "Ja, med namnet " + name : "Nei"}</dd>
+              </>
+            )}
+          </dl>
+          <p>
+            {direct
+              ? "Endringa blir lagra som ei godkjend redaksjonsavgjerd. Ho må deretter takast inn i registeret."
+              : "Redaksjonen vurderer framlegget før noko blir endra."}
+          </p>
+          <div className="actions">
+            <button type="button" onClick={() => setStep(1)} disabled={busy}>
+              ← Endre opplysningar
+            </button>
+            <button className="primary" disabled={busy}>
+              {busy
+                ? "Lagrar …"
+                : direct
+                  ? "Lagre redaksjonsavgjerd"
+                  : "Send framlegg"}
+            </button>
+          </div>
+        </section>
+      )}
+    </form>
+  );
+}

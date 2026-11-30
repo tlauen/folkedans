@@ -34,3 +34,6 @@ __pycache__/
 
 # Lokal original; den komprimerte nettkopien er ballade/tsb-katalog.pdf.
 ballade/Jonsson_Bengt_R-The_Types_of_the_Scandinavian_Medieval_Ballad.pdf
+
+# Lokal Vercel-prosjektkopling
+.vercel/

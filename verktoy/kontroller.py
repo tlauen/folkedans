@@ -28,7 +28,7 @@ def main():
     existing = {path.relative_to(ROOT).as_posix() for path in ROOT.rglob("*") if path.is_file()}
     for path in sorted(ROOT.rglob('*.html')):
         relative = path.relative_to(ROOT).as_posix()
-        if relative.startswith(('balladearkiv/', 'ballade/arkiv/', 'node_modules/')):
+        if relative.startswith(('balladearkiv/', 'ballade/arkiv/', 'node_modules/', 'redaksjon/')):
             continue
         text = path.read_text()
         scan = Links()

@@ -15,6 +15,8 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def ignored(directory, names):
     excluded = {'.git', 'node_modules', '__pycache__', '.DS_Store', '.venv', '_site'}
+    if Path(directory) == ROOT:
+        excluded.add('redaksjon')
     if Path(directory) == ROOT / 'ballade':
         excluded.add('Jonsson_Bengt_R-The_Types_of_the_Scandinavian_Medieval_Ballad.pdf')
     if Path(directory) == ROOT / 'balladearkiv':
