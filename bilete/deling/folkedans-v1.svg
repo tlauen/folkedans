@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<title>Folkedans – folkedans.net</title>
+<desc>Delingskort med lys papirbakgrunn, burgunder skrift og stiliserte dansarar.</desc>
+<rect width="1200" height="630" fill="#fbf9f3"/>
+<path d="M0 12H1200" stroke="#8b0000" stroke-width="24"/>
+<g fill="none" stroke="#8b0000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity=".18"><g transform="translate(40 210) rotate(-22)"><circle cx="0" cy="-39" r="17"/><path d="M0 -18V58M-52 3L0 -12L52 3M0 58L-34 108M0 58L34 108"/></g><g transform="translate(155 235) rotate(12)"><circle cx="0" cy="-39" r="17"/><path d="M0 -18V58M-52 3L0 -12L52 3M0 58L-34 108M0 58L34 108"/></g><g transform="translate(1045 230) rotate(-12)"><circle cx="0" cy="-39" r="17"/><path d="M0 -18V58M-52 3L0 -12L52 3M0 58L-34 108M0 58L34 108"/></g><g transform="translate(1160 200) rotate(22)"><circle cx="0" cy="-39" r="17"/><path d="M0 -18V58M-52 3L0 -12L52 3M0 58L-34 108M0 58L34 108"/></g></g>
+<path d="M280 120H920" stroke="#c9b8af" stroke-width="2"/>
+<text x="600" y="178" text-anchor="middle" fill="#7a6960" font-family="Arial,sans-serif" font-size="19" letter-spacing="2">DANSAR · SONGAR · BALLADAR</text>
+<text x="600" y="299" text-anchor="middle" fill="#8b0000" font-family="Georgia,serif" font-size="84" font-weight="bold">Folkedans</text>
+<text x="600" y="363" text-anchor="middle" fill="#2b2b2b" font-family="Arial,sans-serif" font-size="30">Dansar, songar og tradisjon</text>
+<path d="M520 421H680" stroke="#8b0000" stroke-width="3"/>
+<rect y="505" width="1200" height="125" fill="#8b0000"/>
+<text x="600" y="579" text-anchor="middle" fill="#fbf9f3" font-family="Georgia,serif" font-size="38" font-weight="bold">folkedans.net</text>
+</svg>

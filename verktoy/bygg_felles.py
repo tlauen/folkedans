@@ -7,6 +7,7 @@ from pathlib import Path
 
 from bs4 import BeautifulSoup
 import yaml
+from delingsmetadata import add_metadata, verify_images
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -119,6 +120,7 @@ def main():
     path.write_text(replace_content(path.read_text(), 'ol', 'bilbokvadi-liste', '\n'.join(rows)))
     top = (ROOT / 'delar/topp.html').read_text()
     footer = (ROOT / 'delar/kolofon.html').read_text().replace('<span id="årstal"></span>', '<span id="årstal">' + str(datetime.now(timezone.utc).year) + '</span>')
+    verify_images(ROOT)
     count = 0
     for path in sorted(ROOT.rglob('*.html')):
         relative = path.relative_to(ROOT).as_posix()
@@ -127,7 +129,10 @@ def main():
         html = path.read_text()
         if 'id="topp-include"' not in html:
             continue
-        path.write_text(includes(html, relative, top, footer))
+        html = includes(html, relative, top, footer)
+        if relative in {'index.html', 'ballade/index.html'}:
+            html = add_metadata(html, relative, ROOT)
+        path.write_text(html)
         count += 1
     print(f'Bygde kjeldemetadata for {len(data["songtekstar"])} songar og felles navigasjon på {count} sider.')
 
