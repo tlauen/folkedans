@@ -32,7 +32,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               Balladearkivet
             </a>
             <p className="tagline">Redaksjon</p>
-            <a className="button" href="https://folkedans.net/">
+            <a className="button" href="https://folkedans.net/ballade/">
               ← Tilbake til nettsida
             </a>
           </div>
