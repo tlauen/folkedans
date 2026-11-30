@@ -1,12 +1,20 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
-import type { Entity } from "@/lib/domain";
-export default function GeographyResults({ items }: { items: Entity[] }) {
+import { kindNames, type Entity, type Kind } from "@/lib/domain";
+import { mergeCopy } from "@/lib/merge-copy";
+export default function RegisterResults({
+  items,
+  kind,
+}: {
+  items: Entity[];
+  kind: Kind;
+}) {
+  const copy = mergeCopy[kind];
   const [selected, setSelected] = useState<string[]>([]);
   const all = items.length > 0 && selected.length === items.length;
   return (
-    <section aria-label="Geografitreff">
+    <section aria-label={kindNames[kind] + " · Søketreff"}>
       <div className="merge-toolbar">
         <label className="check">
           <input
@@ -38,10 +46,7 @@ export default function GeographyResults({ items }: { items: Entity[] }) {
           Slå saman valde →
         </Link>
       </div>
-      <p className="hint">
-        Vel oppføringane som viser til same stad. Sjå også på originalformene og
-        området; like stadnamn kan vise til ulike stader.
-      </p>
+      <p className="hint">{copy.selectionHelp}</p>
       <div className="register-list">
         {items.map((e) => (
           <div className="register-row selectable-row" key={e.id}>
@@ -49,7 +54,13 @@ export default function GeographyResults({ items }: { items: Entity[] }) {
               <input
                 type="checkbox"
                 aria-label={
-                  "Vel " + e.label + " · " + (e.details.historiskOmrade || e.id)
+                  "Vel " +
+                  e.label +
+                  " · " +
+                  (copy.summaryFields
+                    .map((key) => e.details[key])
+                    .filter(Boolean)
+                    .join(" · ") || e.id)
                 }
                 checked={selected.includes(e.id)}
                 onChange={(event) =>
@@ -63,12 +74,8 @@ export default function GeographyResults({ items }: { items: Entity[] }) {
               <span>
                 <strong>{e.label}</strong>
                 <small>
-                  {[
-                    e.details.dagensKommune,
-                    e.details.distrikt,
-                    e.details.historiskFylke,
-                    e.details.historiskOmrade,
-                  ]
+                  {copy.summaryFields
+                    .map((key) => e.details[key])
                     .filter(Boolean)
                     .join(" · ")}
                 </small>

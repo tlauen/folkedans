@@ -1,8 +1,8 @@
 import { listEntities } from "@/lib/store";
-import { kindNames, type Kind, mayEdit } from "@/lib/domain";
+import { kindNames, kinds, type Kind, mayEdit } from "@/lib/domain";
 import { requireEditor } from "@/lib/auth";
 import { PageTitle } from "@/app/components";
-import GeographyResults from "./geography-results";
+import RegisterResults from "./register-results";
 export const dynamic = "force-dynamic";
 export default async function Register({
   searchParams,
@@ -11,7 +11,8 @@ export default async function Register({
 }) {
   const user = await requireEditor(),
     q = await searchParams,
-    kind = q.kind && q.kind in kindNames ? (q.kind as Kind) : undefined,
+    kind =
+      q.kind && kinds.includes(q.kind as Kind) ? (q.kind as Kind) : undefined,
     page = Math.max(1, Number(q.side) || 1),
     items = await listEntities(q.q || "", kind, page);
   return (
@@ -49,8 +50,12 @@ export default async function Register({
           </a>
         )}
       </form>
-      {kind === "place" && mayEdit(user, "place") ? (
-        <GeographyResults key={(q.q || "") + page} items={items} />
+      {kind && mayEdit(user, kind) ? (
+        <RegisterResults
+          key={kind + (q.q || "") + page}
+          items={items}
+          kind={kind}
+        />
       ) : (
         <>
           <div className="register-list">
@@ -67,6 +72,12 @@ export default async function Register({
             ))}
           </div>
         </>
+      )}
+      {!kind && (
+        <p className="hint">
+          Vel Personar, Kjelder eller Geografi for å krysse av og slå saman
+          oppføringar frå eitt register.
+        </p>
       )}
       {!items.length && <p>Ingen oppføringar passa søket.</p>}
       <nav className="pagination" aria-label="Registersider">

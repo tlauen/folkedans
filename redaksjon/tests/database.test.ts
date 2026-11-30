@@ -633,3 +633,139 @@ test(
     }
   },
 );
+
+for (const kind of ["person", "source"] as const)
+  test(
+    "database: fleirsamanslåing av " + kind,
+    { skip: process.env.RUN_DATABASE_TESTS !== "1" },
+    async () => {
+      const prefix = randomUUID(),
+        ids = [0, 1, 2].map((i) => prefix + i),
+        email = prefix + "@example.org",
+        records = ids.map((id) => id + "record"),
+        role = kind === "person" ? "collector" : "source";
+      let change = "";
+      const details =
+        kind === "person"
+          ? { roller: "Oppskrivar / innsamlar", levetid: "1800–1870" }
+          : {
+              arkiv: "Syntetisk arkiv",
+              samling: "Syntetisk samling",
+              bok: "Syntetisk bok",
+              band: "I",
+              utgåve: "1900",
+            };
+      try {
+        await transaction(async (db) => {
+          await db.query(
+            "INSERT INTO editors(email,name,domains,can_publish) VALUES($1,$2,$3,true)",
+            [email, "Syntetisk fagredaktør", [kind]],
+          );
+          for (let i = 0; i < ids.length; i++) {
+            await db.query(
+              "INSERT INTO entities(id,kind,label,aliases) VALUES($1,$2,$3,$4)",
+              [
+                ids[i],
+                kind,
+                "Variant " + i,
+                JSON.stringify(["Originalform " + i]),
+              ],
+            );
+            await db.query(
+              "INSERT INTO records(id,title,url,metadata) VALUES($1,'Syntetisk oppskrift',$2,'{}')",
+              [records[i], "/syntetisk/" + records[i]],
+            );
+            await db.query(
+              "INSERT INTO record_links(record_id,role,entity_id,original_entity_id,raw) VALUES($1,$2,$3,$3,$4)",
+              [records[i], role, ids[i], "Originaltekst " + i],
+            );
+          }
+        });
+        const input = {
+          kind,
+          action: "merge",
+          entity_id: ids[0],
+          target_id: ids[2],
+          payload: {
+            label: "Samla " + kind,
+            aliases: [],
+            details,
+            merge_sources: ids.slice(0, 2),
+          },
+          selected_links: [],
+          base_versions: Object.fromEntries(ids.map((id) => [id, 1])),
+          reason: "Dokumentert syntetisk samanslåing av tre oppføringar.",
+          evidence: "Syntetisk kjelde",
+          contact_name: "",
+          contact_email: "",
+          wants_credit: false,
+        };
+        await assert.rejects(
+          () =>
+            createProposal(
+              {
+                ...input,
+                kind: kind === "person" ? "source" : "person",
+                payload: { ...input.payload, details: {} },
+              },
+              email,
+              "test",
+            ),
+          /tilgang/,
+        );
+        change = (await createProposal(input, email, "test")).id;
+        await incorporate(change, email);
+        const target = (await getEntity(ids[2]))!;
+        assert.equal(target.kind, kind);
+        assert.equal(target.label, "Samla " + kind);
+        assert.deepEqual(target.details, details);
+        for (let i = 0; i < 3; i++) {
+          assert.ok(target.aliases.includes("Variant " + i));
+          assert.ok(target.aliases.includes("Originalform " + i));
+          const link = (
+            await rows<{ entity_id: string; raw: string }>(
+              "SELECT entity_id,raw FROM record_links WHERE record_id=$1 AND role=$2",
+              [records[i], role],
+            )
+          )[0];
+          assert.equal(link.entity_id, ids[2]);
+          assert.equal(link.raw, "Originaltekst " + i);
+        }
+        await undo(change, email, "Opphev den syntetiske samanslåinga.");
+        for (let i = 0; i < 3; i++) {
+          assert.equal((await getEntity(ids[i]))!.active, true);
+          assert.equal(
+            (
+              await rows<{ entity_id: string }>(
+                "SELECT entity_id FROM record_links WHERE record_id=$1 AND role=$2",
+                [records[i], role],
+              )
+            )[0].entity_id,
+            ids[i],
+          );
+        }
+      } finally {
+        await transaction(async (db) => {
+          if (change) {
+            await db.query("DELETE FROM audit WHERE change_id=$1", [change]);
+            await db.query("DELETE FROM changes WHERE id=$1", [change]);
+          }
+          await db.query(
+            "DELETE FROM record_links WHERE record_id=ANY($1::text[])",
+            [records],
+          );
+          await db.query("DELETE FROM records WHERE id=ANY($1::text[])", [
+            records,
+          ]);
+          await db.query(
+            "UPDATE entities SET merged_into=NULL WHERE id=ANY($1::text[])",
+            [ids],
+          );
+          await db.query("DELETE FROM entities WHERE id=ANY($1::text[])", [
+            ids,
+          ]);
+          await db.query("DELETE FROM editors WHERE email=$1", [email]);
+        });
+      }
+    },
+  );

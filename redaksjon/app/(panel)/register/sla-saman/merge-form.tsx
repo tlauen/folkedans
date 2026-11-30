@@ -3,6 +3,7 @@ import { useId, useState } from "react";
 import DetailFields from "@/app/detail-fields";
 import { useRouter } from "next/navigation";
 import { detailsFields, type Entity } from "@/lib/domain";
+import { mergeCopy } from "@/lib/merge-copy";
 import { sendProposal } from "@/app/actions";
 type LinkInfo = {
   entity_id: string;
@@ -21,6 +22,8 @@ export default function MergeForm({
   links: LinkInfo[];
 }) {
   const router = useRouter();
+  const kind = entities[0].kind,
+    copy = mergeCopy[kind];
   const labelId = useId();
   const [targetId, setTargetId] = useState(entities[0].id),
     [label, setLabel] = useState(entities[0].label),
@@ -51,7 +54,7 @@ export default function MergeForm({
     try {
       const result = await sendProposal(
         {
-          kind: "place",
+          kind,
           action: "merge",
           entity_id: sources[0].id,
           target_id: targetId,
@@ -119,7 +122,7 @@ export default function MergeForm({
                         .filter(([, v]) => v)
                         .map(
                           ([k, v]) =>
-                            (detailsFields.place.find(
+                            (detailsFields[kind].find(
                               ([key]) => key === k,
                             )?.[1] || k) +
                             ": " +
@@ -138,14 +141,14 @@ export default function MergeForm({
             ))}
           </fieldset>
           <fieldset>
-            <legend>Felles stadopplysningar</legend>
+            <legend>{copy.fields}</legend>
             <p>
               Opplysningane nedanfor erstattar opplysningane i oppføringa som
               blir behalden. Byter du oppføring ovanfor, blir felta henta frå
               henne.
             </p>
             <label htmlFor={labelId}>
-              Namn på staden
+              {copy.name}
               <input
                 id={labelId}
                 aria-describedby={labelId + "-help"}
@@ -156,11 +159,9 @@ export default function MergeForm({
               />
             </label>
             <p className="hint" id={labelId + "-help"}>
-              Namnet som skal visast i registeret, til dømes «Austad». Kommune,
-              distrikt og fylke har eigne felt. Dei gamle namneformene blir
-              tekne vare på.
+              {copy.nameHelp}
             </p>
-            <DetailFields kind="place" value={details} onChange={setDetails} />
+            <DetailFields kind={kind} value={details} onChange={setDetails} />
 
             <details>
               <summary>
@@ -176,12 +177,8 @@ export default function MergeForm({
           <fieldset>
             <legend>Fagleg grunnlag</legend>
             <label>
-              Kvifor er dette same stad?
-              <span className="hint">
-                Forklar kva som viser at dei valde oppføringane viser til éin
-                stad. Nemn gjerne skilnader i skrivemåte eller geografiske
-                opplysningar. Minst ti teikn.
-              </span>
+              {copy.reason}
+              <span className="hint">{copy.reasonHelp}</span>
               <textarea
                 required
                 minLength={10}
@@ -195,8 +192,8 @@ export default function MergeForm({
               Dokumentasjon og kjelder
               <span className="hint">
                 Valfritt. Kjeldene som underbyggjer samanslåinga, til dømes ei
-                lokalhistorisk bok med sidetal eller ei lenkje til eit kart
-                eller ein katalog.
+                bok med sidetal eller ei lenkje til ein katalog, ein biografi
+                eller eit kart.
               </span>
               <textarea
                 maxLength={10000}
@@ -220,7 +217,7 @@ export default function MergeForm({
             «{target.label}».
           </p>
           <dl>
-            {detailsFields.place.map(
+            {detailsFields[kind].map(
               ([key, title]) =>
                 details[key] && (
                   <div key={key}>

@@ -2,9 +2,10 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { requireEditor } from "@/lib/auth";
 import { getEntity, entityLinks } from "@/lib/store";
-import { mayEdit, type Entity } from "@/lib/domain";
+import { mayEdit, kindNames, type Entity } from "@/lib/domain";
 import { PageTitle } from "@/app/components";
 import MergeForm from "./merge-form";
+import { mergeCopy } from "@/lib/merge-copy";
 export const dynamic = "force-dynamic";
 export default async function Page({
   searchParams,
@@ -12,7 +13,6 @@ export default async function Page({
   searchParams: Promise<{ ids?: string }>;
 }) {
   const user = await requireEditor();
-  if (!mayEdit(user, "place")) notFound();
   const p = await searchParams;
   const ids = [...new Set((p.ids || "").split(",").filter(Boolean))];
   if (
@@ -22,8 +22,15 @@ export default async function Page({
   )
     notFound();
   const found = await Promise.all(ids.map((id) => getEntity(id)));
-  if (found.some((e) => !e || !e.active || e.kind !== "place")) notFound();
+  const kind = found[0]?.kind;
+  if (
+    !kind ||
+    !mayEdit(user, kind) ||
+    found.some((e) => !e || !e.active || e.kind !== kind)
+  )
+    notFound();
   const entities = found as Entity[];
+  const copy = mergeCopy[kind];
   const links = (
     await Promise.all(
       entities.map(async (e) =>
@@ -37,15 +44,15 @@ export default async function Page({
   ).flat();
   return (
     <>
-      <Link href="/register?kind=place">← Geografi</Link>
+      <Link href={"/register?kind=" + kind}>← {kindNames[kind]}</Link>
       <PageTitle
-        eyebrow="Geografi · Samanslåing"
-        title="Éin stad, fleire skrivemåtar"
+        eyebrow={kindNames[kind] + " · Samanslåing"}
+        title={copy.title}
       >
         <p>
           Samle {entities.length} oppføringar og {links.length}{" "}
           oppskriftskoplingar. Vel kva oppføring som skal behaldast, og skriv
-          dei felles stadopplysningane.
+          felles opplysningar for den samla oppføringa.
         </p>
       </PageTitle>
       <MergeForm entities={entities} links={links} />
