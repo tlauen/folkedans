@@ -79,7 +79,6 @@ export const detailsFields: Record<Kind, [string, string][]> = {
   person: [
     ["roller", "Roller"],
     ["levetid", "Levetid"],
-    ["identifikator", "Ekstern identifikator"],
     ["merknad", "Merknad"],
   ],
   source: [
@@ -88,7 +87,6 @@ export const detailsFields: Record<Kind, [string, string][]> = {
     ["bok", "Bok / tittel"],
     ["band", "Band"],
     ["utgåve", "Utgåve / årstal"],
-    ["identifikator", "Kataloglenkje / identifikator"],
     ["merknad", "Merknad"],
   ],
   place: [
@@ -98,10 +96,17 @@ export const detailsFields: Record<Kind, [string, string][]> = {
     ["dagensFylke", "Dagens fylke"],
     ["historiskOmrade", "Historisk område"],
     ["dagensKommune", "Dagens kommune"],
-    ["identifikator", "Stadnamn-ID / kjeldelenkje"],
     ["merknad", "Merknad"],
   ],
 };
+// Berre felt som framleis er i bruk, også når eldre oppføringar blir redigerte.
+export function editableDetails(kind: Kind, details: Record<string, string>) {
+  return Object.fromEntries(
+    detailsFields[kind]
+      .filter(([key]) => key in details)
+      .map(([key]) => [key, details[key]]),
+  );
+}
 export function mayEdit(user: Editor, kind: Kind) {
   return user.active && (user.role === "admin" || user.domains.includes(kind));
 }

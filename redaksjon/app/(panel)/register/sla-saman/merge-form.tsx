@@ -2,7 +2,7 @@
 import { useId, useState } from "react";
 import DetailFields from "@/app/detail-fields";
 import { useRouter } from "next/navigation";
-import { detailsFields, type Entity } from "@/lib/domain";
+import { editableDetails, detailsFields, type Entity } from "@/lib/domain";
 import { mergeCopy } from "@/lib/merge-copy";
 import { sendProposal } from "@/app/actions";
 type LinkInfo = {
@@ -27,7 +27,9 @@ export default function MergeForm({
   const labelId = useId();
   const [targetId, setTargetId] = useState(entities[0].id),
     [label, setLabel] = useState(entities[0].label),
-    [details, setDetails] = useState(entities[0].details),
+    [details, setDetails] = useState(
+      editableDetails(kind, entities[0].details),
+    ),
     [reason, setReason] = useState(""),
     [evidence, setEvidence] = useState(""),
     [review, setReview] = useState(false),
@@ -41,7 +43,7 @@ export default function MergeForm({
   function choose(e: Entity) {
     setTargetId(e.id);
     setLabel(e.label);
-    setDetails(e.details);
+    setDetails(editableDetails(kind, e.details));
   }
   async function submit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -118,7 +120,7 @@ export default function MergeForm({
                   <span>
                     <strong>{e.label}</strong>
                     <small>
-                      {Object.entries(e.details)
+                      {Object.entries(editableDetails(kind, e.details))
                         .filter(([, v]) => v)
                         .map(
                           ([k, v]) =>

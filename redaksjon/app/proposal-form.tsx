@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { sendProposal } from "./actions";
 import {
   detailsFields,
+  editableDetails,
   kindNames,
   roleNames,
   type Entity,
@@ -39,7 +40,7 @@ export default function ProposalForm({
   const [label, setLabel] = useState(entity?.label || ""),
     [aliases, setAliases] = useState(entity?.aliases.join("\n") || ""),
     [details, setDetails] = useState<Record<string, string>>(
-      entity?.details || {},
+      editableDetails(kind, entity?.details || {}),
     ),
     [selected, setSelected] = useState<string[]>([]),
     [reason, setReason] = useState(""),

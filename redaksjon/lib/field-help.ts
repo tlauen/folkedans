@@ -14,8 +14,6 @@ export const fieldHelp: Record<Kind, Record<string, string>> = {
       "Fylket staden høyrer til i dag. La feltet stå tomt dersom du ikkje veit.",
     historiskOmrade:
       "Eit eldre områdenamn som ikkje passar i dei andre felta. Feltet kan vere fylt frå den opphavlege registreringa; vurder om opplysninga heller høyrer til under distrikt eller historisk fylke.",
-    identifikator:
-      "Ein stadnamn-ID eller ei lenkje til ei kjelde som identifiserer staden, til dømes Kartverket sitt stadnamnregister eller ei lokalhistorisk kjelde. La feltet stå tomt om du ikkje har ei slik tilvising.",
     merknad:
       "Utfyllande opplysningar, til dømes eldre kommunegrenser, uvisse eller at fleire stader har same namn. Grunngjevinga for endringa skriv du under fagleg grunnlag.",
   },
@@ -24,8 +22,6 @@ export const fieldHelp: Record<Kind, Record<string, string>> = {
       "Kva personen gjorde, til dømes innsamlar, oppskrivar, songar eller tradisjonsberar. Same person kan ha fleire roller.",
     levetid:
       "Fødselsår og dødsår dersom dei er kjende. Marker usikre årstal med «ca.».",
-    identifikator:
-      "Ein ID eller ei lenkje som identifiserer personen, til dømes ein katalogpost eller ein biografi. La feltet stå tomt om du ikkje har ei slik tilvising.",
     merknad:
       "Opplysningar som hjelper med å skilje personen frå andre med liknande namn, eller forklarer uvisse.",
   },
@@ -37,8 +33,6 @@ export const fieldHelp: Record<Kind, Record<string, string>> = {
     band: "Band- eller delnummer dersom verket har fleire delar, til dømes «Band II».",
     utgåve:
       "Utgåvenummer og/eller utgjevingsår. Dette hjelper med å skilje ulike utgåver av same verk.",
-    identifikator:
-      "Ei lenkje til katalogposten, eit ISBN eller ein arkivsignatur som gjer kjelda mogleg å finne att.",
     merknad:
       "Utfyllande opplysningar om kjelda eller uvisse i registreringa. Dokumentasjon for sjølve endringa skriv du under grunngjeving og kjelder.",
   },

@@ -14,7 +14,7 @@ FIELDS = {
     'historiskFylke': 'Historisk fylke', 'dagensFylke': 'Dagens fylke',
     'historiskOmrade': 'Historisk område', 'roller': 'Roller', 'levetid': 'Levetid',
     'arkiv': 'Arkiv', 'samling': 'Samling', 'bok': 'Bok / tittel', 'band': 'Band',
-    'utgåve': 'Utgåve', 'identifikator': 'Identifikator / kjelde', 'merknad': 'Merknad',
+    'utgåve': 'Utgåve', 'merknad': 'Merknad',
 }
 
 
@@ -118,7 +118,7 @@ def item_details(root,item):
 
 def search_terms(root, row):
     items = [entity(root, row, role) for role in ['collector', 'singer', 'reference', 'place']]
-    return ' '.join(' '.join([e['label'], *e['aliases'], *e['details'].values()]) for e in items if e)
+    return ' '.join(' '.join([e['label'], *e['aliases'], *(v for k, v in e['details'].items() if k in FIELDS)]) for e in items if e)
 
 
 def aliases(root,kind,role=None):
