@@ -1,3 +1,5 @@
+/* Arkivsider er ei leseflate, utan ei eiga kortramme rundt innhaldet. */
+article.kort:has(#ballade-lesar) { border: 0; border-radius: 0; background: transparent; padding: 0; }
 #topp-include { position: sticky; top: 0; z-index: 20; }
 .ballade-sok { display: flex; gap: .7rem; flex-wrap: wrap; margin: 1rem 0; }
 .ballade-sok label { width: 100%; font-weight: 600; }
@@ -120,11 +122,12 @@ mark { background: #ffe7a0; color: #202b27; border-radius: 2px; }
 @media (max-width: 600px) { .ballade-bidra .ballade-bidra-knapp { width: 100%; } }
 @media print { .ballade-bidra { display: none; } }
 
-.ballade-lydopptak { margin-block: 2rem; padding: clamp(1rem, 3vw, 1.5rem); border: 1px solid #B6CCB5; border-radius: 8px; background: #F0F5EE; }
+.ballade-lydopptak { margin-block: 2rem; }
 .ballade-lydopptak > h2 { margin-top: 0; }
 .lyd-liste { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.25rem; }
-.lyd-liste > li { padding: 1rem; background: var(--farge-bakgrunn, #FBF9F3); border: 1px solid #B6CCB5; border-radius: 5px; min-width: 0; }
-.lyd-liste h3 { margin: 0 0 .4rem; font-size: 1.1rem; }
+.lyd-gruppe { margin-block: 2rem; }
+.lyd-liste > li { padding-block: 1rem; border-bottom: 1px solid var(--farge-border, #D8CCC6); min-width: 0; }
+.lyd-liste h3, .lyd-liste h4 { margin: 0 0 .4rem; font-size: 1.1rem; }
 .lyd-liste p { margin: .4rem 0; }
 .lyd-liste audio { display: block; width: 100%; max-width: 38rem; margin-block: .8rem; }
 .lyd-kopling, .lyd-kjelde { font-size: .9rem; }

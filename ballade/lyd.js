@@ -13,13 +13,11 @@
   function stopMedia(root) {root.querySelectorAll('audio').forEach(a=>{a.pause();a.removeAttribute('src');a.load();});}
   function applicable(r,section) {
     if(section.dataset.lydOnly==='Lydopptak')return true;
-    if(code(r.tsb)!==code(section.dataset.lydTsb))return false;
-    if(r.ballad_url && r.ballad_url!==section.dataset.lydBallade)return false;
-    return !r.record_url || (section.dataset.lydRecord ? r.record_url===section.dataset.lydRecord : r.record_url.startsWith(section.dataset.lydBallade));
+    return code(r.tsb)===code(section.dataset.lydTsb);
   }
   function render(section) {
     stopMedia(section);section.replaceChildren();section.hidden=true;
-    if(!state.enabled)return;
+    if(!state.enabled || section.dataset.lydRecord)return;
     const recordings=state.recordings.filter(r=>applicable(r,section));
     if(!recordings.length)return;
     const audioOnly=section.dataset.lydOnly;
@@ -39,7 +37,7 @@
     const list=el('ul');list.className='lyd-liste';
     for(const r of items){
       const li=el('li');li.append(el(audioOnly==='Lydopptak'?'h4':'h3',r.title));li.append(el('p',r.singer+' · '+r.place+' · TSB '+r.tsb));
-      const p=el('p');p.className='lyd-kopling';p.textContent=r.record_url?'Knytt til ei bestemt tekstoppskrift (redaksjonelt vurdert).':'Lydopptak av same balladetype – ikkje stadfesta som denne tekstvarianten.';li.append(p);
+
       const player=el('audio');player.controls=true;player.preload='none';player.src=r.file_url;player.setAttribute('aria-label',r.title+' med '+r.singer);
       const error=el('p','Lydfila kunne ikkje spelast av. Prøv originalopptaket hos kjeldearkivet.');error.hidden=true;error.setAttribute('role','status');player.addEventListener('error',()=>{if(player.getAttribute('src'))error.hidden=false;});
       li.append(player,error);

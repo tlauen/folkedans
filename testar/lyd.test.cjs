@@ -4,7 +4,7 @@ const assert=require('node:assert/strict');
 const {test}=require('node:test');
 const path=require('node:path');
 const root=path.resolve(__dirname,'..');
-for(const route of ['lydopptak','alfabetisk','tsb','gruppe/naturmytiske'])test('Lydgrupper og brytar: '+route,async()=>{
+for(const route of ['lydopptak','alfabetisk','tsb','gruppe/naturmytiske','beiarblakken','beiarblakken/oppskrift25'])test('Lydgrupper og brytar: '+route,async()=>{
   let enabled=false;
   const requests=[];
   const recordings=['A039','D294','D294'].map((tsb,i)=>({tsb,title:'Test '+i,singer:'Test',place:'Test',file_url:'https://example.org/a.mp3',source_page:'https://example.org',source_url:'https://example.org'}));
@@ -20,7 +20,9 @@ for(const route of ['lydopptak','alfabetisk','tsb','gruppe/naturmytiske'])test('
       assert.equal(w.document.querySelectorAll('.lyd-gruppe').length,2);
       assert.equal(w.document.querySelectorAll('#lyd-D294 audio').length,2);
       assert.equal(w.document.querySelector('#lyd-A039 h3 a').getAttribute('href'),'/ballade/beiarblakken/');
-    }else assert.equal(w.document.querySelector('[data-lyd-icon="A039"]').getAttribute('href'),'/ballade/beiarblakken/#lydopptak');
+    }else if(route==='beiarblakken/oppskrift25')assert.equal(w.document.querySelectorAll('audio').length,0);
+    else if(route==='beiarblakken')assert.equal(w.document.querySelectorAll('audio').length,1);
+    else assert.equal(w.document.querySelector('[data-lyd-icon="A039"]').getAttribute('href'),'/ballade/beiarblakken/#lydopptak');
     enabled=false;await w.balladeAudio.refresh();assert.equal(w.document.querySelectorAll('[data-lyd-icon], audio').length,0);
   }finally{w.close();}
 });
