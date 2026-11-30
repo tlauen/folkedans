@@ -60,10 +60,10 @@
     document.querySelectorAll('#ballade-lesar a[href], #sok-resultat a[href]').forEach(a=>{
       if(a.hasAttribute('data-lyd-icon') || a.closest('.ballade-lydopptak'))return;
       const url=new URL(a.href,location.href);
-      if(url.origin!==location.origin)return;
+      if(url.origin!==location.origin || /\/oppskrift[^/]*\/$/.test(url.pathname))return;
       const row=a.closest('tr');
       const rowCode=row && Array.from(row.querySelectorAll('th,td')).map(cell=>code(cell.textContent)).find(value=>/^[A-F]\d{3}$/.test(value));
-      const b=ballads.find(b=>url.pathname===b.url || url.pathname.startsWith(b.url+'oppskrift'))
+      const b=ballads.find(b=>url.pathname===b.url)
         || (rowCode && ballads.find(b=>code(b.tsb)===rowCode));
       if(!b || !available.has(code(b.tsb)))return;
       if(a.nextElementSibling?.hasAttribute('data-lyd-icon'))return;

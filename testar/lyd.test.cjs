@@ -21,7 +21,10 @@ for(const route of ['lydopptak','alfabetisk','tsb','gruppe/naturmytiske','beiarb
       assert.equal(w.document.querySelectorAll('#lyd-D294 audio').length,2);
       assert.equal(w.document.querySelector('#lyd-A039 h3 a').getAttribute('href'),'/ballade/beiarblakken/');
     }else if(route==='beiarblakken/oppskrift25')assert.equal(w.document.querySelectorAll('audio').length,0);
-    else if(route==='beiarblakken')assert.equal(w.document.querySelectorAll('audio').length,1);
+    else if(route==='beiarblakken'){
+      assert.equal(w.document.querySelectorAll('audio').length,1);
+      assert.equal(w.document.querySelectorAll('[data-lyd-icon]').length,0,'Oppskriftslenkjer skal ikkje ha lydikon');
+    }
     else assert.equal(w.document.querySelector('[data-lyd-icon="A039"]').getAttribute('href'),'/ballade/beiarblakken/#lydopptak');
     enabled=false;await w.balladeAudio.refresh();assert.equal(w.document.querySelectorAll('[data-lyd-icon], audio').length,0);
   }finally{w.close();}

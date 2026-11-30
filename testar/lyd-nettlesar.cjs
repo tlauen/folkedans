@@ -18,6 +18,8 @@ const recording=(id,tsb,title)=>({id,tsb,source_tsb:tsb,title,singer:'Syntetisk 
  for(const route of ['tsb','gruppe/naturmytiske']){enabled=true;await p.goto('https://local.test/ballade/'+route+'/');await p.locator('[data-lyd-icon="A039"]').first().waitFor();}
 
  enabled=true;await p.goto('https://local.test/ballade/beiarblakken/oppskrift25/');await p.evaluate(()=>window.balladeAudio.ready);assert.equal(await p.locator('audio').count(),0);await p.goto('https://local.test/ballade/beiarblakken/');await p.locator('audio').waitFor();
+ assert.equal(await p.locator('#ballade-lesar [data-lyd-icon]').count(),0,'Ingen lydikon ved oppskriftslenkjene');
+ assert.equal(await p.locator('.lyd-gruppe').first().evaluate(n=>getComputedStyle(n).backgroundColor),'rgb(240, 245, 238)');
  for(const selector of ['article.kort','.ballade-lydopptak','.lyd-liste > li'])assert.equal(await p.locator(selector).first().evaluate(n=>getComputedStyle(n).backgroundColor),'rgba(0, 0, 0, 0)','Rein leseflate: '+selector);
  for(const selector of ['article.kort','.ballade-lydopptak'])assert.equal(await p.locator(selector).first().evaluate(n=>getComputedStyle(n).borderTopWidth),'0px','Ingen kortramme: '+selector);
  await p.goto('https://local.test/ballade/beiarblakken/oppskrift25/');await p.evaluate(()=>window.balladeAudio.ready);const text=await p.locator('.ballade-oppskrift').textContent();enabled=false;await p.evaluate(()=>window.balladeAudio.refresh());assert.equal(await p.locator('audio').count(),0);assert.equal(await p.locator('.ballade-oppskrift').textContent(),text);await context.close();console.log('Lyd: av/på, Signelita, søk, register, uendra originaltekst og ingen førehandsnedlasting – OK.');
