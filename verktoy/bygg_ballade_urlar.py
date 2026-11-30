@@ -11,6 +11,7 @@ from ballade_tillegg import additions, supplement_register
 from geografi import collect, navigation
 from personregister import navigation as person_navigation
 from arkiv_tilgjenge import prepare, report
+from delingsmetadata import archive_template
 
 root = Path(__file__).resolve().parents[1] / 'ballade'
 data = json.loads((root / 'sok.json').read_text())
@@ -67,6 +68,7 @@ template = (root / 'index.html').read_text()
 for path, url in routes.items():
     template = template.replace('/ballade/?side=' + path, '/ballade/' + url + '/')
 (root / 'index.html').write_text(template)
+template = archive_template(template)
 accessibility = []
 
 def render(path):
