@@ -102,7 +102,7 @@ def field(source, tag):
     return re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]*>', '', match[1]))).strip() if match else ''
 
 
-def collect(root, routes=None, parents=None):
+def collect(root, routes=None, parents=None, editorial=True):
     archive = root / 'ballade/arkiv'
     if routes is None:
         routes = json.loads((root / 'ballade/urlar.json').read_text())
@@ -135,6 +135,9 @@ def collect(root, routes=None, parents=None):
             display = min((row['local'] for row in places[key]), key=lambda name: (not name[:1].isupper(), name))
             for row in places[key]:
                 row.update(local=display, geo_url=url, region_url=f'/ballade/geografi/{area_slug}/')
+    from redaksjonelle_data import apply_geography
+    if editorial:
+        apply_geography(root, records)
     return records
 
 

@@ -4,7 +4,8 @@ from pathlib import Path
 import re
 from bs4 import BeautifulSoup
 from geografi import collect
-from personregister import add_reference, collector_name
+from personregister import add_reference, collector_name, resolved_entry
+from redaksjonelle_data import search_terms
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -41,8 +42,8 @@ def main():
         title = title_doc.get_text(' ', strip=True) if title_doc else ''
         result.append({**{key: row[key] for key in ['url', 'tsb', 'date', 'raw', 'region', 'collector', 'singer', 'reference', 'variant']},
                        'bin': bin_match[1], 'title': row['title'], 'sourceTitle': title,
-                       'collectorGroup': collector_name(row['collector']), 'period': date_period(row['date']),
-                       'text': text, 'refrain': refrain})
+                       'collectorGroup': resolved_entry(ROOT,row,'collector')[0], 'period': date_period(row['date']),
+                       'text': text + (' ' + search_terms(ROOT,row) if search_terms(ROOT,row) else ''), 'refrain': refrain})
     assert len(result) == 3714 and len({row['bin'] for row in result}) == len(result)
     (ROOT / 'ballade/sok-oppskrifter.json').write_text(json.dumps(result, ensure_ascii=False, separators=(',', ':')) + '\n')
     print(f'Bygde tekstsøk for {len(result)} oppskrifter, med kjeldeopplysningar og omkvede.')

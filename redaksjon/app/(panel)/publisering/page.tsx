@@ -1,39 +1,96 @@
 import { requireEditor } from "@/lib/auth";
 import { listChanges } from "@/lib/store";
+import {
+  recentPublications,
+  reconcilePublication,
+  hasPendingPublication,
+} from "@/lib/publication";
 import { PageTitle, ChangeList } from "@/app/components";
+import PublicationRefresh from "@/app/publication-refresh";
 export const dynamic = "force-dynamic";
 export default async function Publish() {
-  const u = await requireEditor(),
-    items = (await listChanges("approved")).filter(
-      (p) => u.role === "admin" || u.domains.includes(p.kind),
+  const user = await requireEditor();
+  await reconcilePublication();
+  const allowed = (await listChanges("open")).filter(
+    (p) => user.role === "admin" || user.domains.includes(p.kind),
+  );
+  const ready = allowed.filter((p) => p.status === "approved"),
+    working = allowed.filter((p) =>
+      [
+        "queued",
+        "publishing",
+        "failed",
+        "undo_queued",
+        "undo_publishing",
+      ].includes(p.status),
     );
+  const batches = await recentPublications(),
+    pending = await hasPendingPublication();
   return (
     <>
-      <PageTitle title="Publiseringskø">
+      <PageTitle title="Publiser til Balladearkivet">
         <p>
-          Godkjende endringar som er klare til å bli tekne inn i
-          redaksjonsregisteret.
+          Opne ei godkjend sak og vel «Publiser til Balladearkivet». Systemet
+          ordnar bygging, kontroll og utlegging automatisk.
         </p>
       </PageTitle>
-      <ChangeList items={items} />
-      <section className="card">
-        <h2>Publisering til folkedans.net</h2>
-        <p>
-          Endringar som er tekne inn i registeret kan eksporterast som ei
-          offentleg publiseringspakke. Pakken inneheld namnekoplingar, stad- og
-          kjeldeopplysningar og godkjende krediteringar. Han inneheld ikkje
-          e-post eller private brukaropplysningar.
+      <PublicationRefresh active={pending} />
+      {pending && (
+        <p className="notice" role="status">
+          Publisering er bestilt. Ho startar automatisk når publiseringsjobben
+          køyrer. Dette kan ta nokre minutt. Statusen her blir oppdatert
+          automatisk.
         </p>
-        {(u.role === "admin" || (u.can_publish && u.domains.length === 3)) && (
-          <a className="button secondary" href="/api/eksport">
-            Last ned publiseringspakke
-          </a>
-        )}
-        <p className="muted">
-          Automatisk overføring til nettstaden er ikkje kopla til enno.
-          Nedlasting av pakken publiserer ikkje noko på folkedans.net.
-        </p>
-      </section>
+      )}
+      <h2>Klar til publisering</h2>
+      {ready.length ? (
+        <ChangeList items={ready} />
+      ) : (
+        <p>Ingen godkjende endringar ventar på at du bestiller publisering.</p>
+      )}
+      <h2>Under publisering</h2>
+      {working.length ? (
+        <ChangeList items={working} />
+      ) : (
+        <p>Ingen endringar er i publiseringskøen.</p>
+      )}
+      {!!batches.length && (
+        <section>
+          <h2>Siste publiseringar</h2>
+          <ul className="history">
+            {batches.map((b) => (
+              <li key={b.id}>
+                <strong>
+                  {b.state === "live"
+                    ? "Publisert i Balladearkivet"
+                    : b.state === "failed"
+                      ? "Publisering feila"
+                      : b.state === "retry"
+                        ? "Vent på nytt forsøk"
+                        : "Bygging og kontroll"}
+                </strong>
+                <p>
+                  {new Date(b.created_at).toLocaleString("nn-NO")}
+                  {b.live_at &&
+                    " · Stadfesta ute " +
+                      new Date(b.live_at).toLocaleString("nn-NO")}
+                </p>
+                {b.error && <p>{b.error}</p>}
+                <a
+                  href={
+                    "https://github.com/tlauen/folkedans/actions/runs/" +
+                    b.run_id
+                  }
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Sjå framdrift
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </>
   );
 }

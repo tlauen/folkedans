@@ -18,7 +18,14 @@ export const statuses: Record<string, string> = {
   needs_info: "Treng dokumentasjon",
   approved: "Godkjent",
   rejected: "Avvist",
-  published: "Publisert i redaksjonsregisteret",
+  published: "Vent på publisering",
+  queued: "Vent på publisering",
+  publishing: "Blir publisert",
+  live: "Publisert i Balladearkivet",
+  failed: "Publisering feila",
+  superseded: "Erstatta av nyare endring",
+  undo_queued: "Oppheving ventar på publisering",
+  undo_publishing: "Oppheving blir publisert",
   reverted: "Oppheva",
 };
 export type Entity = {
@@ -57,6 +64,9 @@ export type Proposal = {
   contact_email: string;
   wants_credit: boolean;
   status: string;
+  superseded_by?: string | null;
+  publication_revision?: string | null;
+  published_at?: string | null;
   decision: string;
   author_id: string | null;
   reviewer_id: string | null;
@@ -194,4 +204,44 @@ export function changeEntityIds(
       ),
     ),
   ];
+}
+
+export function canonicalJson(value: unknown): string {
+  if (Array.isArray(value))
+    return "[" + value.map(canonicalJson).join(",") + "]";
+  if (value !== null && typeof value === "object")
+    return (
+      "{" +
+      Object.entries(value)
+        .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
+        .map(([key, v]) => JSON.stringify(key) + ":" + canonicalJson(v))
+        .join(",") +
+      "}"
+    );
+  return JSON.stringify(value);
+}
+export function publicPath(kind: Kind, label: string, id: string) {
+  const slug =
+    label
+      .toLowerCase()
+      .replaceAll("æ", "ae")
+      .replaceAll("ø", "o")
+      .normalize("NFKD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/[^a-z0-9]+/g, "_")
+      .replace(/^_|_$/g, "")
+      .slice(0, 75) || "oppforing";
+  return (
+    "/ballade/" +
+    {
+      person: "personar",
+      source: "kjelder/redigert",
+      place: "geografi/redigert",
+    }[kind] +
+    "/" +
+    slug +
+    "_" +
+    id.slice(0, 8) +
+    "/"
+  );
 }

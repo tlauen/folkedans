@@ -46,7 +46,7 @@ export default async function Editors({
         </fieldset>
         <label className="check">
           <input type="checkbox" name="can_publish" />
-          Kan ta godkjende avgjerder inn i registeret
+          Kan publisere godkjende endringar til Balladearkivet
         </label>
         <label className="check">
           <input type="checkbox" name="active" defaultChecked />

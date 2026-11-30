@@ -143,3 +143,15 @@ test("fleirsamanslåing krev ulike kjelder og mål utanfor kjeldene", () => {
     false,
   );
 });
+
+test("publiseringsdata får stabil kontrollsum uavhengig av JSON-nøkkelrekkjefølgje", async () => {
+  const { canonicalJson, publicPath } = await import("../lib/domain.ts");
+  assert.equal(
+    canonicalJson({ b: 1, a: { d: 2, c: 3 } }),
+    canonicalJson({ a: { c: 3, d: 2 }, b: 1 }),
+  );
+  assert.equal(
+    publicPath("place", "Aust-Telemark", "abcdefgh1234"),
+    "/ballade/geografi/redigert/aust_telemark_abcdefgh/",
+  );
+});

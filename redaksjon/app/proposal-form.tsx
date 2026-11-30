@@ -372,7 +372,7 @@ export default function ProposalForm({
           </dl>
           <p>
             {direct
-              ? "Endringa blir lagra som ei godkjend redaksjonsavgjerd. Ho må deretter takast inn i registeret."
+              ? "Endringa blir lagra som ei godkjend redaksjonsavgjerd. Deretter kan ein med publiseringsrett velje «Publiser til Balladearkivet»."
               : "Redaksjonen vurderer framlegget før noko blir endra."}
           </p>
           <div className="actions">

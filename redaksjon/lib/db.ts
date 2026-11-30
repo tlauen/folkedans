@@ -10,7 +10,7 @@ export function configured() {
 }
 function database() {
   if (!process.env.DATABASE_URL)
-    throw new Error("Databasen er ikkje kopla til enno.");
+    throw Error("Databasen er ikkje kopla til enno.");
   pool ??= new pg.Pool({
     connectionString: process.env.DATABASE_URL,
     max: 2,
@@ -23,24 +23,22 @@ function database() {
 export async function withDb<T>(work: (db: PoolClient) => Promise<T>) {
   const db = await database().connect();
   try {
-    await db.query("SET search_path TO redaksjon, public");
-    return await work(db);
+    // Neon sin transaksjonspool kan byte backend mellom transaksjonar.
+    // Både skjema og spørringar må difor liggje i same transaksjon.
+    await db.query("BEGIN");
+    await db.query("SET LOCAL search_path TO redaksjon, public");
+    const value = await work(db);
+    await db.query("COMMIT");
+    return value;
+  } catch (error) {
+    await db.query("ROLLBACK");
+    throw error;
   } finally {
     db.release();
   }
 }
 export async function transaction<T>(work: (db: PoolClient) => Promise<T>) {
-  return withDb(async (db) => {
-    await db.query("BEGIN");
-    try {
-      const value = await work(db);
-      await db.query("COMMIT");
-      return value;
-    } catch (e) {
-      await db.query("ROLLBACK");
-      throw e;
-    }
-  });
+  return withDb(work);
 }
 export async function rows<T extends QueryResultRow>(
   text: string,

@@ -34,11 +34,32 @@ leverandøroppsett og må i tillegg prøvast mot ei testgrein før ordinær bruk
 
 ## Publisering og personvern
 
-**Oppdatering av redaksjonsregisteret er ikkje publisering til folkedans.net.**
-`/api/eksport` gir ei offentleg eigna JSON-fil til administrator eller ein redaktør
-med publiseringsrett i alle fagområda. Ho inneheld godkjende registerendringar og
-samtykt kreditering, aldri e-post, private namn eller innloggingsopplysningar.
-Automatisk overføring og bruk av denne fila i den statiske bygginga er ikkje kopla til enno.
+«Godkjent» betyr at saka er fagleg godkjend. «Publiser til Balladearkivet» tek
+endringa inn i registeret og bestiller automatisk publisering. «Publisert i
+Balladearkivet» blir først sett etter kontroll av dei faktisk utlagde dataa.
+Dobbeltinnsending frå same redaktør gir same sak, og forelda framlegg blir merkte
+som erstatta med lenkje til den nyare avgjerda.
+
+Publiseringsjobben køyrer i `.github/workflows/publiser-balladearkivet.yml` og
+sjekkar ein bufra ja/nei-status om lag kvart femte minutt. Det hindrar at ei tom
+kø held Neon-databasen vaken. Ventetida kan bli lengre når GitHub har kø. Jobben
+kan også startast manuelt i GitHub Actions. GitHub kan deaktivere planlagde
+jobbar etter 60 dagar utan aktivitet; administrator må då aktivere jobben att.
+
+Jobben identifiserer seg med GitHub OIDC: rett repository-ID, main-grein,
+workflow-fil, hending, signatur og audience blir kontrollerte. Ingen personleg
+GitHub-token eller databasepassord er lagra i jobben eller kopierte til panelet.
+Berre offentleg eigna registerfelt og uttrykkeleg samtykt kreditering blir
+henta. Ein frosen versjon med kontrollsum blir bygd, validert, lagra i Git og
+publisert med GitHub Pages. Originalkjeldene blir ikkje endra. Eldre nettadresser
+blir haldne tilgjengelege. Personlege kontaktopplysningar blir aldri eksporterte.
+
+Publisering av vanlege kodeendringar går gjennom `pages.yml`. Begge jobbane
+brukar same kø slik at dei ikkje publiserer over kvarandre. GitHub Pages må ha
+**GitHub Actions** som byggjekjelde. Domenet er framleis folkedans.net.
+Feil gir feilstatus og nytt automatisk forsøk. Ein jobb må vise rett
+publiserings-ID og rett kontrollsum på den offentlege sida før status blir endra.
+Oppheving av ei avgjerd blir også køyrd gjennom denne publiseringa.
 
 Kontaktdata blir lagra i databasen saman med saka. Før offentleg lansering må eigaren
 fastsetje og publisere lagringstid, kontakt for sletting og rutine for backup/sletting.

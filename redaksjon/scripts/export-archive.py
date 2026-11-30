@@ -3,10 +3,10 @@ from pathlib import Path
 import sys,json,hashlib
 root=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(root/'verktoy'))
-from geografi import classify
+from geografi import classify,collect
 from personregister import collector_name,label,source_group
 rows=json.loads((root/'ballade/sok-oppskrifter.json').read_text())
-places={(r['name'],p['name'].casefold()):p for r in json.loads((root/'ballade/geografi/oversyn.json').read_text())['regions'] for p in r['places']}
+places={(r['region'],r['local'].casefold()):{'name':r['local'],'url':r['geo_url']} for r in collect(root,editorial=False)}
 entities={};records=[];links=[]
 for row in rows:
  rid=row['tsb']+':'+row['bin']
@@ -24,3 +24,8 @@ for row in rows:
 out={'version':1,'records':records,'entities':list(entities.values()),'links':links}
 target=Path(__file__).resolve().parents[1]/'data/arkiv.json';target.write_text(json.dumps(out,ensure_ascii=False,separators=(',',':'))+'\n')
 print(len(records),'oppskrifter;',len(entities),'oppføringar;',len(links),'koplingar')
+
+record_urls={row['id']:row['url'] for row in records}
+identity={}
+for link in links:identity.setdefault(record_urls[link['record_id']],{})[link['role']]=link['entity_id']
+(root/'verktoy/register_identitet.json').write_text(json.dumps({'version':1,'records':identity},ensure_ascii=False,separators=(',',':'))+'\n')

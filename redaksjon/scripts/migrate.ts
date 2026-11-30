@@ -1,11 +1,15 @@
 import { readFile } from "node:fs/promises";
 import pg from "pg";
+import { publicPath, type Kind } from "../lib/domain.ts";
 if (!process.env.DATABASE_URL || !process.env.ADMIN_EMAIL)
   throw Error("DATABASE_URL og ADMIN_EMAIL må vere sette.");
 const email = process.env.ADMIN_EMAIL.trim().toLowerCase();
 if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email))
   throw Error("Ugyldig administratore-post.");
-const db = new pg.Client({ connectionString: process.env.DATABASE_URL });
+const db = new pg.Client({
+  connectionString:
+    process.env.DATABASE_URL_UNPOOLED || process.env.DATABASE_URL,
+});
 await db.connect();
 try {
   await db.query("BEGIN");
@@ -31,6 +35,14 @@ try {
     `INSERT INTO editors(email,name,role,can_publish) VALUES($1,'Administrator','admin',true) ON CONFLICT(email) DO NOTHING`,
     [email],
   );
+  const missing = await db.query<{ id: string; kind: Kind; label: string }>(
+    "SELECT id,kind,label FROM entities WHERE edited AND public_path=''",
+  );
+  for (const e of missing.rows)
+    await db.query("UPDATE entities SET public_path=$2 WHERE id=$1", [
+      e.id,
+      publicPath(e.kind, e.label, e.id),
+    ]);
   await db.query("COMMIT");
   console.log(
     "Databaseskjema og offentlege arkivopplysningar er klare. Eksisterande endringar er tekne vare på.",

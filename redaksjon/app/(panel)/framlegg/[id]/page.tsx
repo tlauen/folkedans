@@ -9,6 +9,8 @@ import {
   mayPublish,
   detailsFields,
 } from "@/lib/domain";
+import PublicationRefresh from "@/app/publication-refresh";
+import { reconcilePublication } from "@/lib/publication";
 import { PageTitle, Messages } from "@/app/components";
 import { decide, takeIntoRegister, undoDecision } from "@/app/actions";
 export const dynamic = "force-dynamic";
@@ -17,10 +19,15 @@ export default async function Case({
   searchParams,
 }: {
   params: Promise<{ id: string }>;
-  searchParams: Promise<{ feil?: string; lagra?: string }>;
+  searchParams: Promise<{
+    feil?: string;
+    lagra?: string;
+    publisering?: string;
+  }>;
 }) {
-  const user = await requireEditor(),
-    { id } = await params,
+  const user = await requireEditor();
+  await reconcilePublication();
+  const { id } = await params,
     q = await searchParams,
     p = await getChange(id);
   if (!p || !mayEdit(user, p.kind)) notFound();
@@ -55,6 +62,43 @@ export default async function Case({
         </p>
       </PageTitle>
       <Messages error={q.feil} saved={q.lagra} />
+      <PublicationRefresh
+        active={[
+          "queued",
+          "publishing",
+          "undo_queued",
+          "undo_publishing",
+        ].includes(p.status)}
+      />
+      {["queued", "publishing", "undo_queued", "undo_publishing"].includes(
+        p.status,
+      ) && (
+        <p className="notice" role="status">
+          {["queued", "undo_queued"].includes(p.status)
+            ? "Endringa ventar på automatisk publisering."
+            : "Endringa blir bygd og lagd ut."}{" "}
+          Sida oppdaterer statusen automatisk. «Publisert i Balladearkivet» blir
+          først vist når den offentlege sida er kontrollert.
+        </p>
+      )}
+      {p.status === "live" && (
+        <p className="notice">
+          Endringa er publisert i Balladearkivet.
+          {p.published_at &&
+            " Kontrollert " +
+              new Date(p.published_at).toLocaleString("nn-NO") +
+              "."}
+        </p>
+      )}
+      {p.status === "superseded" && (
+        <p className="notice">
+          Dette framlegget er erstatta av ei nyare endring og skal ikkje
+          publiserast på nytt.{" "}
+          {p.superseded_by && (
+            <a href={"/framlegg/" + p.superseded_by}>Sjå den nyare avgjerda.</a>
+          )}
+        </p>
+      )}
       <div className="comparison">
         <section className="card">
           <h2>Dagens opplysningar</h2>
@@ -166,7 +210,9 @@ export default async function Case({
           </p>
         </section>
       )}
-      {!["published", "reverted"].includes(p.status) && (
+      {["new", "reviewing", "needs_info", "approved", "rejected"].includes(
+        p.status,
+      ) && (
         <form action={decide} className="card stack">
           <h2>Di faglege vurdering</h2>
           <input type="hidden" name="id" value={p.id} />
@@ -180,7 +226,7 @@ export default async function Case({
               rows={4}
             />
             <small>
-              Ved godkjenning blir denne grunngjevinga med i publiseringspakken.
+              Ved publisering blir denne grunngjevinga synleg i Balladearkivet.
               Ikkje ta med private kontaktopplysningar.
             </small>
           </label>
@@ -200,36 +246,42 @@ export default async function Case({
           </div>
         </form>
       )}
-      {p.status === "approved" && mayPublish(user, p.kind) && (
-        <section className="card">
-          <h2>Ta inn i redaksjonsregisteret</h2>
-          <p>
-            Dette oppdaterer registeret i panelet. Den offentlege nettstaden
-            blir oppdatert gjennom ei eiga publiseringspakke.
-          </p>
-          <form action={takeIntoRegister}>
-            <input type="hidden" name="id" value={p.id} />
-            <button>Ta inn godkjend endring</button>
-          </form>
-        </section>
-      )}
-      {p.status === "published" && mayPublish(user, p.kind) && (
-        <details className="card">
-          <summary>Opphev avgjerda</summary>
-          <p>
-            Oppheving blir stoppa dersom seinare endringar byggjer på denne
-            avgjerda.
-          </p>
-          <form action={undoDecision} className="stack">
-            <input type="hidden" name="id" value={p.id} />
-            <label>
-              Grunngjeving
-              <textarea name="reason" minLength={10} required />
-            </label>
-            <button className="secondary">Opphev avgjerda</button>
-          </form>
-        </details>
-      )}
+      {["approved", "failed"].includes(p.status) &&
+        mayPublish(user, p.kind) && (
+          <section className="card">
+            <h2>Publiser til Balladearkivet</h2>
+            <p>
+              Endringa blir lagd i publiseringskøen. Systemet byggjer og
+              kontrollerer Balladearkivet før endringa blir synleg for lesarane.
+            </p>
+            <form action={takeIntoRegister}>
+              <input type="hidden" name="id" value={p.id} />
+              <button className="primary">
+                {p.status === "failed"
+                  ? "Prøv publiseringa på nytt"
+                  : "Publiser til Balladearkivet"}
+              </button>
+            </form>
+          </section>
+        )}
+      {["queued", "publishing", "live", "failed"].includes(p.status) &&
+        mayPublish(user, p.kind) && (
+          <details className="card">
+            <summary>Opphev avgjerda</summary>
+            <p>
+              Oppheving blir stoppa dersom seinare endringar byggjer på denne
+              avgjerda.
+            </p>
+            <form action={undoDecision} className="stack">
+              <input type="hidden" name="id" value={p.id} />
+              <label>
+                Grunngjeving
+                <textarea name="reason" minLength={10} required />
+              </label>
+              <button className="secondary">Opphev avgjerda</button>
+            </form>
+          </details>
+        )}
       <section>
         <h2>Historikk</h2>
         <ol className="history">

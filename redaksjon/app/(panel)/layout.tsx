@@ -13,7 +13,7 @@ export default async function Panel({
         <nav aria-label="Redaksjonsmeny">
           <a href="/framlegg">Framlegg</a>
           <a href="/register">Register</a>
-          <a href="/publisering">Publiseringskø</a>
+          <a href="/publisering">Publisering</a>
           <a href="/historikk">Historikk</a>
           {user.role === "admin" && <a href="/redaktorar">Redaktørar</a>}
         </nav>

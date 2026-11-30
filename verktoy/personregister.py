@@ -64,5 +64,11 @@ def add_reference(root, row):
 def navigation(root, row):
     add_reference(root, row)
     return '<p class="ballade-personregister">Register: ' + ' · '.join(
-        escape(ROLES[role][1].split(' og ')[0]) + ': <a href="' + (collector_entry(row[role]) if role == 'collector' else entry(role, row[role]))[1] + '">' + escape((collector_entry(row[role]) if role == 'collector' else entry(role, row[role]))[0]) + '</a>'
+        escape(ROLES[role][1].split(' og ')[0]) + ': <a href="' + resolved_entry(root,row,role)[1] + '">' + escape(resolved_entry(root,row,role)[0]) + '</a>'
         for role in ROLES) + '</p>'
+
+
+def resolved_entry(root,row,role):
+    from redaksjonelle_data import register_entry
+    fallback=collector_entry(row[role]) if role=='collector' else entry(role,row[role])
+    return register_entry(root,row,role,fallback)

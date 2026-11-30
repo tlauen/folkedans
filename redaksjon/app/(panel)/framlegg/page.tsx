@@ -11,7 +11,7 @@ export default async function Cases({
   const user = await requireEditor();
   const q = await searchParams;
   const kind = q.kind && q.kind in kindNames ? (q.kind as Kind) : undefined;
-  const items = (await listChanges(q.status || "", kind)).filter(
+  const items = (await listChanges(q.status || "open", kind)).filter(
     (p) => user.role === "admin" || user.domains.includes(p.kind),
   );
   return (
@@ -37,13 +37,19 @@ export default async function Cases({
         <input type="hidden" name="kind" value={kind || ""} />
         <label>
           Status
-          <select name="status" defaultValue={q.status || ""}>
-            <option value="">Alle</option>
+          <select name="status" defaultValue={q.status || "open"}>
+            <option value="open">Opne saker</option>
+            <option value="all">Alle, også ferdige saker</option>
             <option value="new">Nye</option>
             <option value="reviewing">Under vurdering</option>
             <option value="needs_info">Treng dokumentasjon</option>
             <option value="approved">Godkjende</option>
-            <option value="published">Tekne inn i registeret</option>
+            <option value="queued">Ventar på publisering</option>
+            <option value="publishing">Blir publiserte</option>
+            <option value="live">Publiserte i Balladearkivet</option>
+            <option value="failed">Publisering feila</option>
+            <option value="superseded">Erstatta av nyare endring</option>
+            <option value="reverted">Oppheva</option>
           </select>
         </label>
         <button className="secondary">Vis</button>

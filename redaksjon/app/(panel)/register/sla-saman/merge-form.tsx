@@ -239,8 +239,8 @@ export default function MergeForm({
             blir tekne vare på. Originalteksten blir ikkje endra.
           </p>
           <p>
-            Avgjerda blir lagra som godkjend. Ingen oppføringar blir endra før
-            samanslåinga blir teken inn i redaksjonsregisteret frå saka.
+            Avgjerda blir lagra som godkjend. Ein med publiseringsrett kan
+            deretter velje «Publiser til Balladearkivet» frå saka.
           </p>
         </section>
       )}

@@ -68,13 +68,16 @@ export async function takeIntoRegister(data: FormData) {
   const user = await requireEditor();
   const id = String(data.get("id"));
   const result = await safe(() => incorporate(id, user.email));
+  revalidatePath("/api/publication/pending");
   revalidatePath("/register");
   revalidatePath("/framlegg");
   revalidatePath("/publisering");
   redirect(
     "/framlegg/" +
       id +
-      (result.ok ? "?lagra=1" : "?feil=" + encodeURIComponent(result.error)),
+      (result.ok
+        ? "?publisering=1"
+        : "?feil=" + encodeURIComponent(result.error)),
   );
 }
 export async function undoDecision(data: FormData) {
@@ -83,6 +86,7 @@ export async function undoDecision(data: FormData) {
   const result = await safe(() =>
     undo(id, user.email, String(data.get("reason") || "")),
   );
+  revalidatePath("/api/publication/pending");
   revalidatePath("/register");
   revalidatePath("/framlegg");
   redirect(

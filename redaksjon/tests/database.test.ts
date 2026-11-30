@@ -76,7 +76,7 @@ test(
       const exported = JSON.stringify(await exportPublic());
       assert.equal(exported.includes("Privat testnamn " + prefix), false);
       assert.equal(exported.includes("private-" + email), false);
-      await assert.rejects(() => createProposal(base, email, "test"), /aktive/);
+      assert.equal((await createProposal(base, email, "test")).id, p.id);
       await undo(p.id, email, "Syntetisk oppheving av testavgjerd.");
       assert.equal((await getEntity(a))?.active, true);
       assert.equal((await getEntity(a))?.merged_into, null);
@@ -90,7 +90,15 @@ test(
         a,
       );
       await assert.rejects(
-        () => createProposal(base, email, "test"),
+        () =>
+          createProposal(
+            {
+              ...base,
+              payload: { ...base.payload, label: "Utdatert framlegg" },
+            },
+            email,
+            "test",
+          ),
         /endra sidan/,
       );
       const fresh = {
@@ -137,6 +145,10 @@ test(
         await db.query("DELETE FROM entities WHERE id=ANY($1::text[])", [
           [a, b],
         ]);
+        await db.query(
+          "DELETE FROM publication_batches WHERE content LIKE $1",
+          ["%" + prefix + "%"],
+        );
         await db.query("DELETE FROM editors WHERE email=$1", [email]);
       });
     }
@@ -309,6 +321,227 @@ test(
         await db.query("DELETE FROM editors WHERE email=ANY($1::text[])", [
           [email, scoped],
         ]);
+      });
+    }
+  },
+);
+
+test(
+  "database: dobbeltklikk gir éi sak, og nyare avgjerd erstattar det gamle framlegget",
+  { skip: process.env.RUN_DATABASE_TESTS !== "1" },
+  async () => {
+    const prefix = randomUUID(),
+      email = prefix + "@example.org",
+      entity = prefix + "place",
+      changes: string[] = [];
+    try {
+      await transaction(async (db) => {
+        await db.query(
+          "INSERT INTO editors(email,name,role,can_publish) VALUES($1,'Syntetisk publiseringstest','admin',true)",
+          [email],
+        );
+        await db.query(
+          "INSERT INTO entities(id,kind,label) VALUES($1,'place','Opphavleg stad')",
+          [entity],
+        );
+      });
+      const input = {
+        kind: "place",
+        action: "edit",
+        entity_id: entity,
+        target_id: null,
+        payload: {
+          label: "Aust-Telemark test",
+          aliases: [],
+          details: { historiskOmrade: "Telemark" },
+        },
+        selected_links: [],
+        base_versions: { [entity]: 1 },
+        reason: "Syntetisk test av dobbeltinnsending.",
+        evidence: "",
+        contact_name: "",
+        contact_email: "",
+        wants_credit: false,
+      };
+      const results = await Promise.all([
+        createProposal(input, email, "test"),
+        createProposal(input, email, "test"),
+      ]);
+      changes.push(results[0].id);
+      assert.equal(results[0].id, results[1].id);
+      const older = await createProposal(
+        {
+          ...input,
+          payload: { ...input.payload, label: "Alternativ retting" },
+        },
+        email,
+        "test",
+      );
+      changes.push(older.id);
+      await incorporate(results[0].id, email);
+      assert.equal(
+        (
+          await rows<{ status: string }>(
+            "SELECT status FROM changes WHERE id=$1",
+            [results[0].id],
+          )
+        )[0].status,
+        "queued",
+      );
+      const replaced = (
+        await rows<{ status: string; superseded_by: string }>(
+          "SELECT status,superseded_by FROM changes WHERE id=$1",
+          [older.id],
+        )
+      )[0];
+      assert.equal(replaced.status, "superseded");
+      assert.equal(replaced.superseded_by, results[0].id);
+      await incorporate(results[0].id, email);
+      assert.equal((await getEntity(entity))?.version, 2);
+      const { claimPublication, batchForRun, finishPublication } =
+        await import("../lib/publication.ts");
+      // Testgreina er isolert: eldre syntetiske registerendringar kan òg vere med i snapshotet.
+      const batch = await claimPublication("123456789");
+      assert.ok(batch);
+      assert.ok(batch.content.includes("Aust-Telemark test"));
+      assert.equal(await claimPublication("987654321"), null);
+      await assert.rejects(
+        () => batchForRun(batch.id, "987654321"),
+        /høyrer ikkje/,
+      );
+      const originalFetch = globalThis.fetch;
+      try {
+        globalThis.fetch = async () => new Response("{}", { status: 404 });
+        await assert.rejects(
+          () => finishPublication(batch.id, "123456789"),
+          /ikkje oppdatert/,
+        );
+        globalThis.fetch = async (input) =>
+          new Response(
+            String(input).includes("publisering.json")
+              ? JSON.stringify({
+                  publication_id: batch.id,
+                  content_hash: batch.content_hash,
+                })
+              : "feil innhald",
+          );
+        await assert.rejects(
+          () => finishPublication(batch.id, "123456789"),
+          /ikkje oppdatert/,
+        );
+        globalThis.fetch = async (input) =>
+          new Response(
+            String(input).includes("publisering.json")
+              ? JSON.stringify({
+                  publication_id: batch.id,
+                  content_hash: batch.content_hash,
+                })
+              : batch.content,
+          );
+        assert.equal(await finishPublication(batch.id, "123456789"), true);
+        assert.equal(
+          (
+            await rows<{ status: string }>(
+              "SELECT status FROM changes WHERE id=$1",
+              [results[0].id],
+            )
+          )[0].status,
+          "live",
+        );
+      } finally {
+        globalThis.fetch = originalFetch;
+      }
+      await transaction((db) =>
+        db.query("DELETE FROM publication_batches WHERE id=$1", [batch.id]),
+      );
+    } finally {
+      await transaction(async (db) => {
+        await db.query("DELETE FROM audit WHERE change_id=ANY($1::uuid[])", [
+          changes,
+        ]);
+        await db.query("DELETE FROM changes WHERE id=ANY($1::uuid[])", [
+          changes,
+        ]);
+        await db.query("DELETE FROM entities WHERE id=$1", [entity]);
+        await db.query("DELETE FROM editors WHERE email=$1", [email]);
+      });
+    }
+  },
+);
+
+test(
+  "database: gamle doble saker blir migrerte utan tap av historikk",
+  { skip: process.env.RUN_DATABASE_TESTS !== "1" },
+  async () => {
+    const { readFile } = await import("node:fs/promises");
+    const schema = await readFile(
+      new URL("../data/schema.sql", import.meta.url),
+      "utf8",
+    );
+    const entity = randomUUID(),
+      first = randomUUID(),
+      second = randomUUID();
+    try {
+      await transaction(async (db) => {
+        await db.query(
+          "INSERT INTO entities(id,kind,label,version,edited) VALUES($1,'place','Syntetisk Aust-Telemark',2,true)",
+          [entity],
+        );
+        for (const [id, status] of [
+          [first, "approved"],
+          [second, "published"],
+        ])
+          await db.query(
+            "INSERT INTO changes(id,kind,action,entity_id,payload,base_versions,reason,status,follow_hash) VALUES($1,'place','edit',$2,$3,$4,'Syntetisk migrering',$5,'test')",
+            [
+              id,
+              entity,
+              { label: "Syntetisk Aust-Telemark", aliases: [], details: {} },
+              { [entity]: 1 },
+              status,
+            ],
+          );
+        await db.query(
+          "INSERT INTO audit(change_id,event,before_state) VALUES($1,'Register oppdatert',$2)",
+          [second, { entities: [{ id: entity }] }],
+        );
+        const before = (
+          await db.query("SELECT revision FROM publication_state WHERE id=1")
+        ).rows[0].revision;
+        await db.query(schema);
+        const after = (
+          await db.query("SELECT revision FROM publication_state WHERE id=1")
+        ).rows[0].revision;
+        assert.equal(BigInt(after), BigInt(before) + 1n);
+        const stale = (
+          await db.query(
+            "SELECT status,superseded_by FROM changes WHERE id=$1",
+            [first],
+          )
+        ).rows[0];
+        assert.equal(stale.status, "superseded");
+        assert.equal(stale.superseded_by, second);
+        assert.equal(
+          (await db.query("SELECT status FROM changes WHERE id=$1", [second]))
+            .rows[0].status,
+          "queued",
+        );
+        await db.query(schema);
+        assert.equal(
+          (await db.query("SELECT revision FROM publication_state WHERE id=1"))
+            .rows[0].revision,
+          after,
+        );
+      });
+    } finally {
+      await transaction(async (db) => {
+        await db.query("DELETE FROM audit WHERE change_id=ANY($1::uuid[])", [
+          [first, second],
+        ]);
+        await db.query("DELETE FROM changes WHERE id=ANY($1::uuid[])", [
+          [first, second],
+        ]);
+        await db.query("DELETE FROM entities WHERE id=$1", [entity]);
       });
     }
   },

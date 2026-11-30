@@ -32,3 +32,29 @@ CREATE TABLE IF NOT EXISTS audit (
  before_state jsonb,after_state jsonb,note text NOT NULL DEFAULT '',created_at timestamptz NOT NULL DEFAULT now()
 );
 CREATE TABLE IF NOT EXISTS rate_limits (key text NOT NULL,bucket bigint NOT NULL,uses integer NOT NULL,PRIMARY KEY(key,bucket));
+
+ALTER TABLE changes ADD COLUMN IF NOT EXISTS dedupe_key text;
+ALTER TABLE changes ADD COLUMN IF NOT EXISTS superseded_by uuid REFERENCES changes(id);
+ALTER TABLE changes ADD COLUMN IF NOT EXISTS publication_revision bigint;
+ALTER TABLE changes ADD COLUMN IF NOT EXISTS published_at timestamptz;
+CREATE UNIQUE INDEX IF NOT EXISTS changes_dedupe ON changes(dedupe_key) WHERE dedupe_key IS NOT NULL;
+CREATE TABLE IF NOT EXISTS publication_state (
+ id integer PRIMARY KEY CHECK(id=1),revision bigint NOT NULL DEFAULT 0,live_revision bigint NOT NULL DEFAULT 0
+);
+INSERT INTO publication_state(id) VALUES(1) ON CONFLICT DO NOTHING;
+CREATE TABLE IF NOT EXISTS publication_batches (
+ id uuid PRIMARY KEY DEFAULT gen_random_uuid(),revision bigint NOT NULL,state text NOT NULL,
+ content text NOT NULL,content_hash text NOT NULL,run_id text NOT NULL,commit_sha text,
+ error text NOT NULL DEFAULT '',created_at timestamptz NOT NULL DEFAULT now(),updated_at timestamptz NOT NULL DEFAULT now(),live_at timestamptz
+);
+-- Eldre «published» betydde berre at registeret var oppdatert, ikkje at sida var ute.
+UPDATE publication_state SET revision=revision+1 WHERE id=1 AND EXISTS(SELECT 1 FROM changes WHERE status='published');
+UPDATE changes SET status='queued',publication_revision=(SELECT revision FROM publication_state WHERE id=1) WHERE status='published';
+-- Forelda framlegg skal ikkje bli ståande i publiseringskøen.
+WITH stale AS (
+ SELECT c.id,(SELECT a.change_id FROM audit a WHERE a.event='Register oppdatert' AND a.change_id<>c.id AND EXISTS(SELECT 1 FROM jsonb_array_elements(a.before_state->'entities') e WHERE c.base_versions ? (e->>'id')) ORDER BY a.id DESC LIMIT 1) AS replacement
+ FROM changes c WHERE c.status='approved' AND EXISTS (
+ SELECT 1 FROM jsonb_each_text(c.base_versions) b JOIN entities e ON e.id=b.key
+ WHERE NOT e.active OR e.version<>b.value::integer)
+), updated AS (UPDATE changes c SET status='superseded',superseded_by=s.replacement FROM stale s WHERE c.id=s.id RETURNING c.id)
+INSERT INTO audit(change_id,event,note) SELECT id,'Framlegg erstatta','Oppføringa er allereie endra gjennom ei nyare avgjerd.' FROM updated;

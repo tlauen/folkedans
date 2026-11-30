@@ -59,9 +59,33 @@ def main():
             types[row['tsb']].append(row)
         content = ('<p><a href="' + first['region_url'] + '">' + escape(first['region']) + '</a> · ' + amount(len(rows), 'oppskrift', 'oppskrifter') + ' · ' + amount(len(types), 'balladetype', 'balladetypar') + '.</p>'
                    '<p>Stadtekstane frå kjelda er viste under kvar oppskrift. Stavemåtar og teiknsetjing kan vere samordna i overskrifta.</p>')
-        content += record_list(rows)
+        from redaksjonelle_data import details_html
+        content += details_html(ROOT,first,'place') + record_list(rows)
         output[url] = page(template, first['local'], content, [('Geografisk register', BASE), (first['region'], first['region_url']), (first['local'], url)])
-    publish(ROOT, output, 'ballade/geografi/oversyn.json', {'total': len(records), 'regions': overview})
+    original_groups=defaultdict(list)
+    for row in records:
+        if row.get('_original_geo_url') and row['_original_geo_url']!=row['geo_url']:
+            original_groups[(row['_original_geo_url'],row['_original_local'])].append(row)
+    for (old_url,name),rows in original_groups.items():
+        if old_url not in output:
+            destinations={(row['local'],row['geo_url']) for row in rows}
+            output[old_url]=page(template,name,'<p>Stadopplysningane er redigerte. Sjå dei oppdaterte oppføringane:</p>'+linked_list([(n,u,len([r for r in rows if r['geo_url']==u])) for n,u in sorted(destinations)]),[('Geografisk register',BASE),(name,old_url)])
+    from redaksjonelle_data import aliases, active_items, item_details
+    for item in active_items(ROOT,'place'):
+        if item['public_path'] not in output:
+            output[item['public_path']]=page(template,item['label'],item_details(ROOT,item)+'<p>Ingen oppskrifter er knytte til denne oppføringa enno.</p>',[('Geografisk register',BASE),(item['label'],item['public_path'])])
+    for old_name,old_url,name,url in aliases(ROOT,'place'):
+        if old_url not in output:
+            output[old_url]=page(template,old_name,'<p>Denne stadoppføringa er samla under <a href="'+url+'">'+escape(name)+'</a>.</p>',[('Geografisk register',BASE),(old_name,old_url)])
+    old_regions=defaultdict(list)
+    for row in records:
+        if row.get('_original_region_url') and row['_original_region_url']!=row['region_url']:
+            old_regions[(row['_original_region_url'],row['_original_region'])].append(row)
+    for (old_url,name),rows in old_regions.items():
+        if old_url not in output:
+            destinations={(row['region'],row['region_url']) for row in rows}
+            output[old_url]=page(template,name,'<p>Områdeopplysningane er redigerte.</p>'+linked_list([(n,u,len([r for r in rows if r['region_url']==u])) for n,u in sorted(destinations)]),[('Geografisk register',BASE),(name,old_url)])
+    publish(ROOT, output, 'ballade/geografi/oversyn.json' , {'total': len(records), 'regions': overview})
     print(f'Bygde {len(output)} geografisider for {len(records)} oppskrifter og {len(places)} stadoppføringar.')
 
 

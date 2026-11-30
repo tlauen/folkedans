@@ -2,6 +2,8 @@ import { createHash, createHmac, randomBytes, randomUUID } from "node:crypto";
 import type { PoolClient } from "pg";
 import { rows, transaction } from "./db.ts";
 import {
+  canonicalJson,
+  publicPath,
   changeEntityIds,
   proposalInput,
   mayEdit,
@@ -77,7 +79,7 @@ export async function entityLinks(id: string) {
 }
 export async function listChanges(status = "", kind?: Kind) {
   return rows<Proposal>(
-    `SELECT * FROM changes WHERE ($1='' OR status=$1) AND ($2::text IS NULL OR kind=$2) ORDER BY created_at DESC LIMIT 200`,
+    `SELECT * FROM changes WHERE ($1 IN ('','all') OR ($1='open' AND status IN ('new','reviewing','needs_info','approved','queued','publishing','failed','undo_queued','undo_publishing')) OR status=$1) AND ($2::text IS NULL OR kind=$2) ORDER BY created_at DESC LIMIT 200`,
     [status, kind || null],
   );
 }
@@ -133,11 +135,38 @@ export async function createProposal(
   const parsed = proposalInput.safeParse(input);
   if (!parsed.success) throw new AppError(parsed.error.issues[0].message);
   const p = parsed.data;
+  const dedupeKey = email
+    ? createHash("sha256")
+        .update(
+          email.toLowerCase() +
+            "|" +
+            canonicalJson({
+              kind: p.kind,
+              action: p.action,
+              entity_id: p.entity_id,
+              target_id: p.target_id,
+              payload: p.payload,
+              selected_links: p.selected_links,
+              base_versions: p.base_versions,
+            }),
+        )
+        .digest("hex")
+    : null;
   const follow = randomBytes(32).toString("hex");
   const followHash = createHash("sha256").update(follow).digest("hex");
   const id = await transaction(async (db) => {
+    await db.query("SELECT pg_advisory_xact_lock(81754291)");
     let user: Editor | null = null;
     if (email) user = await actor(db, email, p.kind);
+    if (dedupeKey) {
+      const existing = (
+        await db.query<{ id: string }>(
+          "SELECT id FROM changes WHERE dedupe_key=$1",
+          [dedupeKey],
+        )
+      ).rows[0];
+      if (existing) return existing.id;
+    }
     if (!user) {
       const bucket = Math.floor(Date.now() / 3600000);
       const key = createHmac(
@@ -175,8 +204,8 @@ export async function createProposal(
         );
     }
     const out = await db.query<{ id: string }>(
-      `INSERT INTO changes(kind,action,entity_id,target_id,payload,selected_links,base_versions,reason,evidence,contact_name,contact_email,wants_credit,author_id,reviewer_id,status,decision,follow_hash)
- VALUES($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$13,$14,$15,$16) RETURNING id`,
+      `INSERT INTO changes(kind,action,entity_id,target_id,payload,selected_links,base_versions,reason,evidence,contact_name,contact_email,wants_credit,author_id,reviewer_id,status,decision,follow_hash,dedupe_key)
+ VALUES($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$13,$14,$15,$16,$17) RETURNING id`,
       [
         p.kind,
         p.action,
@@ -194,6 +223,7 @@ export async function createProposal(
         user ? "approved" : "new",
         user ? p.reason : "",
         followHash,
+        dedupeKey,
       ],
     );
     await db.query(
@@ -220,6 +250,7 @@ export async function review(
   if (decision.trim().length < 10)
     throw new AppError("Skriv ei kort fagleg grunngjeving.");
   await transaction(async (db) => {
+    await db.query("SELECT pg_advisory_xact_lock(81754291)");
     const p = (
       await db.query<Proposal>("SELECT * FROM changes WHERE id=$1 FOR UPDATE", [
         id,
@@ -227,7 +258,11 @@ export async function review(
     ).rows[0];
     if (!p) throw new AppError("Saka finst ikkje.", 404);
     const user = await actor(db, email, p.kind as Kind);
-    if (["published", "reverted"].includes(p.status))
+    if (
+      !["new", "reviewing", "needs_info", "approved", "rejected"].includes(
+        p.status,
+      )
+    )
       throw new AppError("Denne avgjerda er allereie teken inn i registeret.");
     if (status === "approved")
       await versions(db, changeEntityIds(p), p.base_versions, p.kind as Kind);
@@ -264,6 +299,18 @@ export async function incorporate(id: string, email: string) {
         id,
       ])
     ).rows[0];
+    if (p && ["queued", "publishing", "live"].includes(p.status)) {
+      await actor(db, email, p.kind, true);
+      return;
+    }
+    if (p && p.status === "failed") {
+      await actor(db, email, p.kind, true);
+      await db.query(
+        "UPDATE publication_batches SET state='retry',error='',updated_at=now() WHERE state='failed' AND revision>=(SELECT publication_revision FROM changes WHERE id=$1)",
+        [id],
+      );
+      return;
+    }
     if (!p || p.status !== "approved")
       throw new AppError(
         "Berre godkjende endringar kan takast inn i registeret.",
@@ -276,13 +323,14 @@ export async function incorporate(id: string, email: string) {
     if (p.action === "create" || p.action === "split") {
       newId = randomUUID();
       await db.query(
-        `INSERT INTO entities(id,kind,label,aliases,details,edited) VALUES($1,$2,$3,$4,$5,true)`,
+        `INSERT INTO entities(id,kind,label,aliases,details,edited,public_path) VALUES($1,$2,$3,$4,$5,true,$6)`,
         [
           newId,
           p.kind,
           p.payload.label,
           JSON.stringify(p.payload.aliases),
           p.payload.details,
+          publicPath(p.kind, p.payload.label!, newId),
         ],
       );
     }
@@ -344,11 +392,31 @@ export async function incorporate(id: string, email: string) {
         [p.entity_id],
       );
     }
+    for (const e of old)
+      if (!e.public_path)
+        await db.query("UPDATE entities SET public_path=$2 WHERE id=$1", [
+          e.id,
+          publicPath(
+            e.kind,
+            e.id === p.target_id && p.payload.merge_sources
+              ? p.payload.label!
+              : e.id === p.entity_id && p.action === "edit"
+                ? p.payload.label!
+                : e.label,
+            e.id,
+          ),
+        ]);
     const after = await snapshot(db, [...ids, ...(newId ? [newId] : [])]);
-    await db.query("UPDATE changes SET status=$2 WHERE id=$1", [
-      id,
-      "published",
-    ]);
+    const revision = (
+      await db.query<{ revision: string }>(
+        "UPDATE publication_state SET revision=revision+1 WHERE id=1 RETURNING revision",
+      )
+    ).rows[0].revision;
+    await db.query(
+      "UPDATE changes SET status='queued',publication_revision=$2 WHERE id=$1",
+      [id, revision],
+    );
+    await supersedeStale(db, id);
     await db.query(
       "INSERT INTO audit(change_id,actor_id,event,before_state,after_state,note) VALUES($1,$2,$3,$4,$5,$6)",
       [id, user.id, "Register oppdatert", before, after, p.decision],
@@ -365,7 +433,7 @@ export async function undo(id: string, email: string, reason: string) {
         id,
       ])
     ).rows[0];
-    if (!p || p.status !== "published")
+    if (!p || !["queued", "publishing", "live", "failed"].includes(p.status))
       throw new AppError("Avgjerda kan ikkje opphevast.");
     const user = await actor(db, email, p.kind as Kind, true);
     const a = (
@@ -434,10 +502,16 @@ export async function undo(id: string, email: string, reason: string) {
         "UPDATE entities SET active=false,version=version+1,edited=true WHERE id=$1",
         [e.id],
       );
-    await db.query("UPDATE changes SET status=$2 WHERE id=$1", [
-      id,
-      "reverted",
-    ]);
+    const revision = (
+      await db.query<{ revision: string }>(
+        "UPDATE publication_state SET revision=revision+1 WHERE id=1 RETURNING revision",
+      )
+    ).rows[0].revision;
+    await db.query(
+      "UPDATE changes SET status='undo_queued',publication_revision=$2 WHERE id=$1",
+      [id, revision],
+    );
+    await supersedeStale(db, id);
     await db.query(
       "INSERT INTO audit(change_id,actor_id,event,note) VALUES($1,$2,$3,$4)",
       [id, user.id, "Avgjerd oppheva", reason.trim()],
@@ -487,44 +561,73 @@ export async function saveEditor(
     ]);
   });
 }
+export async function publicSnapshot(db: PoolClient) {
+  const read = async <T extends import("pg").QueryResultRow>(sql: string) =>
+    (await db.query<T>(sql)).rows;
+  const entities = await read<Entity>(
+    "SELECT * FROM entities WHERE edited ORDER BY id",
+  );
+  const links = await read<{
+    record_url: string;
+    role: string;
+    entity_id: string;
+  }>(
+    `SELECT r.url AS record_url,l.role,l.entity_id FROM record_links l JOIN records r ON r.id=l.record_id WHERE l.entity_id<>l.original_entity_id ORDER BY r.url,l.role`,
+  );
+  const changes = await read<Proposal>(
+    "SELECT * FROM changes WHERE status IN ('queued','publishing','live','failed') ORDER BY created_at",
+  );
+  return {
+    schema_version: 1,
+    entities: entities.map(
+      ({
+        id,
+        kind,
+        label,
+        aliases,
+        details,
+        active,
+        merged_into,
+        public_path,
+      }) => ({
+        id,
+        kind,
+        label,
+        aliases,
+        details,
+        active,
+        merged_into,
+        public_path,
+      }),
+    ),
+    links,
+    decisions: changes.map((p) => ({
+      id: p.id,
+      entity_ids: changeEntityIds(p),
+      reason: p.decision,
+      evidence: p.evidence,
+      credit: publicCredit(p.contact_name, p.wants_credit),
+    })),
+  };
+}
 export async function exportPublic() {
   return transaction(async (db) => {
     await db.query("SET TRANSACTION ISOLATION LEVEL REPEATABLE READ READ ONLY");
-    const read = async <T extends import("pg").QueryResultRow>(sql: string) =>
-      (await db.query<T>(sql)).rows;
-    const entities = await read<Entity>(
-      "SELECT * FROM entities WHERE edited ORDER BY id",
-    );
-    const links = await read<{
-      record_url: string;
-      role: string;
-      entity_id: string;
-    }>(
-      `SELECT r.url AS record_url,l.role,l.entity_id FROM record_links l JOIN records r ON r.id=l.record_id WHERE l.entity_id<>l.original_entity_id ORDER BY r.url,l.role`,
-    );
-    const changes = await read<Proposal>(
-      "SELECT * FROM changes WHERE status='published' ORDER BY created_at",
-    );
-    return {
-      schema_version: 1,
-      entities: entities.map(
-        ({ id, kind, label, aliases, details, active, merged_into }) => ({
-          id,
-          kind,
-          label,
-          aliases,
-          details,
-          active,
-          merged_into,
-        }),
-      ),
-      links,
-      decisions: changes.map((p) => ({
-        id: p.id,
-        reason: p.decision,
-        evidence: p.evidence,
-        credit: publicCredit(p.contact_name, p.wants_credit),
-      })),
-    };
+    return publicSnapshot(db);
   });
+}
+
+async function supersedeStale(db: PoolClient, replacement: string) {
+  const stale = (
+    await db.query<{ id: string }>(
+      `UPDATE changes c SET status='superseded',superseded_by=$1
+ WHERE c.id<>$1 AND c.status='approved' AND EXISTS(SELECT 1 FROM changes replacement, jsonb_object_keys(replacement.base_versions) k WHERE replacement.id=$1 AND c.base_versions ? k) AND EXISTS(SELECT 1 FROM jsonb_each_text(c.base_versions) b JOIN entities e ON e.id=b.key WHERE NOT e.active OR e.version<>b.value::integer) RETURNING c.id`,
+      [replacement],
+    )
+  ).rows;
+  for (const p of stale)
+    await db.query(
+      "INSERT INTO audit(change_id,event,note) VALUES($1,'Framlegg erstatta','Ei nyare avgjerd har endra oppføringa.')",
+      [p.id],
+    );
 }
