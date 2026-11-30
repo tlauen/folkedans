@@ -27,10 +27,11 @@ jobs:
       cancel-in-progress: false
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.first_deployment.outputs.page_url || steps.deployment.outputs.page_url }}
     permissions:
       contents: write
       pages: write
+      actions: read
       id-token: write
     steps:
       - uses: actions/checkout@v4
@@ -68,12 +69,21 @@ jobs:
           python verktoy/publiser_balladearkivet.py committed
           python verktoy/lag_pages.py "$RUNNER_TEMP/pages"
       - if: steps.claim.outputs.pending == 'true'
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: ${{ runner.temp }}/pages
       - if: steps.claim.outputs.pending == 'true'
+        name: Vent på at utgåva blir tilgjengeleg hos GitHub
+        run: sleep 20
+      - if: steps.claim.outputs.pending == 'true'
+        id: first_deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - if: steps.claim.outputs.pending == 'true' && steps.first_deployment.outcome == 'failure'
+        run: sleep 20
+      - if: steps.claim.outputs.pending == 'true' && steps.first_deployment.outcome == 'failure'
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
       - if: steps.claim.outputs.pending == 'true'
         name: Stadfest at endringa faktisk er ute
         run: python verktoy/publiser_balladearkivet.py completed
