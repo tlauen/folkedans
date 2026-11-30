@@ -113,8 +113,9 @@ mark { background: #ffe7a0; color: #202b27; border-radius: 2px; }
 .redaksjonelle-namneformer li { padding: .3rem .65rem; border: 1px solid var(--farge-border-sterk); border-radius: .4rem; font-size: .9rem; background: var(--farge-bakgrunn, #faf8f3); max-width: 100%; box-sizing: border-box; }
 .redaksjonell-grunngjeving p { margin-block: .6rem; }
 
-.ballade-bidra { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem 1rem; margin-block: 1.5rem; }
-.ballade-bidra-knapp { display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; padding: .6rem 1rem; border: 1px solid var(--farge-accent); border-radius: .4rem; font-weight: 600; text-decoration: none; }
-.ballade-bidra-knapp:hover { background: var(--farge-accent); color: white; }
-.ballade-bidra span { font-size: .9rem; max-width: 55ch; }
+.ballade-bidra { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem 1.5rem; margin-block: 1.5rem; padding: clamp(1.25rem, 3vw, 2rem); background: #EAF2E9; border: 1px solid #B6CCB5; border-left: 5px solid #3B6040; border-radius: 8px; color: #203D27; }
+.ballade-bidra .ballade-bidra-knapp { order: 1; display: inline-flex; justify-content: center; align-items: center; flex-shrink: 0; min-height: 48px; box-sizing: border-box; padding: .75rem 1.2rem; border: 1px solid #2D5035; border-radius: 5px; background: #2D5035; color: #FFFFFF; font-weight: 600; text-decoration: none; line-height: 1.4; }
+.ballade-bidra .ballade-bidra-knapp:hover { background: #203D27; border-color: #203D27; color: #FFFFFF; }
+.ballade-bidra span { flex: 1 1 20rem; font-size: 1rem; line-height: 1.6; max-width: 58ch; }
+@media (max-width: 600px) { .ballade-bidra .ballade-bidra-knapp { width: 100%; } }
 @media print { .ballade-bidra { display: none; } }
