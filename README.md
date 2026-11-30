@@ -114,6 +114,9 @@ Balladearkivet på `/ballade/` byggjer på den tilsendte kopien av Balladearkive
 1997 frå Dokumentasjonsprosjektet. Originalmaterialet er bevart, og dei moderne
 sidene har søk, register og lesefunksjonar.
 
+I arbeidet har me òg sett til [Banjohans sitt Ballade-repo på GitHub](https://github.com/banjohans/Ballade).
+Takk til Banjohans for arbeidet med å gjere Balladearkivet tilgjengeleg og for inspirasjonen til vår eiga løysing.
+
 Sjå [den eigne README-en for Balladearkivet](ballade/README.md) for opphav,
 datagrunnlag, modernisering, funksjonar, bygging og kontrollar.
 [Kjeldemappa har ei eiga rettleiing](balladearkiv/README.md) for den historiske

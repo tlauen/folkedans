@@ -17,6 +17,8 @@ Den [historiske prosjektskildringa](register/om_ballpro/balpro/index.html), oppd
 
 Dette er historisk kreditering. Den nye visinga på folkedans.net er utvikla av Torbjørn Bergwitz Lauen i samarbeid med ChatGPT. Kjeldetilvisingar til samlarar, songarar, manuskript og utgjevingar følgjer kvar oppskrift.
 
+I arbeidet med den nye visinga har me òg sett til [Banjohans sitt Ballade-repo på GitHub](https://github.com/banjohans/Ballade). Takk til Banjohans for arbeidet med å gjere Balladearkivet tilgjengeleg og for inspirasjonen til vår eiga løysing.
+
 Før ZIP-kopien vart teken i bruk, vart det arbeidd med å hente materiale frå Internet Archive/Wayback. Desse nedlastingane og hjelpeverktøya er bevarte i `balladearkiv/` som prosjekthistorikk. Dagens bygging brukar den tilsendte kopien. Ho hentar ikkje inn manglande filer frå Wayback eller andre nett-tenester.
 
 ## Kva kjelda inneheld
