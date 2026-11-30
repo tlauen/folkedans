@@ -2,6 +2,7 @@
 from collections import defaultdict
 from html import escape
 from pathlib import Path
+from delingsmetadata import archive_template
 from geografi import collect, sort_key
 from personregister import ROLES, entry, add_reference, collector_entry, COLLECTOR_ALIASES, COLLECTOR_EVIDENCE
 from register_sider import page, linked_list, record_list, publish
@@ -13,7 +14,7 @@ def main():
     records = collect(ROOT)
     for row in records:
         add_reference(ROOT, row)
-    template = (ROOT / 'ballade/index.html').read_text()
+    template = archive_template((ROOT / 'ballade/index.html').read_text())
     outputs, overview = {}, {}
     for role, (directory, title) in ROLES.items():
         base = '/ballade/' + directory + '/'

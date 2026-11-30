@@ -3,6 +3,7 @@ from collections import defaultdict
 from html import escape
 import json
 from pathlib import Path
+from delingsmetadata import archive_template
 
 from register_sider import page, amount, linked_list, record_list, publish
 from geografi import collect, sort_key, SPECIAL
@@ -13,7 +14,7 @@ BASE = '/ballade/geografi/'
 
 
 def main():
-    template = (ROOT / 'ballade/index.html').read_text()
+    template = archive_template((ROOT / 'ballade/index.html').read_text())
     records = collect(ROOT)
     regions = defaultdict(list)
     places = defaultdict(list)
