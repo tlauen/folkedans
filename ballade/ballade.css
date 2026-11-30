@@ -99,3 +99,16 @@ mark { background: #ffe7a0; color: #202b27; border-radius: 2px; }
 .ballade-register th { text-align: left; }
 .ballade-register th[scope="row"] { font-weight: normal; }
 .ballade-rulle:focus-visible { outline: 3px solid var(--farge-accent); outline-offset: 2px; }
+
+.redaksjonelle-opplysningar { margin-block: 1.5rem; border: 1px solid var(--farge-border-sterk); border-radius: .6rem; overflow-wrap: anywhere; }
+.redaksjonelle-opplysningar > summary { padding: 1rem; cursor: pointer; font-weight: 600; }
+.redaksjonelle-opplysningar[open] > summary { border-bottom: 1px solid var(--farge-border-sterk); }
+.redaksjonelt-innhald { padding: 1rem; }
+.redaksjonelt-innhald dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem 1.5rem; margin: 0; }
+.redaksjonelt-innhald dl > div { min-width: 0; }
+.redaksjonelt-innhald dt { font-size: .85rem; color: var(--farge-tekst-dempet, #635b55); }
+.redaksjonelt-innhald dd { margin: .2rem 0 0; }
+.redaksjonelt-innhald h3 { font: inherit; font-weight: 600; margin: 1.5rem 0 .6rem; }
+.redaksjonelle-namneformer { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; margin: 0; list-style: none; }
+.redaksjonelle-namneformer li { padding: .3rem .65rem; border: 1px solid var(--farge-border-sterk); border-radius: .4rem; font-size: .9rem; background: var(--farge-bakgrunn, #faf8f3); max-width: 100%; box-sizing: border-box; }
+.redaksjonell-grunngjeving p { margin-block: .6rem; }

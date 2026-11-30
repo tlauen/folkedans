@@ -96,9 +96,11 @@ def details_html(root, row, role):
 
 def item_details(root,item):
     data=load(root)
-    fields = ''.join('<dt>' + escape(FIELDS.get(k, k)) + '</dt><dd>' + escape(str(v)) + '</dd>'
-                     for k, v in item['details'].items() if v)
-    forms = '<p>Namneformer i kjeldene: ' + escape('; '.join(item['aliases'])) + '.</p>' if item['aliases'] else ''
+    fields = ''.join('<div><dt>' + escape(FIELDS[k]) + '</dt><dd>' + escape(str(v)) + '</dd></div>'
+                     for k in FIELDS if (v := item['details'].get(k)))
+    forms = ('<h3>Namneformer i kjeldene</h3><ul class="redaksjonelle-namneformer" role="list">'
+             + ''.join('<li>' + escape(name) + '</li>' for name in dict.fromkeys(item['aliases']))
+             + '</ul>') if item['aliases'] else ''
     decisions = [p for p in data['decisions'] if item['id'] in p.get('entity_ids', [])]
     notes = ''
     for decision in decisions:
@@ -107,7 +109,11 @@ def item_details(root,item):
             notes += '<p>Dokumentasjon: ' + escape(decision['evidence']) + '</p>'
         if decision.get('credit'):
             notes += '<p>Bidrag: ' + escape(decision['credit']) + '.</p>'
-    return '<section class="redaksjonelle-opplysningar"><h2>Redaksjonelle opplysningar</h2><dl>' + fields + '</dl>' + forms + notes + '</section>'
+    return ('<details class="redaksjonelle-opplysningar"><summary>Redaksjonelle opplysningar</summary>'
+            + '<div class="redaksjonelt-innhald">'
+            + ('<dl>' + fields + '</dl>' if fields else '') + forms
+            + ('<div class="redaksjonell-grunngjeving"><h3>Bakgrunn for endringa</h3>' + notes + '</div>' if notes else '')
+            + '</div></details>')
 
 
 def search_terms(root, row):
