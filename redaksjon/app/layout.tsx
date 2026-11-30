@@ -28,12 +28,10 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         </a>
         <header className="site-header">
           <div className="omslag top-line">
-            <a className="brand" href="https://folkedans.net/">
-              folkedans.net
+            <a className="brand" href="/">
+              Balladearkivet
             </a>
-            <p className="tagline">
-              Ufullstendig oversyn over norske folkedansar.
-            </p>
+            <p className="tagline">Redaksjon</p>
             <a className="button" href="https://folkedans.net/">
               ← Tilbake til nettsida
             </a>
