@@ -653,3 +653,63 @@ footer p {
   font-weight: 400;
   color: var(--muted);
 }
+
+.history {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.history > li {
+  padding: 12px 0;
+}
+.history-heading,
+.history-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+}
+.history-heading {
+  justify-content: space-between;
+}
+.history-heading time,
+.history-meta,
+.history-records,
+.history-note {
+  font-size: 14px;
+}
+.history-heading time {
+  color: var(--muted);
+  white-space: nowrap;
+}
+.history-label {
+  font-weight: 400;
+}
+.history-meta {
+  margin-top: 2px;
+  color: var(--muted);
+}
+.history-records {
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+}
+.history-records details {
+  display: inline;
+}
+.history summary {
+  cursor: pointer;
+}
+.history-records ul {
+  margin: 6px 0;
+  padding-left: 20px;
+}
+.history-records li {
+  border: 0;
+  padding: 2px 0;
+}
+.history-note {
+  margin-top: 4px;
+}
+.history-note p {
+  margin: 6px 0 0;
+}

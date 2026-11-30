@@ -102,6 +102,50 @@ export async function auditLog(id?: string, domains?: Kind[], admin = false) {
     [id || null, domains || ["person", "source", "place"], admin],
   );
 }
+// Bruk koplingane frå avgjerda når dei finst, så seinare samanslåingar
+// ikkje endrar kva oppskrifter den historiske hendinga viser til.
+export async function historyLog(domains: Kind[], admin: boolean) {
+  return rows<{
+    id: string;
+    change_id: string | null;
+    event: string;
+    note: string;
+    created_at: string;
+    name: string | null;
+    label: string | null;
+    records: { id: string; title: string; url: string }[];
+  }>(
+    `
+    WITH recent AS (
+      SELECT a.*, e.name, c.payload->>'label' AS label, c.base_versions,
+             c.entity_id, c.target_id, c.action, c.selected_links
+      FROM audit a LEFT JOIN editors e ON e.id=a.actor_id
+      LEFT JOIN changes c ON c.id=a.change_id
+      WHERE $2::boolean OR c.kind=ANY($1::text[])
+      ORDER BY a.id DESC LIMIT 100
+    )
+    SELECT a.id,a.change_id,a.event,a.note,a.created_at,a.name,a.label,
+      COALESCE((
+        SELECT jsonb_agg(jsonb_build_object('id',r.id,'title',r.title,'url',r.url) ORDER BY r.title,r.url)
+        FROM records r WHERE r.id IN (
+          SELECT link->>'record_id'
+          FROM jsonb_array_elements(COALESCE((
+            SELECT s.before_state->'links' FROM audit s
+            WHERE s.change_id=a.change_id AND s.before_state IS NOT NULL
+            ORDER BY s.id DESC LIMIT 1
+          ), '[]'::jsonb)) link
+          WHERE a.action<>'split' OR a.selected_links ? ((link->>'record_id') || '|' || (link->>'role'))
+          UNION
+          SELECT l.record_id FROM record_links l
+          WHERE NOT EXISTS (SELECT 1 FROM audit s WHERE s.change_id=a.change_id AND s.before_state IS NOT NULL)
+          AND (a.base_versions ? l.entity_id OR l.entity_id=a.entity_id OR l.entity_id=a.target_id)
+          AND (a.action<>'split' OR a.selected_links ? (l.record_id || '|' || l.role))
+        )
+      ), '[]'::jsonb) AS records
+    FROM recent a ORDER BY a.id DESC`,
+    [domains, admin],
+  );
+}
 async function versions(
   db: PoolClient,
   ids: string[],
