@@ -1,12 +1,18 @@
-import { NextResponse } from "next/server";
+import { NextResponse, connection } from "next/server";
+import { unstable_cache } from "next/cache";
 import { hasPendingPublication } from "@/lib/publication";
-// Ein offentleg, bufra ja/nei-status. Ingen private saksopplysningar blir viste.
-// Knappane og publiseringsjobben tømmer denne bufferen når statusen endrar seg.
-export const dynamic = "force-static";
-export const revalidate = 86400;
+// Bufre berre databaseoppslaget, ikkje eit ja/nei-svar frå byggjetidspunktet.
+// Køendringar tømmer den felles taggen, også når appen blir lagd ut på nytt.
+const readPending = unstable_cache(
+  hasPendingPublication,
+  ["archive-publication-pending"],
+  { tags: ["archive-publication-pending"], revalidate: 86400 },
+);
 export async function GET() {
-  const pending = process.env.DATABASE_URL
-    ? await hasPendingPublication()
-    : false;
-  return NextResponse.json({ pending });
+  await connection();
+  const pending = process.env.DATABASE_URL ? await readPending() : false;
+  return NextResponse.json(
+    { pending },
+    { headers: { "Cache-Control": "private, no-store" } },
+  );
 }

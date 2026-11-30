@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { revalidatePath } from "next/cache";
+import { revalidatePath, revalidateTag } from "next/cache";
 import { gzipSync } from "node:zlib";
 import { publicationIdentity } from "@/lib/github-identity";
 import {
@@ -17,6 +17,7 @@ export async function POST(request: Request) {
     const body = await request.json();
     if (body.operation === "claim") {
       const batch = await claimPublication(runId);
+      revalidateTag("archive-publication-pending", { expire: 0 });
       if (!batch) return NextResponse.json({ batch: null });
       return NextResponse.json({
         batch: {
@@ -40,6 +41,7 @@ export async function POST(request: Request) {
       await recordCommit(id, runId, String(body.commit_sha || ""));
     else if (body.operation === "completed" || body.operation === "failed") {
       await finishPublication(id, runId, body.operation === "failed");
+      revalidateTag("archive-publication-pending", { expire: 0 });
       revalidatePath("/api/publication/pending");
       revalidatePath("/framlegg");
       revalidatePath("/publisering");
