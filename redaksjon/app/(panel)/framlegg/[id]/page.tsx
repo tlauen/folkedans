@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { requireEditor } from "@/lib/auth";
 import { getChange, getEntity, entityLinks, auditLog } from "@/lib/store";
 import {
+  changeEntityIds,
   kindNames,
   statuses,
   mayEdit,
@@ -25,8 +26,16 @@ export default async function Case({
   if (!p || !mayEdit(user, p.kind)) notFound();
   const entity = p.entity_id ? await getEntity(p.entity_id) : null,
     target = p.target_id ? await getEntity(p.target_id) : null,
-    links = entity ? await entityLinks(entity.id) : [],
+    links = (
+      await Promise.all(changeEntityIds(p).map((id) => entityLinks(id)))
+    ).flat(),
     log = await auditLog(id);
+  const mergedEntities =
+    p.action === "merge"
+      ? (
+          await Promise.all(changeEntityIds(p).map((id) => getEntity(id)))
+        ).filter((e) => e !== null)
+      : [];
   return (
     <>
       <a href="/framlegg">← Alle framlegg</a>
@@ -50,6 +59,16 @@ export default async function Case({
         <section className="card">
           <h2>Dagens opplysningar</h2>
           <h3>{entity?.label || "Ny oppføring"}</h3>
+          {p.payload.merge_sources && (
+            <ul>
+              {mergedEntities.map((e) => (
+                <li key={e.id}>
+                  <strong>{e.label}</strong>
+                  <small>{e.aliases.join(" · ")}</small>
+                </li>
+              ))}
+            </ul>
+          )}
           {entity && (
             <>
               <p>{entity.aliases.join(" · ")}</p>
@@ -69,8 +88,12 @@ export default async function Case({
         </section>
         <section className="card">
           <h2>Framlegget</h2>
-          <h3>{p.action === "merge" ? target?.label : p.payload.label}</h3>
-          {p.action === "merge" ? (
+          <h3>
+            {p.action === "merge" && !p.payload.merge_sources
+              ? target?.label
+              : p.payload.label}
+          </h3>
+          {p.action === "merge" && !p.payload.merge_sources ? (
             <p>
               {entity?.label} blir knytt til {target?.label}. Namneformer og
               oppskriftskoplingar blir tekne vare på.

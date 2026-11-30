@@ -116,3 +116,30 @@ test("alle typar krev fagleg grunngjeving", () => {
       false,
     );
 });
+
+test("fleirsamanslåing krev ulike kjelder og mål utanfor kjeldene", () => {
+  const merge = {
+    ...valid,
+    action: "merge",
+    target_id: "stad",
+    payload: { ...valid.payload, merge_sources: ["bugge", "annan"] },
+    base_versions: { bugge: 1, annan: 2, stad: 1 },
+  };
+  assert.equal(proposalInput.safeParse(merge).success, true);
+  for (const merge_sources of [
+    ["bugge", "stad"],
+    ["bugge", "bugge"],
+    ["annan"],
+  ])
+    assert.equal(
+      proposalInput.safeParse({
+        ...merge,
+        payload: { ...merge.payload, merge_sources },
+      }).success,
+      false,
+    );
+  assert.equal(
+    proposalInput.safeParse({ ...merge, action: "edit" }).success,
+    false,
+  );
+});

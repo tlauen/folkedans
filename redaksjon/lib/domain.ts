@@ -48,7 +48,7 @@ export type Proposal = {
   action: "edit" | "merge" | "split" | "create";
   entity_id: string | null;
   target_id: string | null;
-  payload: Partial<Entity>;
+  payload: Partial<Entity> & { merge_sources?: string[] };
   selected_links: string[];
   base_versions: Record<string, number>;
   reason: string;
@@ -79,6 +79,10 @@ export const detailsFields: Record<Kind, [string, string][]> = {
     ["merknad", "Merknad"],
   ],
   place: [
+    ["bygd", "Bygd / lokalt stadnamn"],
+    ["distrikt", "Distrikt / dalføre"],
+    ["historiskFylke", "Historisk fylke"],
+    ["dagensFylke", "Dagens fylke"],
     ["historiskOmrade", "Historisk område"],
     ["dagensKommune", "Dagens kommune"],
     ["identifikator", "Stadnamn-ID / kjeldelenkje"],
@@ -104,6 +108,11 @@ export const proposalInput = z
       label: z.string().trim().min(1, "Oppgi eit namn.").max(300),
       aliases: z.array(z.string().trim().max(300)).max(100),
       details: z.record(z.string(), z.string().max(3000)),
+      merge_sources: z
+        .array(z.string().min(1).max(80))
+        .min(1)
+        .max(499)
+        .optional(),
     }),
     selected_links: z.array(z.string().max(100)).max(15000),
     base_versions: z.record(z.string(), z.number().int().positive()),
@@ -150,6 +159,20 @@ export const proposalInput = z
         message:
           "Vel kva oppskrifter som skal flyttast til den nye oppføringa.",
       });
+    if (p.payload.merge_sources) {
+      const sources = p.payload.merge_sources;
+      if (
+        p.action !== "merge" ||
+        !sources.includes(p.entity_id || "") ||
+        sources.includes(p.target_id || "") ||
+        new Set(sources).size !== sources.length
+      )
+        ctx.addIssue({
+          code: "custom",
+          path: ["payload", "merge_sources"],
+          message: "Vel ulike oppføringar og eitt mål for samanslåinga.",
+        });
+    }
     const allowed = new Set(detailsFields[p.kind].map(([key]) => key));
     for (const key of Object.keys(p.payload.details))
       if (!allowed.has(key))
@@ -159,3 +182,16 @@ export const proposalInput = z
           message: "Ukjent opplysningsfelt.",
         });
   });
+
+// Alle oppføringar må låsast og versjonskontrollerast, også i ei fleirsamanslåing.
+export function changeEntityIds(
+  p: Pick<Proposal, "entity_id" | "target_id" | "payload">,
+) {
+  return [
+    ...new Set(
+      [p.entity_id, ...(p.payload.merge_sources || []), p.target_id].filter(
+        (id): id is string => Boolean(id),
+      ),
+    ),
+  ];
+}

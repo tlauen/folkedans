@@ -22,6 +22,9 @@ leverandøroppsett og må i tillegg prøvast mot ei testgrein før ordinær bruk
 - Publikum sender framlegg utan konto; namn og e-post er valfrie. Kreditering krev
   avkryssing og namn. Kontaktopplysningar er berre synlege for redaksjonen.
 - Redaktørar kan rette, slå saman, dele og opprette oppføringar direkte i registeret.
+- I geografiregisteret kan redaktøren velje fleire søketreff og samle dei til éi
+  oppføring, med felles namn, kommune, distrikt og historisk fylke. Alle kjeldeformer
+  og originaltekstar blir bevarte. Samanslåinga blir lagra og kan opphevast som éi avgjerd.
 - Godkjende avgjerder blir tekne inn av administrator eller ein redaktør med
   publiseringsrett. Versjonskontroll stoppar gamle framlegg dersom registeret er endra.
 - Samanslåing flyttar koplingar, men bevarer originaltekst og namneformer.

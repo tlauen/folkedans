@@ -2,6 +2,7 @@ import { listEntities } from "@/lib/store";
 import { kindNames, type Kind, mayEdit } from "@/lib/domain";
 import { requireEditor } from "@/lib/auth";
 import { PageTitle } from "@/app/components";
+import GeographyResults from "./geography-results";
 export const dynamic = "force-dynamic";
 export default async function Register({
   searchParams,
@@ -48,19 +49,25 @@ export default async function Register({
           </a>
         )}
       </form>
-      <div className="register-list">
-        {items.map((e) => (
-          <a className="register-row" key={e.id} href={"/register/" + e.id}>
-            <span>
-              <strong>{e.label}</strong>
-              <small>
-                {kindNames[e.kind]} · {e.aliases.length} opphavlege former
-              </small>
-            </span>
-            <span>{e.count} koplingar →</span>
-          </a>
-        ))}
-      </div>
+      {kind === "place" && mayEdit(user, "place") ? (
+        <GeographyResults key={(q.q || "") + page} items={items} />
+      ) : (
+        <>
+          <div className="register-list">
+            {items.map((e) => (
+              <a className="register-row" key={e.id} href={"/register/" + e.id}>
+                <span>
+                  <strong>{e.label}</strong>
+                  <small>
+                    {kindNames[e.kind]} · {e.aliases.length} opphavlege former
+                  </small>
+                </span>
+                <span>{e.count} koplingar →</span>
+              </a>
+            ))}
+          </div>
+        </>
+      )}
       {!items.length && <p>Ingen oppføringar passa søket.</p>}
       <nav className="pagination" aria-label="Registersider">
         {page > 1 && (

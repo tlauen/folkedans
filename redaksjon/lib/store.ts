@@ -2,6 +2,7 @@ import { createHash, createHmac, randomBytes, randomUUID } from "node:crypto";
 import type { PoolClient } from "pg";
 import { rows, transaction } from "./db.ts";
 import {
+  changeEntityIds,
   proposalInput,
   mayEdit,
   mayPublish,
@@ -158,9 +159,7 @@ export async function createProposal(
         );
       await db.query("DELETE FROM rate_limits WHERE bucket<$1", [bucket - 48]);
     }
-    const ids = [p.entity_id, p.target_id].filter((x): x is string =>
-      Boolean(x),
-    );
+    const ids = changeEntityIds(p);
     if (ids.length) await versions(db, ids, p.base_versions, p.kind);
     if (p.action === "split") {
       const links = (
@@ -231,12 +230,7 @@ export async function review(
     if (["published", "reverted"].includes(p.status))
       throw new AppError("Denne avgjerda er allereie teken inn i registeret.");
     if (status === "approved")
-      await versions(
-        db,
-        [p.entity_id, p.target_id].filter((x): x is string => Boolean(x)),
-        p.base_versions,
-        p.kind as Kind,
-      );
+      await versions(db, changeEntityIds(p), p.base_versions, p.kind as Kind);
     await db.query(
       "UPDATE changes SET status=$2,decision=$3,reviewer_id=$4 WHERE id=$1",
       [id, status, decision.trim(), user.id],
@@ -275,9 +269,7 @@ export async function incorporate(id: string, email: string) {
         "Berre godkjende endringar kan takast inn i registeret.",
       );
     const user = await actor(db, email, p.kind as Kind, true);
-    const ids = [p.entity_id, p.target_id].filter((x): x is string =>
-      Boolean(x),
-    );
+    const ids = changeEntityIds(p);
     const old = await versions(db, ids, p.base_versions, p.kind as Kind);
     const before = await snapshot(db, ids);
     let newId: string | null = null;
@@ -305,22 +297,33 @@ export async function incorporate(id: string, email: string) {
         ],
       );
     if (p.action === "merge") {
-      const source = old.find((e) => e.id === p.entity_id)!,
-        target = old.find((e) => e.id === p.target_id)!;
+      const target = old.find((e) => e.id === p.target_id)!;
+      const sources = old.filter((e) => e.id !== target.id);
+      const sourceIds = sources.map((e) => e.id);
+      // Ta vare på alle historiske skrivemåtar. Originaltekst ligg urørt i record_links.
+      const label = p.payload.merge_sources ? p.payload.label! : target.label;
+      const details = p.payload.merge_sources
+        ? p.payload.details!
+        : target.details;
       const aliases = [
-        ...new Set([...target.aliases, ...source.aliases, source.label]),
+        ...new Set([
+          ...target.aliases,
+          target.label,
+          ...sources.flatMap((e) => [e.label, ...e.aliases]),
+          ...(p.payload.merge_sources ? p.payload.aliases || [] : []),
+        ]),
       ];
       await db.query(
-        "UPDATE record_links SET entity_id=$2 WHERE entity_id=$1",
-        [source.id, target.id],
+        "UPDATE record_links SET entity_id=$2 WHERE entity_id=ANY($1::text[])",
+        [sourceIds, target.id],
       );
       await db.query(
-        "UPDATE entities SET active=false,merged_into=$2,version=version+1,edited=true WHERE id=$1",
-        [source.id, target.id],
+        "UPDATE entities SET active=false,merged_into=$2,version=version+1,edited=true WHERE id=ANY($1::text[])",
+        [sourceIds, target.id],
       );
       await db.query(
-        "UPDATE entities SET aliases=$2,version=version+1,edited=true WHERE id=$1",
-        [target.id, JSON.stringify(aliases)],
+        "UPDATE entities SET label=$2,aliases=$3,details=$4,version=version+1,edited=true WHERE id=$1",
+        [target.id, label, JSON.stringify(aliases), details],
       );
     }
     if (p.action === "split") {
