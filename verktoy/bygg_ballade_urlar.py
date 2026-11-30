@@ -177,6 +177,11 @@ def render(path):
     content += ('<p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a>'
                 '<a href="' + escape(source_url, quote=True) + '">Vis denne sida i historisk utgåve</a></p>')
     own = next((item for item in data['titles'] if item['path'] == path), None)
+    audio_tsb = geo_by_source[path]['tsb'] if path in geo_by_source else own['tsb'].upper().replace('TSB ', '') if own else ''
+    if audio_tsb:
+        audio_ballad = geo_by_source[path]['url'].rsplit('/oppskrift', 1)[0] + '/' if path in geo_by_source else '/ballade/' + routes[path] + '/'
+        audio_record = geo_by_source[path]['url'] if path in geo_by_source else ''
+        content += '<section class="ballade-lydopptak" data-lyd-tsb="' + escape(audio_tsb, quote=True) + '" data-lyd-ballade="' + escape(audio_ballad, quote=True) + '" data-lyd-record="' + escape(audio_record, quote=True) + '" hidden></section>'
     parents = data.get('parents', {}).get(path, [])
     crumbs = '<li><a href="/">Heim</a></li><li><a href="/ballade/">Balladearkivet</a></li>'
     if parents:

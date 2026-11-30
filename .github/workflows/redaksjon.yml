@@ -1,5 +1,6 @@
 name: Redaksjonspanel
 on:
+  workflow_dispatch:
   push:
     paths: ['redaksjon/**', '.github/workflows/redaksjon.yml']
   pull_request:

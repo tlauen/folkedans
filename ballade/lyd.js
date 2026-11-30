@@ -1,0 +1,82 @@
+/* Valfritt lydtillegg. Ingen offentleg lydvising utan positivt svar frå tenesta.
+ * Av-brytaren blir kontrollert på nytt kvart 30. sekund og når sida får fokus.
+ * Originaltekst, statiske tekstregister og tekstindeks blir aldri endra her.
+ */
+(() => {
+  'use strict';
+  const endpoint = 'https://folkedans-redaksjon.vercel.app/api/audio';
+  let state = {enabled:false,recordings:[],ballads:[]}, fingerprint = '', request = 0;
+  const el = (tag, text) => { const n=document.createElement(tag); if(text!==undefined)n.textContent=text;return n; };
+  const link = (text,url) => {const a=el('a',text);a.href=url;return a;};
+  const code = value => (value||'').toUpperCase().replace(/^TSB\s*/, '').replace(/\s/g,'');
+  function stopMedia(root) {root.querySelectorAll('audio').forEach(a=>{a.pause();a.removeAttribute('src');a.load();});}
+  function applicable(r,section) {
+    if(section.dataset.lydOnly==='Lydopptak')return true;
+    if(code(r.tsb)!==code(section.dataset.lydTsb))return false;
+    if(r.ballad_url && r.ballad_url!==section.dataset.lydBallade)return false;
+    return !r.record_url || (section.dataset.lydRecord ? r.record_url===section.dataset.lydRecord : r.record_url.startsWith(section.dataset.lydBallade));
+  }
+  function render(section) {
+    stopMedia(section);section.replaceChildren();section.hidden=true;
+    if(!state.enabled)return;
+    const recordings=state.recordings.filter(r=>applicable(r,section));
+    if(!recordings.length)return;
+    const audioOnly=section.dataset.lydOnly;
+    const title=audioOnly==='Lydopptak'?'Høyr balladane':audioOnly?'Høyr '+audioOnly:'Høyr balladen';
+    section.append(el('h2',title));
+    if(audioOnly && audioOnly!=='Lydopptak')section.append(el('p','TSB '+section.dataset.lydTsb+' · Berre lydopptak – ingen tekstoppskrift i arkivet.'));
+    section.append(el('p','Opptaka er kopla etter TSB-nummeret hos Folkemusikkarkivet i Telemark. Same balladetype kan ha ulike titlar og tekstvariantar.'));
+    const list=el('ul');list.className='lyd-liste';
+    for(const r of recordings){
+      const li=el('li');li.append(el('h3',r.title));li.append(el('p',r.singer+' · '+r.place+' · TSB '+r.tsb));
+      const p=el('p');p.className='lyd-kopling';p.textContent=r.record_url?'Knytt til ei bestemt tekstoppskrift (redaksjonelt vurdert).':'Lydopptak av same balladetype – ikkje stadfesta som denne tekstvarianten.';li.append(p);
+      const player=el('audio');player.controls=true;player.preload='none';player.src=r.file_url;player.setAttribute('aria-label',r.title+' med '+r.singer);
+      const error=el('p','Lydfila kunne ikkje spelast av. Prøv originalopptaket hos kjeldearkivet.');error.hidden=true;error.setAttribute('role','status');player.addEventListener('error',()=>{if(player.getAttribute('src'))error.hidden=false;});
+      li.append(player,error);
+      const credit=el('p');credit.className='lyd-kjelde';credit.append('Kjelde: ',link('Folkemusikkarkivet i Telemark',r.source_page),' · ',link('Originalopptaket',r.source_url));li.append(credit);
+      if(r.note)li.append(el('p',r.note));
+      if(r.record_url)li.append(link('Sjå den tilknytte tekstoppskrifta',r.record_url));
+      list.append(li);
+    }
+    section.append(list);section.hidden=false;
+  }
+  function registerExtras(){
+    document.querySelectorAll('[data-lyd-extra]').forEach(n=>n.remove());
+    if(!state.enabled || !state.recordings.length)return;
+    const path=location.pathname;
+    const reader=document.getElementById('ballade-lesar');
+    if(['/ballade/alfabetisk/','/ballade/tsb/','/ballade/gruppe/riddarballadar/'].includes(path) && state.ballads.length && reader){
+      const block=el('section');block.dataset.lydExtra='';block.className='lyd-register';block.append(el('h2','Balladar med berre lydopptak'));
+      const ul=el('ul');for(const b of state.ballads){const li=el('li');li.append(link(b.title+' · TSB '+b.tsb+' · berre lydopptak',b.url));ul.append(li);}block.append(ul);reader.append(block);
+    }
+    const front=document.getElementById('ballade-framside');
+    if(front){const p=el('p');p.dataset.lydExtra='';p.append(link('Høyr lydopptak frå Folkemusikkarkivet i Telemark →','/ballade/lydopptak/'));front.querySelector('h2')?.before(p);}
+  }
+  function apply(next){
+    const key=JSON.stringify(next);if(key===fingerprint)return;fingerprint=key;state=next;
+    document.querySelectorAll('.ballade-lydopptak').forEach(render);
+    registerExtras();
+    const only=document.querySelector('[data-lyd-only]');
+    if(only){const visible=!only.hidden;const unavailable=document.querySelector('[data-lyd-unavailable]');if(unavailable)unavailable.hidden=visible;
+      const heading=document.querySelector('#ballade-lesar > h1');if(heading)heading.textContent=visible?only.dataset.lydOnly:'Lydtillegget er ikkje tilgjengeleg';
+      document.title=(visible?only.dataset.lydOnly:'Lydopptak')+' – Balladearkivet – folkedans.net';
+    }
+    window.dispatchEvent(new Event('ballade-audio-change'));
+  }
+  async function refresh(){
+    const mine=++request;
+    const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),6000);
+    try{const response=await fetch(endpoint,{cache:'no-store',credentials:'omit',signal:controller.signal});if(!response.ok)throw Error('Lydtenesta svarar ikkje');const data=await response.json();
+      if(mine===request)apply(data.enabled && Array.isArray(data.recordings) && Array.isArray(data.ballads)?data:{enabled:false,recordings:[],ballads:[]});
+    }catch{if(mine===request)apply({enabled:false,recordings:[],ballads:[]});}finally{clearTimeout(timeout);}
+  }
+  window.balladeAudio={
+    ready:null,
+    searchRows:()=>state.enabled?state.ballads.map(b=>({title:b.title,sourceTitle:b.title,tsb:b.tsb,url:b.url,audioOnly:true,bin:'',variant:'',text:'',refrain:'',raw:'',collector:'',collectorGroup:'',singer:state.recordings.filter(r=>r.tsb===b.tsb).map(r=>r.singer).join(' · '),date:'',reference:'Folkemusikkarkivet i Telemark',region:'Telemark',period:'uavklart'})):[],
+    refresh
+  };
+  window.balladeAudio.ready=refresh();
+  setInterval(refresh,30000);
+  window.addEventListener('focus',refresh);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
+})();

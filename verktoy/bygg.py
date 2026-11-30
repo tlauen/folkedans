@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def ignored(directory, names):
     excluded = {'.git', 'node_modules', '__pycache__', '.DS_Store', '.venv', '_site'}
     if Path(directory) == ROOT:
-        excluded.add('redaksjon')
+        excluded.update({'redaksjon', 'lydopptak'})
     if Path(directory) == ROOT / 'ballade':
         excluded.add('Jonsson_Bengt_R-The_Types_of_the_Scandinavian_Medieval_Ballad.pdf')
     if Path(directory) == ROOT / 'balladearkiv':
@@ -61,7 +61,7 @@ def main():
     with tempfile.TemporaryDirectory(prefix='folkedans-bygg-') as directory:
         stage = Path(directory) / 'folkedans'
         shutil.copytree(ROOT, stage, ignore=ignored)
-        for script in ['balladearkiv/bygg_lokalt.py', 'balladearkiv/lag_sok.py', 'verktoy/bygg_ballade_urlar.py', 'verktoy/bygg_geografi.py', 'verktoy/bygg_personregister.py', 'verktoy/bygg_balladesok.py', 'verktoy/bygg_felles.py', 'verktoy/kontroller.py']:
+        for script in ['balladearkiv/bygg_lokalt.py', 'balladearkiv/lag_sok.py', 'verktoy/bygg_ballade_urlar.py', 'verktoy/bygg_lyd.py', 'verktoy/bygg_geografi.py', 'verktoy/bygg_personregister.py', 'verktoy/bygg_balladesok.py', 'verktoy/bygg_felles.py', 'verktoy/kontroller.py']:
             subprocess.run([sys.executable, str(stage / script)], cwd=stage, check=True)
         changed = [relative for relative in outputs(stage) if not (ROOT / relative).exists() or (ROOT / relative).read_bytes() != (stage / relative).read_bytes()]
         retired = json.loads((stage / 'ballade/genererte-sider.json').read_text()).get('retired', [])

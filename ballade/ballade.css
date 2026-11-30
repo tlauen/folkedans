@@ -119,3 +119,14 @@ mark { background: #ffe7a0; color: #202b27; border-radius: 2px; }
 .ballade-bidra span { flex: 1 1 20rem; font-size: 1rem; line-height: 1.6; max-width: 58ch; }
 @media (max-width: 600px) { .ballade-bidra .ballade-bidra-knapp { width: 100%; } }
 @media print { .ballade-bidra { display: none; } }
+
+.ballade-lydopptak { margin-block: 2rem; padding: clamp(1rem, 3vw, 1.5rem); border: 1px solid #B6CCB5; border-radius: 8px; background: #F0F5EE; }
+.ballade-lydopptak > h2 { margin-top: 0; }
+.lyd-liste { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.25rem; }
+.lyd-liste > li { padding: 1rem; background: var(--farge-bakgrunn, #FBF9F3); border: 1px solid #B6CCB5; border-radius: 5px; min-width: 0; }
+.lyd-liste h3 { margin: 0 0 .4rem; font-size: 1.1rem; }
+.lyd-liste p { margin: .4rem 0; }
+.lyd-liste audio { display: block; width: 100%; max-width: 38rem; margin-block: .8rem; }
+.lyd-kopling, .lyd-kjelde { font-size: .9rem; }
+.lyd-register { margin-block: 1.5rem; border-top: 1px solid var(--farge-border-sterk); }
+@media print { .ballade-lydopptak, [data-lyd-extra] { display: none; } }

@@ -58,3 +58,20 @@ WITH stale AS (
  WHERE NOT e.active OR e.version<>b.value::integer)
 ), updated AS (UPDATE changes c SET status='superseded',superseded_by=s.replacement FROM stale s WHERE c.id=s.id RETURNING c.id)
 INSERT INTO audit(change_id,event,note) SELECT id,'Framlegg erstatta','Oppføringa er allereie endra gjennom ei nyare avgjerd.' FROM updated;
+
+-- Lyd er eit sjølvstendig tillegg. Av-brytaren endrar aldri tekstregisteret.
+CREATE TABLE IF NOT EXISTS audio_settings (
+ id integer PRIMARY KEY CHECK(id=1), enabled boolean NOT NULL DEFAULT false,
+ version integer NOT NULL DEFAULT 1, updated_at timestamptz NOT NULL DEFAULT now()
+);
+INSERT INTO audio_settings(id) VALUES(1) ON CONFLICT DO NOTHING;
+CREATE TABLE IF NOT EXISTS audio_recordings (
+ id text PRIMARY KEY, title text NOT NULL, singer text NOT NULL, place text NOT NULL,
+ tsb text NOT NULL CHECK(tsb ~ '^[A-F][0-9]{3}$'), source_tsb text NOT NULL,
+ file_url text NOT NULL, source_url text NOT NULL, source_page text NOT NULL,
+ sha256 text NOT NULL, bytes bigint NOT NULL,
+ active boolean NOT NULL DEFAULT true, reviewed boolean NOT NULL DEFAULT false,
+ ballad_url text NOT NULL DEFAULT '', record_url text NOT NULL DEFAULT '',
+ note text NOT NULL DEFAULT '', version integer NOT NULL DEFAULT 1,
+ updated_at timestamptz NOT NULL DEFAULT now()
+);

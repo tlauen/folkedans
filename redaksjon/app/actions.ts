@@ -114,3 +114,42 @@ export async function changeEditor(data: FormData) {
       (result.ok ? "?lagra=1" : "?feil=" + encodeURIComponent(result.error)),
   );
 }
+
+export async function toggleAudio(data: FormData) {
+  const user = await requireEditor();
+  const { saveAudioSettings } = await import("@/lib/audio");
+  const result = await safe(() =>
+    saveAudioSettings(
+      user.email,
+      data.get("enabled") === "true",
+      Number(data.get("version")),
+    ),
+  );
+  revalidateTag("public-audio", { expire: 0 });
+  revalidatePath("/lydopptak");
+  redirect(
+    "/lydopptak" +
+      (result.ok ? "?lagra=1" : "?feil=" + encodeURIComponent(result.error)),
+  );
+}
+export async function updateRecording(data: FormData) {
+  const user = await requireEditor();
+  const { saveRecording } = await import("@/lib/audio");
+  const result = await safe(() =>
+    saveRecording(user.email, {
+      id: String(data.get("id")),
+      version: Number(data.get("version")),
+      tsb: String(data.get("tsb") || ""),
+      active: data.get("active") === "on",
+      ballad_url: String(data.get("ballad_url") || ""),
+      record_url: String(data.get("record_url") || ""),
+      note: String(data.get("note") || ""),
+    }),
+  );
+  revalidateTag("public-audio", { expire: 0 });
+  revalidatePath("/lydopptak");
+  redirect(
+    "/lydopptak" +
+      (result.ok ? "?lagra=1" : "?feil=" + encodeURIComponent(result.error)),
+  );
+}

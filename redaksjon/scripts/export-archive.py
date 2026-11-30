@@ -29,3 +29,12 @@ record_urls={row['id']:row['url'] for row in records}
 identity={}
 for link in links:identity.setdefault(record_urls[link['record_id']],{})[link['role']]=link['entity_id']
 (root/'verktoy/register_identitet.json').write_text(json.dumps({'version':1,'records':identity},ensure_ascii=False,separators=(',',':'))+'\n')
+
+# Lydkatalogen refererer til balladesider, aldri til nye tekstoppskrifter.
+import re
+ballads=json.loads((root/'ballade/sok-titlar.json').read_text())
+for ballad in ballads:
+ match=re.search(r'([a-f])\s*(\d+)',ballad['tsb'],re.I)
+ ballad['tsb']=match[1].upper()+match[2].zfill(3)
+ballads.append({'title':'Signelita','tsb':'D294','url':'/ballade/signelita/','audio_only':True})
+(root/'redaksjon/data/lydballadar.json').write_text(json.dumps(ballads,ensure_ascii=False,indent=2)+'\n')

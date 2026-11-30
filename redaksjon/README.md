@@ -67,3 +67,29 @@ Neon Auth må ha godkjende app-adresser og aktivert e-postkode. Bruk eigne datab
 og auth-oppsett til testing; ikkje kople førehandsvisingar til produksjonsdata.
 
 Ingen ekte e-postadresser, tilgangsnøklar eller databasepassord skal inn i Git.
+
+### Lydtillegg og rask av-brytar
+
+Menyen **Lydopptak** har ein administratorbrytar for all offentleg lydvising.
+Brytaren blir lesen frå `/api/audio` ved sidelasting og kvart 30. sekund på opne
+sider. Når lyd er av, eller tenesta ikkje kan stadfeste at lyd er på, blir
+spelarar, lydkoplingar og reine lydsider skjulte. Ingen tekstoppskrifter blir
+endra. API-svaret blir ikkje lagra i nettlesar-/CDN-cache; tenaren brukar ein
+invaliderbar datacache for å unngå at vanleg lesing vekkjer databasen heile tida.
+Det trengst inga GitHub-publisering eller full arkivbygging for å slå av lyd.
+
+Originalopptaka ligg under `lydopptak/telemark/` i GitHub og blir spelte frå
+GitHub si råfilteneste. Dei er ikkje del av Pages-utgåva. Av-brytaren slettar
+ikkje filene og er ikkje tilgangskontroll for råfilene. Kjeldemanifestet
+`data/lydopptak.json` bevarer originaladresse, songar, stad, TSB, filstorleik,
+nedlastingsdato og SHA-256. `python3 verktoy/hent_telemark_lyd.py` kontrollerer
+og kompletterer nedlastinga utan å overskrive lagra originalar.
+
+Dei første koplingane gjengir TSB-klassifiseringa frå kjeldearkivet. Dei står
+som **TSB frå kjelda**, og er ikkje merkte fagleg vurderte. Redaktørar med
+publiseringsrett for kjelder kan skjule opptak og avgrense til balladeside
+eller ei dokumentert tekstoppskrift. Lagring skjer direkte, blir loggført og
+har versjonskontroll. Global på/av krev administrator. Import og seinare
+migreringar overskriv aldri vurderingar. Signelita D294 er ei lydside; ho
+blir berre lagt til søk og register medan lyd er på, og tel ikkje som ei
+ny tekstoppskrift. Utan JavaScript er det opphavlege tekstarkivet tilgjengeleg.

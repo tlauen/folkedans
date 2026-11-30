@@ -15,6 +15,7 @@ export default async function Panel({
           <a href="/register">Register</a>
           <a href="/publisering">Publisering</a>
           <a href="/historikk">Historikk</a>
+          <a href="/lydopptak">Lydopptak</a>
           {user.role === "admin" && <a href="/redaktorar">Redaktørar</a>}
         </nav>
         <div className="profile">

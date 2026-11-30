@@ -697,3 +697,32 @@ footer p {
 .history-note p {
   margin: 6px 0 0;
 }
+
+.audio-switch {
+  border-left: 5px solid #3b6040;
+}
+.audio-switch h2 {
+  margin-top: 0;
+}
+.audio-editor-list {
+  display: grid;
+  gap: 12px;
+}
+.audio-editor-list .card {
+  margin: 0;
+}
+.audio-editor-list summary {
+  cursor: pointer;
+}
+.audio-editor-list audio {
+  width: 100%;
+  max-width: 600px;
+}
+.audio-status {
+  display: inline-block;
+  margin-left: 8px;
+  font-size: 13px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--soft);
+}

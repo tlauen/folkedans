@@ -138,11 +138,11 @@ export async function historyLog(domains: Kind[], admin: boolean) {
   }>(
     `
     WITH recent AS (
-      SELECT a.*, e.name, c.payload->>'label' AS label, c.base_versions,
+      SELECT a.*, e.name, COALESCE(c.payload->>'label', a.after_state->'audio'->>'title') AS label, c.base_versions,
              c.entity_id, c.target_id, c.action, c.selected_links
       FROM audit a LEFT JOIN editors e ON e.id=a.actor_id
       LEFT JOIN changes c ON c.id=a.change_id
-      WHERE $2::boolean OR c.kind=ANY($1::text[])
+      WHERE $2::boolean OR c.kind=ANY($1::text[]) OR ('source'=ANY($1::text[]) AND a.event='Lydkopling endra')
       ORDER BY a.id DESC LIMIT 100
     )
     SELECT a.id,a.change_id,a.event,a.note,a.created_at,a.name,a.label,

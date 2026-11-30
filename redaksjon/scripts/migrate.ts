@@ -35,6 +35,16 @@ try {
     `INSERT INTO editors(email,name,role,can_publish) VALUES($1,'Administrator','admin',true) ON CONFLICT(email) DO NOTHING`,
     [email],
   );
+  const audio = JSON.parse(
+    await readFile(new URL("../data/lydopptak.json", import.meta.url), "utf8"),
+  );
+  await db.query(
+    `INSERT INTO audio_recordings(id,title,singer,place,tsb,source_tsb,file_url,source_url,source_page,sha256,bytes)
+    SELECT id,title,singer,place,tsb,tsb,file_url,source_url,source_page,sha256,bytes
+    FROM jsonb_to_recordset($1::jsonb) AS r(id text,title text,singer text,place text,tsb text,file_url text,source_url text,source_page text,sha256 text,bytes bigint)
+    ON CONFLICT(id) DO NOTHING`,
+    [JSON.stringify(audio.recordings)],
+  );
   const missing = await db.query<{ id: string; kind: Kind; label: string }>(
     "SELECT id,kind,label FROM entities WHERE edited AND public_path=''",
   );

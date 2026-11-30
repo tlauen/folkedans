@@ -30,16 +30,20 @@
   function button(text, handler) {
     const node = el('button', text); node.type = 'button'; node.addEventListener('click', handler); return node;
   }
+  function indexed(row) {
+    return {...row,
+      titleKey: normal(row.title + ' ' + row.sourceTitle + ' ' + row.tsb + ' ' + row.bin),
+      textKey: normal(row.text), refrainKey: normal(row.refrain),
+      metaKey: normal([row.raw, row.collector, row.collectorGroup, row.singer, row.date, row.reference].join(' '))
+    };
+  }
   function searchIndex() {
     if (!index) index = fetch(new URL('sok-oppskrifter.json', root)).then(response => {
       if (!response.ok) throw Error('Søket kunne ikkje lastast.');
       return response.json();
-    }).then(data => data.map(row => ({...row,
-      titleKey: normal(row.title + ' ' + row.sourceTitle + ' ' + row.tsb + ' ' + row.bin),
-      textKey: normal(row.text), refrainKey: normal(row.refrain),
-      metaKey: normal([row.raw, row.collector, row.collectorGroup, row.singer, row.date, row.reference].join(' '))
-    }))).catch(error => { index = null; throw error; });
-    return index;
+    }).then(data => data.map(indexed)).catch(error => { index = null; throw error; });
+    return Promise.all([index, window.balladeAudio?.ready]).then(([data]) =>
+      [...data, ...(window.balladeAudio?.searchRows() || []).map(indexed)]);
   }
   async function fillFilters() {
     const data = await searchIndex();
@@ -149,8 +153,8 @@
         const target = new URL(row.url, root);
         if (words.length) target.searchParams.set('treff', input.value.trim());
         target.searchParams.set('fra', location.pathname + location.search);
-        const li = el('li'); const a = link(`${row.title} – oppskrift ${row.variant}`, target); a.replaceChildren(highlighted(a.textContent, words));
-        const meta = el('small', `TSB ${row.tsb} · BIN ${row.bin} · ${row.date || 'udatert'} · ${row.raw || 'stad ikkje oppgitt'} · ${row.collector}`);
+        const li = el('li'); const a = link(row.audioOnly ? `${row.title} – berre lydopptak` : `${row.title} – oppskrift ${row.variant}`, target); a.replaceChildren(highlighted(a.textContent, words));
+        const meta = el('small', row.audioOnly ? `TSB ${row.tsb} · ${row.singer} · Folkemusikkarkivet i Telemark` : `TSB ${row.tsb} · BIN ${row.bin} · ${row.date || 'udatert'} · ${row.raw || 'stad ikkje oppgitt'} · ${row.collector}`);
         const snippet = el('p'); snippet.append(highlighted(excerpt(row, words), words));
         li.append(a, meta, snippet); list.append(li);
       }
@@ -165,11 +169,12 @@
       if (page < pages) pagination.append(pageLink('Neste →', page + 1));
       results.replaceChildren(heading, matches.length ? list : el('p', 'Ingen treff. Prøv færre ord eller fjern eit filter.'), pagination);
       showResults('Søk');
-      status.textContent = `${matches.length} av ${data.length} oppskrifter${input.value.trim() ? ` for «${input.value.trim()}»` : ''}.`;
+      status.textContent = matches.some(row => row.audioOnly) ? `${matches.length} treff, inkludert balladar med berre lydopptak.` : `${matches.length} av ${data.length} oppskrifter${input.value.trim() ? ` for «${input.value.trim()}»` : ''}.`;
     } catch (error) {
       if (token === searchToken) status.textContent = error.message + ' Du kan framleis lese sida og bruke registra. Prøv søket igjen.';
     }
   }
+  window.addEventListener('ballade-audio-change', () => { if (new URL(location.href).searchParams.has('q')) search(); });
   function headingFocus() { results.querySelector('h1')?.focus(); }
   filters.addEventListener('toggle', () => {
     if (filters.open) fillFilters().catch(() => { status.textContent = 'Filtera kunne ikkje lastast. Lukk og opne filtera for å prøve igjen.'; });
