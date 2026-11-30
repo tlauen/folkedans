@@ -193,6 +193,15 @@ npm run test:a11y
 
 Når stilane eller skripta blir endra, oppdater ressursversjonane i `ballade/index.html` eller `verktoy/bygg_felles.py` etter kva ressurs som er endra. Bygg på nytt før publisering, slik at lesarar ikkje får ein blanda versjon frå nettlesarcachen.
 
+## Deling i sosiale medium
+
+Dei moderne arkivsidene og dei gamle vidaresendingsadressene brukar det felles
+biletet `bilete/lenkebilete-ballade.png` ved lenkedeling. Arkivframsida har ei eiga
+skildring. Dei historiske kjeldefilene blir ikkje omskrivne.
+
+Sjå [nettstadens README](../README.md#delingsvising-i-sosiale-medium) for
+biletkoplingar, oppdatering og mellomlagra lenkjevisingar.
+
 ## Vidare vedlikehald og avgrensingar
 
 Hald originalmateriale og avleidde opplysningar frå kvarandre. Nye namnekoplingar, titlar eller geografiske samordningar skal ha dokumentert grunnlag og liggje i dei aktuelle tilleggsa eller byggjeskripta. Kontroller både teksten og noteapparatet når visinga blir endra.

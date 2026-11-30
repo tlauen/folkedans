@@ -181,11 +181,12 @@ test('Utgåtte adresser er fjerna og eventuelle vidaresendingar har gyldige mål
   const manifest = JSON.parse(read('ballade/genererte-sider.json'));
   for (const retired of manifest.retired || []) assert(!fs.existsSync(path.join(root,'ballade',retired,'index.html')));
   for (const [old, target] of Object.entries(manifest.aliases)) {
-    const d = new JSDOM(read('ballade/' + old + '/index.html'));
-    try {
-      assert.equal(d.window.document.querySelector('meta[http-equiv="refresh"]').content, '0;url=/ballade/' + target + '/');
-      assert(fs.existsSync(path.join(root,'ballade',target,'index.html')));
-    } finally { d.window.close(); }
+    // Her treng me berre HTML-innhaldet, ikkje eit heilt nettlesarvindauge
+    // for kvar av dei 3714 vidaresendingane.
+    const document = JSDOM.fragment(read('ballade/' + old + '/index.html'));
+    const fallback = JSDOM.fragment(document.querySelector('noscript').textContent);
+    assert.equal(fallback.querySelector('meta[http-equiv="refresh"]').content, '0;url=/ballade/' + target + '/');
+    assert(fs.existsSync(path.join(root,'ballade',target,'index.html')));
   }
 });
 

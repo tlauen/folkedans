@@ -136,3 +136,26 @@ klikkbare. Lesaren toler dei eldre cellene med HTML-restar etter nettadressa.
 `verktoy/csv-rettingar.json` listar dei fem cellene som òg bør rettast i sjølve
 Google-arket, med noverande og tilrådd verdi. Fleire lenkjer i same celle skal
 stå på kvar si linje. Testane kontrollerer alle dei seks resulterande lenkjene.
+
+
+## Delingsvising i sosiale medium
+
+Framsidene for folkedans.net og Balladearkivet har eigne delingstitlar og
+skildringar. Moderne sider og gamle arkivadresser får delingsbilete i ferdig
+HTML, slik at delingsrobotar ikkje treng JavaScript:
+
+- Alt under `/ballade/` brukar `ballade/bilete/lenkebilete-ballade.png`.
+- Resten brukar `ballade/bilete/lenkebilete-folkedans-net.png`.
+
+Begge bileta er 1200 × 630 pikslar. `verktoy/delingsmetadata.py` set tekst og
+bilete gjennom `bygg_felles.py`. Dei historiske kjeldefilene blir ikkje endra.
+Arkivbyggjarane fjernar delingskortet til framsida frå sidemalen før dei byggjer
+undersidene, slik at undersidene ikkje arvar framsidetittelen.
+
+Ved nytt bilete: bruk eit nytt filnamn, oppdater biletkoplinga og alternativteksten
+i `delingsmetadata.py`, og køyr `python3 verktoy/bygg.py`. Behald tidlegare
+publiserte bilete, sidan gamle innlegg kan vise til dei. Filene i `bilete/deling/`
+er frå eit tidlegare utkast og blir ikkje brukte i dei noverande delingskorta.
+
+Sosiale medium kan mellomlagre eldre kort. På Facebook kan ein be om ny henting
+med [Sharing Debugger](https://developers.facebook.com/tools/debug/).
