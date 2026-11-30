@@ -76,6 +76,8 @@ npm test
 python verktoy/bygg.py --check
 npx playwright install chromium
 npm run test:browser
+npm run test:ballade
+npm run test:a11y
 ```
 
 Byggjekommandoen arbeider i ei mellombels mappe. Arkivkopi, søkedata,
@@ -92,7 +94,7 @@ Nettsida krev ingen køyrande applikasjonsserver. For lokal vising:
 python -m http.server 8000
 ```
 
-Opne `http://localhost:8000/`. Testane bruker syntetiske data og mellombelse
+Opne `http://localhost:8000/`. Testane brukar lokale arkivfiler, syntetiske data og mellombelse
 filer. GitHub køyrer dei same kontrollane ved push og pull request.
 
 ## Publisering
@@ -108,40 +110,14 @@ Sjå [LICENSE](LICENSE).
 
 ## Balladearkivet
 
-`ballade/index.html` er inngangssida på `/ballade/`. `ballade/arkiv/` inneheld den publiserbare kopien av Balladearkivet 1997, med opphavleg utsjånad.
+Balladearkivet på `/ballade/` byggjer på den tilsendte kopien av Balladearkivet
+1997 frå Dokumentasjonsprosjektet. Originalmaterialet er bevart, og dei moderne
+sidene har søk, register og lesefunksjonar.
 
-Alt kjeldemateriale og hjelpeverktøy ligg samla i `balladearkiv/`. Den tilsendte kjelda i `balladearkiv/balladearkivet/` er urørt. Tidlegare nedlastingar, teljing og lokale bygg er bevarte i same mappe. Sjå [rettleiinga](balladearkiv/README.md) og [lenkjekontrollen](balladearkiv/lokal-kontroll.json).
-
-Bygg heile nettstaden med `python verktoy/bygg.py` frå repo-rota.
-`ballade/index.html` er felles sidemal for balladane. `delar/topp.html` og
-`delar/kolofon.html` er kjeldene til navigasjonen på alle sidene. Endre
-kjeldemalane og bygg på nytt; dei ferdigbygde delane er merkte med kommentarar
-og blir oppdaterte automatisk.
-
-### Modernisert vising og søk
-
-Kvar `ballade/<adresse>/index.html` inneheld ferdig HTML med rett overskrift,
-innhald, brødsmular og lenkjer. Sidene kan lesast utan JavaScript.
-`ballade/ballade.js` handterer søket og sender eldre `?side=<arkivsti>`-lenkjer
-vidare til dei lesbare adressene. Den historiske kopien under `/ballade/arkiv/`
-blir ikkje endra.
-
-Søket omfattar balladetitlar og TSB-nummer, ikkje fulltekst i versa.
-`ballade/sok-titlar.json` er ein liten indeks med ferdige lenkjer, som berre
-blir henta når brukaren søkjer. `ballade/sok.json` inneheld metadata til
-byggjeskripta og blir ikkje lasta av nettlesaren. Det komplette URL-kartet blir
-berre henta ved opning av eldre `?side=`-lenkjer.
-
-## Balladearkivet: lesbare adresser
-
-`verktoy/bygg_ballade_urlar.py` byggjer URL-kart og HTML frå
-`ballade/arkiv/` og sidemalen. `ballade/genererte-sider.json` held oversikt over
-sidene og gamle adresser som skal gi statiske vidaresendingar. Eventuelle vidaresendingar verkar utan JavaScript.
-Dei gamle namnlause adressene for dei seks etterregistrerte balladane er
-fjerna etter eigaren sitt ønske. Variantnummera følgjer lista i arkivet.
-Den komplette `_fnote.html`-utgåva blir brukt der ho finst, med tekst, fotnotar
-og ekstra opplysningar. Manglande historiske hjelpelenkjer blir merkte som
-utilgjengelege i den nye visinga. Originalarkivet blir ikkje endra.
+Sjå [den eigne README-en for Balladearkivet](ballade/README.md) for opphav,
+datagrunnlag, modernisering, funksjonar, bygging og kontrollar.
+[Kjeldemappa har ei eiga rettleiing](balladearkiv/README.md) for den historiske
+nettkopien og dei eldre hjelpeverktøya.
 
 ## Songoversikt og CSV-lenkjer
 
@@ -157,72 +133,3 @@ klikkbare. Lesaren toler dei eldre cellene med HTML-restar etter nettadressa.
 `verktoy/csv-rettingar.json` listar dei fem cellene som òg bør rettast i sjølve
 Google-arket, med noverande og tilrådd verdi. Fleire lenkjer i same celle skal
 stå på kvar si linje. Testane kontrollerer alle dei seks resulterande lenkjene.
-
-## Etterregistrerte balladar
-
-`verktoy/ballade_tillegg.json` gir namn og gruppe til seks balladar som manglar
-i hovudregistra i originalarkivet. Bygginga brukar dei originale variantlistene
-under `lister/tema_titler/`, tek titlane med i alfabetisk register, TSB-register,
-gruppelister, relevante tematiske underlister og søket, og rettar dei tomme
-overskriftene på oppskriftene. Originalmaterialet blir ikkje endra.
-`genererte-sider.json` registrerer òg adresser som uttrykkjeleg er tekne ut;
-bygginga fjernar berre desse genererte HTML-filene.
-
-## TSB-katalogen
-
-`ballade/tsb-katalog.pdf` er ei komprimert nedlastingsutgåve av den opplasta
-katalogen, med alle 332 sider og den søkbare teksten bevart. Den store
-originalfila med namnet `Jonsson_Bengt_R-The_Types_of_the_Scandinavian_Medieval_Ballad.pdf`
-er bevart lokalt og ignorert av Git og bygginga. Ho blir ikkje overskriven.
-Framsideteksten og rekkjefølgja på dei vanlege innhaldsbolkane blir redigerte
-direkte i `ballade/index.html`. Berre dei merkte fellesdelane blir genererte.
-
-## Geografisk register
-
-`verktoy/bygg_geografi.py` byggjer `ballade/geografi/` frå stadfelta i dei
-opphavlege oppskriftene. Registeret har områdeoversyn, stadlister og lenkjer til
-kvar oppskrift. Variantsidene har lenkjer tilbake til sitt geografiske register.
-Originalstadteksten blir alltid vist i lista.
-
-`verktoy/geografi.py` samordnar teiknsetjing og nokre dokumenterte stavemåtar,
-men tilordnar ikkje einslege stadnamn til eit fylke ved gissing. Historiske
-fylkesnamn og uttrykkjelege område frå kjelda er brukte; ukjende, usikre og
-samansette stadopplysningar har eigne samlingar. `geografi/oversyn.json` held
-oversikt over utdata og teljingar. Testane kontrollerer at kvar oppskrift finst
-nøyaktig éin gong i stadlistene, og at originale stadtekstar blir bevarte.
-
-
-### Tekstsøk og lesefunksjonar i Balladearkivet
-
-Søk omfattar alle 3 714 oppskriftene med tilhøyrande merknader. Vel mellom alt,
-tittel/TSB/BIN, tekst/merknader og eksplisitt merkt omkvede. Alle søkjeord må
-finnast; diakritikk og æ/ae, ø/o blir jamstilte berre i søkjeforma. Kjeldeteksten
-blir aldri endra. Søk kan kombinerast med balladegruppe, geografiregisterets område,
-oppskrivar og hundreår. Berre eintydige årstal og uttrykkjelege tiår blir plasserte
-på hundreår; andre dateringar har valet «Uavklart datering». Stadfilteret er ei
-registervising utan kart. Søk, filter og sidetal ligg i URL-en. Resultat blir viste
-med 25 oppskrifter per side, treffutdrag og lenkje tilbake frå oppskrifta.
-
-`verktoy/bygg_balladesok.py` byggjer `ballade/sok-oppskrifter.json` frå den
-historiske arkivkopien. Indeksen blir henta først ved søk, opning av filter eller
-samanlikning. Vanleg lesing og register krev ikkje indeksen. Omkvedesøk finn berre
-tekst merkt med REFRENG eller den historiske feilskrivinga REFENG; umerkte omkvede
-kan finnast i vanleg tekstsøk. Indeksen er avleidd søkjedata, ikkje ei ny tekstutgåve.
-
-På oppskriftssidene finst fullskjermlesing (Escape lukkar), utskrift/PDF med alle
-merknader og kjeldereferanse, og kopiering av referanse med BIN, TSB, signatur og
-rein sideadresse. Utan tilgang til utklippstavla blir referansen vist i eit
-tekstfelt for manuell kopiering. Samanlikning tek to BIN-nummer i ein delbar URL,
-viser heile oppskrifter med merknader og lar begge sider byte til andre variantar.
-På mobil har samanlikninga tastaturstyrte faner. Funksjonane endrar ikkje kjeldene.
-
-Innsamlarregisteret samlar berre dokumenterte, eksplisitte alias. Første kopling er
-S. Bugge/S.Bugge → Sophus Bugge, dokumentert ved oppskrift `a004_002` som har fullt
-namn i SAMLAR og forkorting i SIGNATUR. Grunnlaget er lenkja frå personoppføringa;
-alle rå namneformer og gamle registeradresser er bevarte. Usikre og samansette namn
-blir ikkje automatisk kopla. Alias ligg i `verktoy/personregister.py`.
-
-Ekstra nettlesarkontroll: `npm run test:ballade` (Chromium frå Playwright, eller
-`FOLKEDANS_BROWSER` med sti til lokal nettlesar). Kontrollerer tekst/omkvedesøk,
-kombinerte filter, paginering, retur, samanlikning og gjenopning frå URL, mobil,
-tastatur, fullskjerm, kjeldereferanse, utskriftsvising og ny prøving etter nettverksfeil.

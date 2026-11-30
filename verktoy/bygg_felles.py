@@ -62,7 +62,21 @@ def includes(html, page, top, footer):
     active = {'song': 'innhald', 'pdf': 'innhald'}.get(section, section)
     if page == 'index.html':
         active = 'dans'
+    main = re.search(r'<main\b[^>]*>', html)
+    if not main:
+        raise ValueError('Side med toppmeny manglar hovudinnhald: ' + page)
+    tag = main[0]
+    identity = re.search(r'\bid=["\']([^"\']+)', tag)
+    target = identity[1] if identity else 'hovudinnhald'
+    if not identity:
+        tag = tag[:-1] + ' id="' + target + '">'
+    if not re.search(r'\btabindex=', tag):
+        tag = tag[:-1] + ' tabindex="-1">'
+    html = html[:main.start()] + tag + html[main.end():]
     header = BeautifulSoup(top, 'html.parser')
+    skip = header.select_one('.hopp-lenkje')
+    if skip:
+        skip['href'] = '/' + page.removesuffix('index.html') + '#' + target
     for link in header.select('nav a[data-nav]'):
         if link['data-nav'] == active:
             link['aria-current'] = 'page'
@@ -75,6 +89,10 @@ def includes(html, page, top, footer):
             html = re.sub(pattern, lambda m: block, html, count=1, flags=re.S)
         else:
             html = html.replace(f'<div id="{name}-include"></div>', block, 1)
+    # Felles ressursar må oppdaterast også i nettlesarar med varm CDN-cache.
+    for resource in ('stilar/hovud.css', 'skript/inkluder.js'):
+        pattern = r'(["\'][^"\']*' + re.escape(resource) + r')(?:\?[^"\']*)?(["\'])'
+        html = re.sub(pattern, lambda m: m[1] + '?v=20261130-uu1' + m[2], html)
     return html
 
 

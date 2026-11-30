@@ -10,6 +10,7 @@ from bs4 import BeautifulSoup, Doctype
 from ballade_tillegg import additions, supplement_register
 from geografi import collect, navigation
 from personregister import navigation as person_navigation
+from arkiv_tilgjenge import prepare, report
 
 root = Path(__file__).resolve().parents[1] / 'ballade'
 data = json.loads((root / 'sok.json').read_text())
@@ -39,7 +40,7 @@ for item in data['titles']:
     source = (root / 'arkiv' / item['path']).read_text()
     for target, number in re.findall(r'href=["\']([^"\']+)["\'][^>]*>\s*variant\s+(\d+)', source, re.I):
         path = urljoin(item['path'], target)
-        routes.setdefault(path, f'{name}/variant{number}')
+        routes.setdefault(path, f'{name}/oppskrift{number}')
 # Give supplementary registers and information pages stable paths too.
 for file in sorted((root / 'arkiv').rglob('*.html')):
     path = file.relative_to(root / 'arkiv').as_posix()
@@ -49,13 +50,13 @@ for file in sorted((root / 'arkiv').rglob('*.html')):
         source = file.read_text()
         heading = re.search(r'<h2[^>]*>(.*?)</h2>', source, re.I | re.S)
         title = re.sub(r'<[^>]+>', '', heading[1]) if heading else file.stem
-        routes[path] = slug(title) + '_' + file.stem.split('_')[0] + '/variant' + str(int(file.stem.split('_')[-1]))
+        routes[path] = slug(title) + '_' + file.stem.split('_')[0] + '/oppskrift' + str(int(file.stem.split('_')[-1]))
     routes.setdefault(path, 'register/' + path.removesuffix('.html'))
 for path, url in list(routes.items()):
     notes = path.replace('.html', '_fnote.html')
     if (root / 'arkiv' / notes).exists():
         routes[notes] = url
-assert routes['tekster_html/a/a047_008.html'] == 'agnete_og_havmannen/variant1'
+assert routes['tekster_html/a/a047_008.html'] == 'agnete_og_havmannen/oppskrift1'
 (root / 'sok-titlar.json').write_text(json.dumps([
     {**{key: item[key] for key in ('title', 'tsb', 'variants')}, 'url': '/ballade/' + routes[item['path']] + '/'}
     for item in data['titles']
@@ -66,6 +67,8 @@ template = (root / 'index.html').read_text()
 for path, url in routes.items():
     template = template.replace('/ballade/?side=' + path, '/ballade/' + url + '/')
 (root / 'index.html').write_text(template)
+accessibility = []
+
 def render(path):
     """Flytt arkivinnhaldet inn i sidemalen ved bygging, utan nettlesarskript."""
     notes = path.replace('.html', '_fnote.html')
@@ -79,6 +82,16 @@ def render(path):
     for font in doc.find_all('font'):
         font.unwrap()
     if path.startswith('lister/'):
+        # Oppskrift er visingsnamnet for ei nedskriving; råregisteret er urørt.
+        forms = {'variant': 'oppskrift', 'variantar': 'oppskrifter', 'varianter': 'oppskrifter', 'variantane': 'oppskriftene', 'variantene': 'oppskriftene'}
+        for text in list(doc.find_all(string=True)):
+            def term(match):
+                word = match[0]
+                replacement = forms[word.lower()]
+                return replacement.capitalize() if word[0].isupper() else replacement
+            updated = re.sub(r'(?i)\bvariant(?:ane|ene|ar|er)?(?=\b|\d)', term, str(text))
+            if updated != str(text):
+                text.replace_with(updated)
         # Feilplasserte komma utanfor tabellceller blir flytta framfor tabellen
         # av nettlesaren. Fjern berre slike lause komma i registra.
         for text in list(doc.find_all(string=True)):
@@ -121,6 +134,11 @@ def render(path):
                     continue
             tag[attr] = url
     heading = doc.find(['h2', 'h1'])
+    if heading:
+        # Uavslutta H2 i 79 temalister omsluttar sjølve tabellen. Bevar
+        # tabellane før overskrifta blir forma; ikkje la clear() fjerne dei.
+        for table in list(heading.find_all('table')):
+            heading.insert_after(table.extract())
     title = (extra_by_path.get(path) or extra_by_text.get(path) or {}).get('title') or (heading.get_text(strip=True) if heading else doc.title.get_text(strip=True) if doc.title else 'Balladearkivet')
     if heading is None and path in extra_by_path:
         heading = doc.new_tag('h1')
@@ -129,8 +147,14 @@ def render(path):
         heading.name = 'h1'
         heading.clear()
         heading.string = title
+    assessment = prepare(doc, path, title)
+    accessibility.append(assessment)
     for table in list(doc.find_all('table')):
         wrapper = doc.new_tag('div', attrs={'class': 'ballade-rulle'})
+        if 'ballade-datatabell' in table.get('class', []):
+            wrapper['tabindex'] = '0'
+            wrapper['role'] = 'region'
+            wrapper['aria-label'] = 'Tabell: ' + (title or 'balladeregister')
         table.wrap(wrapper)
     body = doc.body or doc
     if body is doc and doc.head:
@@ -139,10 +163,12 @@ def render(path):
     if path in geo_by_source:
         row = geo_by_source[path]
         bin_match = re.search(r'BIN:\s*(\d+)', (root / 'arkiv' / path).read_text())
-        content = ('<div class="ballade-oppskrift" data-bin="' + bin_match[1] + '" data-tsb="' + row['tsb'] + '">' + content + '</div>')
+        content = ('<div class="ballade-oppskrift" data-bin="' + bin_match[1] + '" data-tsb="' + row['tsb'] + '" lang="' + escape(assessment['language'], quote=True) + '">' + content + '</div>')
         content += '<p class="ballade-referanse">Balladearkivet 1997 · BIN ' + bin_match[1] + ' · TSB ' + row['tsb'] + '</p>'
         content += navigation(geo_by_source[path])
         content += person_navigation(root.parent, geo_by_source[path])
+    if path not in geo_by_source:
+        content = '<div class="ballade-kjelde" lang="' + escape(assessment['language'], quote=True) + '">' + content + '</div>'
     content += ('<p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a>'
                 '<a href="' + escape(source_url, quote=True) + '">Vis denne sida i historisk utgåve</a></p>')
     own = next((item for item in data['titles'] if item['path'] == path), None)
@@ -167,6 +193,7 @@ for path, url in routes.items():
     destination = root / url / 'index.html'
     destination.parent.mkdir(parents=True, exist_ok=True)
     destination.write_text(render(path))
+(root / 'tilgjenge-oversyn.json').write_text(json.dumps(report(accessibility), ensure_ascii=False, indent=2) + '\n')
 print(f'Bygde {len(set(routes.values()))} ferdige HTML-sider.')
 
 # Behald gamle genererte adresser som statiske vidaresendingar.
@@ -176,7 +203,7 @@ manifest = root / 'genererte-sider.json'
 previous_manifest = json.loads(manifest.read_text()) if manifest.exists() else {}
 retired.update(previous_manifest.get('retired', []))
 # Desse namnlause adressene skal fjernast, etter eigaren sitt uttrykkjelege ønske.
-retired.update(old for source, old in previous_routes.items() if (source in extra_by_text or source in extra_by_path) and old not in current_urls)
+retired.update(old for source, old in previous_routes.items() if (source in extra_by_text or source in extra_by_path) and old not in current_urls and old.startswith('_'))
 aliases = {old: routes[source] for source, old in previous_routes.items() if source in routes and old not in current_urls and old not in retired}
 for old, target in previous_manifest.get('aliases', {}).items():
     if target in retired or old in retired:
@@ -218,7 +245,8 @@ for old, target in aliases.items():
     file = root / old / 'index.html'
     file.parent.mkdir(parents=True, exist_ok=True)
     file.write_text('<!doctype html>\n<html lang="nn"><head><meta charset="utf-8">'
-                    '<meta http-equiv="refresh" content="0;url=' + escape(href, quote=True) + '">'
+                    '<script>location.replace(' + json.dumps(href) + ' + location.search + location.hash)</script>'
+                    '<noscript><meta http-equiv="refresh" content="0;url=' + escape(href, quote=True) + '"></noscript>'
                     '<link rel="canonical" href="' + href + '"><title>Sida har flytta</title>'
                     '</head><body><p><a href="' + href + '">Opne balladeteksten</a></p></body></html>\n')
 manifest.write_text(json.dumps({'pages': sorted(set(routes.values())), 'aliases': aliases, 'retired': sorted(retired)}, ensure_ascii=False, indent=2) + '\n')

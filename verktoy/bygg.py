@@ -25,7 +25,7 @@ def ignored(directory, names):
 def outputs(root):
     files = [path for path in root.rglob('*.html') if not path.is_relative_to(root / 'balladearkiv') and not path.is_relative_to(root / 'node_modules')]
     files.extend((root / 'ballade/arkiv').rglob('*'))
-    files.extend(root / name for name in ['ballade/personregister.json', 'ballade/geografi/oversyn.json', 'ballade/sok.json', 'ballade/sok-titlar.json', 'ballade/sok-oppskrifter.json', 'ballade/urlar.json', 'ballade/genererte-sider.json', 'innhald/innhald.json', 'balladearkiv/lokal-kontroll.json'])
+    files.extend(root / name for name in ['ballade/personregister.json', 'ballade/tilgjenge-oversyn.json', 'ballade/geografi/oversyn.json', 'ballade/sok.json', 'ballade/sok-titlar.json', 'ballade/sok-oppskrifter.json', 'ballade/urlar.json', 'ballade/genererte-sider.json', 'innhald/innhald.json', 'balladearkiv/lokal-kontroll.json'])
     return sorted({path.relative_to(root) for path in files if path.is_file()})
 
 

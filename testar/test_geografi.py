@@ -44,7 +44,7 @@ class GeographyTests(unittest.TestCase):
         sample = next(row for row in rows if row['source'] == 'tekster_html/a/a047_008.html')
         self.assertEqual(sample['raw'], 'Kviteseid, Telemark')
         self.assertEqual(sample['region'], 'Telemark')
-        self.assertEqual(sample['url'], '/ballade/agnete_og_havmannen/variant1/')
+        self.assertEqual(sample['url'], '/ballade/agnete_og_havmannen/oppskrift1/')
 
     def test_empty_and_colliding_place_slugs_cannot_overwrite_other_pages(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -55,7 +55,7 @@ class GeographyTests(unittest.TestCase):
             for i, place in enumerate(['?', 'Å, Telemark', 'A, Telemark'], 1):
                 source = f'tekster_html/a/a001_{i:03}.html'
                 (archive / source).write_text('<stad>' + place + '</stad>')
-                routes[source] = f'vise/variant{i}'
+                routes[source] = f'vise/oppskrift{i}'
                 parents[source] = [{'title': 'Vise', 'path': 'liste.html'}]
             rows = collect(root, routes, parents)
             self.assertEqual(len({row['geo_url'] for row in rows}), 3)

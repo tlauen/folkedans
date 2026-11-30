@@ -25,7 +25,7 @@ def main():
         for url, rows in ordered:
             name = min(((collector_entry(row[role]) if role == 'collector' else entry(role, row[role]))[0] for row in rows), key=lambda value: (not value[:1].isupper(), value))
             entries.append((name, url, len(rows)))
-            intro = '<p>' + str(len(rows)) + ' oppskrifter. Dei opphavlege opplysningane står under kvar variant.</p>'
+            intro = '<p>' + str(len(rows)) + ' oppskrifter. Dei opphavlege opplysningane står under kvar oppskrift.</p>'
             if role == 'collector':
                 forms = sorted({row[role] for row in rows})
                 intro += '<p>Namneformer i kjelda: ' + escape('; '.join(forms)) + '.</p>'
@@ -33,7 +33,7 @@ def main():
                     evidence = next(row['url'] for row in records if row['source'] == COLLECTOR_EVIDENCE)
                     intro += '<p>Namnekoplinga er avleidd frå <a href="' + evidence + '">ei oppskrift med «Sophus Bugge» som oppskrivar og «NFS S. Bugge» i signaturen</a>. Originalformene er bevarte.</p>'
             outputs[url] = page(template, name, intro + record_list(rows), [(title, base), (name, url)])
-        intro = '<p>Alle ' + str(len(records)) + ' oppskriftene er med. Vel ei oppføring for å sjå balladar og variantar.</p>'
+        intro = '<p>Alle ' + str(len(records)) + ' oppskriftene er med. Vel ei oppføring for å sjå balladar og oppskrifter.</p>'
         if role == 'reference':
             intro += '<p>Registeret brukar den første merkte kjeldetilvisinga (signaturen) i dei utfyllande opplysningane. Arkivforkortingar, utvalde delsamlingar og boktitlar er grupperte; full signatur følgjer kvar oppskrift. Andre tilvisingar er samla særskilt. Registeret omfattar ikkje alle litteraturtilvisingar i friteksten.</p>'
         elif role == 'collector':

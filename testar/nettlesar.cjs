@@ -37,7 +37,7 @@ const csv = require('papaparse').unparse([
     page.on('pageerror', error => errors.push(error.message));
     for (const viewport of [{width:1440,height:900},{width:390,height:844}]) {
       await page.setViewportSize(viewport);
-      for (const url of ['/ballade/oppskrivarar/','/ballade/songarar/','/ballade/kjelder/','/ballade/geografi/','/ballade/geografi/telemark/','/ballade/geografi/telemark/kviteseid/','/ballade/gruppe/naturmytiske/','/ballade/agnete_og_havmannen/variant1/','/song/kark/','/innhald/','/bilbokvadi/','/kjelder/','/']) {
+      for (const url of ['/ballade/oppskrivarar/','/ballade/songarar/','/ballade/kjelder/','/ballade/geografi/','/ballade/geografi/telemark/','/ballade/geografi/telemark/kviteseid/','/ballade/gruppe/naturmytiske/','/ballade/agnete_og_havmannen/oppskrift1/','/song/kark/','/innhald/','/bilbokvadi/','/kjelder/','/']) {
         console.log(viewport.width + ' px: ' + url);
         const firstRequest = requests.length;
         await page.goto('https://local.test' + url);
@@ -74,13 +74,13 @@ const csv = require('papaparse').unparse([
       await page.locator('#sok-resultat a').first().click();
       await page.locator('#ballade-lesar h1').waitFor();
     }
-    await page.goto('https://local.test/ballade/sivard_snarensvend/variant1/');
+    await page.goto('https://local.test/ballade/sivard_snarensvend/oppskrift1/');
     assert.equal(await page.locator('#ballade-lesar h1').textContent(),'Sivard Snarensvend');
     assert(await page.locator('#ballade-lesar').isVisible());
-    await page.goto('https://local.test/ballade/agnete_og_havmannen/variant1/');
+    await page.goto('https://local.test/ballade/agnete_og_havmannen/oppskrift1/');
     await page.locator('.ballade-geografi a').last().click();
     assert((await page.locator('#ballade-lesar h1').textContent()).includes('Kviteseid'));
-    assert(await page.locator('a[href="/ballade/agnete_og_havmannen/variant1/"]').count());
+    assert(await page.locator('a[href="/ballade/agnete_og_havmannen/oppskrift1/"]').count());
     // Navigasjon og songoversikt skal finnast også når JavaScript er av.
     const offline = await browser.newContext({javaScriptEnabled:false});
     await offline.route('**/*', async route => {

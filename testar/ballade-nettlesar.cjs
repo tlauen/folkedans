@@ -80,7 +80,7 @@ const rows = JSON.parse(fs.readFileSync(path.join(root, 'ballade/sok-oppskrifter
       await page.locator('.ballade-resultat a').first().waitFor();
       assert(await page.locator('.ballade-resultat mark').count() > 0);
       await page.goto('https://local.test' + rows[0].url);
-      await page.getByRole('button',{name:'Samanlikn variantar',exact:true}).click();
+      await page.getByRole('button',{name:'Samanlikn oppskrifter',exact:true}).click();
       await page.locator('#samanlikn-panel-0 .ballade-oppskrift').waitFor();
       if (viewport.width === 390) {
         assert(!await page.locator('#samanlikn-panel-1').isVisible());
@@ -113,6 +113,14 @@ const rows = JSON.parse(fs.readFileSync(path.join(root, 'ballade/sok-oppskrifter
     await page.getByText('Ingen treff. Prøv færre ord eller fjern eit filter.').waitFor();
     await page.goto('https://local.test/ballade/?samanlikn=0001,ugyldig');
     await page.waitForFunction(() => document.getElementById('sok-status').textContent.includes('gyldige BIN'));
+    // Gamle adresser fører til same BIN og bevarer søkjekontekst og noteanker.
+    const oldPath = rows[0].url.replace('/oppskrift', '/variant');
+    await page.goto('https://local.test' + oldPath + '?treff=Runinne#sluttnote');
+    await page.waitForURL(url => url.pathname === rows[0].url);
+    await page.locator('.ballade-oppskrift mark').first().waitFor();
+    assert.equal(new URL(page.url()).searchParams.get('treff'), 'Runinne');
+    assert.equal(new URL(page.url()).hash, '#sluttnote');
+    assert.equal(await page.locator('.ballade-oppskrift').getAttribute('data-bin'), '0001');
     // Manuell kopiering og ugyldige returlenkjer skal ikkje sperre lesaren.
     await page.goto('https://local.test' + rows[0].url + '?fra=' + encodeURIComponent('http://['));
     await page.evaluate(() => Object.defineProperty(navigator, 'clipboard', {value:undefined, configurable:true}));

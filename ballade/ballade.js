@@ -12,6 +12,11 @@
   const names = ['felt', 'gruppe', 'stad', 'samlar', 'tid'];
   const controls = Object.fromEntries(names.map(name => [name, document.getElementById('sok-' + name)]));
   const pageSize = 25;
+  let activeRoute = location.pathname + location.search;
+  function setHistory(method, url) {
+    history[method](null, '', url);
+    activeRoute = location.pathname + location.search;
+  }
   let index, searchToken = 0, compareToken = 0, filtersReady = false;
   const normal = s => s.toLowerCase().replace(/æ/g, 'ae').replace(/ø/g, 'o')
     .normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s/g, ' ');
@@ -137,14 +142,14 @@
       }).sort((a, b) => a.title.localeCompare(b.title, 'nn') || a.tsb.localeCompare(b.tsb) || Number(a.variant) - Number(b.variant));
       const pages = Math.max(1, Math.ceil(matches.length / pageSize));
       page = Math.min(Math.max(1, Math.floor(Number(page)) || 1), pages);
-      history.replaceState(null, '', queryURL(page));
+      setHistory('replaceState', queryURL(page));
       const heading = el('h1', 'Søkeresultat'); heading.tabIndex = -1;
       const list = el('ul', undefined, 'ballade-resultat');
       for (const row of matches.slice((page - 1) * pageSize, page * pageSize)) {
         const target = new URL(row.url, root);
         if (words.length) target.searchParams.set('treff', input.value.trim());
         target.searchParams.set('fra', location.pathname + location.search);
-        const li = el('li'); const a = link(`${row.title} – variant ${row.variant}`, target); a.replaceChildren(highlighted(a.textContent, words));
+        const li = el('li'); const a = link(`${row.title} – oppskrift ${row.variant}`, target); a.replaceChildren(highlighted(a.textContent, words));
         const meta = el('small', `TSB ${row.tsb} · BIN ${row.bin} · ${row.date || 'udatert'} · ${row.raw || 'stad ikkje oppgitt'} · ${row.collector}`);
         const snippet = el('p'); snippet.append(highlighted(excerpt(row, words), words));
         li.append(a, meta, snippet); list.append(li);
@@ -152,7 +157,7 @@
       const pagination = el('nav', undefined, 'ballade-sider'); pagination.setAttribute('aria-label', 'Resultatsider');
       function pageLink(text, number) {
         const a = link(text, queryURL(number));
-        a.addEventListener('click', event => { event.preventDefault(); history.pushState(null, '', a.href); search(number).then(() => headingFocus()); });
+        a.addEventListener('click', event => { event.preventDefault(); setHistory('pushState', a.href); search(number).then(() => headingFocus()); });
         return a;
       }
       if (page > 1) pagination.append(pageLink('← Førre', page - 1));
@@ -170,12 +175,15 @@
     if (filters.open) fillFilters().catch(() => { status.textContent = 'Filtera kunne ikkje lastast. Lukk og opne filtera for å prøve igjen.'; });
   });
   document.getElementById('ballade-sok').addEventListener('submit', event => {
-    event.preventDefault(); ++compareToken; history.pushState(null, '', queryURL()); search().then(headingFocus);
+    event.preventDefault(); ++compareToken; setHistory('pushState', queryURL()); search().then(headingFocus);
   });
   for (const control of Object.values(controls)) control.addEventListener('change', () => {
-    ++compareToken; history.pushState(null, '', queryURL()); search();
+    ++compareToken; setHistory('pushState', queryURL()); search();
   });
-  window.addEventListener('popstate', () => location.reload());
+  window.addEventListener('popstate', () => {
+    // Hopp-lenkjer og noteanker skal flytte fokus utan å laste sida på nytt.
+    if (location.pathname + location.search !== activeRoute) location.reload();
+  });
 
   function sourceReference(source) {
     const signature = source.querySelector('signatur')?.textContent.trim();
@@ -208,7 +216,17 @@
       const url = new URL(a.href, location.href);
       let name;
       try { name = decodeURIComponent(url.hash.slice(1)); } catch { continue; }
-      if (names.has(name)) a.href = '#' + names.get(name);
+      if (names.has(name)) {
+        const target = new URL(location.href);
+        target.hash = names.get(name);
+        a.href = target.href;
+        a.addEventListener('click', () => {
+          // Samanlikningsvala kan ha endra queryen sidan panelet vart lasta.
+          const current = new URL(location.href);
+          current.hash = names.get(name);
+          a.href = current.href;
+        });
+      }
     }
     return source;
   }
@@ -224,16 +242,17 @@
         if (url.origin === root.origin && url.pathname === root.pathname && url.searchParams.has('q')) bar.append(link('← Tilbake til søket', url));
       } catch { /* Ei ugyldig returlenkje skal ikkje hindre lesing. */ }
     }
-    bar.append(button('Samanlikn variantar', async () => {
-      status.textContent = 'Lastar variantar …';
+    bar.append(button('Samanlikn oppskrifter', async () => {
+      status.textContent = 'Lastar oppskrifter …';
       try {
         const data = await searchIndex();
         const other = data.find(row => row.tsb === source.dataset.tsb && row.bin !== source.dataset.bin) || data.find(row => row.bin !== source.dataset.bin);
         const url = new URL(root); url.searchParams.set('samanlikn', source.dataset.bin + ',' + other.bin);
         location.assign(url);
-      } catch { status.textContent = 'Variantane kunne ikkje lastast. Prøv igjen.'; }
+      } catch { status.textContent = 'Oppskriftene kunne ikkje lastast. Prøv igjen.'; }
     }), button('Fullskjermlesing', () => {
       const dialog = el('dialog', undefined, 'ballade-fullskjerm');
+      dialog.setAttribute('aria-label', 'Fullskjermlesing: ' + (source.querySelector('h1')?.textContent.trim() || 'balladeoppskrift'));
       const opener = document.activeElement;
       const close = button('Lukk fullskjerm (Esc)', () => dialog.close());
       dialog.append(close, prefixAnchors(source.cloneNode(true), 'full-'));
@@ -262,7 +281,7 @@
       if (token !== compareToken) return;
       let selected = ids.map(id => data.find(row => row.bin === id));
       if (selected.length !== 2 || selected.some(row => !row)) throw Error('Vel to gyldige BIN-nummer for samanlikning.');
-      const heading = el('h1', 'Samanlikn variantar'); heading.tabIndex = -1;
+      const heading = el('h1', 'Samanlikn oppskrifter'); heading.tabIndex = -1;
       const back = link('← Til oppskrifta', selected[0].url);
       const layout = el('div', undefined, 'ballade-samanlikning');
       const tabs = el('div', undefined, 'ballade-samanlikn-faner'); tabs.setAttribute('role', 'tablist'); tabs.setAttribute('aria-label', 'Vel oppskrift på smal skjerm');
@@ -288,7 +307,7 @@
           if (!visible.some(row => row.bin === selected[n].bin)) visible.unshift(selected[n]);
           select.replaceChildren(...visible.map(row => { const option = el('option', `${row.title} · ${row.tsb} · BIN ${row.bin} · ${row.date || 'udatert'} · ${row.raw}`); option.value = row.bin; return option; }));
           select.value = selected[n].bin;
-          help.textContent = `${matches.length} treff${matches.length > 60 ? ' – viser dei første 60. Skriv meir for å avgrense.' : ''}. Utan søkjeord blir variantar med same TSB viste.`;
+          help.textContent = `${matches.length} treff${matches.length > 60 ? ' – viser dei første 60. Skriv meir for å avgrense.' : ''}. Utan søkjeord blir oppskrifter med same TSB viste.`;
         }
         field.addEventListener('input', options); options();
         const body = el('div', 'Lastar teksten …', 'samanlikn-tekst');
@@ -312,7 +331,7 @@
         }
         select.addEventListener('change', () => {
           selected[n] = data.find(row => row.bin === select.value);
-          const url = new URL(root); url.searchParams.set('samanlikn', selected.map(row => row.bin).join(',')); history.pushState(null, '', url);
+          const url = new URL(root); url.searchParams.set('samanlikn', selected.map(row => row.bin).join(',')); setHistory('pushState', url);
           options(); load();
         });
         panel.append(label, field, selectLabel, select, help, body); load();

@@ -1,5 +1,9 @@
 # Lokalt balladearkiv
 
+For opphav, modernisering, søk og vedlikehald av dei moderne sidene, sjå
+[README-en for Balladearkivet](../ballade/README.md). Denne fila gjeld kjeldemappa
+og den historiske nettkopien.
+
 Alt kjeldearbeid ligg no i `folkedans/balladearkiv/`. Inngangssida på nett ligg i `../ballade/index.html`, og arkivsidene i `../ballade/arkiv/`.
 
 Nettsida blir no bygd frå den tilsendte mappa `balladearkivet/`. Nedlasting og teljing frå Wayback er stansa.

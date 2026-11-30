@@ -22,6 +22,19 @@ class SearchIndexTests(unittest.TestCase):
         self.assertNotIn('Ikkje innhald', text)
         self.assertEqual(refrain, 'Hei hå')
 
+    def test_nye_adresser_og_vidaresending_fra_alle_gamle(self):
+        routes = json.loads((ROOT / 'ballade/urlar.json').read_text())
+        manifest = json.loads((ROOT / 'ballade/genererte-sider.json').read_text())
+        paths = {route for source, route in routes.items() if source.startswith('tekster_html/')}
+        self.assertEqual(len(paths), 3714)
+        for route in paths:
+            self.assertRegex(route, r'/oppskrift[0-9]+$')
+            old = route.replace('/oppskrift', '/variant')
+            self.assertEqual(manifest['aliases'].get(old), route, old)
+            html = (ROOT / 'ballade' / old / 'index.html').read_text()
+            self.assertIn('location.search + location.hash', html)
+            self.assertIn('rel="canonical" href="/ballade/' + route + '/"', html)
+
     def test_alle_oppskrifter_med_notar_og_stabile_lenkjer(self):
         rows = json.loads((ROOT / 'ballade/sok-oppskrifter.json').read_text())
         self.assertEqual(len(rows), 3714)

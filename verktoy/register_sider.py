@@ -55,7 +55,7 @@ def record_list(rows):
         for row in sorted(variants, key=lambda row: (int(row['variant']), row['source'])):
             fields = [('År', row['date']), ('Etter', row['singer']), ('Oppskrivar', row['collector'])]
             meta = ' · '.join(escape(key + ': ' + value) for key, value in fields if value)
-            result += '<li data-oppskrift="' + escape(row['source'], quote=True) + '"><a href="' + row['url'] + '">Variant ' + row['variant'] + '</a>'
+            result += '<li data-oppskrift="' + escape(row['source'], quote=True) + '"><a href="' + row['url'] + '">Oppskrift ' + row['variant'] + '</a>'
             if meta:
                 result += '<p class="liste-meta">' + meta + '</p>'
             if row.get('reference'):

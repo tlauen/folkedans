@@ -121,7 +121,7 @@ def collect(root, routes=None, parents=None):
         row = {'source': source, 'raw': raw, 'region': region, 'local': local,
                'title': parent['title'], 'parent_url': '/ballade/' + routes[parent['path']] + '/',
                'url': '/ballade/' + routes[source] + '/', 'tsb': path.stem.split('_')[0].upper(),
-               'variant': routes[source].rsplit('/variant', 1)[-1],
+               'variant': routes[source].rsplit('/oppskrift', 1)[-1],
                'date': field(text, 'dato'), 'singer': field(text, 'kjelde'), 'collector': field(text, 'samlar')}
         records.append(row)
         places[(region, local.casefold())].append(row)

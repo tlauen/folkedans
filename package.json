@@ -4,9 +4,11 @@
   "scripts": {
     "test": "node --test testar/nettstad.test.cjs",
     "test:browser": "node testar/nettlesar.cjs",
-    "test:ballade": "node testar/ballade-nettlesar.cjs"
+    "test:ballade": "node testar/ballade-nettlesar.cjs",
+    "test:a11y": "node testar/tilgjenge-nettlesar.cjs"
   },
   "devDependencies": {
+    "axe-core": "4.14.1",
     "datatables.net": "1.13.8",
     "jquery": "3.7.1",
     "jsdom": "31.0.1",

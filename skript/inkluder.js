@@ -1,6 +1,6 @@
 (() => {
   // Endre denne når du har oppdatert topp/kolofon og vil tvinge refresh i Safari
-  const INC_VERSJON = "2026-11-29-review";
+  const INC_VERSJON = "2026-11-30-tilgjenge";
   const DEV_NO_CACHE = false; // set true berre under testing
   const scriptSrc = document.currentScript?.src || "skript/inkluder.js";
   const scriptUrl = new URL(scriptSrc, window.location.href);
@@ -211,6 +211,14 @@
 
   Promise.all([
     lastInn("#topp-include", medProsjektRot("/delar/topp.html"), mål => {
+      const main = document.querySelector('main');
+      const skip = mål.querySelector('.hopp-lenkje');
+      if (main && skip) {
+        if (!main.id) main.id = 'hovudinnhald';
+        main.setAttribute('tabindex', '-1');
+        // Ei rein #lenkje ville peike til rota når dokumentet har <base>.
+        skip.href = location.pathname + location.search + '#' + main.id;
+      }
       merkAktivSide(mål);
       fixRootLinks();
     }),

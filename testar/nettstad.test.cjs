@@ -155,7 +155,7 @@ test('Alle songar toler både LF og CRLF', async () => {
 });
 
 test('Balladetekst lastar ikkje søkedata før eit søk; feil kan prøvast igjen', async () => {
-  const d = dom(read('ballade/agnete_og_havmannen/variant1/index.html'), '/ballade/agnete_og_havmannen/variant1/');
+  const d = dom(read('ballade/agnete_og_havmannen/oppskrift1/index.html'), '/ballade/agnete_og_havmannen/oppskrift1/');
   try {
     const requests = []; let fail = true;
     d.window.fetch = async url => {
