@@ -197,6 +197,7 @@ def render(path):
     page = page.replace('<div id="ballade-lesar" class="ballade-tekst" hidden></div>', '<div id="ballade-lesar" class="ballade-tekst">' + content + '</div>')
     page = re.sub(r'      <div id="ballade-framside">.*?      </div>\n', '', page, flags=re.S)
     if path == 'lister/tema_titler/tsb_tema.html':
+        page = re.sub(r'/ballade/ballade\.css\?[^"\s]+', '/ballade/ballade.css?v=20261201-tema', page)
         page = page.replace('</body>', '<script src="/ballade/tema.js?v=20261201" defer></script>\n</body>')
     if path.startswith('lister/'):
         page = page.replace('id="ballade-lesar" class="ballade-tekst"', 'id="ballade-lesar" class="ballade-tekst ballade-register"')
