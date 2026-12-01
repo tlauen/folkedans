@@ -6,7 +6,8 @@
     "test:browser": "node testar/nettlesar.cjs",
     "test:ballade": "node testar/ballade-nettlesar.cjs",
     "test:a11y": "node testar/tilgjenge-nettlesar.cjs",
-    "test:lyd": "node testar/lyd-nettlesar.cjs"
+    "test:lyd": "node testar/lyd-nettlesar.cjs",
+    "test:tema": "node testar/tema-nettlesar.cjs"
   },
   "devDependencies": {
     "axe-core": "4.14.1",

@@ -158,3 +158,56 @@ mark { background: #ffe7a0; color: #202b27; border-radius: 2px; }
 :is(.geografi-liste, .geografi-oppskrifter, .ballade-resultat) > li:is(:hover, :focus-within):not([hidden]),
 .ballade-register tr:is(:hover, :focus-within):not([hidden]) { background: var(--farge-accent-mjuk); }
 .ballade-register td, .ballade-register th { padding: .65rem .85rem; }
+
+/* Temaregisteret: same opne leseflate, med tydelege katalog-nivå. */
+.tema-register > h1 { margin-top: .8rem; }
+.tema-register > p { margin-block: 1.2rem 1.5rem; }
+.tema-verktoy { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-bottom: 2rem; }
+.tema-snarvegar { display: flex; flex-wrap: wrap; gap: .75rem; }
+.tema-snarvegar a { display: grid; place-items: center; width: 44px; min-height: 44px; border: 1px solid var(--farge-border); border-radius: var(--radius-md); background: var(--farge-plate); text-decoration: none; }
+.tema-snarvegar a[aria-current], .tema-snarvegar a:is(:hover, :focus-visible) { background: var(--farge-accent); color: white; }
+.tema-opne-alle { font: inherit; color: var(--farge-accent); background: transparent; border: 0; min-height: 44px; padding: .5rem 0; text-decoration: underline; text-underline-offset: 3px; }
+.tema-gruppe, .tema-direkte { margin: 0 0 .75rem; scroll-margin-top: 10rem; }
+.tema-gruppe > summary, .tema-direkte > a { display: flex; align-items: center; gap: 1.25rem; padding: 1.2rem; border-radius: var(--radius-md); background: var(--farge-plate); cursor: pointer; list-style: none; color: var(--farge-tekst); text-decoration: none; }
+.tema-gruppe > summary::-webkit-details-marker { display: none; }
+.tema-gruppe[open] > summary { background: var(--farge-accent-mjuk); }
+.tema-gruppe > summary:hover, .tema-direkte > a:hover { background: var(--farge-accent-mjuk); }
+.tema-bokstav { flex: 0 0 2rem; color: var(--farge-accent); }
+.tema-gruppenamn { flex: 1; min-width: 0; margin: 0; }
+.tema-bokstav, .tema-gruppenamn { font-family: 'Fraunces', serif; font-size: clamp(1.2rem, 2vw, 1.6rem); font-weight: 450; line-height: 1.4; }
+.tema-gruppepil { width: .55rem; height: .55rem; flex-shrink: 0; margin-inline: .4rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); }
+.tema-gruppe[open] > summary .tema-gruppepil { transform: rotate(225deg); }
+.tema-direktepil { flex-shrink: 0; font: 1.1rem system-ui, sans-serif; margin-inline: .2rem; }
+.tema-innhald { padding: 0 1.2rem 1.5rem; }
+.tema-alle { margin: 1rem 0 1.5rem; }
+.tema-alle a { text-decoration: none; }
+.tema-liste { list-style: none; padding: 0; margin: 0; }
+.tema-undergruppe { margin-block: 1.5rem; }
+.tema-undergruppe > :is(h3, h4, h5) { font-family: 'Fraunces', serif; font-size: 1.25rem; font-weight: 450; margin: 0 0 1rem; }
+.tema-undergruppe > :is(h3, h4, h5) > a { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; text-decoration: none; }
+.tema-undergruppe .tema-undergruppe { margin-left: .35rem; padding-left: 1.2rem; border-left: 2px solid var(--farge-border-sterk); }
+.tema-rad > a { display: flex; align-items: baseline; gap: 1rem; min-height: 48px; padding: .85rem 1rem; border-radius: var(--radius-sm); text-decoration: none; }
+.tema-rad > a > span:first-child { flex: 1; min-width: 0; }
+.tema-rad:nth-child(even) > a { background: var(--farge-flate); }
+.tema-rad > a:is(:hover, :focus-visible) { background: var(--farge-accent-mjuk); }
+.tema-register a:hover { text-decoration: underline; }
+.tema-tsb { font: .85rem system-ui, sans-serif; color: var(--farge-mjuk-tekst); white-space: nowrap; }
+.tema-lenkjepil { color: var(--farge-mjuk-tekst); }
+@media (max-width: 700px) {
+  .tema-snarvegar { width: 100%; justify-content: space-between; gap: .4rem; }
+  .tema-gruppe > summary, .tema-direkte > a { padding: 1rem .85rem; gap: .7rem; }
+  .tema-bokstav { flex-basis: 1.6rem; }
+  .tema-innhald { padding-inline: .75rem; }
+  .tema-undergruppe .tema-undergruppe { margin-left: 0; padding-left: .75rem; }
+  .tema-undergruppe > :is(h3, h4, h5) > a { flex-direction: column; gap: .4rem; }
+  .tema-rad > a { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .4rem; padding: .75rem; }
+  .tema-rad > a > span:first-child { grid-column: 1 / -1; }
+  .tema-lenkjepil { grid-column: 2; grid-row: 2; }
+  .tema-gruppe, .tema-direkte { scroll-margin-top: 15rem; }
+}
+@media print {
+  .tema-verktoy { display: none; }
+  .tema-gruppe > summary { background: none; }
+  .tema-gruppepil { display: none; }
+  .tema-gruppe::details-content { content-visibility: visible; }
+}

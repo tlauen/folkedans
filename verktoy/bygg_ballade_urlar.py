@@ -12,6 +12,7 @@ from geografi import collect, navigation
 from personregister import navigation as person_navigation
 from arkiv_tilgjenge import prepare, report
 from delingsmetadata import archive_template
+from tema_register import render_topics
 
 root = Path(__file__).resolve().parents[1] / 'ballade'
 data = json.loads((root / 'sok.json').read_text())
@@ -162,6 +163,10 @@ def render(path):
     if body is doc and doc.head:
         doc.head.decompose()
     content = ''.join(str(child) for child in body.contents if not isinstance(child, Doctype))
+    if path == 'lister/tema_titler/tsb_tema.html':
+        # Les hierarkiet frå urørt kjelde: lenkjene i doc er alt omskrivne.
+        source_doc = BeautifulSoup((root / 'arkiv' / path).read_text(), 'html.parser')
+        content = render_topics(source_doc, routes)
     if path in geo_by_source:
         row = geo_by_source[path]
         bin_match = re.search(r'BIN:\s*(\d+)', (root / 'arkiv' / path).read_text())
@@ -191,6 +196,8 @@ def render(path):
     page = re.sub(r'(<ol id="brodsmular">).*?(</ol>)', lambda m: m[1] + crumbs + m[2], page, flags=re.S)
     page = page.replace('<div id="ballade-lesar" class="ballade-tekst" hidden></div>', '<div id="ballade-lesar" class="ballade-tekst">' + content + '</div>')
     page = re.sub(r'      <div id="ballade-framside">.*?      </div>\n', '', page, flags=re.S)
+    if path == 'lister/tema_titler/tsb_tema.html':
+        page = page.replace('</body>', '<script src="/ballade/tema.js?v=20261201" defer></script>\n</body>')
     if path.startswith('lister/'):
         page = page.replace('id="ballade-lesar" class="ballade-tekst"', 'id="ballade-lesar" class="ballade-tekst ballade-register"')
     return '\n'.join(line.rstrip() for line in page.split('\n'))
