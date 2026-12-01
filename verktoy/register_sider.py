@@ -9,7 +9,9 @@ from geografi import sort_key
 def page(template, title, content, crumbs):
     doc = BeautifulSoup(template, 'html.parser')
     doc.title.string = title + ' – Balladearkivet – folkedans.net'
-    doc.find(id='ballade-framside').decompose()
+    front = doc.find(id='ballade-framside')
+    if front:
+        front.decompose()
     reader = doc.find(id='ballade-lesar')
     reader.attrs.pop('hidden', None)
     reader.clear()

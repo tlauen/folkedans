@@ -51,6 +51,7 @@ def archive_template(html):
     """Framsida er òg sidemal: andre arkivsider skal ikkje arve delingskortet."""
     html = re.sub(IMAGE_BLOCK, '', html, flags=re.S)
     html = re.sub(r'      <!-- framside-innleiing:start -->.*?<!-- framside-innleiing:slutt -->\n', '', html, flags=re.S)
+    html = re.sub(r'      <!-- framside-innhald:start -->.*?<!-- framside-innhald:slutt -->\n', '', html, flags=re.S)
     html = re.sub(r'  <script src="/ballade/tema\.js[^"]*" defer></script>\n', '', html)
     if not re.search(BLOCK, html, flags=re.S):
         return html

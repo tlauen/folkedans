@@ -79,6 +79,10 @@ async function testSearchableFilters(page) {
       const before = requests.length;
       await page.goto('https://local.test' + rows[0].url);
       assert(!requests.slice(before).includes('/ballade/sok-oppskrifter.json'), 'Lesing skal ikkje laste søkjeindeksen');
+      assert.equal(await page.locator('.ballade-bidra').count(),1);
+      assert(await page.getByRole('heading',{name:'Hjelp oss med opplysingar',exact:true}).isVisible());
+      const contribute=new URL(await page.locator('.ballade-bidra-knapp').getAttribute('href'));
+      assert.equal(contribute.searchParams.get('oppskrift'),rows[0].url);
       await page.getByRole('button', {name:'Kopier kjeldereferanse',exact:true}).click();
       assert((await page.evaluate(() => window.copiedReference)).includes('BIN 0001'));
       assert((await page.evaluate(() => window.copiedReference)).includes('NFS M. B. Landstad'));
