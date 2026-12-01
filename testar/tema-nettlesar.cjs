@@ -44,6 +44,8 @@ async function local(route) {
       assert.equal(await page.locator('.tema-gruppe[open]').count(),0);
       await page.getByRole('link',{name:/^Gruppe E:/}).click();
       await page.waitForURL('**/#tema-e');
+      // Hashen blir endra før hashchange-handsamaren opnar gruppa.
+      await page.waitForFunction(()=>document.querySelector('#tema-e').open);
       assert.notEqual(await page.locator('#tema-e').getAttribute('open'),null);
       assert.equal(await page.evaluate(()=>document.activeElement.parentElement.id),'tema-e');
       assert(await page.locator('#tema-e').evaluate(n=>n.getBoundingClientRect().top>=0));
