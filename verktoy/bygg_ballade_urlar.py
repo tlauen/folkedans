@@ -13,6 +13,7 @@ from personregister import navigation as person_navigation
 from arkiv_tilgjenge import prepare, report
 from delingsmetadata import archive_template
 from tema_register import render_topics
+from ballade_register_alias import register_aliases
 
 root = Path(__file__).resolve().parents[1] / 'ballade'
 data = json.loads((root / 'sok.json').read_text())
@@ -54,6 +55,9 @@ for file in sorted((root / 'arkiv').rglob('*.html')):
         title = re.sub(r'<[^>]+>', '', heading[1]) if heading else file.stem
         routes[path] = slug(title) + '_' + file.stem.split('_')[0] + '/oppskrift' + str(int(file.stem.split('_')[-1]))
     routes.setdefault(path, 'register/' + path.removesuffix('.html'))
+register_targets = register_aliases(root / 'arkiv', data['titles'])
+for path, target in register_targets.items():
+    routes[path] = routes[target]
 for path, url in list(routes.items()):
     notes = path.replace('.html', '_fnote.html')
     if (root / 'arkiv' / notes).exists():
@@ -217,9 +221,14 @@ def render(path):
 for path, url in routes.items():
     if path.endswith('_fnote.html'):
         continue
+    content = render(path)
+    if path in register_targets:
+        # Ta med originalkjelda i tilgjengegjennomgangen, utan å skrive
+        # kopien over den kanoniske balladesida.
+        continue
     destination = root / url / 'index.html'
     destination.parent.mkdir(parents=True, exist_ok=True)
-    destination.write_text(render(path))
+    destination.write_text(content)
 (root / 'tilgjenge-oversyn.json').write_text(json.dumps(report(accessibility), ensure_ascii=False, indent=2) + '\n')
 print(f'Bygde {len(set(routes.values()))} ferdige HTML-sider.')
 

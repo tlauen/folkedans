@@ -65,7 +65,12 @@ const recording=(id,tsb,title)=>({id,tsb,source_tsb:tsb,title,singer:'Syntetisk 
  enabled=true;await p.goto('https://local.test/ballade/alfabetisk/');await p.getByRole('link',{name:'Signelita · TSB D294 · berre lydopptak'}).waitFor();await p.locator('[data-lyd-icon="A039"]').first().waitFor();
  assert.equal(await p.locator('[data-lyd-icon="A039"]').first().getAttribute('href'),'/ballade/beiarblakken/#lydopptak');
  enabled=false;await p.evaluate(()=>window.balladeAudio.refresh());assert.equal(await p.locator('[data-lyd-extra]').count(),0);assert.equal(await p.locator('[data-lyd-icon]').count(),0);
- for(const route of ['tsb','gruppe/naturmytiske']){enabled=true;await p.goto('https://local.test/ballade/'+route+'/');await p.locator('[data-lyd-icon="A039"]').first().waitFor();}
+ for(const route of ['tsb','gruppe/naturmytiske']){enabled=true;await p.goto('https://local.test/ballade/'+route+'/');await p.locator('[data-lyd-icon="A039"]').first().waitFor();
+  await p.locator('#ballade-lesar a[href="/ballade/beiarblakken/"]').first().click();
+  await p.waitForURL('https://local.test/ballade/beiarblakken/');await p.locator('audio').waitFor();
+ }
+ await p.goto('https://local.test/ballade/register/lister/tsb_titler/variantar_a039/');
+ await p.waitForURL('https://local.test/ballade/beiarblakken/');await p.locator('audio').waitFor();
 
  enabled=true;await p.goto('https://local.test/ballade/beiarblakken/oppskrift25/');await p.evaluate(()=>window.balladeAudio.ready);assert.equal(await p.locator('audio').count(),0);await p.goto('https://local.test/ballade/beiarblakken/');await p.locator('audio').waitFor();
  assert.equal(await p.locator('#ballade-lesar [data-lyd-icon]').count(),0,'Ingen lydikon ved oppskriftslenkjene');
