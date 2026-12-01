@@ -35,6 +35,13 @@ class SearchIndexTests(unittest.TestCase):
             self.assertIn('location.search + location.hash', html)
             self.assertIn('rel="canonical" href="/ballade/' + route + '/"', html)
 
+    def test_kjelde_og_songarfilter_folgjer_registera(self):
+        rows = json.loads((ROOT / 'ballade/sok-oppskrifter.json').read_text())
+        registers = json.loads((ROOT / 'ballade/personregister.json').read_text())['registers']
+        for key, role in [('referenceGroup', 'reference'), ('singerGroup', 'singer')]:
+            names = {entry['name'].casefold() for entry in registers[role]}
+            self.assertTrue(all(row[key].casefold() in names for row in rows))
+
     def test_alle_oppskrifter_med_notar_og_stabile_lenkjer(self):
         rows = json.loads((ROOT / 'ballade/sok-oppskrifter.json').read_text())
         self.assertEqual(len(rows), 3714)

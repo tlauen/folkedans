@@ -10,8 +10,9 @@
   const crumbs = document.getElementById('brodsmular');
   const filters = document.getElementById('ballade-filter');
   const reset = document.getElementById('sok-nullstill');
-  const names = ['felt', 'gruppe', 'stad', 'samlar', 'tid'];
+  const names = ['felt', 'gruppe', 'stad', 'samlar', 'kjelde', 'songar', 'tid'];
   const controls = Object.fromEntries(names.map(name => [name, document.getElementById('sok-' + name)]));
+  const searchableFilters = new Map();
   const pageSize = 25;
   let activeRoute = location.pathname + location.search;
   function setHistory(method, url) {
@@ -35,26 +36,148 @@
     return {...row,
       titleKey: normal(row.title + ' ' + row.sourceTitle + ' ' + row.tsb + ' ' + row.bin),
       textKey: normal(row.text), refrainKey: normal(row.refrain),
-      metaKey: normal([row.raw, row.collector, row.collectorGroup, row.singer, row.date, row.reference].join(' '))
+      metaKey: normal([row.raw, row.collector, row.collectorGroup, row.singer, row.singerGroup, row.date, row.reference, row.referenceGroup].join(' '))
     };
   }
   function searchIndex() {
-    if (!index) index = fetch(new URL('sok-oppskrifter.json', root)).then(response => {
+    if (!index) index = fetch(new URL('sok-oppskrifter.json?v=20261201-filterval', root)).then(response => {
       if (!response.ok) throw Error('Søket kunne ikkje lastast.');
       return response.json();
     }).then(data => data.map(indexed)).catch(error => { index = null; throw error; });
     return Promise.all([index, window.balladeAudio?.ready]).then(([data]) =>
       [...data, ...(window.balladeAudio?.searchRows() || []).map(indexed)]);
   }
+  // Nedtrekket brukar det opphavlege SELECT-feltet som lagra filterverdi.
+  // Tekstfeltet søkjer berre i vala; Enter eller klikk stadfestar valet.
+  function makeSearchable(select) {
+    const label = document.querySelector('label[for="' + select.id + '"]');
+    const wrapper = el('div', undefined, 'ballade-kombival');
+    const field = el('input'); field.type = 'text'; field.autocomplete = 'off';
+    field.id = select.id + '-val'; field.className = 'ballade-kombival-input';
+    field.setAttribute('role', 'combobox'); field.setAttribute('aria-autocomplete', 'list');
+    field.setAttribute('aria-expanded', 'false');
+    const popup = el('div', undefined, 'ballade-kombival-liste');
+    popup.id = select.id + '-liste'; popup.setAttribute('role', 'listbox'); popup.hidden = true;
+    popup.setAttribute('aria-label', label.textContent);
+    field.setAttribute('aria-controls', popup.id);
+    const toggle = el('button', undefined, 'ballade-kombival-knapp');
+    toggle.type = 'button'; toggle.tabIndex = -1;
+    toggle.setAttribute('aria-label', 'Vis val: ' + label.textContent);
+    wrapper.append(field, toggle, popup); select.after(wrapper);
+    label.htmlFor = field.id; select.hidden = true;
+    let visible = [], optionRows = [], active = -1;
+    function close() {
+      popup.hidden = true; field.setAttribute('aria-expanded', 'false');
+      field.removeAttribute('aria-activedescendant');
+    }
+    function placePopup() {
+      if (popup.hidden) return;
+      const rect = field.getBoundingClientRect();
+      const viewport = window.visualViewport;
+      const top = viewport?.offsetTop || 0;
+      const bottom = top + (viewport?.height || window.innerHeight);
+      const below = bottom - rect.bottom - 12, above = rect.top - top - 12;
+      const upwards = below < 220 && above > below;
+      popup.classList.toggle('ballade-kombival-over', upwards);
+      popup.style.maxHeight = 'min(18rem, ' + Math.max(44, upwards ? above : below) + 'px)';
+    }
+    window.addEventListener('scroll', placePopup, {capture: true, passive: true});
+    window.addEventListener('resize', placePopup);
+    window.visualViewport?.addEventListener('resize', placePopup);
+    window.visualViewport?.addEventListener('scroll', placePopup);
+    function sync() {
+      field.value = select.selectedOptions[0]?.textContent || '';
+      close();
+    }
+    function activate(index, scroll = true) {
+      optionRows[active]?.setAttribute('aria-selected', 'false');
+      active = index;
+      const option = optionRows[active];
+      option?.setAttribute('aria-selected', 'true');
+      if (option) {
+        field.setAttribute('aria-activedescendant', option.id);
+        if (scroll) option.scrollIntoView({block: 'nearest'});
+      } else field.removeAttribute('aria-activedescendant');
+    }
+    function choose(index) {
+      if (!visible[index]) return;
+      select.value = visible[index].value;
+      sync();
+      select.dispatchEvent(new Event('change', {bubbles: true}));
+    }
+    function show(query) {
+      const words = normal(query).trim().split(/\s+/).filter(Boolean);
+      visible = [...select.options].filter(option => words.every(word => normal(option.textContent).includes(word)));
+      popup.replaceChildren(); optionRows = []; active = -1;
+      visible.forEach((option, index) => {
+        const row = el('div', option.textContent, 'ballade-kombival-val');
+        row.id = popup.id + '-' + index; row.setAttribute('role', 'option');
+        row.setAttribute('aria-selected', 'false'); optionRows.push(row);
+        row.addEventListener('pointerdown', event => event.preventDefault());
+        row.addEventListener('pointermove', () => activate(index, false));
+        row.addEventListener('click', () => choose(index));
+        popup.append(row);
+      });
+      if (!visible.length) {
+        const empty = el('p', 'Ingen val passar søket.', 'liste-meta');
+        empty.setAttribute('role', 'option'); empty.setAttribute('aria-disabled', 'true');
+        empty.setAttribute('aria-selected', 'false'); popup.append(empty);
+      }
+      popup.hidden = false; field.setAttribute('aria-expanded', 'true');
+      placePopup();
+      activate(query ? (visible.length ? 0 : -1) : visible.findIndex(option => option.value === select.value));
+    }
+    field.addEventListener('focus', () => { field.select(); show(''); });
+    field.addEventListener('pointerdown', event => {
+      if (document.activeElement !== field) { event.preventDefault(); field.focus(); field.select(); }
+    });
+    field.addEventListener('input', () => show(field.value));
+    field.addEventListener('blur', sync);
+    field.addEventListener('keydown', event => {
+      if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+        event.preventDefault();
+        if (popup.hidden) show('');
+        else activate(Math.max(0, Math.min(visible.length - 1, active + (event.key === 'ArrowDown' ? 1 : -1))));
+      } else if (event.key === 'Enter') {
+        event.preventDefault();
+        if (popup.hidden) show(''); else choose(active);
+      } else if (event.key === 'Escape') { event.preventDefault(); sync(); }
+    });
+    toggle.addEventListener('pointerdown', event => event.preventDefault());
+    toggle.addEventListener('click', () => {
+      const open = !popup.hidden;
+      field.focus();
+      if (open) sync(); else { field.select(); if (popup.hidden) show(''); }
+    });
+    document.addEventListener('pointerdown', event => { if (!wrapper.contains(event.target)) sync(); });
+    select.addEventListener('change', sync);
+    sync();
+    return {sync};
+  }
+  function facetValues(row, key) {
+    const value = row[key];
+    return (Array.isArray(value) ? value : [value]).filter(Boolean);
+  }
   async function fillFilters() {
     const data = await searchIndex();
     if (filtersReady) return data;
-    for (const [name, key] of [['stad', 'region'], ['samlar', 'collectorGroup'], ['tid', 'period']]) {
-      const values = [...new Set(data.map(row => row[key]))].sort((a, b) => a.localeCompare(b, 'nn'));
+    for (const [name, key] of [['stad', 'region'], ['samlar', 'collectorGroup'], ['kjelde', 'referenceGroup'], ['songar', 'singerGroup'], ['tid', 'period']]) {
+      const selected = controls[name].value;
+      const first = controls[name].options[0];
+      controls[name].replaceChildren(first);
+      const available = new Set(data.flatMap(row => facetValues(row, key)));
+      // Behald eit valt filter om det valfrie lydtillegget blir slått av.
+      if (selected) available.add(selected);
+      const values = [...available].sort((a, b) => a.localeCompare(b, 'nn'));
       for (const value of values) {
         const label = name !== 'tid' ? value : value === 'uavklart' ? 'Uavklart datering' : value + '–' + (Number(value) + 99);
         const option = el('option', label); option.value = value; controls[name].append(option);
       }
+      controls[name].value = values.includes(selected) ? selected : '';
+    }
+    for (const name of ['stad', 'samlar', 'kjelde', 'songar']) {
+      if (!searchableFilters.has(name)) searchableFilters.set(name, makeSearchable(controls[name]));
+      searchableFilters.get(name).sync();
     }
     filtersReady = true;
     return data;
@@ -66,6 +189,7 @@
       const value = params.get(name) || (name === 'felt' ? 'alle' : '');
       controls[name].value = [...controls[name].options].some(o => o.value === value) ? value : (name === 'felt' ? 'alle' : '');
     }
+    searchableFilters.forEach(widget => widget.sync());
     if (names.some(name => params.has(name))) filters.open = true;
     reset.hidden = false;
   }
@@ -141,6 +265,8 @@
         if (controls.gruppe.value && row.tsb[0] !== controls.gruppe.value) return false;
         if (controls.stad.value && row.region !== controls.stad.value) return false;
         if (controls.samlar.value && row.collectorGroup !== controls.samlar.value) return false;
+        if (controls.kjelde.value && !facetValues(row, 'referenceGroup').includes(controls.kjelde.value)) return false;
+        if (controls.songar.value && !facetValues(row, 'singerGroup').includes(controls.songar.value)) return false;
         if (controls.tid.value && row.period !== controls.tid.value) return false;
         const haystack = controls.felt.value === 'tittel' ? row.titleKey : controls.felt.value === 'tekst' ? row.textKey :
           controls.felt.value === 'omkvede' ? row.refrainKey : row.titleKey + ' ' + row.textKey + ' ' + row.metaKey;
@@ -176,7 +302,11 @@
       if (token === searchToken) status.textContent = error.message + ' Du kan framleis lese sida og bruke registra. Prøv søket igjen.';
     }
   }
-  window.addEventListener('ballade-audio-change', () => { if (new URL(location.href).searchParams.has('q')) search(); });
+  window.addEventListener('ballade-audio-change', () => {
+    filtersReady = false;
+    if (new URL(location.href).searchParams.has('q')) search();
+    else if (filters.open) fillFilters().catch(() => { status.textContent = 'Filtera kunne ikkje oppdaterast.'; });
+  });
   function headingFocus() { results.querySelector('h1')?.focus(); }
   filters.addEventListener('toggle', () => {
     if (filters.open) fillFilters().catch(() => { status.textContent = 'Filtera kunne ikkje lastast. Lukk og opne filtera for å prøve igjen.'; });

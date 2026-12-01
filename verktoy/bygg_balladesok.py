@@ -42,7 +42,9 @@ def main():
         title = title_doc.get_text(' ', strip=True) if title_doc else ''
         result.append({**{key: row[key] for key in ['url', 'tsb', 'date', 'raw', 'region', 'collector', 'singer', 'reference', 'variant']},
                        'bin': bin_match[1], 'title': row['title'], 'sourceTitle': title,
-                       'collectorGroup': resolved_entry(ROOT,row,'collector')[0], 'period': date_period(row['date']),
+                       'collectorGroup': resolved_entry(ROOT,row,'collector')[0],
+                       'singerGroup': resolved_entry(ROOT,row,'singer')[0],
+                       'referenceGroup': resolved_entry(ROOT,row,'reference')[0], 'period': date_period(row['date']),
                        'text': text + (' ' + search_terms(ROOT,row) if search_terms(ROOT,row) else ''), 'refrain': refrain})
     assert len(result) == 3714 and len({row['bin'] for row in result}) == len(result)
     (ROOT / 'ballade/sok-oppskrifter.json').write_text(json.dumps(result, ensure_ascii=False, separators=(',', ':')) + '\n')

@@ -49,7 +49,13 @@ async function contrast(page) {
       assert.equal(new URL(page.url()).searchParams.get('q'),'havmannen');
       await page.locator('#ballade-filter summary').click();
       await page.waitForFunction(()=>document.querySelector('#sok-stad').options.length>1);
+      await page.locator('#sok-samlar-val').waitFor();
       await contrast(page);await scan(page,width+' px søk og filter');
+      await page.locator('#sok-samlar-val').fill('Bugge');
+      await scan(page,width+' px ope søkbart nedtrekk');
+      await page.locator('#sok-samlar-val').fill('xyz-ingen-val');
+      await scan(page,width+' px nedtrekk utan treff');
+      await page.locator('#sok-samlar-val').press('Escape');
       await page.goto('https://local.test/ballade/agnete_og_havmannen/oppskrift1/');
       await page.getByRole('button',{name:'Fullskjermlesing',exact:true}).waitFor();
       assert.equal(await page.locator('.ballade-oppskrift').getAttribute('lang'),'');

@@ -5,6 +5,56 @@ const path = require('node:path');
 const assert = require('node:assert/strict');
 const root = path.resolve(__dirname, '..');
 const rows = JSON.parse(fs.readFileSync(path.join(root, 'ballade/sok-oppskrifter.json'), 'utf8'));
+async function testSearchableFilters(page) {
+  await page.goto('https://local.test/ballade/');
+  await page.locator('#ballade-filter summary').click();
+  await page.locator('#sok-samlar-val').waitFor();
+  assert.equal(await page.locator('input[role="combobox"]').count(),4);
+  const collector=page.getByRole('combobox',{name:'Innsamlar eller oppskrivar',exact:true});
+  await collector.fill('Bugge');
+  assert.equal(new URL(page.url()).searchParams.has('samlar'),false,'Skriving skal berre filtrere vala');
+  const options=page.locator('#sok-samlar-liste [role="option"]');
+  assert(await options.count()>1);
+  const bounds=await page.locator('#sok-samlar-liste').boundingBox();
+  assert(bounds.y>=0 && bounds.y+bounds.height<=page.viewportSize().height,'Nedtrekket skal passe på skjermen');
+  assert((await options.allTextContents()).every(text=>/bugge/i.test(text)));
+  await collector.press('ArrowDown');
+  const active=await collector.getAttribute('aria-activedescendant');
+  const selected=await page.locator('#'+active).textContent();
+  await collector.press('Enter');
+  await page.waitForURL(url=>url.searchParams.get('samlar')===selected);
+  await collector.fill('Bugge');
+  await page.getByRole('option',{name:'Sophus Bugge',exact:true}).click();
+  await page.waitForURL(url=>url.searchParams.get('samlar')==='Sophus Bugge');
+  await collector.fill('xyz-ingen-val');
+  await page.getByText('Ingen val passar søket.',{exact:true}).waitFor();
+  await collector.press('Escape');
+  assert.equal(await collector.inputValue(),'Sophus Bugge');
+  assert.equal(await collector.getAttribute('aria-expanded'),'false');
+  const row=rows.find(r=>r.collectorGroup==='Sophus Bugge'&&r.singerGroup!=='Ikkje oppgitt'&&r.referenceGroup.startsWith('NFS'));
+  for(const [key,value] of [['stad',row.region],['kjelde',row.referenceGroup],['songar',row.singerGroup]]){
+    const input=page.locator('#sok-'+key+'-val');
+    await input.focus();
+    const popup=page.locator('#sok-'+key+'-liste');
+    assert(Math.abs((await popup.boundingBox()).width-(await input.boundingBox()).width)<2);
+    if(key==='songar')assert(await popup.evaluate(n=>n.scrollHeight>n.clientHeight),'Songarlista skal kunne rullast');
+    await input.fill(value);
+    await page.getByRole('option',{name:value,exact:true}).click();
+    await page.waitForURL(url=>url.searchParams.get(key)===value);
+  }
+  const expected=rows.filter(r=>r.collectorGroup==='Sophus Bugge'&&r.region===row.region&&r.referenceGroup===row.referenceGroup&&r.singerGroup===row.singerGroup).length;
+  await page.waitForFunction(n=>document.querySelector('#sok-status').textContent.startsWith(n+' av '),expected);
+  const shared=page.url();await page.goto(shared);
+  await page.locator('.ballade-resultat a').first().waitFor();
+  for(const [key,value] of [['samlar','Sophus Bugge'],['stad',row.region],['kjelde',row.referenceGroup],['songar',row.singerGroup]]){
+    assert.equal(await page.locator('#sok-'+key+'-val').inputValue(),value,'Delt URL: '+key);
+  }
+  await page.getByRole('link',{name:'Nullstill søk og filter',exact:true}).click();
+  assert.equal(new URL(page.url()).search,'');
+  await page.locator('#ballade-filter summary').click();
+  await page.locator('#sok-songar-val').waitFor();
+  for(const key of ['stad','samlar','kjelde','songar'])assert.equal(await page.locator('#sok-'+key).inputValue(),'');
+}
 (async () => {
   const browser = await chromium.launch({headless:true, ...(process.env.FOLKEDANS_BROWSER ? {executablePath:process.env.FOLKEDANS_BROWSER} : {})});
   try {
@@ -25,6 +75,7 @@ const rows = JSON.parse(fs.readFileSync(path.join(root, 'ballade/sok-oppskrifter
     for (const viewport of [{width:1440,height:1000},{width:390,height:844}]) {
       console.log('Balladefunksjonar: ' + viewport.width + ' px');
       await page.setViewportSize(viewport);
+      await testSearchableFilters(page);
       const before = requests.length;
       await page.goto('https://local.test' + rows[0].url);
       assert(!requests.slice(before).includes('/ballade/sok-oppskrifter.json'), 'Lesing skal ikkje laste søkjeindeksen');
@@ -148,7 +199,7 @@ const rows = JSON.parse(fs.readFileSync(path.join(root, 'ballade/sok-oppskrifter
     assert.equal(await page.locator('#sok-resultat img').count(), 0);
     // Ein nettverksfeil må kunne prøvast igjen utan omlasting.
     let fail = true;
-    await context.route('**/sok-oppskrifter.json', route => fail ? route.fulfill({status:503}) : route.fulfill({path:path.join(root,'ballade/sok-oppskrifter.json')}));
+    await context.route('**/sok-oppskrifter.json*', route => fail ? route.fulfill({status:503}) : route.fulfill({path:path.join(root,'ballade/sok-oppskrifter.json')}));
     await page.goto('https://local.test/ballade/');
     await page.locator('#ballade-sporsmal').fill('A 047');
     await page.getByRole('button',{name:'Søk',exact:true}).click();
@@ -158,6 +209,24 @@ const rows = JSON.parse(fs.readFileSync(path.join(root, 'ballade/sok-oppskrifter
     await page.getByRole('button',{name:'Søk',exact:true}).click();
     await page.locator('.ballade-resultat a').first().waitFor();
     assert((await page.locator('#sok-resultat').textContent()).includes('Agnete'));
+    const touch=await browser.newContext({isMobile:true,hasTouch:true,viewport:{width:390,height:700}});
+    await touch.route('**/*',async route=>{
+      const url=new URL(route.request().url());
+      if(url.hostname!=='local.test')return route.fulfill({body:'',contentType:'text/css'});
+      let file=path.resolve(root,'.'+decodeURIComponent(url.pathname));
+      if(!file.startsWith(root+path.sep))return route.fulfill({status:404});
+      if(fs.existsSync(file)&&fs.statSync(file).isDirectory())file=path.join(file,'index.html');
+      return fs.existsSync(file)?route.fulfill({path:file}):route.fulfill({status:404});
+    });
+    const mobile=await touch.newPage();
+    await mobile.goto('https://local.test/ballade/');
+    await mobile.locator('#ballade-filter summary').tap();
+    const touchField=mobile.locator('#sok-samlar-val');await touchField.waitFor();
+    await touchField.tap();await touchField.fill('Bugge');
+    await mobile.getByRole('option',{name:'Sophus Bugge',exact:true}).tap();
+    await mobile.waitForURL(url=>url.searchParams.get('samlar')==='Sophus Bugge');
+    assert.equal(await touchField.inputValue(),'Sophus Bugge');
+    await touch.close();
     assert.deepEqual(errors, []);
     console.log('OK: tekstsøk, omkvede, filter, delbare URL-ar, tilbake, samanlikning, tastatur, fullskjerm, referanse og utskriftsvising.');
   } finally { await browser.close(); }

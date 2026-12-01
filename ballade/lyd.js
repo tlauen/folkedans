@@ -137,7 +137,7 @@
   }
   window.balladeAudio={
     ready:null,
-    searchRows:()=>state.enabled?state.ballads.map(b=>({title:b.title,sourceTitle:b.title,tsb:b.tsb,url:b.url,audioOnly:true,bin:'',variant:'',text:'',refrain:'',raw:'',collector:'',collectorGroup:'',singer:state.recordings.filter(r=>r.tsb===b.tsb).map(r=>r.singer).join(' · '),date:'',reference:'Folkemusikkarkivet i Telemark',region:'Telemark',period:'uavklart'})):[],
+    searchRows:()=>state.enabled?state.ballads.map(b=>({title:b.title,sourceTitle:b.title,tsb:b.tsb,url:b.url,audioOnly:true,bin:'',variant:'',text:'',refrain:'',raw:'',collector:'',collectorGroup:'',referenceGroup:'Folkemusikkarkivet i Telemark',singerGroup:[...new Set(state.recordings.filter(r=>r.tsb===b.tsb).map(r=>r.singer).filter(Boolean))],singer:state.recordings.filter(r=>r.tsb===b.tsb).map(r=>r.singer).join(' · '),date:'',reference:'Folkemusikkarkivet i Telemark',region:'Telemark',period:'uavklart'})):[],
     refresh
   };
   function loadCatalogue(){

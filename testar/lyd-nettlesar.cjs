@@ -14,6 +14,11 @@ const recording=(id,tsb,title)=>({id,tsb,source_tsb:tsb,title,singer:'Syntetisk 
  enabled=true;await p.evaluate(()=>window.balladeAudio.refresh());assert.equal(await p.locator('audio').count(),2);assert.equal(audioRequests.length,0,'Lydfiler skal ikkje hentast før avspeling');assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
  enabled=false;await p.evaluate(()=>window.balladeAudio.refresh());assert.equal(await p.locator('audio').count(),0);assert.equal(await p.locator('.ballade-lydopptak:visible').count(),0);
  enabled=true;await p.goto('https://local.test/ballade/?q=Signelita');await p.getByRole('link',{name:'Signelita – berre lydopptak'}).waitFor();enabled=false;await p.evaluate(()=>window.balladeAudio.refresh());await p.waitForFunction(()=>!document.querySelector('#sok-resultat')?.textContent.includes('Signelita – berre lydopptak'));assert.equal(await p.getByRole('link',{name:'Signelita – berre lydopptak'}).count(),0);
+ enabled=true;await p.goto('https://local.test/ballade/?q=&kjelde='+encodeURIComponent('Folkemusikkarkivet i Telemark'));
+ await p.getByRole('link',{name:'Signelita – berre lydopptak'}).waitFor();
+ enabled=false;await p.evaluate(()=>window.balladeAudio.refresh());
+ await p.getByText('Ingen treff. Prøv færre ord eller fjern eit filter.',{exact:true}).waitFor();
+ assert.equal(await p.locator('#sok-kjelde').inputValue(),'Folkemusikkarkivet i Telemark','Eit valt kjeldefilter skal ikkje bli fjerna når lyd er av');
  enabled=true;await p.goto('https://local.test/ballade/lydopptak/');await p.evaluate(()=>window.balladeAudio.ready);
  assert.equal(await p.locator('.lyd-gruppe').count(),2);assert.equal(await p.locator('#lyd-D294 audio').count(),2);
  assert.equal(await p.locator('#lyd-A039 h3 a').getAttribute('href'),'/ballade/beiarblakken/');

@@ -259,3 +259,18 @@ mark { background: #ffe7a0; color: #202b27; border-radius: 2px; }
 .lyd-filterfelt { margin-block: 1.5rem; }
 .lyd-filterfelt label { display: block; font-weight: 600; }
 .lyd-filterfelt input { display: block; width: min(100%, 36rem); margin-block: .4rem .6rem; }
+
+/* Søkbare nedtrekk: same feltstil, med ei rullbar liste i feltbreidda. */
+.ballade-filterval { min-width: 0; }
+.ballade-kombival { position: relative; margin-top: .3rem; }
+.ballade-kombival-input { display: block; width: 100%; min-width: 0; min-height: 44px; font: inherit; padding: .6rem 3.25rem .6rem .7rem; color: var(--farge-tekst); background: var(--farge-input); border: 1px solid var(--farge-kontrollkant); border-radius: var(--radius-md); }
+.ballade-kombival-input:is(:hover, :focus-visible) { border-color: var(--farge-accent); }
+.ballade-kombival-input:focus-visible { outline: 3px solid var(--farge-accent); outline-offset: 3px; }
+.ballade-kombival-knapp { position: absolute; top: 0; right: 0; width: 44px; height: 100%; border: 0; background: transparent; color: var(--farge-mjuk-tekst); border-radius: var(--radius-md); }
+.ballade-kombival-knapp::after { content: ''; display: inline-block; width: .5rem; height: .5rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-.15rem) rotate(45deg); }
+.ballade-kombival-liste { position: absolute; top: calc(100% + .35rem); left: 0; width: 100%; max-height: min(18rem, 50dvh); overflow-y: auto; overscroll-behavior: contain; z-index: 30; padding: .3rem; background: var(--farge-input); color: var(--farge-tekst); border: 1px solid var(--farge-kontrollkant); border-radius: var(--radius-md); box-shadow: 0 8px 24px #2b2b2b1a; }
+.ballade-kombival-val { padding: .65rem .6rem; min-height: 44px; border-radius: var(--radius-sm); overflow-wrap: anywhere; cursor: pointer; }
+.ballade-kombival-val[aria-selected="true"] { background: var(--farge-accent-mjuk); }
+.ballade-kombival-liste > .liste-meta { padding: .6rem; margin: 0; }
+
+.ballade-kombival-over { top: auto; bottom: calc(100% + .35rem); }

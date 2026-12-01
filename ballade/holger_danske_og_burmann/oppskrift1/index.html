@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/stilar/hovud.css?v=20261130-uu1">
-  <link rel="stylesheet" href="/ballade/ballade.css?v=20261201-framside">
+  <link rel="stylesheet" href="/ballade/ballade.css?v=20261201-filterval">
   <meta name="description" content="Norske balladetekstar, oppskrifter og kjeldeopplysingar.">
   <meta property="og:description" content="Norske balladetekstar, oppskrifter og kjeldeopplysingar.">
   <meta name="twitter:description" content="Norske balladetekstar, oppskrifter og kjeldeopplysingar.">
@@ -63,18 +63,20 @@
             <option value="alle">Alt: titlar, tekst og kjeldeopplysningar</option>
             <option value="tittel">Titlar og TSB-nummer</option>
             <option value="tekst">Balladetekstar og merknader</option>
-            <option value="omkvede">Merkt omkvede</option>
+            <option value="omkvede">Berre omkvede</option>
           </select></label>
           <label>Balladegruppe<select id="sok-gruppe" name="gruppe" form="ballade-sok"><option value="">Alle grupper</option>
             <option value="A">Naturmytiske balladar (A)</option><option value="B">Legendeviser (B)</option>
             <option value="C">Historiske balladar (C)</option><option value="D">Riddarballadar (D)</option>
             <option value="E">Kjempe- og trollballadar (E)</option><option value="F">Skjemteballadar (F)</option>
           </select></label>
-          <label>Fylke eller område<select id="sok-stad" name="stad" form="ballade-sok"><option value="">Alle stader</option></select></label>
-          <label>Innsamlar eller oppskrivar<select id="sok-samlar" name="samlar" form="ballade-sok"><option value="">Alle innsamlarar</option></select></label>
+          <div class="ballade-filterval"><label for="sok-stad">Fylke eller område</label><select id="sok-stad" name="stad" form="ballade-sok"><option value="">Alle stader</option></select></div>
+          <div class="ballade-filterval"><label for="sok-samlar">Innsamlar eller oppskrivar</label><select id="sok-samlar" name="samlar" form="ballade-sok"><option value="">Alle innsamlarar</option></select></div>
+          <div class="ballade-filterval"><label for="sok-kjelde">Bok eller kjelde</label><select id="sok-kjelde" name="kjelde" form="ballade-sok"><option value="">Alle kjelder</option></select></div>
+          <div class="ballade-filterval"><label for="sok-songar">Songar eller tradisjonsberar</label><select id="sok-songar" name="songar" form="ballade-sok"><option value="">Alle songarar</option></select></div>
           <label>Tidsperiode<select id="sok-tid" name="tid" form="ballade-sok"><option value="">Alle periodar</option></select></label>
         </div>
-        <p class="liste-meta">Stad følgjer geografiregisteret. Tidsfilteret brukar berre eintydige årstal og uttrykkjelege tiår; andre dateringar ligg under «Uavklart datering». Omkvedesøket omfattar berre omkvede som er merkte i kjelda.</p>
+        <p class="liste-meta">Stad følgjer geografiregisteret. Kjeldevalet følgjer kjelderegisteret. Tidsfilteret brukar berre eintydige årstal og uttrykkjelege tiår; andre dateringar ligg under «Uavklart datering». Omkvedesøket omfattar berre omkvede som er merkte i kjelda.</p>
         <button type="submit" form="ballade-sok">Bruk filter</button>
       </details>
       <p><a href="/ballade/" id="sok-nullstill" hidden>Nullstill søk og filter</a></p>
@@ -117,7 +119,7 @@ Oppskrift <dato>1913</dato> av <samlar>Johanna Berge</samlar> etter <kjelde>Dagn
 </div>
 <!-- felles-kolofon:slutt -->
   <script src="/skript/inkluder.js?v=20261130-uu1"></script>
-  <script src="/ballade/lyd.js?v=20261201-framside" defer></script>
-  <script src="/ballade/ballade.js?v=20261201-framside" defer></script>
+  <script src="/ballade/lyd.js?v=20261201-filterval" defer></script>
+  <script src="/ballade/ballade.js?v=20261201-filterval" defer></script>
 </body>
 </html>
