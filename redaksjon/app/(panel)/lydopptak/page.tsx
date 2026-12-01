@@ -26,8 +26,8 @@ export default async function Audio({
     <>
       <PageTitle title="Lydopptak">
         <p>
-          Opptak frå Folkemusikkarkivet i Telemark. Originalfilene er sikra i
-          GitHub. Tekstarkivet er eit sjølvstendig grunnlag.
+          Opptak frå Folkemusikkarkivet i Telemark og Norsk folkemusikksamling /
+          Nasjonalbiblioteket. Tekstarkivet er eit sjølvstendig grunnlag.
         </p>
       </PageTitle>
       <Messages error={p.feil} saved={p.lagra} />
@@ -91,7 +91,7 @@ export default async function Audio({
               </span>
             </summary>
             <p>
-              {r.place} · Opphavleg klassifisering: TSB {r.source_tsb}
+              {r.place && <>{r.place} · </>}Kjelde/kopling: TSB {r.source_tsb}
             </p>
             <audio
               controls
@@ -100,10 +100,9 @@ export default async function Audio({
               aria-label={r.title + " med " + r.singer}
             />
             <p>
-              <a href={r.source_url}>
-                Originalopptaket hos Folkemusikkarkivet i Telemark
-              </a>{" "}
-              · <a href={r.source_page}>Kjeldeopplysningar</a>
+              Kjelde: {r.source_name}
+              {r.source_url && <> · <a href={r.source_url}>Originalopptaket</a></>}
+              {r.source_page && <> · <a href={r.source_page}>Kjeldeopplysningar</a></>}
             </p>
             <RecordingForm record={r} canEdit={edit} />
           </details>

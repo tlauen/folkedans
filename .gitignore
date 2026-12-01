@@ -40,3 +40,6 @@ ballade/Jonsson_Bengt_R-The_Types_of_the_Scandinavian_Medieval_Ballad.pdf
 
 # Ufullstendige lydnedlastingar skal aldri publiserast.
 lydopptak/**/*.part
+
+# Lokalt arkivmateriale medan me avklarar vidare bruk.
+/ballade/Norsk folkemusikkarkiv  - vokal/

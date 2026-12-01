@@ -13,7 +13,12 @@ def stage(destination):
         raise ValueError('Utgåvemappa må vere ei eiga mappe')
     destination.mkdir(parents=True, exist_ok=True)
     for name in PUBLIC:
-        shutil.copytree(ROOT / name, destination / name, dirs_exist_ok=True)
+        shutil.copytree(ROOT / name, destination / name, dirs_exist_ok=True,
+                        ignore=shutil.ignore_patterns('Norsk folkemusikkarkiv  - vokal',
+                                                     'Jonsson_Bengt_R-The_Types_of_the_Scandinavian_Medieval_Ballad.pdf'))
+    # Berre dei redaksjonelt valde NFM-opptaka, aldri heile originalmappa.
+    shutil.copytree(ROOT / 'lydopptak/norsk-folkemusikksamling',
+                    destination / 'lydopptak/norsk-folkemusikksamling', dirs_exist_ok=True)
     archive = ROOT / 'balladearkiv'
     for name in ['balladearkivet', 'balladearkivet.zip']:
         source = archive / name

@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { connection } from "next/server";
 import { unstable_cache } from "next/cache";
 import { publicAudio } from "@/lib/audio";
-const cached = unstable_cache(publicAudio, ["public-audio-v1"], {
+const cached = unstable_cache(publicAudio, ["public-audio-v2"], {
   tags: ["public-audio"],
   revalidate: 86400,
 });

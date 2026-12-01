@@ -13,6 +13,7 @@ export type Recording = {
   file_url: string;
   source_url: string;
   source_page: string;
+  source_name: string;
   sha256: string;
   bytes: number;
   active: boolean;
@@ -53,6 +54,7 @@ export async function publicAudio() {
       file_url: r.file_url,
       source_url: r.source_url,
       source_page: r.source_page,
+      source_name: r.source_name,
       reviewed: r.reviewed,
       ballad_url: r.ballad_url,
       record_url: r.record_url,
@@ -122,7 +124,7 @@ export async function saveRecording(
         403,
       );
     const tsb = input.tsb.trim().toUpperCase();
-    if (!/^[A-F]\d{3}$/.test(tsb) || !ballads.some((b) => b.tsb === tsb))
+    if (!/^[A-F]\d{3}[A-Z]?$/.test(tsb) || !ballads.some((b) => b.tsb === tsb))
       throw new AppError("Vel eit TSB-nummer som finst i registeret.");
     if (
       input.ballad_url &&

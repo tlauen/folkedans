@@ -75,3 +75,8 @@ CREATE TABLE IF NOT EXISTS audio_recordings (
  note text NOT NULL DEFAULT '', version integer NOT NULL DEFAULT 1,
  updated_at timestamptz NOT NULL DEFAULT now()
 );
+
+-- Fleire lydkjelder og TSB-typen D061B (Kjempa Grimborg).
+ALTER TABLE audio_recordings ADD COLUMN IF NOT EXISTS source_name text NOT NULL DEFAULT 'Folkemusikkarkivet i Telemark';
+ALTER TABLE audio_recordings DROP CONSTRAINT IF EXISTS audio_recordings_tsb_check;
+ALTER TABLE audio_recordings ADD CONSTRAINT audio_recordings_tsb_check CHECK(tsb ~ '^[A-F][0-9]{3}[A-Z]?$');

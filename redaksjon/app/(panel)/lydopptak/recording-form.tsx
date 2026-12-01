@@ -27,7 +27,7 @@ export default function RecordingForm({
               setTsb(e.target.value.toUpperCase());
               setBallad("");
             }}
-            pattern="[A-F][0-9]{3}"
+            pattern="[A-F][0-9]{3}[A-Z]?"
             required
             aria-describedby={r.id + "-tsb-help"}
           />

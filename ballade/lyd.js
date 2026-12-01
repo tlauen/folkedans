@@ -53,7 +53,7 @@
     section.id=section.id || 'lydopptak';
     section.append(el('h2',title));
     if(audioOnly && audioOnly!=='Lydopptak')section.append(el('p','TSB '+section.dataset.lydTsb+' · Berre lydopptak – ingen tekstoppskrift i arkivet.'));
-    section.append(el('p','Opptaka er kopla etter TSB-nummeret hos Folkemusikkarkivet i Telemark. Same balladetype kan ha ulike titlar og tekstvariantar.'));
+    section.append(el('p','Opptaka er kopla til balladetype etter TSB-nummer, titlar og alternative namn i kjeldene. Same balladetype kan ha ulike titlar og tekstvariantar.'));
     const groups=new Map();
     for(const r of recordings){const tsb=code(r.tsb);if(!groups.has(tsb))groups.set(tsb,[]);groups.get(tsb).push(r);}
     for(const [tsb,items] of groups){
@@ -66,12 +66,16 @@
     for(const r of items){
       const li=el('li');
       if(audioOnly==='Lydopptak')li.dataset.lydSok=searchKey([r.title,r.singer,r.place,'TSB '+code(r.tsb),ballad?.title||''].join(' '));
-      li.append(el(audioOnly==='Lydopptak'?'h4':'h3',r.title));li.append(el('p',r.singer+' · '+r.place+' · TSB '+r.tsb));
+      li.append(el(audioOnly==='Lydopptak'?'h4':'h3',r.title));li.append(el('p',[r.singer,r.place,'TSB '+r.tsb].filter(Boolean).join(' · ')));
 
       const player=el('audio');player.controls=true;player.preload='none';player.src=r.file_url;player.setAttribute('aria-label',r.title+' med '+r.singer);
-      const error=el('p','Lydfila kunne ikkje spelast av. Prøv originalopptaket hos kjeldearkivet.');error.hidden=true;error.setAttribute('role','status');player.addEventListener('error',()=>{if(player.getAttribute('src'))error.hidden=false;});
+      const error=el('p','Lydfila kunne ikkje spelast av. Prøv igjen seinare.');error.hidden=true;error.setAttribute('role','status');player.addEventListener('error',()=>{if(player.getAttribute('src'))error.hidden=false;});
       li.append(player,error);
-      const credit=el('p');credit.className='lyd-kjelde';credit.append('Kjelde: ',link('Folkemusikkarkivet i Telemark',r.source_page),' · ',link('Originalopptaket',r.source_url));li.append(credit);
+      const credit=el('p');credit.className='lyd-kjelde';
+      const sourceName=r.source_name || 'Folkemusikkarkivet i Telemark';
+      credit.append('Kjelde: ',r.source_page?link(sourceName,r.source_page):document.createTextNode(sourceName));
+      if(r.source_url)credit.append(' · ',link('Originalopptaket',r.source_url));
+      li.append(credit);
       if(r.note)li.append(el('p',r.note));
       if(r.record_url)li.append(link('Sjå den tilknytte tekstoppskrifta',r.record_url));
       list.append(li);
@@ -92,7 +96,7 @@
       const url=new URL(a.href,location.href);
       if(url.origin!==location.origin || /\/oppskrift[^/]*\/$/.test(url.pathname))return;
       const row=a.closest('tr');
-      const rowCode=row && Array.from(row.querySelectorAll('th,td')).map(cell=>code(cell.textContent)).find(value=>/^[A-F]\d{3}$/.test(value));
+      const rowCode=row && Array.from(row.querySelectorAll('th,td')).map(cell=>code(cell.textContent)).find(value=>/^[A-F]\d{3}[A-Z]?$/.test(value));
       const b=ballads.find(b=>url.pathname===b.url)
         || (rowCode && ballads.find(b=>code(b.tsb)===rowCode));
       if(!b || !available.has(code(b.tsb)))return;
@@ -114,7 +118,7 @@
       const ul=el('ul');for(const b of state.ballads){const li=el('li');li.append(link(b.title+' · TSB '+b.tsb+' · berre lydopptak',b.url));ul.append(li);}block.append(ul);reader.append(block);
     }
     const front=document.getElementById('ballade-framside');
-    if(front && !entrance){const p=el('p');p.dataset.lydExtra='';p.append(link('Høyr lydopptak frå Folkemusikkarkivet i Telemark →','/ballade/lydopptak/'));front.querySelector('h2')?.before(p);}
+    if(front && !entrance){const p=el('p');p.dataset.lydExtra='';p.append(link('Høyr lydopptak av balladane →','/ballade/lydopptak/'));front.querySelector('h2')?.before(p);}
   }
   function apply(next){
     const key=JSON.stringify(next);if(key===fingerprint)return;fingerprint=key;state=next;

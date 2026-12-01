@@ -18,7 +18,7 @@ def ignored(directory, names):
     if Path(directory) == ROOT:
         excluded.update({'redaksjon', 'lydopptak'})
     if Path(directory) == ROOT / 'ballade':
-        excluded.add('Jonsson_Bengt_R-The_Types_of_the_Scandinavian_Medieval_Ballad.pdf')
+        excluded.update({'Jonsson_Bengt_R-The_Types_of_the_Scandinavian_Medieval_Ballad.pdf', 'Norsk folkemusikkarkiv  - vokal'})
     if Path(directory) == ROOT / 'balladearkiv':
         return [name for name in names if name not in {'balladearkivet', 'balladearkivet.zip'} and not name.endswith('.py')]
     return [name for name in names if name in excluded]
