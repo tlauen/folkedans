@@ -77,6 +77,25 @@ export type Proposal = {
 };
 export const recordFeedbackIssues = ["title", "tsb", "both"] as const;
 export type RecordFeedbackIssue = (typeof recordFeedbackIssues)[number];
+export const recordFeedbackStatuses = [
+  "new",
+  "reviewing",
+  "resolved",
+  "rejected",
+  "closed",
+] as const;
+export type RecordFeedbackStatus = (typeof recordFeedbackStatuses)[number];
+export function recordFeedbackMatchesStatus(
+  status: RecordFeedbackStatus,
+  filter: string,
+) {
+  return (
+    filter === "all" ||
+    (filter === "open"
+      ? status === "new" || status === "reviewing"
+      : status === filter)
+  );
+}
 export type RecordFeedback = {
   id: string;
   record_id: string;
@@ -89,7 +108,7 @@ export type RecordFeedback = {
   evidence: string;
   contact_name: string;
   contact_email: string;
-  status: "new" | "reviewing" | "resolved" | "closed";
+  status: RecordFeedbackStatus;
   decision: string;
   created_at: string;
   updated_at: string;

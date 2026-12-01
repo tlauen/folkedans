@@ -1,6 +1,12 @@
 import { listChanges, listRecordFeedback } from "@/lib/store";
 import { requireEditor } from "@/lib/auth";
-import { kindNames, type Kind, type RecordFeedbackIssue } from "@/lib/domain";
+import {
+  kindNames,
+  recordFeedbackMatchesStatus,
+  type Kind,
+  type RecordFeedbackIssue,
+  type RecordFeedbackStatus,
+} from "@/lib/domain";
 import { PageTitle, ChangeList, Messages } from "@/app/components";
 import { reviewRecordFeedback } from "@/app/actions";
 export const dynamic = "force-dynamic";
@@ -20,12 +26,13 @@ export default async function Cases({
   const items = (await listChanges(q.status || "open", kind)).filter(
     (p) => user.role === "admin" || user.domains.includes(p.kind),
   );
-  const feedbackStatuses = {
+  const feedbackStatuses: Record<RecordFeedbackStatus, string> = {
     new: "Ny",
     reviewing: "Under vurdering",
     resolved: "Handsama",
+    rejected: "Avvist",
     closed: "Lukka",
-  } as const;
+  };
   const issueNames: Record<RecordFeedbackIssue, string> = {
     title: "Feil på balladetittel",
     tsb: "Feil på TSB-nummer",
@@ -33,12 +40,8 @@ export default async function Cases({
   };
   const feedback = kind
     ? []
-    : (await listRecordFeedback()).filter(
-        (item) =>
-          !q.status ||
-          q.status === "all" ||
-          (q.status === "open" && ["new", "reviewing"].includes(item.status)) ||
-          item.status === q.status,
+    : (await listRecordFeedback()).filter((item) =>
+        recordFeedbackMatchesStatus(item.status, q.status || "open"),
       );
   return (
     <>
@@ -85,6 +88,7 @@ export default async function Cases({
             <option value="failed">Publisering feila</option>
             <option value="superseded">Erstatta av nyare endring</option>
             <option value="reverted">Oppheva</option>
+            <option value="rejected">Avvist</option>
             <option value="resolved">Tilbakemelding handsama</option>
             <option value="closed">Tilbakemelding lukka</option>
           </select>
@@ -147,7 +151,8 @@ export default async function Cases({
                     </select>
                   </label>
                   <label>
-                    Redaksjonsmerknad
+                    Redaksjonsmerknad (må grunngjevast ved handsaming eller
+                    avvising)
                     <textarea
                       name="decision"
                       maxLength={5000}

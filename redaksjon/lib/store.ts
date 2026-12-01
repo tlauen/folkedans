@@ -7,6 +7,7 @@ import {
   changeEntityIds,
   proposalInput,
   recordFeedbackInput,
+  recordFeedbackStatuses,
   mayEdit,
   mayPublish,
   publicCredit,
@@ -164,10 +165,15 @@ export async function updateRecordFeedback(
 ) {
   if (!/^[0-9a-f-]{36}$/.test(id))
     throw new AppError("Ugyldig meldingsnummer.");
-  if (!["new", "reviewing", "resolved", "closed"].includes(status))
+  if (!recordFeedbackStatuses.some((value) => value === status))
     throw new AppError("Ugyldig status.");
-  if (status === "resolved" && decision.trim().length < 10)
-    throw new AppError("Skriv kort kva som vart gjort med meldinga.");
+  if (
+    (status === "resolved" || status === "rejected") &&
+    decision.trim().length < 10
+  )
+    throw new AppError(
+      "Skriv kort kva som vart gjort eller kvifor meldinga vart avvist.",
+    );
   if (decision.trim().length > 5000)
     throw new AppError("Merknaden er for lang.");
   const result = await rows<{ id: string }>(

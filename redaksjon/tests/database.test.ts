@@ -841,6 +841,24 @@ test(
         )[0].status,
         "resolved",
       );
+      await assert.rejects(
+        () => updateRecordFeedback(feedback, "rejected", ""),
+        /kvifor meldinga vart avvist/,
+      );
+      await updateRecordFeedback(
+        feedback,
+        "rejected",
+        "Meldinga vart avvist fordi kjeldene stadfestar opplysningane.",
+      );
+      assert.equal(
+        (
+          await rows<{ status: string }>(
+            "SELECT status FROM record_feedback WHERE id=$1",
+            [feedback],
+          )
+        )[0].status,
+        "rejected",
+      );
     } finally {
       await transaction(async (db) => {
         if (feedback)

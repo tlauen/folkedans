@@ -98,4 +98,7 @@ CREATE TABLE IF NOT EXISTS record_feedback (
  created_at timestamptz NOT NULL DEFAULT now(),
  updated_at timestamptz NOT NULL DEFAULT now()
 );
+ALTER TABLE record_feedback DROP CONSTRAINT IF EXISTS record_feedback_status_check;
+ALTER TABLE record_feedback ADD CONSTRAINT record_feedback_status_check
+ CHECK(status IN ('new','reviewing','resolved','rejected','closed'));
 CREATE INDEX IF NOT EXISTS record_feedback_status ON record_feedback(status,created_at DESC);

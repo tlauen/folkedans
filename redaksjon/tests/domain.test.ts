@@ -5,6 +5,7 @@ import {
   mayPublish,
   publicCredit,
   proposalInput,
+  recordFeedbackMatchesStatus,
   recordFeedbackInput,
   type Editor,
 } from "../lib/domain.ts";
@@ -81,6 +82,14 @@ test("arkivtilbakemelding krev gyldig oppskriftstype og ei forklaring", () => {
     }).success,
     false,
   );
+});
+test("framlegg viser berre opne arkivtilbakemeldingar som standard", () => {
+  assert.equal(recordFeedbackMatchesStatus("new", "open"), true);
+  assert.equal(recordFeedbackMatchesStatus("reviewing", "open"), true);
+  for (const status of ["resolved", "rejected", "closed"] as const)
+    assert.equal(recordFeedbackMatchesStatus(status, "open"), false);
+  assert.equal(recordFeedbackMatchesStatus("rejected", "rejected"), true);
+  assert.equal(recordFeedbackMatchesStatus("rejected", "all"), true);
 });
 test("kreditering krev uttrykkeleg samtykke og namn", () => {
   assert.equal(publicCredit("Privat bidragsytar", false), null);
