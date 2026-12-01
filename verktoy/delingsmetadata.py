@@ -1,19 +1,31 @@
-"""Delingstekstar for framsidene og valde bilete for heile nettstaden."""
+"""Delingstekstar og valde bilete for heile nettstaden."""
 from html import escape
 import re
 
+NETTSTADOMTALE = 'Ufullstendig oversyn over norske folkedansar.'
+ARKIVOMTALE = 'Norske balladetekstar, oppskrifter og kjeldeopplysingar.'
+
 FRAMSIDER = {
-    'index.html': ('Folkedans', 'Ufullstendig oversyn over norske folkedansar', '/'),
-    'ballade/index.html': ('Balladearkivet', 'Norske balladetekstar, oppskrifter og kjeldeopplysingar.', '/ballade/'),
+    'index.html': ('Folkedans', NETTSTADOMTALE, '/'),
+    'ballade/index.html': ('Balladearkivet', ARKIVOMTALE, '/ballade/'),
 }
-ARKIVOMTALE = 'Norske balladar frå Balladearkivet 1997. Finn balladetekstar, oppskrifter og kjeldeopplysningar etter tittel, tema eller TSB-nummer.'
 BLOCK = r'  <!-- delingsmetadata:start -->\n.*?  <!-- delingsmetadata:slutt -->\n'
 
 
 def add_metadata(html, page):
     """Oppdater berre HEAD; bevar resten av sidemalen byte for byte."""
-    if page not in FRAMSIDER:
+    if '</head>' not in html:
         return html
+    if page not in FRAMSIDER:
+        if page.startswith(('balladearkiv/', 'ballade/arkiv/')):
+            return html
+        head, body = html.split('</head>', 1)
+        # Erstatt òg eldre metadata med ulik innrykk, attributtrekkjefølgje og sitatteikn.
+        head = re.sub(r"[ \t]*<meta\b(?=[^>]*\b(?:name|property)\s*=\s*[\"'](?:description|og:description|twitter:description)[\"'])[^>]*>[ \t]*\n?", '', head, flags=re.I)
+        description = ARKIVOMTALE if page.startswith('ballade/') or page == 'ballade.html' else NETTSTADOMTALE
+        for attribute, key in [('name', 'description'), ('property', 'og:description'), ('name', 'twitter:description')]:
+            head += f'  <meta {attribute}="{key}" content="{description}">\n'
+        return head + '</head>' + body
     title, description, route = FRAMSIDER[page]
     head, body = html.split('</head>', 1)
     head = re.sub(BLOCK, '', head, flags=re.S)

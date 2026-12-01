@@ -3,7 +3,7 @@ import sys
 import unittest
 from bs4 import BeautifulSoup
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'verktoy'))
-from delingsmetadata import add_metadata, archive_template, FRAMSIDER, ARKIVOMTALE, add_share_image
+from delingsmetadata import add_metadata, archive_template, FRAMSIDER, ARKIVOMTALE, add_share_image, NETTSTADOMTALE
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -27,9 +27,32 @@ class SharingTests(unittest.TestCase):
 
     def test_andre_sider_og_innhald_blir_bevarte(self):
         html = '<head><title>Test</title></head><body>Urørt innhald</body>'
-        self.assertEqual(add_metadata(html, 'om/index.html'), html)
+        self.assertEqual(add_metadata(html, 'ballade/arkiv/om.html'), html)
         result = add_metadata(html, 'index.html')
         self.assertEqual(result.split('</head>', 1)[1], html.split('</head>', 1)[1])
+
+    def test_fast_skildring_utanfor_balladearkivet(self):
+        html = "<head>\n<meta content='Gamal omtale' property='og:description'>\n<meta name='description' content='Kontakt oss'>\n<meta name='twitter:description' content='Gamal'>\n</head><body>Urørt innhald</body>"
+        for page in ['index.html', 'innhald/index.html', 'innhald.html', 'song/kark/index.html', 'om/index.html', 'kjelder/index.html']:
+            source = '<head>\n</head><body>Urørt innhald</body>' if page == 'index.html' else html
+            result = add_metadata(source, page)
+            doc = BeautifulSoup(result, 'html.parser')
+            for selector in ['meta[name="description"]', 'meta[property="og:description"]', 'meta[name="twitter:description"]']:
+                self.assertEqual([tag['content'] for tag in doc.select(selector)], [NETTSTADOMTALE])
+            self.assertEqual(result.split('</head>', 1)[1], html.split('</head>', 1)[1])
+            self.assertEqual(add_metadata(result, page), result)
+        for page in ['ballade/arkiv/index.html', 'balladearkiv/balladearkivet/index.html']:
+            self.assertEqual(add_metadata(html, page), html)
+
+    def test_heile_balladearkivet_har_same_skildring(self):
+        html = '<head>\n<meta content="Gamal arkivtekst" name="description"/>\n</head><body>Arkivtekst</body>'
+        for page in ['ballade/lydopptak/index.html', 'ballade/agnete_og_havmannen/index.html', 'ballade/agnete_og_havmannen/oppskrift1/index.html', 'ballade/geografi/index.html', 'ballade.html']:
+            result = add_metadata(html, page)
+            doc = BeautifulSoup(result, 'html.parser')
+            for selector in ['meta[name="description"]', 'meta[property="og:description"]', 'meta[name="twitter:description"]']:
+                self.assertEqual([tag['content'] for tag in doc.select(selector)], [ARKIVOMTALE])
+            self.assertEqual(add_metadata(result, page), result)
+            self.assertEqual(result.split('</head>', 1)[1], html.split('</head>', 1)[1])
 
     def test_undersider_og_vidaresendingar_far_rett_bilete(self):
         html = '<head><title>Test</title></head><body>Urørt innhald</body>'
