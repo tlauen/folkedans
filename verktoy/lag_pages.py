@@ -1,10 +1,43 @@
 """Lag ei rein GitHub Pages-utgåve med berre offentlege nettsidefiler."""
 from pathlib import Path
 import argparse
+from html import escape
+import re
 import shutil
+from urllib.parse import urlencode
 
-PUBLIC = {'ballade', 'bilbokvadi', 'bilete', 'delar', 'innhald', 'kjelder', 'om', 'pdf', 'skript', 'song', 'stilar'}
+PUBLIC = {'ballade', 'bilbokvadi', 'bilete', 'delar', 'innhald', 'kjelder', 'melodi', 'om', 'pdf', 'skript', 'song', 'stilar'}
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def feedback_link(content, record_url):
+    if "tilbakemelding=1" in content:
+        return content
+    query = urlencode({"oppskrift": record_url, "tilbakemelding": "1"})
+    link = (
+        '<a class="ballade-bidra-knapp" href="'
+        + escape("https://folkedans-redaksjon.vercel.app/bidra?" + query, quote=True)
+        + '">Meld feil på tittel eller TSB</a>'
+    )
+    updated, count = re.subn(
+        r'(<a class="ballade-bidra-knapp" href="[^"]+">Føreslå ei endring</a>)',
+        r"\1" + link,
+        content,
+        count=1,
+    )
+    if count != 1 and 'class="ballade-bidra"' in content:
+        raise ValueError("Oppskrifta manglar endringslenkje for arkivtilbakemelding")
+    return updated
+
+
+def add_feedback_links(archive):
+    for page in Path(archive).glob("*/oppskrift*/index.html"):
+        record_path = page.relative_to(archive).parent.as_posix()
+        record_url = "/ballade/" + record_path + "/"
+        content = page.read_text()
+        updated = feedback_link(content, record_url)
+        if updated != content:
+            page.write_text(updated)
 
 
 def stage(destination):
@@ -16,6 +49,7 @@ def stage(destination):
         shutil.copytree(ROOT / name, destination / name, dirs_exist_ok=True,
                         ignore=shutil.ignore_patterns('Norsk folkemusikkarkiv  - vokal',
                                                      'Jonsson_Bengt_R-The_Types_of_the_Scandinavian_Medieval_Ballad.pdf'))
+    add_feedback_links(destination / 'ballade')
     # Berre dei redaksjonelt valde NFM-opptaka, aldri heile originalmappa.
     shutil.copytree(ROOT / 'lydopptak/norsk-folkemusikksamling',
                     destination / 'lydopptak/norsk-folkemusikksamling', dirs_exist_ok=True)

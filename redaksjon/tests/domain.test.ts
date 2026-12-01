@@ -5,6 +5,7 @@ import {
   mayPublish,
   publicCredit,
   proposalInput,
+  recordFeedbackInput,
   type Editor,
 } from "../lib/domain.ts";
 const editor: Editor = {
@@ -54,6 +55,32 @@ test("administrator har alle fagområde, men må vere aktiv", () => {
 });
 test("anonyme bidrag krev ikkje kontaktopplysningar", () => {
   assert.equal(proposalInput.safeParse(valid).success, true);
+});
+test("arkivtilbakemelding krev gyldig oppskriftstype og ei forklaring", () => {
+  const feedback = {
+    record_id: "A004:0001",
+    issue: "tsb",
+    reason: "TSB-nummeret ser ut til å vere feil.",
+    evidence: "Katalogen fører denne som A005.",
+    contact_name: "",
+    contact_email: "",
+  };
+  assert.equal(recordFeedbackInput.safeParse(feedback).success, true);
+  assert.equal(
+    recordFeedbackInput.safeParse({ ...feedback, issue: "text" }).success,
+    false,
+  );
+  assert.equal(
+    recordFeedbackInput.safeParse({ ...feedback, reason: "Feil" }).success,
+    false,
+  );
+  assert.equal(
+    recordFeedbackInput.safeParse({
+      ...feedback,
+      contact_email: "ugyldig",
+    }).success,
+    false,
+  );
 });
 test("kreditering krev uttrykkeleg samtykke og namn", () => {
   assert.equal(publicCredit("Privat bidragsytar", false), null);

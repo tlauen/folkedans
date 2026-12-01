@@ -6,6 +6,7 @@ import {
   publicPath,
   changeEntityIds,
   proposalInput,
+  recordFeedbackInput,
   mayEdit,
   mayPublish,
   publicCredit,
@@ -13,6 +14,7 @@ import {
   type Editor,
   type Kind,
   type Proposal,
+  type RecordFeedback,
 } from "./domain.ts";
 export class AppError extends Error {
   status: number;
@@ -79,8 +81,14 @@ export async function entityLinks(id: string) {
 }
 export async function contributionRecord(url: string) {
   const record = (
-    await rows<{ id: string; title: string; url: string }>(
-      "SELECT id,title,url FROM records WHERE url=$1",
+    await rows<{
+      id: string;
+      title: string;
+      url: string;
+      bin: string;
+      tsb: string;
+    }>(
+      "SELECT id,title,url,metadata->>'bin' AS bin,metadata->>'tsb' AS tsb FROM records WHERE url=$1",
       [url],
     )
   )[0];
@@ -97,6 +105,76 @@ export async function contributionRecord(url: string) {
     [record.id],
   );
   return { ...record, entries };
+}
+export async function createRecordFeedback(input: unknown, rateKey: string) {
+  const parsed = recordFeedbackInput.safeParse(input);
+  if (!parsed.success) throw new AppError(parsed.error.issues[0].message);
+  const feedback = parsed.data;
+  return transaction(async (db) => {
+    const bucket = Math.floor(Date.now() / 3600000);
+    const key = createHmac(
+      "sha256",
+      process.env.NEON_AUTH_COOKIE_SECRET || "local-only",
+    )
+      .update(rateKey)
+      .digest("hex");
+    const used = (
+      await db.query<{ uses: number }>(
+        `INSERT INTO rate_limits VALUES ($1,$2,1) ON CONFLICT(key,bucket) DO UPDATE SET uses=rate_limits.uses+1 RETURNING uses`,
+        [key, bucket],
+      )
+    ).rows[0].uses;
+    if (used > 5)
+      throw new AppError(
+        "Du har sendt fleire meldingar på kort tid. Prøv igjen seinare.",
+        429,
+      );
+    await db.query("DELETE FROM rate_limits WHERE bucket<$1", [bucket - 48]);
+    const result = await db.query<{ id: string }>(
+      `INSERT INTO record_feedback(record_id,record_title,record_url,record_bin,record_tsb,issue,reason,evidence,contact_name,contact_email)
+       SELECT id,title,url,COALESCE(metadata->>'bin',''),COALESCE(metadata->>'tsb',''),$2,$3,$4,$5,$6
+       FROM records WHERE id=$1 AND metadata->>'tsb' IS NOT NULL
+       RETURNING id`,
+      [
+        feedback.record_id,
+        feedback.issue,
+        feedback.reason,
+        feedback.evidence,
+        feedback.contact_name,
+        feedback.contact_email,
+      ],
+    );
+    if (!result.rows[0])
+      throw new AppError(
+        "Oppskrifta finst ikkje, eller manglar TSB-opplysning.",
+        404,
+      );
+    return result.rows[0].id;
+  });
+}
+export async function listRecordFeedback() {
+  return rows<RecordFeedback>(
+    "SELECT * FROM record_feedback ORDER BY created_at DESC LIMIT 200",
+  );
+}
+export async function updateRecordFeedback(
+  id: string,
+  status: string,
+  decision: string,
+) {
+  if (!/^[0-9a-f-]{36}$/.test(id))
+    throw new AppError("Ugyldig meldingsnummer.");
+  if (!["new", "reviewing", "resolved", "closed"].includes(status))
+    throw new AppError("Ugyldig status.");
+  if (status === "resolved" && decision.trim().length < 10)
+    throw new AppError("Skriv kort kva som vart gjort med meldinga.");
+  if (decision.trim().length > 5000)
+    throw new AppError("Merknaden er for lang.");
+  const result = await rows<{ id: string }>(
+    `UPDATE record_feedback SET status=$2,decision=$3,updated_at=now() WHERE id=$1 RETURNING id`,
+    [id, status, decision.trim()],
+  );
+  if (!result[0]) throw new AppError("Meldinga finst ikkje.", 404);
 }
 export async function listChanges(status = "", kind?: Kind) {
   return rows<Proposal>(

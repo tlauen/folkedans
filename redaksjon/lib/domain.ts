@@ -75,6 +75,44 @@ export type Proposal = {
   reviewer_id: string | null;
   created_at: string;
 };
+export const recordFeedbackIssues = ["title", "tsb", "both"] as const;
+export type RecordFeedbackIssue = (typeof recordFeedbackIssues)[number];
+export type RecordFeedback = {
+  id: string;
+  record_id: string;
+  record_title: string;
+  record_url: string;
+  record_bin: string;
+  record_tsb: string;
+  issue: RecordFeedbackIssue;
+  reason: string;
+  evidence: string;
+  contact_name: string;
+  contact_email: string;
+  status: "new" | "reviewing" | "resolved" | "closed";
+  decision: string;
+  created_at: string;
+  updated_at: string;
+};
+export const recordFeedbackInput = z.object({
+  record_id: z.string().trim().min(1).max(80),
+  issue: z.enum(recordFeedbackIssues),
+  reason: z
+    .string()
+    .trim()
+    .min(10, "Forklar kva du meiner er feil, med minst ti teikn.")
+    .max(10000),
+  evidence: z.string().trim().max(10000),
+  contact_name: z.string().trim().max(150),
+  contact_email: z
+    .string()
+    .trim()
+    .max(254)
+    .refine(
+      (v) => v === "" || z.email().safeParse(v).success,
+      "Oppgi ei gyldig e-postadresse.",
+    ),
+});
 export const detailsFields: Record<Kind, [string, string][]> = {
   person: [
     ["roller", "Roller"],

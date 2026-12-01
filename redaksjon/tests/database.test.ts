@@ -1,10 +1,12 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { randomUUID } from "node:crypto";
+import { createHmac, randomUUID } from "node:crypto";
 import { rows, transaction } from "../lib/db.ts";
 import {
   createProposal,
+  createRecordFeedback,
   incorporate,
+  updateRecordFeedback,
   undo,
   getEntity,
   exportPublic,
@@ -661,6 +663,7 @@ for (const kind of ["person", "source"] as const)
             "INSERT INTO editors(email,name,domains,can_publish) VALUES($1,$2,$3,true)",
             [email, "Syntetisk fagredaktør", [kind]],
           );
+
           for (let i = 0; i < ids.length; i++) {
             await db.query(
               "INSERT INTO entities(id,kind,label,aliases) VALUES($1,$2,$3,$4)",
@@ -769,3 +772,82 @@ for (const kind of ["person", "source"] as const)
       }
     },
   );
+test(
+  "database: arkivtilbakemelding blir lagra og handsama i redaksjonskøa",
+  { skip: process.env.RUN_DATABASE_TESTS !== "1" },
+  async () => {
+    const record = randomUUID() + "record";
+    const rateKey = "synthetic-feedback-" + record;
+    const rateHash = createHmac(
+      "sha256",
+      process.env.NEON_AUTH_COOKIE_SECRET || "local-only",
+    )
+      .update(rateKey)
+      .digest("hex");
+    let feedback = "";
+    try {
+      await transaction((db) =>
+        db.query(
+          "INSERT INTO records(id,title,url,metadata) VALUES($1,$2,$3,$4)",
+          [
+            record,
+            "Syntetisk balladetittel",
+            "/syntetisk/" + record + "/",
+            JSON.stringify({ bin: "0001", tsb: "A004" }),
+          ],
+        ),
+      );
+      feedback = await createRecordFeedback(
+        {
+          record_id: record,
+          issue: "both",
+          reason: "Tittel og TSB-nummer må kontrollerast.",
+          evidence: "Syntetisk kjeldereferanse",
+          contact_name: "",
+          contact_email: "",
+        },
+        rateKey,
+      );
+      const saved = (
+        await rows<{
+          record_title: string;
+          record_bin: string;
+          record_tsb: string;
+          issue: string;
+          status: string;
+        }>(
+          "SELECT record_title,record_bin,record_tsb,issue,status FROM record_feedback WHERE id=$1",
+          [feedback],
+        )
+      )[0];
+      assert.deepEqual(saved, {
+        record_title: "Syntetisk balladetittel",
+        record_bin: "0001",
+        record_tsb: "A004",
+        issue: "both",
+        status: "new",
+      });
+      await updateRecordFeedback(
+        feedback,
+        "resolved",
+        "Katalogen er kontrollert.",
+      );
+      assert.equal(
+        (
+          await rows<{ status: string }>(
+            "SELECT status FROM record_feedback WHERE id=$1",
+            [feedback],
+          )
+        )[0].status,
+        "resolved",
+      );
+    } finally {
+      await transaction(async (db) => {
+        if (feedback)
+          await db.query("DELETE FROM record_feedback WHERE id=$1", [feedback]);
+        await db.query("DELETE FROM rate_limits WHERE key=$1", [rateHash]);
+        await db.query("DELETE FROM records WHERE id=$1", [record]);
+      });
+    }
+  },
+);

@@ -80,3 +80,22 @@ CREATE TABLE IF NOT EXISTS audio_recordings (
 ALTER TABLE audio_recordings ADD COLUMN IF NOT EXISTS source_name text NOT NULL DEFAULT 'Folkemusikkarkivet i Telemark';
 ALTER TABLE audio_recordings DROP CONSTRAINT IF EXISTS audio_recordings_tsb_check;
 ALTER TABLE audio_recordings ADD CONSTRAINT audio_recordings_tsb_check CHECK(tsb ~ '^[A-F][0-9]{3}[A-Z]?$');
+
+CREATE TABLE IF NOT EXISTS record_feedback (
+ id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+ record_id text NOT NULL REFERENCES records(id),
+ record_title text NOT NULL,
+ record_url text NOT NULL,
+ record_bin text NOT NULL DEFAULT '',
+ record_tsb text NOT NULL,
+ issue text NOT NULL CHECK(issue IN ('title','tsb','both')),
+ reason text NOT NULL,
+ evidence text NOT NULL DEFAULT '',
+ contact_name text NOT NULL DEFAULT '',
+ contact_email text NOT NULL DEFAULT '',
+ status text NOT NULL DEFAULT 'new' CHECK(status IN ('new','reviewing','resolved','closed')),
+ decision text NOT NULL DEFAULT '',
+ created_at timestamptz NOT NULL DEFAULT now(),
+ updated_at timestamptz NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS record_feedback_status ON record_feedback(status,created_at DESC);

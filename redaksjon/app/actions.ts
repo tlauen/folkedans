@@ -5,9 +5,11 @@ import { redirect } from "next/navigation";
 import { currentEditor, requireEditor } from "@/lib/auth";
 import {
   createProposal,
+  createRecordFeedback,
   review,
   incorporate,
   undo,
+  updateRecordFeedback,
   saveEditor,
   AppError,
 } from "@/lib/store";
@@ -44,6 +46,30 @@ export async function sendProposal(input: unknown, direct = false) {
     revalidatePath("/publisering");
     return { id: result.id };
   });
+}
+export async function sendRecordFeedback(input: unknown) {
+  return safe(async () => {
+    const h = await headers();
+    const key =
+      h.get("x-vercel-forwarded-for") || h.get("x-forwarded-for") || "local";
+    return { id: await createRecordFeedback(input, key) };
+  });
+}
+export async function reviewRecordFeedback(data: FormData) {
+  await requireEditor();
+  const id = String(data.get("id") || "");
+  const result = await safe(() =>
+    updateRecordFeedback(
+      id,
+      String(data.get("status") || ""),
+      String(data.get("decision") || ""),
+    ),
+  );
+  revalidatePath("/framlegg");
+  redirect(
+    "/framlegg" +
+      (result.ok ? "?lagra=1" : "?feil=" + encodeURIComponent(result.error)),
+  );
 }
 export async function decide(data: FormData) {
   const user = await requireEditor();

@@ -185,11 +185,14 @@ def render(path):
         content = ('<div class="ballade-oppskrift" data-bin="' + bin_match[1] + '" data-tsb="' + row['tsb'] + '" lang="' + escape(assessment['language'], quote=True) + '">' + content + '</div>')
         content += '<p class="ballade-referanse">Balladearkivet 1997 · BIN ' + bin_match[1] + ' · TSB ' + row['tsb'] + '</p>'
         contribute_url = 'https://folkedans-redaksjon.vercel.app/bidra?' + urlencode({'oppskrift': row['url']})
+        feedback_url = 'https://folkedans-redaksjon.vercel.app/bidra?' + urlencode({'oppskrift': row['url'], 'tilbakemelding': '1'})
         content += ('<section class="ballade-bidra" aria-labelledby="bidrag-oppskrift-tittel">'
                     '<div><h2 id="bidrag-oppskrift-tittel">Hjelp oss med opplysingar</h2>'
-                    '<p>Personar, kjelder og stader. Du treng ikkje logge inn. Redaksjonen vurderer framlegget.</p></div>'
+                    '<p>Personar, kjelder og stader. Meld òg frå om feil på balladetittel eller TSB-nummer.</p></div>'
                     '<a class="ballade-bidra-knapp" href="' + escape(contribute_url, quote=True)
-                    + '">Føreslå ei endring</a></section>')
+                    + '">Føreslå ei endring</a>'
+                    '<a class="ballade-bidra-knapp" href="' + escape(feedback_url, quote=True)
+                    + '">Meld feil på tittel eller TSB</a></section>')
         content += navigation(geo_by_source[path])
         content += person_navigation(root.parent, geo_by_source[path])
     if path not in geo_by_source:

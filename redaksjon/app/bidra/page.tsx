@@ -21,6 +21,7 @@ export default async function Page({
     id?: string;
     ny?: string;
     oppskrift?: string;
+    tilbakemelding?: string;
   }>;
 }) {
   const p = await searchParams;
@@ -28,6 +29,7 @@ export default async function Page({
   const ready = configured();
   const record =
     p.oppskrift && ready ? await contributionRecord(p.oppskrift) : null;
+  const recordFeedback = p.tilbakemelding === "1";
   if (p.oppskrift && ready && !record) notFound();
   const entity = p.id
     ? ready
@@ -44,13 +46,24 @@ export default async function Page({
         <Link href="https://folkedans.net/ballade/">← Balladearkivet</Link>
         <PageTitle
           eyebrow="Hjelp oss å rydde i arkivet"
-          title="Bidra med kunnskapen din"
+          title={
+            recordFeedback
+              ? "Meld frå om feil i balladetittel eller TSB"
+              : "Bidra med kunnskapen din"
+          }
         >
-          <p>
-            Veit du kven ein person er, kvar ei oppskrift kjem frå, eller kva
-            kjelde som er brukt? Send eit framlegg. Fagfolk i redaksjonen
-            vurderer det.
-          </p>
+          {recordFeedback ? (
+            <p>
+              Hjelp oss med å rette balladetitlar og TSB-nummer. Redaksjonen
+              vurderer meldinga før arkivet eventuelt blir endra.
+            </p>
+          ) : (
+            <p>
+              Veit du kven ein person er, kvar ei oppskrift kjem frå, eller kva
+              kjelde som er brukt? Send eit framlegg. Fagfolk i redaksjonen
+              vurderer det.
+            </p>
+          )}
         </PageTitle>
         {!ready && (
           <p className="notice">
@@ -67,7 +80,7 @@ export default async function Page({
                 {/oppskrift(\d+)/.exec(record.url)?.[1]}
               </a>
             </h2>
-            {!entity && !p.ny && (
+            {!entity && !p.ny && !recordFeedback && (
               <>
                 <p>Kva opplysningar vil du føreslå ei endring i?</p>
                 <div className="case-list">
@@ -95,9 +108,26 @@ export default async function Page({
                 </div>
               </>
             )}
+            {!recordFeedback && (
+              <p>
+                <Link
+                  href={
+                    "/bidra?" +
+                    new URLSearchParams({
+                      oppskrift: record.url,
+                      tilbakemelding: "1",
+                    })
+                  }
+                >
+                  Meld frå om feil på tittel eller TSB-nummer
+                </Link>
+              </p>
+            )}
           </section>
         )}
-        {entity || p.ny ? (
+        {record && recordFeedback ? (
+          <ProposalForm kind="person" recordFeedback={record} />
+        ) : entity || p.ny ? (
           <>
             <Link
               href={
