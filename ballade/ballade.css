@@ -1,9 +1,5 @@
 /* Arkivsider er ei leseflate, utan ei eiga kortramme rundt innhaldet. */
-article.kort:has(#ballade-lesar) { border: 0; border-radius: 0; background: transparent; padding: 0; }
-@media screen and (min-width: 800px) {
-  main.omslag { max-width: 1400px; padding-inline: clamp(3rem, 6vw, 5rem); }
-}
-#topp-include { position: sticky; top: 0; z-index: 20; }
+
 .ballade-sok { display: flex; gap: .7rem; flex-wrap: wrap; margin: 1rem 0; }
 .ballade-sok label { width: 100%; font-weight: 600; }
 .ballade-sok input { font: inherit; padding: .7rem; border: 1px solid var(--farge-kontrollkant); border-radius: 5px; flex: 1; min-width: 12rem; }
@@ -40,11 +36,12 @@ article.kort:has(#ballade-lesar) { border: 0; border-radius: 0; background: tran
 #ballade-filter { border-block: 1px solid var(--farge-border-sterk); padding: .8rem 0; }
 #ballade-filter summary { cursor: pointer; font-weight: 600; }
 .ballade-filterfelt { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; margin-block: 1rem; }
+.ballade-filterfelt label { min-width: 0; }
 .ballade-filterfelt label, .ballade-samanlikn-panel > label { display: block; font-weight: 600; }
 .ballade-filterfelt select { display: block; width: 100%; margin-top: .3rem; }
 .ballade-filterfelt select, .ballade-samanlikn-panel select, .ballade-samanlikn-panel input,
 .ballade-handlingar button, #ballade-filter button, .ballade-samanlikn-faner button, .samanlikn-tekst button, .ballade-fullskjerm > button {
-  font: inherit; padding: .6rem .7rem; border: 1px solid var(--farge-kontrollkant); border-radius: 5px; background: var(--farge-kort, #fff); color: var(--farge-tekst, #202b27); min-height: 44px;
+  font: inherit; padding: .6rem .7rem; border: 1px solid var(--farge-kontrollkant); border-radius: 5px; background-color: var(--farge-input); color: var(--farge-tekst, #202b27); min-height: 44px;
 }
 button { cursor: pointer; }
 :where(button, select, input, summary, a):focus-visible { outline: 3px solid var(--farge-accent); outline-offset: 3px; }
@@ -143,3 +140,21 @@ mark { background: #ffe7a0; color: #202b27; border-radius: 2px; }
 [data-lyd-icon] { display: inline-flex; align-items: center; justify-content: center; width: 1.75rem; height: 1.75rem; margin-inline-start: .2rem; vertical-align: middle; border-radius: .25rem; }
 [data-lyd-icon] svg { flex-shrink: 0; }
 @media print { [data-lyd-icon] { display: none; } }
+
+.ballade-filterfelt select { padding-right: 2.75rem; }
+@supports (appearance: base-select) {
+  .ballade-filterfelt select { display: flex; gap: .75rem; padding-right: 1rem; }
+}
+/* Berre register og treff: vers og oppskrifter skal halde leseflata si. */
+:is(.geografi-liste, .geografi-oppskrifter, .ballade-resultat) > li {
+  padding: .75rem .85rem;
+  margin: 0;
+  border-bottom: 1px solid var(--farge-border);
+  border-radius: var(--radius-sm);
+}
+.geografi-liste { list-style: none; padding-left: 0; }
+:is(.geografi-liste, .geografi-oppskrifter, .ballade-resultat) > li:nth-child(even of :not([hidden])),
+.ballade-register tr:nth-child(even of :not([hidden])) { background: var(--farge-flate); }
+:is(.geografi-liste, .geografi-oppskrifter, .ballade-resultat) > li:is(:hover, :focus-within):not([hidden]),
+.ballade-register tr:is(:hover, :focus-within):not([hidden]) { background: var(--farge-accent-mjuk); }
+.ballade-register td, .ballade-register th { padding: .65rem .85rem; }

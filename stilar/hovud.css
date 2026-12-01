@@ -11,8 +11,8 @@
 
 /* ---- Designkontrakt: radiusar ----
    Bruk berre desse nivåa:
-   - 3px  : små/tekniske element (input, filter)
-   - 5px  : UI-element (faner, små knappar)
+   - 3px  : små/tekniske element
+   - 5px  : UI-element (felt, filter, faner, små knappar)
    - 8px  : kort/boksar (innhald, bobler, tabellplate)
    - 999px: piller/chips (heilrunde)
 ------------------------------------ */
@@ -314,6 +314,10 @@ table.dataTable tbody tr:hover td{
 /* Zebra (svært subtil) */
 table.dataTable tbody tr:nth-child(even) td{
   background: #F6F2ED;
+}
+
+table.dataTable tbody tr:is(:hover, :focus-within) td{
+  background: var(--farge-accent-mjuk);
 }
 
 /* Skjul standard DataTables UI (du brukar eige oppsett) */
@@ -642,27 +646,27 @@ table.dataTable th:nth-child(9){
 }
 
 /* Zebra: annakvar rad */
-.liste-rad:nth-child(even),
-#kjeldeListe .kjeldekort:nth-child(even){
-  background: #ECE9E4;             /* same som tabell-zebra */
+.liste-rad:nth-child(even of :not([hidden])),
+#kjeldeListe .kjeldekort:nth-child(even of :not([hidden])){
+  background: var(--farge-flate);
 }
 
 /* Standardrad (odd): same som tabellflate */
-.liste-rad:nth-child(odd),
-#kjeldeListe .kjeldekort:nth-child(odd){
-  background: var(--farge-flate);  /* roleg, varm */
+.liste-rad:nth-child(odd of :not([hidden])),
+#kjeldeListe .kjeldekort:nth-child(odd of :not([hidden])){
+  background: transparent;
 }
 
 /* Hover: mjuk, diskret */
-.liste-rad:hover,
-#kjeldeListe .kjeldekort:hover{
-  background: #E7E3DE;             /* same som tabell-hover */
+.liste-rad:hover:not([hidden]),
+#kjeldeListe .kjeldekort:hover:not([hidden]){
+  background: var(--farge-accent-mjuk);
 }
 
 /* Når du tabbar til lenkje inni rada: gi same hover (UU) */
-.liste-rad:focus-within,
-#kjeldeListe .kjeldekort:focus-within{
-  background: #F0EBE6;
+.liste-rad:focus-within:not([hidden]),
+#kjeldeListe .kjeldekort:focus-within:not([hidden]){
+  background: var(--farge-accent-mjuk);
   outline: 2px solid var(--farge-accent);
   outline-offset: 2px;
 }
@@ -737,3 +741,75 @@ input, select, textarea { border-color: var(--farge-kontrollkant); }
   .skroll-hint:not(.skjult) { opacity: 1; }
 }
 @media print { .hopp-lenkje { display: none !important; } }
+
+/* Felles leseflate og kontrollar, med same rytme som balladearkivet. */
+main.omslag > .kort {
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  background: transparent;
+}
+@media screen and (min-width: 800px) {
+  main.omslag { max-width: 1400px; padding-inline: clamp(3rem, 6vw, 5rem); }
+}
+#topp-include { position: sticky; top: 0; z-index: 20; }
+
+main :where(input[type="search"], select), .dataTables_filter input {
+  font: inherit;
+  color: var(--farge-tekst);
+  background-color: var(--farge-input);
+  min-height: 44px;
+  max-width: 100%;
+  min-width: 0;
+  padding: .7rem .85rem;
+  border: 1px solid var(--farge-kontrollkant);
+  border-radius: var(--radius-md);
+}
+main select {
+  appearance: none;
+  padding-right: 2.75rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m3 6 5 5 5-5' fill='none' stroke='%234A4A4A' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+}
+main :is(input[type="search"], select):hover { border-color: var(--farge-accent); }
+main :is(input[type="search"], select):focus-visible {
+  outline: 3px solid var(--farge-accent);
+  outline-offset: 3px;
+}
+.kontrollar > label { display: grid; gap: .3rem; font-weight: 600; }
+.kontrollar > input[type="search"] { flex: 1 1 18rem; width: 100%; }
+.kontrollar { align-items: end; flex: 1 1 28rem; }
+#register-filter { display: block; width: min(100%, 36rem); margin-block: .4rem 1rem; }
+
+/* Nyare nettlesarar kan òg teikne menyen med same breidd som feltet.
+   Eldre nettlesarar held fram med det innebygde, tastaturstyrte valet. */
+@supports (appearance: base-select) {
+  main select, main select::picker(select) { appearance: base-select; }
+  main select { display: inline-flex; background-image: none; padding-right: 1rem; align-items: center; }
+  main select::picker-icon {
+    content: "";
+    width: .5rem;
+    height: .5rem;
+    flex-shrink: 0;
+    margin-left: auto;
+    margin-right: .2rem;
+    border-right: 1.5px solid var(--farge-mjuk-tekst);
+    border-bottom: 1.5px solid var(--farge-mjuk-tekst);
+    rotate: 45deg;
+  }
+  main select::picker(select) {
+    min-width: anchor-size(width);
+    max-width: min(36rem, calc(100vw - 2rem));
+    border: 1px solid var(--farge-kontrollkant);
+    border-radius: var(--radius-md);
+    background: var(--farge-input);
+    color: var(--farge-tekst);
+    box-shadow: 0 8px 24px #2b2b2b1a;
+  }
+  main select option { padding: .65rem .85rem; overflow-wrap: anywhere; }
+  main select option:is(:hover, :focus) { background: var(--farge-accent-mjuk); }
+}
+@media (forced-colors: active) {
+  main select { appearance: auto; background-image: none; }
+}
