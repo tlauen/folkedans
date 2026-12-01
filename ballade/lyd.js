@@ -10,6 +10,34 @@
   const el = (tag, text) => { const n=document.createElement(tag); if(text!==undefined)n.textContent=text;return n; };
   const link = (text,url) => {const a=el('a',text);a.href=url;return a;};
   const code = value => (value||'').toUpperCase().replace(/^TSB\s*/, '').replace(/\s/g,'');
+  const audioFilter=document.getElementById('lyd-filter');
+  function searchKey(text) {
+    return text.toLocaleLowerCase('nn').replace(/æ/g,'ae').replace(/ø/g,'o')
+      .normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  }
+  function filterRecordings() {
+    const controls=document.getElementById('lyd-filterfelt');
+    const overview=document.querySelector('[data-lyd-only="Lydopptak"]');
+    if(!audioFilter || !controls || !overview)return;
+    const rows=[...overview.querySelectorAll('[data-lyd-sok]')];
+    controls.hidden=!state.enabled || !rows.length;
+    const status=document.getElementById('lyd-filter-status');
+    if(controls.hidden){status.textContent='';return;}
+    const query=searchKey(audioFilter.value.trim());
+    const tsb=query.match(/^(?:tsb[:\s]*)?([a-f])\s*(\d{1,3})$/);
+    const words=tsb?[tsb[1]+tsb[2].padStart(3,'0')]:query.split(/\s+/).filter(Boolean);
+    let matches=0;
+    for(const row of rows){
+      row.hidden=!words.every(word=>row.dataset.lydSok.includes(word));
+      if(row.hidden)row.querySelectorAll('audio').forEach(player=>player.pause());
+      else matches++;
+    }
+    overview.querySelectorAll('.lyd-gruppe').forEach(group=>{
+      group.hidden=![...group.querySelectorAll('[data-lyd-sok]')].some(row=>!row.hidden);
+    });
+    status.textContent=matches+' av '+rows.length+' lydopptak'+(matches?'':'. Ingen treff. Prøv eit anna namn, ein stad eller eit TSB-nummer.');
+  }
+  audioFilter?.addEventListener('input',filterRecordings);
   function stopMedia(root) {root.querySelectorAll('audio').forEach(a=>{a.pause();a.removeAttribute('src');a.load();});}
   function applicable(r,section) {
     if(section.dataset.lydOnly==='Lydopptak')return true;
@@ -36,7 +64,9 @@
     }
     const list=el('ul');list.className='lyd-liste';
     for(const r of items){
-      const li=el('li');li.append(el(audioOnly==='Lydopptak'?'h4':'h3',r.title));li.append(el('p',r.singer+' · '+r.place+' · TSB '+r.tsb));
+      const li=el('li');
+      if(audioOnly==='Lydopptak')li.dataset.lydSok=searchKey([r.title,r.singer,r.place,'TSB '+code(r.tsb),ballad?.title||''].join(' '));
+      li.append(el(audioOnly==='Lydopptak'?'h4':'h3',r.title));li.append(el('p',r.singer+' · '+r.place+' · TSB '+r.tsb));
 
       const player=el('audio');player.controls=true;player.preload='none';player.src=r.file_url;player.setAttribute('aria-label',r.title+' med '+r.singer);
       const error=el('p','Lydfila kunne ikkje spelast av. Prøv originalopptaket hos kjeldearkivet.');error.hidden=true;error.setAttribute('role','status');player.addEventListener('error',()=>{if(player.getAttribute('src'))error.hidden=false;});
@@ -89,7 +119,7 @@
   function apply(next){
     const key=JSON.stringify(next);if(key===fingerprint)return;fingerprint=key;state=next;
     document.querySelectorAll('.ballade-lydopptak').forEach(render);
-    registerExtras();decorateLinks();
+    filterRecordings();registerExtras();decorateLinks();
     const only=document.querySelector('[data-lyd-only]');
     if(only){const visible=!only.hidden;const unavailable=document.querySelector('[data-lyd-unavailable]');if(unavailable)unavailable.hidden=visible;
       const heading=document.querySelector('#ballade-lesar > h1');if(heading)heading.textContent=visible?only.dataset.lydOnly:'Lydtillegget er ikkje tilgjengeleg';

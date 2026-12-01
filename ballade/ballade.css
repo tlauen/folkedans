@@ -254,3 +254,8 @@ mark { background: #ffe7a0; color: #202b27; border-radius: 2px; }
   .tema-heile { margin-left: 0; }
   .tema-heile + .tema-opne-alle { margin-left: auto; }
 }
+
+/* Lokalt filter for det tilgjengelege lydregisteret. */
+.lyd-filterfelt { margin-block: 1.5rem; }
+.lyd-filterfelt label { display: block; font-weight: 600; }
+.lyd-filterfelt input { display: block; width: min(100%, 36rem); margin-block: .4rem .6rem; }
