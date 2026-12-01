@@ -46,7 +46,11 @@ def stage(destination):
         raise ValueError('Utgåvemappa må vere ei eiga mappe')
     destination.mkdir(parents=True, exist_ok=True)
     for name in PUBLIC:
-        shutil.copytree(ROOT / name, destination / name, dirs_exist_ok=True,
+        source = ROOT / name
+        if not source.is_dir():
+            print('Hoppar over manglande offentleg mappe: ' + name)
+            continue
+        shutil.copytree(source, destination / name, dirs_exist_ok=True,
                         ignore=shutil.ignore_patterns('Norsk folkemusikkarkiv  - vokal',
                                                      'Jonsson_Bengt_R-The_Types_of_the_Scandinavian_Medieval_Ballad.pdf'))
     add_feedback_links(destination / 'ballade')
