@@ -211,3 +211,46 @@ mark { background: #ffe7a0; color: #202b27; border-radius: 2px; }
   .tema-gruppepil { display: none; }
   .tema-gruppe::details-content { content-visibility: visible; }
 }
+
+/* Framsida: søk først, så registerinngangar og det delte temahierarkiet. */
+.ballade-innleiing { margin-block: 1.5rem 2.5rem; }
+.ballade-innleiing h1 { font-size: clamp(2.1rem, 4vw, 2.65rem); margin-bottom: 1rem; }
+.ballade-innleiing > p { font-size: 1.2rem; margin-block: 1rem; }
+.ballade-innleiing > .ballade-omfang { font-size: .95rem; color: var(--farge-mjuk-tekst); }
+.ballade-registerinngang { margin-block: 2rem 3rem; }
+#ballade-framside h2 { font-size: 1.8rem; margin-bottom: 1rem; }
+.ballade-registerinngang > p, #ballade-framside .tema-register > p { color: var(--farge-mjuk-tekst); }
+.ballade-registerkort { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem 2rem; list-style: none; margin: 1.5rem 0; padding: 0; }
+.ballade-registerkort > li { min-width: 0; }
+.ballade-registerkort a { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem; height: 100%; min-height: 128px; padding: 1.25rem; border: 1px solid var(--farge-border); border-radius: var(--radius-lg); background: var(--farge-plate); text-decoration: none; }
+.ballade-registerkort h3 { font: 450 1.5rem/1.3 'Fraunces', serif; margin: 0; }
+.ballade-registerkort p { grid-column: 1 / -1; margin: 0; color: var(--farge-mjuk-tekst); font-size: .95rem; }
+.ballade-registerkort a > span { grid-column: 2; grid-row: 1; align-self: center; }
+.ballade-registerkort a:is(:hover, :focus-visible) { background: var(--farge-accent-mjuk); border-color: var(--farge-accent); }
+.ballade-registerkort a:hover h3 { text-decoration: underline; text-underline-offset: 3px; }
+.ballade-lydinngang { margin-top: 2rem; }
+.ballade-lydinngang a { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.15rem 1.25rem; border-radius: var(--radius-md); background: var(--farge-flate); text-decoration: none; }
+.ballade-lydinngang a:hover { background: var(--farge-accent-mjuk); text-decoration: underline; }
+#ballade-framside .tema-register { margin-block: 3rem; }
+#ballade-framside .tema-register .tema-gruppenamn { font-size: clamp(1.2rem, 2vw, 1.6rem); margin: 0; }
+.tema-heile { margin-left: auto; font-size: .95rem; }
+.tema-heile + .tema-opne-alle { margin-left: 1rem; }
+.ballade-om-materialet { border-top: 1px solid var(--farge-border-sterk); padding-top: 2rem; margin-top: 3rem; }
+.ballade-om-materialet > p { font-size: .95rem; color: var(--farge-mjuk-tekst); line-height: 1.6; }
+.ballade-omlenkjer { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; margin-block: 2rem 3rem; }
+.ballade-omlenkjer h3 { font: 450 1.25rem/1.4 'Fraunces', serif; margin: 0 0 .85rem; }
+.ballade-omlenkjer p { margin: 0; font-size: .95rem; }
+.ballade-omlenkjer a { display: block; margin-block: .3rem; }
+.ballade-omlenkjer summary { color: var(--farge-accent); cursor: pointer; font-size: .95rem; }
+.ballade-omlenkjer details[open] p { margin-block: .8rem; line-height: 1.6; }
+#ballade-framside .ballade-bidra > div { flex: 1 1 28rem; }
+#ballade-framside .ballade-bidra h2 { font-size: 1.4rem; margin-bottom: .6rem; }
+#ballade-framside .ballade-bidra p { margin: 0; font-size: .95rem; }
+@media (max-width: 700px) {
+  .ballade-registerkort { grid-template-columns: minmax(0, 1fr); gap: .85rem; }
+  .ballade-registerkort a { min-height: 96px; padding: 1rem; gap: .75rem; }
+  .ballade-registerkort h3 { font-size: 1.4rem; }
+  .ballade-omlenkjer { grid-template-columns: minmax(0, 1fr); }
+  .tema-heile { margin-left: 0; }
+  .tema-heile + .tema-opne-alle { margin-left: auto; }
+}

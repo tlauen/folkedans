@@ -74,6 +74,8 @@
   }
   function registerExtras(){
     document.querySelectorAll('[data-lyd-extra]').forEach(n=>n.remove());
+    const entrance=document.querySelector('[data-lyd-framside]');
+    if(entrance)entrance.hidden=!state.enabled || !state.recordings.length;
     if(!state.enabled || !state.recordings.length)return;
     const path=location.pathname;
     const reader=document.getElementById('ballade-lesar');
@@ -82,7 +84,7 @@
       const ul=el('ul');for(const b of state.ballads){const li=el('li');li.append(link(b.title+' · TSB '+b.tsb+' · berre lydopptak',b.url));ul.append(li);}block.append(ul);reader.append(block);
     }
     const front=document.getElementById('ballade-framside');
-    if(front){const p=el('p');p.dataset.lydExtra='';p.append(link('Høyr lydopptak frå Folkemusikkarkivet i Telemark →','/ballade/lydopptak/'));front.querySelector('h2')?.before(p);}
+    if(front && !entrance){const p=el('p');p.dataset.lydExtra='';p.append(link('Høyr lydopptak frå Folkemusikkarkivet i Telemark →','/ballade/lydopptak/'));front.querySelector('h2')?.before(p);}
   }
   function apply(next){
     const key=JSON.stringify(next);if(key===fingerprint)return;fingerprint=key;state=next;

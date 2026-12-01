@@ -65,7 +65,15 @@ assert routes['tekster_html/a/a047_008.html'] == 'agnete_og_havmannen/oppskrift1
 ], ensure_ascii=False, separators=(',', ':')) + '\n')
 (root / 'urlar.json').write_text(json.dumps(routes, ensure_ascii=False, indent=2) + '\n')
 geo_by_source = {row['source']: row for row in collect(root.parent, routes, data['parents'])}
-template = (root / 'index.html').read_text()
+# Framsida deler temahierarkiet med den eigne temasida.
+front_path = root / 'index.html'
+front_source = BeautifulSoup((root / 'arkiv/lister/tema_titler/tsb_tema.html').read_text(), 'html.parser')
+front = front_path.read_text()
+front = re.sub(r'(<!-- framside-tema:start -->).*?(<!-- framside-tema:slutt -->)',
+               lambda m: m[1] + '\n' + render_topics(front_source, routes, homepage=True) + '\n        ' + m[2], front, flags=re.S)
+front_path.write_text(front)
+template = front
+
 for path, url in routes.items():
     template = template.replace('/ballade/?side=' + path, '/ballade/' + url + '/')
 (root / 'index.html').write_text(template)

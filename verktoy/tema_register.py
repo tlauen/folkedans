@@ -53,28 +53,37 @@ def topic_list(nodes, heading_level=3):
     return result + '</ul>'
 
 
-def render_topics(document, routes):
+def render_topics(document, routes, homepage=False):
     groups = topics(document, routes)
-    result = ('<div class="tema-register"><h1>Tematisk oversyn over balladane</h1>'
-              '<p>Utforsk dei seks hovudgruppene i den nordiske balladekatalogen. '
-              'Opne ei gruppe for å sjå undertema.</p>'
+    if homepage:
+        title = '<h2>Utforsk tema og hovudgrupper</h2>'
+        intro = 'Opne ei gruppe for å sjå undertema, eller gå til alle balladane i gruppa.'
+    else:
+        title = '<h1>Tematisk oversyn over balladane</h1>'
+        intro = 'Utforsk dei seks hovudgruppene i den nordiske balladekatalogen. Opne ei gruppe for å sjå undertema.'
+    base = '/ballade/' if homepage else '/ballade/tema/'
+    group_heading = 3 if homepage else 2
+    result = ('<div class="tema-register">' + title + '<p>' + intro + '</p>'
               '<div class="tema-verktoy"><nav class="tema-snarvegar" aria-label="Hopp til balladegruppe">')
     for group in groups:
         letter = group['letter']
-        result += f'<a href="/ballade/tema/#tema-{letter.lower()}" aria-label="Gruppe {letter}: {escape(group["name"], quote=True)}">{letter}</a>'
-    result += ('</nav><button class="tema-opne-alle" type="button" hidden>Opne alle grupper</button></div>'
+        result += f'<a href="{base}#tema-{letter.lower()}" aria-label="Gruppe {letter}: {escape(group["name"], quote=True)}">{letter}</a>'
+    result += '</nav>'
+    if homepage:
+        result += '<a class="tema-heile" href="/ballade/tema/">Heile temaoversynet <span aria-hidden="true">→</span></a>'
+    result += ('<button class="tema-opne-alle" type="button" hidden>Opne alle grupper</button></div>'
                '<div class="tema-grupper">')
     for group in groups:
         letter, title, url = (escape(group[key], quote=True) for key in ('letter', 'name', 'url'))
         label = f'<span class="tema-bokstav">{letter}</span><span class="tema-gruppenamn">{title}</span>'
         if group['children']:
-            opened = ' open' if letter == 'A' else ''
-            summary_label = f'<span class="tema-bokstav">{letter}</span><h2 class="tema-gruppenamn">{title}</h2>'
+            opened = ' open' if letter == 'A' and not homepage else ''
+            summary_label = f'<span class="tema-bokstav">{letter}</span><h{group_heading} class="tema-gruppenamn">{title}</h{group_heading}>'
             result += (f'<details class="tema-gruppe" id="tema-{letter.lower()}"{opened}>'
                        f'<summary>{summary_label}<span class="tema-gruppepil" aria-hidden="true"></span></summary>'
                        f'<div class="tema-innhald"><p class="tema-alle"><a href="{url}">Sjå alle i gruppa '
-                       '<span aria-hidden="true">→</span></a></p>' + topic_list(group['children']) + '</div></details>')
+                       '<span aria-hidden="true">→</span></a></p>' + topic_list(group['children'], group_heading + 1) + '</div></details>')
         else:
-            result += (f'<h2 class="tema-direkte" id="tema-{letter.lower()}"><a href="{url}">{label}'
-                       '<span class="tema-direktepil" aria-hidden="true">→</span></a></h2>')
+            result += (f'<h{group_heading} class="tema-direkte" id="tema-{letter.lower()}"><a href="{url}">{label}'
+                       f'<span class="tema-direktepil" aria-hidden="true">→</span></a></h{group_heading}>')
     return result + '</div></div>'

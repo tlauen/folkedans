@@ -4,7 +4,7 @@ import re
 from html import escape
 from geografi import field, slug
 
-ROLES = {'collector': ('oppskrivarar', 'Oppskrivarar og innsamlarar'),
+ROLES = {'collector': ('oppskrivarar', 'Innsamlarar og oppskrivarar'),
          'reference': ('kjelder', 'Samlingar, bøker og kjeldetilvisingar'),
          'singer': ('songarar', 'Songarar og tradisjonsberarar')}
 

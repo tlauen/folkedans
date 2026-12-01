@@ -38,11 +38,23 @@ class ThemeRegisterTest(unittest.TestCase):
             'Riddarballadar utan kjærleik', 'Novellistiske balladar'])
         self.assertEqual(self.groups[4]['children'][0]['children'][0]['children'][0]['name'], 'Kappestrid')
 
+    def test_homepage_reuses_topics_with_local_anchors_and_closed_groups(self):
+        doc = BeautifulSoup(render_topics(self.source, self.routes, homepage=True), 'html.parser')
+        self.assertFalse(doc.select('h1, details[open]'))
+        self.assertEqual(len(doc.select('summary h3')), 5)
+        self.assertEqual(doc.select_one('.tema-snarvegar a')['href'], '/ballade/#tema-a')
+        self.assertEqual(doc.select_one('.tema-heile')['href'], '/ballade/tema/')
+        standalone = BeautifulSoup(render_topics(self.source, self.routes), 'html.parser')
+        self.assertEqual([a['href'] for a in doc.select('.tema-grupper a')],
+                         [a['href'] for a in standalone.select('.tema-grupper a')])
+
     def test_static_controls_and_historical_link_targets(self):
         doc = BeautifulSoup(render_topics(self.source, self.routes), 'html.parser')
         self.assertEqual(len(doc.select('details')), 5)
         self.assertTrue(doc.select_one('#tema-a').has_attr('open'))
         self.assertEqual(doc.select_one('#tema-c').name, 'h2')
+        self.assertEqual(len(doc.select('#tema-c a')), 1)
+        self.assertEqual(doc.select_one('#tema-c').find_next_sibling()['id'], 'tema-d')
         self.assertEqual(len(doc.select('.tema-snarvegar a')), 6)
         self.assertTrue(doc.select_one('.tema-opne-alle').has_attr('hidden'))
         self.assertFalse(doc.select('a[href*="000_000"]'))

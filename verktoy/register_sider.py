@@ -53,7 +53,7 @@ def record_list(rows):
     for (title, tsb, url), variants in sorted(groups.items(), key=lambda item: (sort_key(item[0][0]), item[0][1])):
         result += '<h2><a href="' + url + '">' + escape(title) + '</a> <small>TSB ' + tsb + '</small></h2><ul class="geografi-oppskrifter">'
         for row in sorted(variants, key=lambda row: (int(row['variant']), row['source'])):
-            fields = [('År', row['date']), ('Etter', row['singer']), ('Oppskrivar', row['collector'])]
+            fields = [('År', row['date']), ('Etter', row['singer']), ('Innsamlar', row['collector'])]
             meta = ' · '.join(escape(key + ': ' + value) for key, value in fields if value)
             result += '<li data-oppskrift="' + escape(row['source'], quote=True) + '"><a href="' + row['url'] + '">Oppskrift ' + row['variant'] + '</a>'
             if meta:

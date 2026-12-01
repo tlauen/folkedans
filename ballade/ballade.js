@@ -2,6 +2,7 @@
   'use strict';
   const root = new URL('./', document.currentScript.src);
   const front = document.getElementById('ballade-framside');
+  const intro = document.getElementById('ballade-innleiing');
   const reader = document.getElementById('ballade-lesar');
   const results = document.getElementById('sok-resultat');
   const status = document.getElementById('sok-status');
@@ -77,6 +78,7 @@
   }
   function showResults(label) {
     if (front) front.hidden = true;
+    if (intro) intro.hidden = true;
     reader.hidden = true; results.hidden = false; reset.hidden = false;
     const home = el('li'); home.append(link('Heim', new URL('../', root)));
     const archive = el('li'); archive.append(link('Balladearkivet', root));

@@ -74,7 +74,7 @@ def main():
         old_url = entry('collector', alias)[1]
         name, url = collector_entry(alias)
         rows = [row for row in records if entry('collector', row['collector'])[1] == old_url]
-        outputs[old_url] = page(template, alias, '<p>Denne namneforma er samla under <a href="' + url + '">' + escape(name) + '</a>.</p>' + record_list(rows), [('Oppskrivarar og innsamlarar', '/ballade/oppskrivarar/'), (alias, old_url)])
+        outputs[old_url] = page(template, alias, '<p>Denne namneforma er samla under <a href="' + url + '">' + escape(name) + '</a>.</p>' + record_list(rows), [('Innsamlarar og oppskrivarar', '/ballade/oppskrivarar/'), (alias, old_url)])
     from redaksjonelle_data import aliases, active_items, item_details
     for role in ROLES:
         kind='source' if role=='reference' else 'person'
