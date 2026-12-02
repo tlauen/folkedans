@@ -159,3 +159,15 @@ er frå eit tidlegare utkast og blir ikkje brukte i dei noverande delingskorta.
 
 Sosiale medium kan mellomlagre eldre kort. På Facebook kan ein be om ny henting
 med [Sharing Debugger](https://developers.facebook.com/tools/debug/).
+
+## Noteavspeling under Dansane
+
+Kolonnen «Melodi» tilbyr pianospelaren på dei radene der ei avskrift er
+knytt til rett songnamn, bok og side. Kolonnen blir skjult når den aktive
+fana ikkje har melodiar. Fleire melodiar eller dansemåtar blir val i same
+spelar. Lenka kan òg opnast som ei eiga side under `/melodi/`.
+
+Kjeldene og vedlikehaldsrutinen står i [notar/README.md](notar/README.md).
+Dei første 20 songane har 24 avspelingar frå *Norske folkedansar: songdansar*.
+Køyr `python3 verktoy/bygg.py` etter rettingar i notane og
+`npm run test:melodi` for nettlesarkontroll av spelaren.

@@ -60,7 +60,7 @@ def replace_content(html, tag, identity, content):
 
 def includes(html, page, top, footer):
     section = page.split('/')[0]
-    active = {'song': 'innhald', 'pdf': 'innhald'}.get(section, section)
+    active = {'song': 'innhald', 'pdf': 'innhald', 'melodi': 'dans'}.get(section, section)
     if page == 'index.html':
         active = 'dans'
     main = re.search(r'<main\b[^>]*>', html)

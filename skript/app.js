@@ -47,8 +47,8 @@
     brigde: "Brigde"
   };
 
-  // indeksar i tabellen: 0 Namn, 1 Kategori, 2 Underkategori, 3 Tradisjonsområde, 4 Kjelde, 5 Sidetal, 6 Lenker, 7 Vers, 8 Brigde
-  const KAN_SKJULAST = [1, 2, 3, 7, 8];
+  // 0 Namn, 1 Kjelde, 2 Sidetal, 3 Melodi, 4 Vers, 5 Brigde, 6 Kategori, 7 Lenker.
+  const KAN_SKJULAST = [3, 4, 5, 6];
 
   const el = {
     faner: document.getElementById("faner"),
@@ -237,6 +237,14 @@
     return `<span class="muted">–</span>`;
   }
 
+  function renderMelodi(rad) {
+    const register = window.danseMelodiar;
+    const group = register?.forRow(rad);
+    if (!group) return '';
+    return `<a class="linkknapp melodi-knapp" href="${escAttr(register.url(group))}"
+      data-melodi="${escAttr(group.id)}" aria-label="Spel notar til ${escAttr(group.title)}">Spel notar</a>`;
+  }
+
   // ----------------------------------------
   // Dataklargjering
   // ----------------------------------------
@@ -411,16 +419,16 @@
     if (!tabell) return;
 
     const feltForKolonne = {
-      1: "kategori",
-      2: "underkategori",
-      3: "tradisjon",
-      7: "vers",
-      8: "brigde"
+      4: "vers",
+      5: "brigde",
+      6: "kategori"
     };
 
     KAN_SKJULAST.forEach((kolIdx) => {
       const felt = feltForKolonne[kolIdx];
-      const harNoko = rader.some(r => (r[felt] || "").trim().length > 0);
+      const harNoko = kolIdx === 3
+        ? rader.some(r => Boolean(window.danseMelodiar?.forRow(r)))
+        : rader.some(r => (r[felt] || "").trim().length > 0);
       tabell.column(kolIdx).visible(harNoko);
     });
 
@@ -448,6 +456,7 @@
         >${sid}</a>`;
       })(),
       lenkjer_html: renderLenkjer(r._rå),
+      melodi_html: renderMelodi(r),
       vers_vis: r.vers || "",
       brigde: renderBrigde(r.brigde)
     }));
@@ -472,19 +481,18 @@
       data,
       columns: [
         { title: "Namn", data: "namn" },
-        { title: "Kategori", data: "kategori" },
-        { title: "Underkategori", data: "underkategori" },
-        { title: "Tradisjonsområde", data: "tradisjon" },
         { title: "Kjelde", data: "kjelde_html" },
         { title: "Sidetal", data: "sidetal_vis" },
-        { title: "Lenker", data: "lenkjer_html", orderable: false, searchable: false },
+        { title: "Melodi", data: "melodi_html", orderable: false, searchable: false },
         { title: "Vers", data: "vers_vis" },
-        { title: "Brigde", data: "brigde" }
+        { title: "Brigde", data: "brigde", className: "brigde-kolonne" },
+        { title: "Kategori", data: "kategori" },
+        { title: "Lenker", data: "lenkjer_html", orderable: false, searchable: false }
       ],
       columnDefs: [
-        { targets: [0, 1, 2, 3, 7], render: jQuery.fn.dataTable.render.text() },
-        { targets: [4, 5, 6], render: (d) => d },     // HTML
-        { targets: [5, 7], type: "tal-tomt-nedst" }   // numerisk + tomt nederst
+        { targets: [0, 4, 6], render: jQuery.fn.dataTable.render.text() },
+        { targets: [1, 2, 3, 5, 7], render: (d) => d }, // HTML
+        { targets: [2, 4], type: "tal-tomt-nedst" }   // numerisk + tomt nederst
       ],
 
       // Ytelse:

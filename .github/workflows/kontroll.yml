@@ -22,6 +22,7 @@ jobs:
       - run: python verktoy/bygg.py --check
       - run: npx playwright install --with-deps chromium
       - run: npm run test:browser
+      - run: npm run test:melodi
       - run: npm run test:tema
       - run: npm run test:ballade
       - run: npm run test:lyd
