@@ -2,7 +2,7 @@
 (async () => {
   const status = document.getElementById('scan-status');
   try {
-    const response = await fetch(new URL('vers.json', location.href));
+    const response = await fetch(new URL('vers.json?v=20261202-14', location.href));
     if (!response.ok) throw Error('Songen kunne ikkje hentast.');
     const data = await response.json();
     const verses = data.karaoke.verses;
@@ -49,7 +49,7 @@
       const start = document.createElement('button');
       start.type = 'button';
       start.className = 'scan-start';
-      start.textContent = 'Spel herfrå';
+      start.textContent = `Spel frå vers ${verse.number}`;
       start.setAttribute('aria-label', `Spel frå vers ${verse.number}`);
       start.disabled = true;
       start.addEventListener('click', () => {

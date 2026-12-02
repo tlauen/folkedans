@@ -69,7 +69,7 @@ Vanlege avspelingssider brukar standardåtferda. Pause, tempo, spoling og
 stopp går gjennom den eksisterande pianospelaren, utan ein separat lydklokke.
 
 «Følg teksten» rullar den vanlege sida ved behov; tekstfeltet har ikkje eige
-rullefelt. «Spel herfrå» kan starte ved eit bestemt vers. Stille valfri opptakt
+rullefelt. «Spel frå vers …» kan starte ved eit bestemt vers. Stille valfri opptakt
 gjeld versa 1–7; dei sungne opptaktene i vers 8 og 9 blir tekne vare på.
 
 ## Villemann og Horpa

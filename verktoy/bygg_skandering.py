@@ -295,7 +295,7 @@ def public_document(source):
     <p id="scan-status" role="status">Hentar songen …</p>
     <section id="scan-lyrics" aria-labelledby="scan-lyrics-title">
       <h2 id="scan-lyrics-title">Alle versa med skandering</h2>
-      <p class="scan-help">Du kan òg starte ved eit bestemt vers med «Spel herfrå».</p>
+      <p class="scan-help">Du kan òg starte ved eit bestemt vers med «Spel frå vers …».</p>
       <ol id="scan-verses"></ol>
     </section>
     <details class="scan-about"><summary>Om skanderinga</summary>
@@ -305,11 +305,11 @@ def public_document(source):
     html = document(f"{source['title']} – heile songen", content, 3)
     start = html.index('  <script src=')
     stop = html.index('\n</head>', start)
-    html = html[:start] + '''  <link rel="stylesheet" href="/stilar/skandering.css?v=20261202-13">
+    html = html[:start] + '''  <link rel="stylesheet" href="/stilar/skandering.css?v=20261202-14">
   <script>window.danseMelodiar={root:new URL('/',location.href),groups:[]};</script>
-  <script src="/skript/notar.js?v=20261202-13" defer></script>
-  <script src="/skript/notespelar.js?v=20261202-13" defer></script>
-  <script src="/skript/skandering.js?v=20261202-13" defer></script>''' + html[stop:]
+  <script src="/skript/notar.js?v=20261202-14" defer></script>
+  <script src="/skript/notespelar.js?v=20261202-14" defer></script>
+  <script src="/skript/skandering.js?v=20261202-14" defer></script>''' + html[stop:]
     return '\n'.join(line.rstrip() for line in html.replace('<body>', '<body class="scan-song-page">').split('\n'))
 
 

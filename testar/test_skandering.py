@@ -95,6 +95,20 @@ class Scansion(unittest.TestCase):
                 self.assertEqual([(round(e['start'],6),round(e['duration'],6),e['midi']) for e in written['events']],
                                  [(round(e['start'],6),round(e['duration'],6),e['midi']) for e in single['events']])
 
+    def test_horpa_sixteenths_end_before_the_triplet_group(self):
+        bases = {t['id']: t for t in json.loads((ROOT/'notar/songdansar.json').read_text())['tracks']}
+        source = json.loads((ROOT/'notar/skandering-horpa.json').read_text())
+        song = builder.transcribe_song(source,bases)
+        for number, word in [(3,'’kon'),(7,'til'),(9,'si'),(15,'nar'),(16,'nar'),(17,'nar'),(18,'til'),(19,'i'),(28,'på'),(29,'på'),(32,'og')]:
+            verse = song['verses'][number-1]
+            token = next(t for t in verse['lines'][0]['tokens'] if t['text']==word)
+            self.assertEqual(token['signs'],['.','.'],number)
+            self.assertAlmostEqual(token['end']-verse['start'],3.25)
+        verse = song['verses'][22]
+        raud = next(t for t in verse['lines'][0]['tokens'] if t['text']=='raud')
+        self.assertEqual(raud['signs'],['|','|'])
+        self.assertEqual(raud['tuplets'],[True,True])
+
     def test_source_images_are_present_and_unchanged(self):
         import hashlib
         images = json.loads((ROOT/'notar/skandering-bilete.json').read_text())

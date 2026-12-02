@@ -23,7 +23,7 @@ const assert=require('node:assert/strict');
   await page.addInitScript(()=>{window.played=[];const f=AudioContext.prototype.createBufferSource;AudioContext.prototype.createBufferSource=function(){const s=f.call(this),start=s.start.bind(s);s.start=(...a)=>{window.played.push({start:a[0],rate:s.playbackRate.value});return start(...a)};return s}});
   await page.goto(`${base}/melodi/${slug}/heile-songen/`);
   await page.waitForFunction(()=>document.getElementById('scan-player')?.dataset.ready==='true');
-  const data=await page.evaluate(async()=>await(await fetch(new URL('vers.json',location.href))).json());
+  const data=await page.evaluate(async()=>await(await fetch(new URL('vers.json?v=20261202-14',location.href))).json());
   assert.equal(data.karaoke.verses.length,count);assert.equal(await page.locator('.scan-verse').count(),count);assert.equal(await page.locator('[data-note=seek]').getAttribute('max'),String(duration));
   assert.equal(await page.locator('[data-note=variant]').isVisible(),false);
   for(const verse of data.karaoke.verses){
@@ -65,6 +65,9 @@ const assert=require('node:assert/strict');
   await page.screenshot({path:`/tmp/karaoke-${slug}-mobil.png`});
   const urls=[...new Set(data.karaoke.verses.map(v=>v.source_image))];
   for(const src of urls){const response=await page.request.get(new URL(src,base).href);assert.equal(response.status(),200,src);}
+  await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
+  const accessibility=await page.evaluate(async()=>(await axe.run(document.querySelector('main'))).violations.filter(v=>['critical','serious'].includes(v.impact)).map(v=>v.id));
+  assert.deepEqual(accessibility,[],slug+' accessibility');
   assert.deepEqual(errors,[]);assert.deepEqual(writes,[]);
   console.log('OK',slug,count,'vers',duration,'firedelar, piano, markør, opptakter, versstart, kjeldebilete og mobil');await page.close();
  }
