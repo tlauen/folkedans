@@ -30,7 +30,7 @@ utan at den visuelle kontrollen blir framstilt som ei musikalsk godkjenning.
 - Obligatoriske opptaktar er med. Valfrie opptaktar i parentes blir òg spelte, før første takt.
   `optional_pickup` inneheld dei skrivne notane i opptakten. Fermatar og ritardando har ikkje fått oppdikta varigheit.
 - `phrases` inneheld éin kontrollert tekstfrase per takt. `score_images`
-  peikar til lokale notebilete. Desse er førebels lagde inn for Falkvord.
+  peikar til lokale notebilete. Desse er lagde inn for alle melodiane.
 - `uncertainties` må vere tom før bygging. Eit uavklart lesepunkt skal løysast
   mot kjelda, ikkje skjulast ved å tvinge taktsummen til å stemme.
 - `tempo` er slag per minutt med lengd `beat_unit` i firedelsslag. Til dømes
@@ -97,8 +97,14 @@ og endrar verken innkomsten til første heile takt eller den lagra notefila.
 Obligatoriske opptakter får ikkje dette valet. Dersom ei erstatningsfil har
 fjerna opptakta eller bunde henne saman med neste takt, blir valet skjult.
 
-`book_system_starts` er dokumenterte taktnummer der ei ny noterekkje startar
-i boka. Falkvord har `[4, 8]`. Visingsmetadata blir lagra separat frå
+Alle 24 grunnavskriftene har kontrollerte linjeskift og notebilete frå boka.
+Utsnitta er dokumenterte med kjeldeadresse, biletstorleik og klipperamme
+(venstre, topp, høgre, botn i pikslar) i `boknotar.json`.
+
+`book_system_starts` i kjelda tel taktar frå 1, med fast opptakt som første
+takt og valfri opptakt utanom. Falkvord har `[4, 8]`. Byggjaren omset til
+normaliserte MusicXML-taktnummer og legg inn brota på kvar repetisjon.
+Visingsmetadata blir lagra separat frå
 melodiversjonen, slik at eit linjeskift ikkje opprettar ein ny melodi eller
 flyttar røyster. Metadataa gjeld berre den kjende grunnavskrifta. Erstatningsfiler
 kan ha eigne MusicXML-linjeskift (`print new-system` eller `new-page`); desse

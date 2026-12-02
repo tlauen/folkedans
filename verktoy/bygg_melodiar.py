@@ -83,6 +83,24 @@ def timeline(track):
                 duration=float(offset), events=events, measures=played)
 
 
+def book_breaks(track):
+    """Omset kjeldetaktar til taktnummer i den normaliserte avspelingsfila.
+
+    Ei fast opptakt er første kjeldetakt, medan ei valfri opptakt ligg separat.
+    Repetisjonar får same brot kvar gong, og eit hopp tilbake startar ny rekkje.
+    """
+    starts = track.get('book_system_starts', [])
+    if any(type(n) is not int or not 2 <= n <= len(track['measures']) for n in starts):
+        raise ValueError(f"Ugyldig linjeskift i boknotane: {track['id']}")
+    order = track.get('play_order', list(range(len(track['measures']))))
+    optional = bool(track.get('optional_pickup'))
+    first_duration = sum(float(note[1]) for note in track['measures'][order[0]])
+    mandatory_pickup = not optional and first_duration < track['meter'][0] * 4 / track['meter'][1] - 1e-6
+    return [index + (0 if mandatory_pickup else 1)
+            for index, source_index in enumerate(order)
+            if source_index + 1 in starts or (index > 0 and source_index <= order[index - 1])]
+
+
 def musicxml(track):
     """Eksporter den kontrollerte avskrifta i avspelingsrekkjefølgje.
 
@@ -203,10 +221,10 @@ def document(title, content, depth):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{escape(title)} – folkedans.net</title>
   <link rel="stylesheet" href="{prefix}stilar/hovud.css?v=20261130-uu1">
-  <link rel="stylesheet" href="{prefix}stilar/notespelar.css?v=20261202-9">
-  <script src="{prefix}skript/kjelder/melodiar.js?v=20261202-9" defer></script>
+  <link rel="stylesheet" href="{prefix}stilar/notespelar.css?v=20261202-10">
+  <script src="{prefix}skript/kjelder/melodiar.js?v=20261202-10" defer></script>
   <script src="{prefix}skript/melodi-register.js?v=1" defer></script>
-  <script src="{prefix}skript/notespelar.js?v=20261202-9" defer></script>
+  <script src="{prefix}skript/notespelar.js?v=20261202-10" defer></script>
 </head>
 <body>
   <!-- felles-topp:start -->
@@ -245,9 +263,7 @@ def build(root=ROOT):
             claimed.add(track['id'])
             playback = timeline(track)
             pickup_duration = sum(float(note[1]) for note in track.get('optional_pickup', []))
-            book_system_starts = track.get('book_system_starts', [])
-            if any(not isinstance(n, int) or not 2 <= n <= len(track['measures']) for n in book_system_starts):
-                raise ValueError(f"Ugyldig linjeskift i boknotane: {track['id']}")
+            book_system_starts = book_breaks(track)
             xml = musicxml(track)
             content_hash = hashlib.sha256(xml.encode()).hexdigest()
             revision = 'base-' + content_hash

@@ -10,6 +10,17 @@ spec.loader.exec_module(builder)
 
 
 class Melodies(unittest.TestCase):
+    def test_book_breaks_follow_pickups_and_unfolded_repeats(self):
+        tracks = {t['id']: t for t in json.loads((ROOT/'notar/songdansar.json').read_text())['tracks']}
+        self.assertEqual(builder.book_breaks(tracks['falkvord-lommannsson']), [4, 8])
+        self.assertEqual(builder.book_breaks(tracks['liti-kjersti']), [6, 13])
+        self.assertEqual(builder.book_breaks(tracks['bind-deg-ein-blomekrans']), [5, 9, 13, 18, 23, 25, 26, 31])
+        for track in tracks.values():
+            self.assertTrue(track['book_system_starts'], track['id'])
+            self.assertTrue(track['score_images'], track['id'])
+            for image in track['score_images']:
+                self.assertTrue((ROOT/image).is_file(), image)
+
     def test_ties_hold_a_note_across_a_bar_and_triplets_keep_time(self):
         track = dict(id='test', tempo=80, beat_unit=1, measures=[
             [['C4', 1/3], ['D4', 2/3], ['E4', 1]], [['E4', 2], [None, 1]]],

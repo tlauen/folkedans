@@ -1,0 +1,380 @@
+[
+  {
+    "file": "melodi/notar/falkvord-lommannsson.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0120/160,340,2260,1000/full/0/native.jpg",
+    "size": [
+      2261,
+      1000
+    ],
+    "crop": [
+      0,
+      0,
+      2261,
+      1000
+    ]
+  },
+  {
+    "file": "melodi/notar/villemann-og-magnill.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0077/full/1400,/0/native.jpg",
+    "size": [
+      1280,
+      1892
+    ],
+    "crop": [
+      80,
+      1190,
+      1210,
+      1710
+    ]
+  },
+  {
+    "file": "melodi/notar/horpa-tone-1.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0082/full/1400,/0/native.jpg",
+    "size": [
+      1276,
+      1908
+    ],
+    "crop": [
+      80,
+      145,
+      1210,
+      500
+    ]
+  },
+  {
+    "file": "melodi/notar/horpa-tone-2.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0082/full/1400,/0/native.jpg",
+    "size": [
+      1276,
+      1908
+    ],
+    "crop": [
+      80,
+      535,
+      1210,
+      1040
+    ]
+  },
+  {
+    "file": "melodi/notar/liti-kjersti.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0104/full/1400,/0/native.jpg",
+    "size": [
+      1276,
+      1908
+    ],
+    "crop": [
+      90,
+      180,
+      1230,
+      690
+    ]
+  },
+  {
+    "file": "melodi/notar/tre-sma-moyar.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0116/full/1400,/0/native.jpg",
+    "size": [
+      1280,
+      1908
+    ],
+    "crop": [
+      90,
+      915,
+      1230,
+      1260
+    ]
+  },
+  {
+    "file": "melodi/notar/herre-per-i-rikje.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0131/full/1400,/0/native.jpg",
+    "size": [
+      1276,
+      1888
+    ],
+    "crop": [
+      35,
+      180,
+      1170,
+      680
+    ]
+  },
+  {
+    "file": "melodi/notar/inga-litimor.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0150/full/1400,/0/native.jpg",
+    "size": [
+      1276,
+      1908
+    ],
+    "crop": [
+      80,
+      195,
+      1230,
+      715
+    ]
+  },
+  {
+    "file": "melodi/notar/dvergemoy-1.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0168/full/1400,/0/native.jpg",
+    "size": [
+      1276,
+      1908
+    ],
+    "crop": [
+      90,
+      1190,
+      1230,
+      1695
+    ]
+  },
+  {
+    "file": "melodi/notar/dvergemoy-2.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0169/full/1400,/0/native.jpg",
+    "size": [
+      1276,
+      1888
+    ],
+    "crop": [
+      40,
+      85,
+      1185,
+      425
+    ]
+  },
+  {
+    "file": "melodi/notar/nordlandsvise.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0183/full/1400,/0/native.jpg",
+    "size": [
+      1272,
+      1888
+    ],
+    "crop": [
+      40,
+      165,
+      1185,
+      840
+    ]
+  },
+  {
+    "file": "melodi/notar/krakevisa-i.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0196/full/1400,/0/native.jpg",
+    "size": [
+      1280,
+      1908
+    ],
+    "crop": [
+      100,
+      520,
+      1235,
+      1020
+    ]
+  },
+  {
+    "file": "melodi/notar/krakevisa-ii-1.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0196/full/1400,/0/native.jpg",
+    "size": [
+      1280,
+      1908
+    ],
+    "crop": [
+      100,
+      520,
+      1235,
+      855
+    ]
+  },
+  {
+    "file": "melodi/notar/krakevisa-ii-2.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0196/full/1400,/0/native.jpg",
+    "size": [
+      1280,
+      1908
+    ],
+    "crop": [
+      100,
+      1030,
+      1235,
+      1230
+    ]
+  },
+  {
+    "file": "melodi/notar/per-spelmann-i.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0200/full/1400,/0/native.jpg",
+    "size": [
+      1272,
+      1908
+    ],
+    "crop": [
+      90,
+      180,
+      1220,
+      850
+    ]
+  },
+  {
+    "file": "melodi/notar/per-spelmann-ii-1.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0200/full/1400,/0/native.jpg",
+    "size": [
+      1272,
+      1908
+    ],
+    "crop": [
+      90,
+      180,
+      1220,
+      700
+    ]
+  },
+  {
+    "file": "melodi/notar/per-spelmann-ii-2.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0200/full/1400,/0/native.jpg",
+    "size": [
+      1272,
+      1908
+    ],
+    "crop": [
+      90,
+      880,
+      1220,
+      1265
+    ]
+  },
+  {
+    "file": "melodi/notar/lavgrisen.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0206/full/1400,/0/native.jpg",
+    "size": [
+      1276,
+      1908
+    ],
+    "crop": [
+      90,
+      170,
+      1230,
+      490
+    ]
+  },
+  {
+    "file": "melodi/notar/katta-rodd.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0256/full/1400,/0/native.jpg",
+    "size": [
+      1276,
+      1908
+    ],
+    "crop": [
+      90,
+      155,
+      1220,
+      660
+    ]
+  },
+  {
+    "file": "melodi/notar/bind-deg-ein-blomekrans.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0266/full/1400,/0/native.jpg",
+    "size": [
+      1280,
+      1908
+    ],
+    "crop": [
+      90,
+      665,
+      1230,
+      1320
+    ]
+  },
+  {
+    "file": "melodi/notar/ormen-lange-i.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0282/full/1400,/0/native.jpg",
+    "size": [
+      1276,
+      1908
+    ],
+    "crop": [
+      90,
+      175,
+      1220,
+      690
+    ]
+  },
+  {
+    "file": "melodi/notar/gamle-grendi.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0292/full/1400,/0/native.jpg",
+    "size": [
+      1284,
+      1908
+    ],
+    "crop": [
+      90,
+      715,
+      1235,
+      1360
+    ]
+  },
+  {
+    "file": "melodi/notar/ung-aslaug.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0304/full/1400,/0/native.jpg",
+    "size": [
+      1280,
+      1908
+    ],
+    "crop": [
+      90,
+      140,
+      1220,
+      640
+    ]
+  },
+  {
+    "file": "melodi/notar/lerka.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0318/full/1400,/0/native.jpg",
+    "size": [
+      1280,
+      1908
+    ],
+    "crop": [
+      90,
+      140,
+      1220,
+      665
+    ]
+  },
+  {
+    "file": "melodi/notar/varde.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0320/full/1400,/0/native.jpg",
+    "size": [
+      1288,
+      1912
+    ],
+    "crop": [
+      90,
+      145,
+      1235,
+      1320
+    ]
+  },
+  {
+    "file": "melodi/notar/ormen-lange-ii.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0282/full/1400,/0/native.jpg",
+    "size": [
+      1276,
+      1908
+    ],
+    "crop": [
+      90,
+      880,
+      1220,
+      1550
+    ]
+  },
+  {
+    "file": "melodi/notar/forste-tur.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0347/full/1400,/0/native.jpg",
+    "size": [
+      1288,
+      1892
+    ],
+    "crop": [
+      65,
+      605,
+      1200,
+      1280
+    ]
+  }
+]

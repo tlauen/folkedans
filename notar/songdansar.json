@@ -745,7 +745,14 @@
         2300,
         1400
       ],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        4,
+        7
+      ],
+      "score_images": [
+        "melodi/notar/villemann-og-magnill.jpg"
+      ]
     },
     {
       "id": "horpa-tone-1",
@@ -996,7 +1003,13 @@
         2300,
         720
       ],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        6
+      ],
+      "score_images": [
+        "melodi/notar/horpa-tone-1.jpg"
+      ]
     },
     {
       "id": "horpa-tone-2",
@@ -1227,7 +1240,14 @@
         2300,
         980
       ],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        8,
+        16
+      ],
+      "score_images": [
+        "melodi/notar/horpa-tone-2.jpg"
+      ]
     },
     {
       "id": "liti-kjersti",
@@ -1518,7 +1538,14 @@
         2400,
         1200
       ],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        7,
+        14
+      ],
+      "score_images": [
+        "melodi/notar/liti-kjersti.jpg"
+      ]
     },
     {
       "id": "tre-sma-moyar",
@@ -1712,7 +1739,13 @@
         2400,
         820
       ],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        5
+      ],
+      "score_images": [
+        "melodi/notar/tre-sma-moyar.jpg"
+      ]
     },
     {
       "id": "herre-per-i-rikje",
@@ -2025,7 +2058,14 @@
         2400,
         1300
       ],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        5,
+        9
+      ],
+      "score_images": [
+        "melodi/notar/herre-per-i-rikje.jpg"
+      ]
     },
     {
       "id": "inga-litimor",
@@ -2296,7 +2336,14 @@
         2400,
         1300
       ],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        7,
+        12
+      ],
+      "score_images": [
+        "melodi/notar/inga-litimor.jpg"
+      ]
     },
     {
       "id": "dvergemoy",
@@ -2635,7 +2682,17 @@
       "repeats": "",
       "notes": "Tre b (Bess, Ess og Ass), med naturteikn for A i takt7 og17 og B i takt12–13. Duplettar i takt16–17 er tolka som to halvnotar på tre firedelsslag, altså1,5 slag per note. Bogane rundt duplettane og siste melisme er frasebogar, ikkje bindebogar.",
       "uncertainties": [],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        4,
+        7,
+        12,
+        16
+      ],
+      "score_images": [
+        "melodi/notar/dvergemoy-1.jpg",
+        "melodi/notar/dvergemoy-2.jpg"
+      ]
     },
     {
       "id": "nordlandsvise",
@@ -2956,7 +3013,15 @@
       "repeats": "",
       "notes": "Opptakten på tre D4-notar er med som første del (1,5 firedelsslag). Takt1,5 og15 har åttandedelstriolar (1/3 firedelsslag per note). Eitt kryss i føreteknet (Fiss); lause kryss gir Ciss i takt3 og7. Siste takt er1,5 firedelsslag og utfyller opptakten.",
       "uncertainties": [],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        6,
+        11,
+        16
+      ],
+      "score_images": [
+        "melodi/notar/nordlandsvise.jpg"
+      ]
     },
     {
       "id": "krakevisa-i",
@@ -3171,7 +3236,14 @@
       "repeats": "",
       "notes": "Valfri Ciss-opptakt i parentes er utelaten. Første to D4-åttandedelar er bundne saman. Valfrie fermatar i parentes er ikkje forlenga; spelaren følgjer dei skrivne notelengdene. Siste takt har2,5 firedelsslag utan den valfrie opptakten.",
       "uncertainties": [],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        4,
+        7
+      ],
+      "score_images": [
+        "melodi/notar/krakevisa-i.jpg"
+      ]
     },
     {
       "id": "krakevisa-ii",
@@ -3446,7 +3518,15 @@
       "repeats": "",
       "notes": "Felles takt1–6 med Dansemåte I, men den særskilde avslutninga for Dansemåte II er brukt. Valfri Ciss-opptakt i parentes er utelaten. Dei lange D4-tonane i takt7–8 og10–11 er bindebogar og skal spelast samanhengande. Siste takt er2,5 firedelsslag.",
       "uncertainties": [],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        4,
+        7
+      ],
+      "score_images": [
+        "melodi/notar/krakevisa-ii-1.jpg",
+        "melodi/notar/krakevisa-ii-2.jpg"
+      ]
     },
     {
       "id": "per-spelmann-i",
@@ -3736,7 +3816,15 @@
       "repeats": "",
       "notes": "Obligatorisk G4-opptakt på ein åttandedel er med som første del. Siste takt er2,5 firedelsslag og utfyller opptakten. Punkterte åttandedelar og sekstandedelar i takt5–8 og10 er skrivne ut med nøyaktige varigheiter.",
       "uncertainties": [],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        5,
+        8,
+        11
+      ],
+      "score_images": [
+        "melodi/notar/per-spelmann-i.jpg"
+      ]
     },
     {
       "id": "per-spelmann-ii",
@@ -4138,7 +4226,17 @@
       "repeats": "",
       "notes": "Felles opptakt og takt1–8 med Dansemåte I. Frå takt9 er den lengre særskilde avslutninga for Dansemåte II brukt, med ekstra «fiolin»-frase. Opptakten er med; siste takt er2,5 firedelsslag.",
       "uncertainties": [],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        5,
+        8,
+        10,
+        13
+      ],
+      "score_images": [
+        "melodi/notar/per-spelmann-ii-1.jpg",
+        "melodi/notar/per-spelmann-ii-2.jpg"
+      ]
     },
     {
       "id": "lavgrisen",
@@ -4327,7 +4425,13 @@
       "repeats": "",
       "notes": "To kryss i føreteknet gir Fiss og Ciss. Siste E4 i takt9 er bunden til E4 i takt10 og skal ikkje slåast an på nytt.",
       "uncertainties": [],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        6
+      ],
+      "score_images": [
+        "melodi/notar/lavgrisen.jpg"
+      ]
     },
     {
       "id": "katta-rodd",
@@ -4554,7 +4658,14 @@
       "repeats": "Heile visa kan gjentakast utan stogg, slik rettleiinga seier. Ingen fast ekstra gjennomspeling er lagd inn.",
       "notes": "Eitt kryss i føreteknet gir Fiss, og lause kryss gir Diss. Dei markante sprangene ned til C4 og opp att er skrivne slik dei står i noten. Punkterte åttandedelar og sekstandedelar i takt6,9–10 er bevarte.",
       "uncertainties": [],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        5,
+        9
+      ],
+      "score_images": [
+        "melodi/notar/katta-rodd.jpg"
+      ]
     },
     {
       "id": "bind-deg-ein-blomekrans",
@@ -4830,7 +4941,15 @@
         14,
         15
       ],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        5,
+        10,
+        15
+      ],
+      "score_images": [
+        "melodi/notar/bind-deg-ein-blomekrans.jpg"
+      ]
     },
     {
       "id": "ormen-lange-i",
@@ -5104,7 +5223,14 @@
       "repeats": "Ingen repetisjonsteikn.",
       "notes": "Valfri opptakt C4 i parentes er utelaten. Bogane i takt 7 og 14 bind saman ulike tonehøgder og er fraseringsbogar, ikkje bindebogar.",
       "uncertainties": [],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        5,
+        10
+      ],
+      "score_images": [
+        "melodi/notar/ormen-lange-i.jpg"
+      ]
     },
     {
       "id": "gamle-grendi",
@@ -5466,7 +5592,15 @@
       "repeats": "Ingen repetisjonsteikn.",
       "notes": "Triolar er tekne med som tredelar av eit firedelsslag. Ciss i takt 3/7/11 og naturleg B i takt 13 er skrivne ut eksplisitt.",
       "uncertainties": [],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        5,
+        10,
+        14
+      ],
+      "score_images": [
+        "melodi/notar/gamle-grendi.jpg"
+      ]
     },
     {
       "id": "ung-aslaug",
@@ -5790,7 +5924,14 @@
       "repeats": "Ingen repetisjonsteikn.",
       "notes": "Den skrivne opptakten E4 er eigen første del. Deretter dei 16 nummererte taktane; siste takt har 2,5 slag og utfyller opptakten.",
       "uncertainties": [],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        7,
+        13
+      ],
+      "score_images": [
+        "melodi/notar/ung-aslaug.jpg"
+      ]
     },
     {
       "id": "lerka",
@@ -6091,7 +6232,14 @@
           ]
         }
       ],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        6,
+        10
+      ],
+      "score_images": [
+        "melodi/notar/lerka.jpg"
+      ]
     },
     {
       "id": "varde",
@@ -6771,7 +6919,18 @@
           "mark": "a tempo"
         }
       ],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        6,
+        10,
+        14,
+        18,
+        22,
+        26
+      ],
+      "score_images": [
+        "melodi/notar/varde.jpg"
+      ]
     },
     {
       "id": "ormen-lange-ii",
@@ -7124,7 +7283,15 @@
           ]
         }
       ],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        4,
+        8,
+        12
+      ],
+      "score_images": [
+        "melodi/notar/ormen-lange-ii.jpg"
+      ]
     },
     {
       "id": "forste-tur",
@@ -7552,7 +7719,15 @@
       "repeats": "Ingen repetisjonsteikn.",
       "notes": "Opptakten C4–D4 er eigen første del. Deretter dei 16 nummererte taktane. Siste takt har tre slag og utfyller opptakten.",
       "uncertainties": [],
-      "review": "double-visual-check"
+      "review": "double-visual-check",
+      "book_system_starts": [
+        5,
+        9,
+        13
+      ],
+      "score_images": [
+        "melodi/notar/forste-tur.jpg"
+      ]
     }
   ]
 }

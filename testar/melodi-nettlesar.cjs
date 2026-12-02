@@ -78,6 +78,29 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
         if(group.tracks.length>1)await dialog.locator('[data-note=variant]').selectOption(track.id);
         await dialog.locator('[data-note=status]').filter({hasText:'Klar til avspeling.'}).waitFor();
         assert.equal(await dialog.locator('[data-note=pickup-label]').isVisible(),track.optional_pickup_duration>0,track.id);
+        const layout=await page.evaluate(async t=>{
+          const xml=await (await fetch('/'+t.musicxml)).text();
+          const parsed=window.folkedansNotar.readMusicXml(xml,t.tempo,t.beat_unit);
+          const doc=new DOMParser().parseFromString(parsed.xml,'application/xml');
+          return Array.from(doc.querySelectorAll('measure')).map((m,i)=>({
+            number:Number(m.getAttribute('number')),start:parsed.song.measures[i].start,
+          }));
+        },track);
+        for(const number of track.book_system_starts){
+          const index=layout.findIndex(m=>m.number===number);
+          assert.ok(index>0,`${track.id}: book break ${number} exists`);
+          const tops=[];
+          for(const beat of [layout[index].start-.2,layout[index].start+.1]){
+            await dialog.locator('[data-note=seek]').evaluate((n,b)=>{n.value=b;n.dispatchEvent(new Event('input'));},beat);
+            tops.push(await dialog.locator('[data-current-note] .vf-notehead').first().evaluate(n=>n.getBoundingClientRect().top-document.querySelector('dialog [data-note=notation]').getBoundingClientRect().top));
+          }
+          assert.ok(tops[1]>tops[0]+30,`${track.id}: new row at ${number}: ${tops}`);
+        }
+        await dialog.locator('.note-original summary').click();
+        await dialog.locator('[data-note=scores] img').evaluateAll(images=>Promise.all(images.map(async image=>{image.loading='eager';try{await image.decode();}catch(error){throw Error(image.src+': '+error.message);}})));
+        assert.equal(await dialog.locator('[data-note=scores] img').count(),track.score_images.length,track.id);
+        await dialog.locator('.note-original summary').click();
+        await dialog.locator('[data-note=seek]').evaluate(n=>{n.value=0;n.dispatchEvent(new Event('input'));});
         const before=await page.evaluate(()=>window.noteSources.length);
         await dialog.getByRole('button',{name:'Spel melodi',exact:true}).click();
         await dialog.locator('[data-note=status]').filter({hasText:'Spelar melodien.'}).waitFor();
