@@ -54,6 +54,15 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
     // Kontroller at den verkelege Web Audio-kjeda får dekoda opptak, ikkje oscillatorar.
     await page.addInitScript(()=>{
       window.noteSources=[];
+      window.audioSessionTypes=[];
+      window.sessionAtResume=[];
+      let sessionType='auto';
+      Object.defineProperty(navigator,'audioSession',{configurable:true,value:{
+        get type(){return sessionType},
+        set type(value){sessionType=value;window.audioSessionTypes.push(value)},
+      }});
+      const resume=AudioContext.prototype.resume;
+      AudioContext.prototype.resume=function(){window.sessionAtResume.push(navigator.audioSession?.type);return resume.call(this)};
       const create=AudioContext.prototype.createBufferSource;
       AudioContext.prototype.createBufferSource=function(){
         const audioContext=this,source=create.call(this),start=source.start.bind(source);
@@ -144,6 +153,9 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
       await page.waitForFunction(link=>link===document.activeElement,await trigger.elementHandle());
     }
     console.log(`OK: ${groups.length} rette tabellkoplingar og ${versions} spelbare utgåver med dekoda piano.`);
+    assert.ok(await page.evaluate(()=>window.audioSessionTypes.length>=24&&window.audioSessionTypes.every(t=>t==='playback')),'Select the music playback session on each play.');
+    assert.ok(await page.evaluate(()=>window.sessionAtResume.length>=24&&window.sessionAtResume.every(t=>t==='playback')),'Configure the session before resuming audio.');
+    await page.evaluate(()=>Object.defineProperty(navigator,'audioSession',{configurable:true,value:undefined}));
 
     const repeatedNotes=await page.evaluate(async()=>{
       const xml='<score-partwise><part><measure><attributes><divisions>1</divisions><time><beats>1</beats><beat-type>4</beat-type></time></attributes><note><pitch><step>C</step><octave>4</octave></pitch><duration>1</duration></note></measure><measure><note><pitch><step>D</step><octave>4</octave></pitch><duration>1</duration></note><barline><repeat direction="backward" times="3"/></barline></measure></part></score-partwise>';
@@ -342,11 +354,16 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
     assert.equal(await page.locator('[data-note=tempo]').inputValue(),'80','Draft retains its own preview settings.');
     assert.equal(await page.locator('.note-feedback').isHidden(),true);
     assert.equal(await page.locator('.note-feedback-summary').isHidden(),true);
+    await page.evaluate(()=>{
+      window.sessionFailures=0;
+      Object.defineProperty(navigator,'audioSession',{configurable:true,value:{set type(value){window.sessionFailures++;throw new DOMException('Synthetic unsupported session','NotSupportedError')}}});
+    });
     await page.locator('[data-note=pickup]').selectOption('note');
     await page.waitForFunction(()=>!document.querySelector('[data-note=pickup]').disabled);
     await page.getByRole('button',{name:'Spel melodi',exact:true}).click();
     await page.getByRole('button',{name:'Pause',exact:true}).waitFor();
     assert.ok(await page.evaluate(()=>Math.abs(window.noteSources[0].rate-2**(-1/12))<1e-6),'Draft B4 is played, instead of the approved public G4.');
+    assert.ok(await page.evaluate(()=>window.sessionFailures>0),'A rejected session change still permits real piano playback.');
     assert.deepEqual(errors,[]);
     console.log('OK: versjonsbundne tilbakemeldingar med nytt forsøk, godkjend XML styrer lyd/markør, standardtempo, pause/stopp, tempo, slutt, gjentaking, feilhenting med nytt forsøk, tom kolonne, modal/tastatur, Horpa-variantar, mobil og ingen alvorlege axe-funn.');
   }finally{await browser.close();}

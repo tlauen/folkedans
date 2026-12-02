@@ -28,7 +28,7 @@
     if (window.folkedansNotar) return Promise.resolve(window.folkedansNotar);
     return (notationLibrary ??= new Promise((resolve, reject) => {
       const script = document.createElement("script");
-      script.src = new URL("skript/notar.js?v=20261202-15", register.root);
+      script.src = new URL("skript/notar.js?v=20261202-17", register.root);
       script.onload = () => resolve(window.folkedansNotar);
       script.onerror = () => {
         notationLibrary = null;
@@ -584,6 +584,11 @@
         activePlayer.pause("På pause. Ein annan melodi er opna.");
       activePlayer = this;
       try {
+        // Music playback should use the media volume, including with iOS silent mode.
+        // Unsupported or restricted AudioSession implementations must not prevent playback.
+        try {
+          if (navigator.audioSession) navigator.audioSession.type = "playback";
+        } catch {}
         context ??= new AudioContext();
         await context.resume();
         const keys = [
