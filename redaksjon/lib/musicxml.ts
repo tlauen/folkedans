@@ -40,7 +40,7 @@ export const escapeXml = (value: string) =>
 /** Read one vocal melody. Reject unsupported music rather than playing a partial score.
  * Rebuild a small, safe MusicXML document: supplied markup, links and arbitrary layout
  * attributes never reach the score renderer. Explicit system breaks are preserved.
- * Both sound and cursor use this same unfolded score.
+ * Playback is unfolded; the safe notation keeps repeat signs.
  */
 export function readMusicXml(
   input: string,
@@ -192,7 +192,7 @@ export function readMusicXml(
       ),
     });
   }
-  // Expand simple repeat sections once. Nested/ambiguous repeats are refused.
+  // Expand simple repeat sections for playback. Nested/ambiguous repeats are refused.
   const order: number[] = [];
   let repeatStart = 0,
     inRepeat = false;
@@ -205,6 +205,8 @@ export function readMusicXml(
     }
     order.push(index);
     if (m.repeatEnd) {
+      // Make implicit starts explicit so the renderer follows the same sections.
+      prepared[repeatStart].repeatStart = true;
       for (let pass = 1; pass < m.repeatEnd; pass++)
         for (let i = repeatStart; i <= index; i++) order.push(i);
       repeatStart = index + 1;
@@ -215,11 +217,13 @@ export function readMusicXml(
     throw Error("Ufullstendig eller for lang repetisjon.");
   let body = "",
     previousSettings: typeof settings | undefined;
+  const writtenMeasures = new Map<number, string>();
   const first = prepared[0];
   const hasPickup =
     first.notes.reduce((sum, n) => sum + n.quarter, 0) <
     (first.settings.beats * 4) / first.settings.unit - 1e-6;
   for (const [index, sourceIndex] of order.entries()) {
+    const bodyStart = body.length;
     const m = prepared[sourceIndex],
       start = offset,
       s = m.settings;
@@ -361,17 +365,34 @@ export function readMusicXml(
       offset += duration;
     }
     song.measures.push({
-      source_measure: index + 1,
+      source_measure: sourceIndex + 1,
       start,
       duration: offset - start,
     });
     body += "</measure>";
+    if (!writtenMeasures.has(sourceIndex)) {
+      let written = body.slice(bodyStart).replace(
+        /<measure number="\d+"/,
+        `<measure number="${hasPickup ? sourceIndex : sourceIndex + 1}"`,
+      );
+      if (m.repeatStart)
+        written = written.replace(
+          "</measure>",
+          '<barline location="left"><repeat direction="forward"/></barline></measure>',
+        );
+      if (m.repeatEnd)
+        written = written.replace(
+          "</measure>",
+          `<barline location="right"><repeat direction="backward" times="${m.repeatEnd}"/></barline></measure>`,
+        );
+      writtenMeasures.set(sourceIndex, written);
+    }
   }
   if (openTie) throw Error("Siste bindeboge manglar avslutning.");
   if (offset > 4096) throw Error("Melodien er for lang.");
   song.duration = offset;
   return {
     song,
-    xml: `<?xml version="1.0" encoding="UTF-8"?><score-partwise version="4.0"><work><work-title>${escapeXml(title)}</work-title></work><part-list><score-part id="P1"><part-name>Melodi</part-name></score-part></part-list><part id="P1">${body}</part></score-partwise>`,
+    xml: `<?xml version="1.0" encoding="UTF-8"?><score-partwise version="4.0"><work><work-title>${escapeXml(title)}</work-title></work><part-list><score-part id="P1"><part-name>Melodi</part-name></score-part></part-list><part id="P1">${Array.from(writtenMeasures.values()).join("")}</part></score-partwise>`,
   };
 }

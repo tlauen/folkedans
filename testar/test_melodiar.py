@@ -32,7 +32,7 @@ class Melodies(unittest.TestCase):
         tracks = {t['id']: t for t in json.loads((ROOT/'notar/songdansar.json').read_text())['tracks']}
         self.assertEqual(builder.book_breaks(tracks['falkvord-lommannsson']), [4, 8])
         self.assertEqual(builder.book_breaks(tracks['liti-kjersti']), [6, 13])
-        self.assertEqual(builder.book_breaks(tracks['bind-deg-ein-blomekrans']), [5, 9, 13, 18, 23, 25, 26, 31])
+        self.assertEqual(builder.book_breaks(tracks['bind-deg-ein-blomekrans']), [5, 10, 15])
         for track in tracks.values():
             self.assertTrue(track['book_system_starts'], track['id'])
             self.assertTrue(track['score_images'], track['id'])
@@ -54,6 +54,18 @@ class Melodies(unittest.TestCase):
                      measures=[[['C4', 1]], [['D4', 1]]], play_order=[0,0,1,1])
         self.assertEqual([n['midi'] for n in builder.timeline(track)['events']], [60,60,62,62])
 
+    def test_repeat_signs_match_the_existing_performance(self):
+        import xml.etree.ElementTree as ET
+        source = json.loads((ROOT/'notar/songdansar.json').read_text())
+        track = next(t for t in source['tracks'] if t['id']=='bind-deg-ein-blomekrans')
+        score = ET.fromstring(builder.musicxml(track))
+        self.assertEqual(len(score.findall('.//measure')), 16)
+        self.assertEqual(len(score.findall('.//repeat')), 4)
+        self.assertEqual(builder.timeline(track)['duration'], 96)
+        track['repeat_sections'][0]['times'] = 3
+        with self.assertRaises(ValueError):
+            builder.musicxml(track)
+
     def test_invalid_tie_or_unresolved_reading_cannot_be_published(self):
         track = dict(id='test', tempo=80, beat_unit=1,
                      measures=[[['C4', 1]], [['D4', 1]]], ties=[{'from':[0,0], 'to':[1,0]}])
@@ -71,7 +83,8 @@ class Melodies(unittest.TestCase):
             data = builder.timeline(track)
             score = ET.fromstring(builder.musicxml(track))
             duration = sum(int(n.text) for n in score.findall('.//note/duration'))/192
-            self.assertAlmostEqual(duration, data['duration'], places=7, msg=track['id'])
+            written_duration = sum(float(note[1]) for m in track['measures'] for note in m) if track.get('repeat_sections') else data['duration']
+            self.assertAlmostEqual(duration, written_duration, places=7, msg=track['id'])
             if track.get('optional_pickup'):
                 self.assertEqual(data['events'][0]['measure'], 0)
                 self.assertEqual(data['measures'][0]['phrase'], 'Opptakt')

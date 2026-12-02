@@ -37,6 +37,16 @@ async function createScore(
   options: { bookSystemStarts?: number[] } = {},
 ) {
   await loadLibrary(root);
+  // Use our validated repeat order, including repeat counts from uploaded files.
+  // The engraving library's own repeat iterator does not honor every repeat count.
+  const playback = readMusicXml(xml).song;
+  const writtenStarts = new Map<number, number>();
+  let writtenDuration = 0;
+  for (const measure of playback.measures) {
+    if (writtenStarts.has(measure.source_measure)) continue;
+    writtenStarts.set(measure.source_measure, writtenDuration);
+    writtenDuration += measure.duration;
+  }
   const osmd = new window.opensheetmusicdisplay.OpenSheetMusicDisplay(element, {
     backend: "svg",
     autoResize: false,
@@ -96,44 +106,50 @@ async function createScore(
     position = 0,
     width = 0;
   const times: number[] = [];
+  const printedNotes: any[][] = [];
   function render() {
     if (destroyed || element.clientWidth < 100) return;
     clearHighlight();
     osmd.render();
     osmd.cursor.reset();
     times.length = 0;
-    const iterator = osmd.cursor.Iterator.clone();
-    while (!iterator.EndReached && times.length <= 10000) {
-      times.push(iterator.CurrentSourceTimestamp.RealValue * 4);
-      iterator.moveToNext();
+    printedNotes.length = 0;
+    const seen = new Set<number>();
+    let steps = 0;
+    while (!osmd.cursor.Iterator.EndReached && steps++ <= 20000) {
+      const time = osmd.cursor.Iterator.CurrentSourceTimestamp.RealValue * 4;
+      if (!seen.has(time)) {
+        seen.add(time);
+        times.push(time);
+        printedNotes.push(osmd.cursor.GNotesUnderCursor());
+      }
+      osmd.cursor.next();
     }
+    osmd.cursor.hide();
     currentIndex = -1;
     paint(position);
   }
   function paint(beat: number) {
     position = beat;
     if (destroyed || !times.length) return;
+    let measureIndex = 0;
+    while (measureIndex + 1 < playback.measures.length &&
+      playback.measures[measureIndex + 1].start <= beat + 1e-6) measureIndex++;
+    const measure = playback.measures[measureIndex];
+    const writtenStart = writtenStarts.get(measure.source_measure)!;
+    const sourceBeat = writtenStart + beat - measure.start;
     let index = 0;
-    while (index + 1 < times.length && times[index + 1] <= beat + 1e-6) index++;
+    while (index + 1 < times.length && times[index + 1] <= sourceBeat + 1e-6) index++;
+    element.dataset.beat = String(measure.start + times[index] - writtenStart);
+    element.dataset.noteIndex = String(index);
     if (index === currentIndex) return;
-    if (index < currentIndex || currentIndex < 0) {
-      osmd.cursor.reset();
-      currentIndex = 0;
-    }
-    while (currentIndex < index) {
-      osmd.cursor.next();
-      currentIndex++;
-    }
+    currentIndex = index;
     clearHighlight();
-    // Keep OSMD's iterator for timing, but mark the actual notes instead of its line.
-    osmd.cursor.hide();
-    highlighted = osmd.cursor.GNotesUnderCursor();
+    highlighted = printedNotes[index];
     for (const note of highlighted) {
       note.setColor("#a72717", coloring);
       note.getSVGGElement()?.setAttribute("data-current-note", "true");
     }
-    element.dataset.beat = String(times[index]);
-    element.dataset.noteIndex = String(index);
   }
 
   render();

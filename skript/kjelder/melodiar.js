@@ -546,20 +546,15 @@ window.DANSEMELODIAR = [
         "id": "bind-deg-ein-blomekrans",
         "tempo": 100,
         "beat_unit": 1,
-        "revision": "base-76f702e75d641473af4a66a78c073e9d37e27744c66ac4313ca773a7da516664",
-        "content_hash": "76f702e75d641473af4a66a78c073e9d37e27744c66ac4313ca773a7da516664",
+        "revision": "base-1e3dd50e1c25bcaf0ce1706edf0b6218c2fd57701defb18abeea6635f37fbee1",
+        "content_hash": "1e3dd50e1c25bcaf0ce1706edf0b6218c2fd57701defb18abeea6635f37fbee1",
         "variant": "",
         "file": "melodi/data/bind-deg-ein-blomekrans.json",
         "optional_pickup_duration": 0,
         "book_system_starts": [
           5,
-          9,
-          13,
-          18,
-          23,
-          25,
-          26,
-          31
+          10,
+          15
         ],
         "score_images": [
           "melodi/notar/bind-deg-ein-blomekrans.jpg"

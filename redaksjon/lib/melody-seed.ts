@@ -23,7 +23,7 @@ export async function upgradeMelodyBases(
   db: { query: (sql: string, values?: any[]) => Promise<any> },
   previous: { id: string; revision: string; beat_unit: number }[],
 ) {
-  await seedMelodies(db, "Songtekst frå boknotane; retta songslag for Dvergemøy");
+  await seedMelodies(db, "Oppdatert kontrollert grunnavskrift");
   const updated: string[] = [], skipped: string[] = [];
   for (const t of tracks) {
     const old = previous.find((p) => p.id === t.id);

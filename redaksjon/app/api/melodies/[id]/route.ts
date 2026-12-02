@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { unstable_cache } from "next/cache";
 import { activeMelody } from "@/lib/melodies";
 import { melodyHeaders, melodyError } from "@/lib/melody-http";
-const cached = unstable_cache(activeMelody, ["active-melody-v2"], {
+const cached = unstable_cache(activeMelody, ["active-melody-v3"], {
   tags: ["melodies"],
   revalidate: 300,
 });

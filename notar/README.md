@@ -62,7 +62,7 @@ tabellrader. Han kontrollerer òg fokus, Escape/lukking, mobil, feil ved
 henting, variantbyte, tempo/pause/stopp, gjentaking og tilgjenge med axe.
 
 MusicXML er eksportert frå dei manuelle avskriftene, med opptakter,
-bindebogar og utskrivne repetisjonar. Dette er ikkje den urørte automatiske
+bindebogar og repetisjonsteikn. Dette er ikkje den urørte automatiske
 MusicXML-tolkinga frå den gamle demoen. `lyrics` knyter kontrollerte stavingar
 til kvar skriven note. Bindestrek på slutten av ei staving tyder at ordet held
 fram; `null` er ein note utan ei ny staving. Dette er lagt inn frå boknotane
@@ -70,7 +70,9 @@ for alle dei 24 melodivariantane, med første vers og omkvede. Teksten blir
 med i MusicXML-nedlastinga og i den felles notevisinga.
 
 Notemarkøren og lyden brukar same kontrollerte MusicXML-tidslinje. Enkle
-repetisjonar blir skrivne ut før både teikning og avspeling. Opptakter og
+repetisjonar blir utvida i lydtidslinja, medan notane blir viste éin gong
+med repetisjonsteikn. Markøren brukar den avspelte tida og hoppar tilbake
+i dei synlege notane saman med lyden. Opptakter og
 ufullstendige avslutningstaktar blir ikkje fylte med ekstra pausar.
 OpenSheetMusicDisplay 1.9.9 teiknar notane lokalt i nettlesaren. Biblioteket
 ligg under `skript/vendor/` med MIT-lisensen. XML-lesaren er fast-xml-parser,
@@ -103,7 +105,7 @@ Utsnitta er dokumenterte med kjeldeadresse, biletstorleik og klipperamme
 
 `book_system_starts` i kjelda tel taktar frå 1, med fast opptakt som første
 takt og valfri opptakt utanom. Falkvord har `[4, 8]`. Byggjaren omset til
-normaliserte MusicXML-taktnummer og legg inn brota på kvar repetisjon.
+normaliserte MusicXML-taktnummer i den synlege avskrifta.
 Visingsmetadata blir lagra separat frå
 melodiversjonen, slik at eit linjeskift ikkje opprettar ein ny melodi eller
 flyttar røyster. Metadataa gjeld berre den kjende grunnavskrifta. Erstatningsfiler
@@ -115,3 +117,9 @@ Dvergemøy står i 6/4. Tempoet tel punkterte halvnotar (`beat_unit: 3`),
 med to songslag per takt, slik det nummererte stegmønsteret i boknotane viser.
 100 slag/min svarar til 300 firedelar/min, ikkje 100 firedelar/min.
 Spelaren viser noteverdien tempoet gjeld for alle melodiane.
+
+`repeat_sections` gir kontrollerte repetisjonsområde med `start`, `end` og
+`times` (taktnummer frå 1). Byggjaren krev at desse gir nøyaktig same
+rekkjefølgje som `play_order`. Bind deg ein blomekrans viser 16 taktar;
+1–8 og 9–16 blir spelte to gonger kvar. MusicXML-nedlastinga har dei same
+repetisjonsteikna. Opplasta filer med enkle repetisjonar får òg kompakt vising.

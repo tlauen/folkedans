@@ -89,7 +89,7 @@ test("Akkordar, to stemmer, feil bindebogar og motstridande rytme blir avviste",
     /notelengd/,
   );
 });
-test("Enkel repetisjon blir skriven ut for både lyd og notemarkør", () => {
+test("Enkel repetisjon blir spelt to gonger og vist med repetisjonsteikn", () => {
   const xml =
     '<score-partwise><part><measure><attributes><divisions>1</divisions></attributes><barline><repeat direction="forward"/></barline><note><pitch><step>C</step><octave>4</octave></pitch><duration>1</duration></note></measure><measure><note><pitch><step>D</step><octave>4</octave></pitch><duration>1</duration></note><barline><repeat direction="backward"/></barline></measure></part></score-partwise>';
   const parsed = readMusicXml(xml);
@@ -97,7 +97,9 @@ test("Enkel repetisjon blir skriven ut for både lyd og notemarkør", () => {
     parsed.song.events.map((n) => n.midi),
     [60, 62, 60, 62],
   );
-  assert.equal(parsed.xml.includes("<repeat"), false);
+  assert.equal((parsed.xml.match(/<measure /g) || []).length, 2);
+  assert.equal((parsed.xml.match(/<repeat /g) || []).length, 2);
+  assert.deepEqual(readMusicXml(parsed.xml).song, parsed.song);
 });
 test("Feilmelding krev kommentar, versjonsidentitet og gyldig tempo", () => {
   const input = {

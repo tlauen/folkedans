@@ -87,7 +87,7 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
           const parsed=window.folkedansNotar.readMusicXml(xml,t.tempo,t.beat_unit);
           const doc=new DOMParser().parseFromString(parsed.xml,'application/xml');
           return Array.from(doc.querySelectorAll('measure')).map((m,i)=>({
-            number:Number(m.getAttribute('number')),start:parsed.song.measures[i].start,
+            number:Number(m.getAttribute('number')),start:parsed.song.measures.find(played=>played.source_measure===i+1).start,
           }));
         },track);
         for(const number of track.book_system_starts){
@@ -99,6 +99,20 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
             tops.push(await dialog.locator('[data-current-note] .vf-notehead').first().evaluate(n=>n.getBoundingClientRect().top-document.querySelector('dialog [data-note=notation]').getBoundingClientRect().top));
           }
           assert.ok(tops[1]>tops[0]+30,`${track.id}: new row at ${number}: ${tops}`);
+        }
+        if(track.id==='bind-deg-ein-blomekrans'){
+          assert.equal(layout.length,16,'Only the sixteen written measures are rendered.');
+          assert.equal(renderedText.filter(t=>t==='Bind').length,1,'First line is printed once.');
+          const notes=[];
+          for(const beat of [0,24,48,72,0,48]){
+            await dialog.locator('[data-note=seek]').evaluate((n,b)=>{n.value=b;n.dispatchEvent(new Event('input'));},beat);
+            notes.push(await dialog.locator('[data-current-note]').first().evaluate(n=>n.id||n.outerHTML));
+          }
+          assert.equal(notes[0],notes[1],'First repeat returns to the same printed note.');
+          assert.equal(notes[2],notes[3],'Second repeat returns to measure nine.');
+          assert.equal(notes[0],notes[4],'Seeking backward resets the repeat iterator.');
+          assert.equal(notes[2],notes[5],'Seeking forward crosses the repeat correctly.');
+          assert.notEqual(notes[0],notes[2]);
         }
         await dialog.locator('.note-original summary').click();
         await dialog.locator('[data-note=scores] img').evaluateAll(images=>Promise.all(images.map(async image=>{image.loading='eager';try{await image.decode();}catch(error){throw Error(image.src+': '+error.message);}})));
@@ -130,6 +144,20 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
       await page.waitForFunction(link=>link===document.activeElement,await trigger.elementHandle());
     }
     console.log(`OK: ${groups.length} rette tabellkoplingar og ${versions} spelbare utgåver med dekoda piano.`);
+
+    const repeatedNotes=await page.evaluate(async()=>{
+      const xml='<score-partwise><part><measure><attributes><divisions>1</divisions><time><beats>1</beats><beat-type>4</beat-type></time></attributes><note><pitch><step>C</step><octave>4</octave></pitch><duration>1</duration></note></measure><measure><note><pitch><step>D</step><octave>4</octave></pitch><duration>1</duration></note><barline><repeat direction="backward" times="3"/></barline></measure></part></score-partwise>';
+      const parsed=window.folkedansNotar.readMusicXml(xml);
+      const host=document.createElement('div');host.style.width='800px';document.body.append(host);
+      const score=await window.folkedansNotar.createScore(host,parsed.xml,new URL('https://local.test/'));
+      const notes=[];
+      for(const beat of [0,2,4,5,0]){score.paint(beat);notes.push(host.querySelector('[data-current-note]').id);}
+      score.destroy();host.remove();return notes;
+    });
+    assert.equal(repeatedNotes[0],repeatedNotes[1]);
+    assert.equal(repeatedNotes[0],repeatedNotes[2],'Uploaded repeat count of three is honored.');
+    assert.notEqual(repeatedNotes[0],repeatedNotes[3]);
+    assert.equal(repeatedNotes[0],repeatedNotes[4]);
 
     assert.ok(requests.some(p=>p.endsWith('/summary')));
     // Tempo, pause, gjentaking og kjeldefeil er prøvde på same spelar.

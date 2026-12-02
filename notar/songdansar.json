@@ -6206,6 +6206,18 @@
           "syng.",
           null
         ]
+      ],
+      "repeat_sections": [
+        {
+          "start": 1,
+          "end": 8,
+          "times": 2
+        },
+        {
+          "start": 9,
+          "end": 16,
+          "times": 2
+        }
       ]
     },
     {

@@ -83,16 +83,35 @@ def timeline(track):
                 duration=float(offset), events=events, measures=played)
 
 
+def written_order(track):
+    """Bevar kontrollerte repetisjonsteikn, og kontroller avspelingsrekkjefølgja."""
+    sections = track.get('repeat_sections', [])
+    if not sections:
+        return track.get('play_order', list(range(len(track['measures']))))
+    expanded, previous_end = [], 0
+    for section in sections:
+        start, end, times = (section[key] for key in ('start', 'end', 'times'))
+        if any(type(n) is not int for n in (start, end, times)) or not (previous_end < start <= end <= len(track['measures']) and 2 <= times <= 4):
+            raise ValueError(f"Ugyldig repetisjon: {track['id']}")
+        expanded.extend(range(previous_end, start - 1))
+        expanded.extend(list(range(start - 1, end)) * times)
+        previous_end = end
+    expanded.extend(range(previous_end, len(track['measures'])))
+    if expanded != track.get('play_order'):
+        raise ValueError(f"Repetisjonsteikna samsvarar ikkje med avspelinga: {track['id']}")
+    return list(range(len(track['measures'])))
+
+
 def book_breaks(track):
     """Omset kjeldetaktar til taktnummer i den normaliserte avspelingsfila.
 
     Ei fast opptakt er første kjeldetakt, medan ei valfri opptakt ligg separat.
-    Repetisjonar får same brot kvar gong, og eit hopp tilbake startar ny rekkje.
+    Repetisjonsteikn brukar kjelderekkja; eldre utskrivne repetisjonar får eigne brot.
     """
     starts = track.get('book_system_starts', [])
     if any(type(n) is not int or not 2 <= n <= len(track['measures']) for n in starts):
         raise ValueError(f"Ugyldig linjeskift i boknotane: {track['id']}")
-    order = track.get('play_order', list(range(len(track['measures']))))
+    order = written_order(track)
     optional = bool(track.get('optional_pickup'))
     first_duration = sum(float(note[1]) for note in track['measures'][order[0]])
     mandatory_pickup = not optional and first_duration < track['meter'][0] * 4 / track['meter'][1] - 1e-6
@@ -102,9 +121,9 @@ def book_breaks(track):
 
 
 def musicxml(track):
-    """Eksporter den kontrollerte avskrifta i avspelingsrekkjefølgje.
+    """Eksporter den kontrollerte avskrifta med dokumenterte repetisjonsteikn.
 
-    Repetisjonane er skrivne ut. Opptakten står i takt 0, og bindebogar
+    Opptakten står i takt 0, og bindebogar
     blir tekne vare på. Tekstfrasar er takttekst, ikkje gjetta noteplassering.
     """
     import xml.etree.ElementTree as ET
@@ -122,7 +141,7 @@ def musicxml(track):
     part_info = ET.SubElement(parts, 'score-part', id='P1')
     ET.SubElement(part_info, 'part-name').text = track['title']
     part = ET.SubElement(score, 'part', id='P1')
-    order = track.get('play_order', list(range(len(track['measures']))))
+    order = written_order(track)
     sequence = [(index, track['measures'][index]) for index in order]
     if track.get('optional_pickup'):
         sequence.insert(0, (-1, track['optional_pickup']))
@@ -215,6 +234,13 @@ def musicxml(track):
                     syllabic = ('middle' if continuation else 'begin') if word.endswith('-') else ('end' if continuation else 'single')
                     ET.SubElement(lyric, 'syllabic').text = syllabic
                     ET.SubElement(lyric, 'text').text = word.rstrip('-')
+        for section in track.get('repeat_sections', []):
+            if source_index + 1 == section['start']:
+                bar = ET.SubElement(measure, 'barline', location='left')
+                ET.SubElement(bar, 'repeat', direction='forward')
+            if source_index + 1 == section['end']:
+                bar = ET.SubElement(measure, 'barline', location='right')
+                ET.SubElement(bar, 'repeat', direction='backward', times=str(section['times']))
     ET.indent(score)
     return '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(score, encoding='unicode') + '\n'
 
@@ -228,10 +254,10 @@ def document(title, content, depth):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{escape(title)} – folkedans.net</title>
   <link rel="stylesheet" href="{prefix}stilar/hovud.css?v=20261130-uu1">
-  <link rel="stylesheet" href="{prefix}stilar/notespelar.css?v=20261202-11">
-  <script src="{prefix}skript/kjelder/melodiar.js?v=20261202-11" defer></script>
+  <link rel="stylesheet" href="{prefix}stilar/notespelar.css?v=20261202-12">
+  <script src="{prefix}skript/kjelder/melodiar.js?v=20261202-12" defer></script>
   <script src="{prefix}skript/melodi-register.js?v=1" defer></script>
-  <script src="{prefix}skript/notespelar.js?v=20261202-11" defer></script>
+  <script src="{prefix}skript/notespelar.js?v=20261202-12" defer></script>
 </head>
 <body>
   <!-- felles-topp:start -->
