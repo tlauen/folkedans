@@ -30,7 +30,7 @@ test('Falkvord koplar boknotar, MusicXML og markør til same avspelingsposisjon'
   w.fetch=async url=>{if(new URL(url).hostname!=='example.org')throw Error('Isolert test');return {ok:true,text:async()=>fs.readFileSync(path.join(root,new URL(url).pathname),'utf8')};};
   w.eval(fs.readFileSync(path.join(root,'skript/notar.js'),'utf8'));
   const readMusicXml=w.folkedansNotar.readMusicXml;
-  w.folkedansNotar={readMusicXml,createScore:async el=>({paint:beat=>{el.dataset.beat=beat;},destroy:()=>{}})};
+  w.folkedansNotar={...w.folkedansNotar,readMusicXml,createScore:async el=>({paint:beat=>{el.dataset.beat=beat;},destroy:()=>{}})};
   w.eval(fs.readFileSync(path.join(root,'skript/kjelder/melodiar.js'),'utf8'));
   w.danseMelodiar={root:new URL('https://example.org/'),groups:w.DANSEMELODIAR};
   w.eval(fs.readFileSync(path.join(root,'skript/notespelar.js'),'utf8'));
@@ -49,6 +49,20 @@ test('Falkvord koplar boknotar, MusicXML og markør til same avspelingsposisjon'
   }
   control('stop').dispatchEvent(new w.Event('click'));
   assert.equal(control('phrase').hidden,true);
+  assert.equal(control('pickup-label').hidden,false);
+  const original=readMusicXml(fs.readFileSync(path.join(root,'melodi/data/falkvord-lommannsson.musicxml'),'utf8'),80,1.5);
+  const silent=readMusicXml(w.folkedansNotar.withSilentPickup(original.xml),80,1.5);
+  assert.equal(silent.song.events[0].midi,null);
+  assert.equal(original.song.events[0].midi,69);
+  assert.equal(silent.song.duration,original.song.duration);
+  assert.equal(silent.song.events[1].start,.5);
+  assert.deepEqual(silent.song.events.slice(1),original.song.events.slice(1));
+  control('seek').value='6.5';control('seek').dispatchEvent(new w.Event('input'));
+  control('pickup').value='silence';control('pickup').dispatchEvent(new w.Event('change'));
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.equal(control('seek').value,'6.5','Changing pickup retains the playback position.');
+  assert.equal(control('play').disabled,false);
+
   dom.window.close();
 });
 

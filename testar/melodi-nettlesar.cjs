@@ -55,8 +55,8 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
       window.noteSources=[];
       const create=AudioContext.prototype.createBufferSource;
       AudioContext.prototype.createBufferSource=function(){
-        const source=create.call(this),start=source.start.bind(source);
-        source.start=(...args)=>{window.noteSources.push({duration:source.buffer?.duration,rate:source.playbackRate.value});return start(...args);};
+        const audioContext=this,source=create.call(this),start=source.start.bind(source);
+        source.start=(...args)=>{window.noteSources.push({duration:source.buffer?.duration,rate:source.playbackRate.value,startDelay:args[0]-audioContext.currentTime});return start(...args);};
         return source;
       };
     });
@@ -77,6 +77,7 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
       for(const track of group.tracks){
         if(group.tracks.length>1)await dialog.locator('[data-note=variant]').selectOption(track.id);
         await dialog.locator('[data-note=status]').filter({hasText:'Klar til avspeling.'}).waitFor();
+        assert.equal(await dialog.locator('[data-note=pickup-label]').isVisible(),track.optional_pickup_duration>0,track.id);
         const before=await page.evaluate(()=>window.noteSources.length);
         await dialog.getByRole('button',{name:'Spel melodi',exact:true}).click();
         await dialog.locator('[data-note=status]').filter({hasText:'Spelar melodien.'}).waitFor();
@@ -113,6 +114,28 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
     assert.equal(await dialog.getByRole('link',{name:'Opne eiga avspelingsside',exact:true}).count(),1);
     assert.notEqual(await dialog.getByRole('link',{name:'Last ned MusicXML',exact:true}).getAttribute('download'),null);
     assert.ok((await dialog.locator('[data-note=musicxml]').getAttribute('href')).includes('falkvord-lommannsson.musicxml?v='));
+    assert.equal(await dialog.locator('[data-note=pickup]').inputValue(),'note');
+    await dialog.locator('[data-note=pickup]').selectOption('silence');
+    await page.waitForFunction(()=>!document.querySelector('dialog [data-note=pickup]').disabled);
+    const beforeSilent=await page.evaluate(()=>window.noteSources.length);
+    await dialog.getByRole('button',{name:'Spel melodi',exact:true}).click();
+    await dialog.getByRole('button',{name:'Pause',exact:true}).waitFor();
+    const nonRest=JSON.parse(fs.readFileSync(path.join(root,'melodi/data/falkvord-lommannsson.json'),'utf8')).events.filter(n=>n.midi!==null).length;
+    const silentSources=await page.evaluate(n=>window.noteSources.slice(n),beforeSilent);
+    assert.equal(silentSources.length,nonRest-1,'Silent pickup does not schedule its note.');
+    assert.ok(silentSources[0].startDelay>.2&&silentSources[0].startDelay<.5,'First full bar retains the pickup duration.');
+    await dialog.getByRole('button',{name:'Stopp',exact:true}).click();
+    await dialog.locator('[data-note=pickup]').selectOption('note');
+    await page.waitForFunction(()=>!document.querySelector('dialog [data-note=pickup]').disabled);
+    const positions=[];
+    for(const beat of [.5,6.5,9.5,18.5,21.5,30.5]){
+      await dialog.locator('[data-note=seek]').evaluate((n,value)=>{n.value=String(value);n.dispatchEvent(new Event('input'));},beat);
+      positions.push(await dialog.locator('[data-current-note] .vf-notehead').first().evaluate(n=>n.getBoundingClientRect().top-document.querySelector('dialog [data-note=notation]').getBoundingClientRect().top));
+    }
+    assert.ok(Math.abs(positions[0]-positions[1])<50,'Book row 1 contains measures 1–3.');
+    assert.ok(Math.abs(positions[2]-positions[3])<50,'Book row 2 contains measures 4–7.');
+    assert.ok(Math.abs(positions[4]-positions[5])<50,'Book row 3 contains measures 8–11.');
+    assert.ok(positions[2]>positions[0]+50&&positions[4]>positions[2]+50,'New rows begin at measures 4 and 8.');
     await dialog.locator('[data-note=seek]').evaluate(n=>{n.value='.5';n.dispatchEvent(new Event('input'));});
     assert.equal(await dialog.locator('[data-note=notation] [data-beat]').getAttribute('data-beat'),'0.5');
     assert.equal(await dialog.locator('[data-current-note]').count(),1);
@@ -139,7 +162,19 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
     const a11y=await page.evaluate(async()=> (await axe.run(document.querySelector('dialog'))).violations.filter(v=>['critical','serious'].includes(v.impact)).map(v=>v.id));
     assert.deepEqual(a11y,[]);
     if(process.env.FOLKEDANS_SCREENSHOT)await page.screenshot({path:process.env.FOLKEDANS_SCREENSHOT,fullPage:true});
+    // Closing during an asynchronous pickup redraw must cancel automatic resumption.
+    await page.evaluate(()=>{
+      const lib=window.folkedansNotar;lib.originalCreateScore=lib.createScore;
+      lib.createScore=async(...args)=>{await new Promise(resolve=>setTimeout(resolve,150));return lib.originalCreateScore(...args);};
+    });
+    await dialog.getByRole('button',{name:'Spel melodi',exact:true}).click();
+    await dialog.getByRole('button',{name:'Pause',exact:true}).waitFor();
+    await dialog.locator('[data-note=pickup]').selectOption('silence');
     await page.keyboard.press('Escape');
+    const afterClose=await page.evaluate(()=>window.noteSources.length);
+    await page.waitForTimeout(250);
+    assert.equal(await page.evaluate(()=>window.noteSources.length),afterClose,'Closing the player cancels resumption after pickup changes.');
+    await page.evaluate(()=>{window.folkedansNotar.createScore=window.folkedansNotar.originalCreateScore;});
     unavailable='falkvord-lommannsson.musicxml';
     await page.getByRole('link',{name:'Spel notar til Falkvord Lommannsson',exact:true}).click();
     await dialog.locator('[data-note=status]').filter({hasText:'Notane kunne ikkje hentast.'}).waitFor();

@@ -11,7 +11,7 @@ function loadPlayer() {
   return (playerScript ??= new Promise<void>((resolve, reject) => {
     window.danseMelodiar = { root: new URL("/", location.href), groups: [] };
     const script = document.createElement("script");
-    script.src = "/skript/notespelar.js?v=20261202-8";
+    script.src = "/skript/notespelar.js?v=20261202-9";
     script.onload = () => resolve();
     script.onerror = () => {
       playerScript = undefined;
@@ -26,12 +26,16 @@ export default function MelodyPreview({
   tempo,
   beatUnit,
   sourceUrl,
+  optionalPickupDuration,
+  bookSystemStarts,
 }: {
   xml: string;
   title: string;
   tempo: number;
   beatUnit: number;
   sourceUrl: string;
+  optionalPickupDuration: number;
+  bookSystemStarts: number[];
 }) {
   const host = useRef<HTMLDivElement>(null),
     [error, setError] = useState("");
@@ -53,6 +57,8 @@ export default function MelodyPreview({
               beat_unit: beatUnit,
               musicxml: "",
               source_url: sourceUrl,
+              optional_pickup_duration: optionalPickupDuration,
+              book_system_starts: bookSystemStarts,
             },
           ],
         });
@@ -64,10 +70,18 @@ export default function MelodyPreview({
       cancelled = true;
       player?.destroy();
     };
-  }, [xml, title, tempo, beatUnit, sourceUrl]);
+  }, [
+    xml,
+    title,
+    tempo,
+    beatUnit,
+    sourceUrl,
+    optionalPickupDuration,
+    bookSystemStarts,
+  ]);
   return (
     <>
-      <link rel="stylesheet" href="/stilar/notespelar.css?v=20261202-8" />
+      <link rel="stylesheet" href="/stilar/notespelar.css?v=20261202-9" />
       {error && <p role="alert">{error}</p>}
       <div ref={host} className="note-player" />
     </>

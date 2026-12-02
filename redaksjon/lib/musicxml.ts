@@ -38,8 +38,9 @@ export const escapeXml = (value: string) =>
   );
 
 /** Read one vocal melody. Reject unsupported music rather than playing a partial score.
- * Rebuild a small, safe MusicXML document: supplied markup, links and layout attributes
- * never reach the score renderer. Both sound and cursor use this same unfolded score.
+ * Rebuild a small, safe MusicXML document: supplied markup, links and arbitrary layout
+ * attributes never reach the score renderer. Explicit system breaks are preserved.
+ * Both sound and cursor use this same unfolded score.
  */
 export function readMusicXml(
   input: string,
@@ -91,6 +92,7 @@ export function readMusicXml(
     implicit: boolean;
     repeatStart: boolean;
     repeatEnd: number;
+    systemStart: boolean;
   }[] = [];
   for (const measure of measures) {
     const attrs = measure.attributes || {};
@@ -185,6 +187,9 @@ export function readMusicXml(
       implicit: measure["@implicit"] === "yes",
       repeatStart,
       repeatEnd,
+      systemStart: list(measure.print).some(
+        (p) => p["@new-system"] === "yes" || p["@new-page"] === "yes",
+      ),
     });
   }
   // Expand simple repeat sections once. Nested/ambiguous repeats are refused.
@@ -219,6 +224,7 @@ export function readMusicXml(
       start = offset,
       s = m.settings;
     body += `<measure number="${hasPickup ? index : index + 1}" implicit="yes">`;
+    if (m.systemStart && index > 0) body += '<print new-system="yes"/>';
     const attributes: string[] = [];
     if (!previousSettings) attributes.push("<divisions>192</divisions>");
     if (!previousSettings || previousSettings.fifths !== s.fifths)

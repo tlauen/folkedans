@@ -28,7 +28,7 @@
     if (window.folkedansNotar) return Promise.resolve(window.folkedansNotar);
     return (notationLibrary ??= new Promise((resolve, reject) => {
       const script = document.createElement("script");
-      script.src = new URL("skript/notar.js?v=20261202-8", register.root);
+      script.src = new URL("skript/notar.js?v=20261202-9", register.root);
       script.onload = () => resolve(window.folkedansNotar);
       script.onerror = () => {
         notationLibrary = null;
@@ -84,6 +84,9 @@
           <label>Tempo <output data-note="tempo-value">80</output> slag/min
             <input type="range" data-note="tempo" min="40" max="160" step="5" value="80">
           </label>
+          <label class="note-pickup" data-note="pickup-label" hidden>Valfri opptakt
+            <select data-note="pickup" disabled><option value="note">Spel note</option><option value="silence">Stille opptakt</option></select>
+          </label>
           <label class="note-repeat"><input type="checkbox" data-note="repeat"> Gjenta</label>
         </div>
         <section class="note-feedback-summary" data-note="summary" aria-label="Røyster og tempoforslag">
@@ -136,6 +139,7 @@
       );
       c.stop.addEventListener("click", () => this.stop());
       c.variant.addEventListener("change", () => this.load(c.variant.value));
+      c.pickup.addEventListener("change", () => this.changePickup());
       c.tempo.addEventListener("input", () => {
         this.position = this.currentPosition();
         this.tempo = Number(c.tempo.value);
@@ -201,6 +205,8 @@
       c.play.disabled = true;
       c.seek.disabled = true;
       c.variant.value = id;
+      c.pickup.disabled = true;
+      c["pickup-label"].hidden = true;
       c.status.textContent = "Hentar melodien …";
       c["score-status"].textContent = "Hentar notar …";
       c["feedback-status"].textContent = "";
@@ -255,16 +261,36 @@
         if (response && !response.ok)
           throw Error("Notane kunne ikkje hentast.");
         const xml = track.preview_xml || (await response.text());
-        const parsed = lib.readMusicXml(
+        const baseScore = lib.readMusicXml(
           xml,
           version?.tempo || track.tempo,
           track.beat_unit,
         );
-        const song = parsed.song;
         if (token !== this.loadToken) return;
+        this.baseScore = baseScore;
+        const firstMeasure = this.baseScore.song.measures[0];
+        const expectedPickup = track.optional_pickup_duration || 0;
+        // Only the documented optional bar can be muted. Do not guess from an incomplete bar.
+        this.pickupDuration =
+          expectedPickup > 0 &&
+          Math.abs(firstMeasure.duration - expectedPickup) < 1e-6 &&
+          !this.baseScore.song.events.some(
+            (n) =>
+              n.start < expectedPickup &&
+              n.start + n.duration > expectedPickup + 1e-6,
+          )
+            ? expectedPickup
+            : 0;
+        c["pickup-label"].hidden = !this.pickupDuration;
+        const parsed = this.performanceScore(lib);
+        const song = parsed.song;
         this.track = track;
         this.revision = version?.revision || track.revision;
         this.versionHash = version?.content_hash || track.content_hash;
+        this.bookSystemStarts =
+          this.group.preview || this.versionHash === track.content_hash
+            ? track.book_system_starts || []
+            : [];
         if (!this.group.preview) this.loadSummary(token);
         if (this.downloadUrl) URL.revokeObjectURL(this.downloadUrl);
         this.downloadUrl = track.preview_xml
@@ -282,6 +308,7 @@
           scoreHost,
           parsed.xml,
           register.root,
+          { bookSystemStarts: this.bookSystemStarts },
         );
         if (token !== this.loadToken) {
           score.destroy();
@@ -296,6 +323,7 @@
         c.seek.max = song.duration;
         c.seek.disabled = false;
         c.play.disabled = false;
+        c.pickup.disabled = !this.pickupDuration;
         c.status.textContent = "Klar til avspeling.";
         this.paint();
       } catch (error) {
@@ -304,6 +332,58 @@
             error.message + " Prøv igjen ved å opne spelaren på nytt.";
           c["score-status"].textContent = "";
         }
+      }
+    }
+
+    performanceScore(lib) {
+      return this.pickupDuration && this.controls.pickup.value === "silence"
+        ? lib.readMusicXml(
+            lib.withSilentPickup(this.baseScore.xml),
+            this.baseScore.song.tempo,
+            this.baseScore.song.beat_unit,
+          )
+        : this.baseScore;
+    }
+
+    async changePickup() {
+      if (!this.baseScore || !this.pickupDuration) return;
+      const c = this.controls,
+        token = this.loadToken,
+        wasPlaying = this.playing;
+      this.pause();
+      const resumeToken = this.playToken;
+      c.play.disabled = true;
+      c.pickup.disabled = true;
+      c.status.textContent = "Oppdaterer opptakta …";
+      try {
+        const lib = await notation(),
+          parsed = this.performanceScore(lib);
+        if (token !== this.loadToken) return;
+        this.score?.destroy();
+        this.score = null;
+        const host = document.createElement("div");
+        c.notation.replaceChildren(host);
+        const score = await lib.createScore(host, parsed.xml, register.root, {
+          bookSystemStarts: this.bookSystemStarts,
+        });
+        if (token !== this.loadToken) {
+          score.destroy();
+          return;
+        }
+        this.score = score;
+        this.song = parsed.song;
+        c.play.disabled = false;
+        c.pickup.disabled = false;
+        this.paint();
+        if (wasPlaying && this.playToken === resumeToken) await this.play();
+        else
+          c.status.textContent = this.position
+            ? "På pause."
+            : "Klar til avspeling.";
+      } catch (error) {
+        if (token !== this.loadToken) return;
+        c.pickup.disabled = false;
+        c.status.textContent = error.message + " Prøv å velje opptakt på nytt.";
       }
     }
 

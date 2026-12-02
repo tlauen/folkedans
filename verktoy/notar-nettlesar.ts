@@ -20,12 +20,29 @@ function loadLibrary(root: URL) {
     document.head.append(script);
   }));
 }
-async function createScore(element: HTMLElement, xml: string, root: URL) {
+// This only changes the local performance, after the player has verified the optional pickup.
+function withSilentPickup(xml: string) {
+  const document = new DOMParser().parseFromString(xml, "application/xml");
+  const first = document.getElementsByTagName("measure")[0];
+  for (const note of Array.from(first.getElementsByTagName("note"))) {
+    const pitch = note.getElementsByTagName("pitch")[0];
+    if (pitch) note.replaceChild(document.createElement("rest"), pitch);
+  }
+  return new XMLSerializer().serializeToString(document);
+}
+async function createScore(
+  element: HTMLElement,
+  xml: string,
+  root: URL,
+  options: { bookSystemStarts?: number[] } = {},
+) {
   await loadLibrary(root);
   const osmd = new window.opensheetmusicdisplay.OpenSheetMusicDisplay(element, {
     backend: "svg",
     autoResize: false,
     autoBeam: true,
+    newSystemFromXML: true,
+    newSystemFromNewPageInXML: true,
     drawingParameters: "compacttight",
     drawTitle: false,
     drawSubtitle: false,
@@ -36,6 +53,21 @@ async function createScore(element: HTMLElement, xml: string, root: URL) {
     cursorsOptions: [{ type: 1, color: "#197348", alpha: 0.85, follow: false }],
   });
   osmd.setLogLevel("error");
+  // Book breaks belong to the checked source layout, not to the public melody revision.
+  // Editors' own MusicXML breaks are preserved by readMusicXml when a score is replaced.
+  if (options.bookSystemStarts?.length) {
+    const document = new DOMParser().parseFromString(xml, "application/xml");
+    const starts = new Set(options.bookSystemStarts.map(String));
+    for (const measure of Array.from(
+      document.getElementsByTagName("measure"),
+    )) {
+      if (!starts.has(measure.getAttribute("number") || "")) continue;
+      const print = document.createElement("print");
+      print.setAttribute("new-system", "yes");
+      measure.insertBefore(print, measure.firstChild);
+    }
+    xml = new XMLSerializer().serializeToString(document);
+  }
   await osmd.load(xml);
   osmd.zoom = 0.85;
   osmd.EngravingRules.MinimumDistanceBetweenSystems = 2;
@@ -123,4 +155,4 @@ async function createScore(element: HTMLElement, xml: string, root: URL) {
     },
   };
 }
-window.folkedansNotar = { readMusicXml, createScore };
+window.folkedansNotar = { readMusicXml, withSilentPickup, createScore };

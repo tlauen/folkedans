@@ -88,3 +88,19 @@ nettet brukar han den eksisterande redaksjonsappen. `window.DANSEMELODI_API`
 kan setjast før spelarskriptet for eit eige testmiljø. Dersom tenesta ikkje
 svarar, kan grunnfila framleis spelast. Ei tilbakemelding er først send når
 tenaren har stadfesta lagring; ei utilgjengeleg teneste gir feilmelding.
+
+## Valfri opptakt og linjeskift i boka
+
+For dei seks dokumenterte valfrie opptaktene kan lyttaren velje «Spel note»
+eller «Stille opptakt». Det stille valet lagar ein pause med same lengd,
+og endrar verken innkomsten til første heile takt eller den lagra notefila.
+Obligatoriske opptakter får ikkje dette valet. Dersom ei erstatningsfil har
+fjerna opptakta eller bunde henne saman med neste takt, blir valet skjult.
+
+`book_system_starts` er dokumenterte taktnummer der ei ny noterekkje startar
+i boka. Falkvord har `[4, 8]`. Visingsmetadata blir lagra separat frå
+melodiversjonen, slik at eit linjeskift ikkje opprettar ein ny melodi eller
+flyttar røyster. Metadataa gjeld berre den kjende grunnavskrifta. Erstatningsfiler
+kan ha eigne MusicXML-linjeskift (`print new-system` eller `new-page`); desse
+blir bevarte i den trygge XML-lesaren. På smale skjermar kan teiknaren lage
+ekstra linjebrot for å unngå indre rullefelt og uleseleg små notar.

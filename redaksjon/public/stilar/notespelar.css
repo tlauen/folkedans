@@ -309,3 +309,10 @@ table.dataTable .brigde-kolonne {
     margin: 0.25rem 0 0;
   }
 }
+
+.note-player label[hidden] {
+  display: none;
+}
+.note-controls > .note-pickup {
+  flex: 0 1 180px;
+}

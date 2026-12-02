@@ -203,10 +203,10 @@ def document(title, content, depth):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{escape(title)} – folkedans.net</title>
   <link rel="stylesheet" href="{prefix}stilar/hovud.css?v=20261130-uu1">
-  <link rel="stylesheet" href="{prefix}stilar/notespelar.css?v=20261202-8">
-  <script src="{prefix}skript/kjelder/melodiar.js?v=20261202-8" defer></script>
+  <link rel="stylesheet" href="{prefix}stilar/notespelar.css?v=20261202-9">
+  <script src="{prefix}skript/kjelder/melodiar.js?v=20261202-9" defer></script>
   <script src="{prefix}skript/melodi-register.js?v=1" defer></script>
-  <script src="{prefix}skript/notespelar.js?v=20261202-8" defer></script>
+  <script src="{prefix}skript/notespelar.js?v=20261202-9" defer></script>
 </head>
 <body>
   <!-- felles-topp:start -->
@@ -244,12 +244,17 @@ def build(root=ROOT):
         for track in selected:
             claimed.add(track['id'])
             playback = timeline(track)
+            pickup_duration = sum(float(note[1]) for note in track.get('optional_pickup', []))
+            book_system_starts = track.get('book_system_starts', [])
+            if any(not isinstance(n, int) or not 2 <= n <= len(track['measures']) for n in book_system_starts):
+                raise ValueError(f"Ugyldig linjeskift i boknotane: {track['id']}")
             xml = musicxml(track)
             content_hash = hashlib.sha256(xml.encode()).hexdigest()
             revision = 'base-' + content_hash
             (data_dir / f"{track['id']}.musicxml").write_text(xml)
             editorial_tracks.append(dict(id=track['id'], title=track['title'], variant=track.get('variant', ''),
                 group_id=group['id'], tempo=track['tempo'], beat_unit=track['beat_unit'],
+                optional_pickup_duration=pickup_duration, book_system_starts=book_system_starts,
                 revision=revision, content_hash=content_hash, xml=xml,
                 source_url=f"https://www.nb.no/items/{source['book']['nb_id']}?page={track['source_pages'][0]}"))
             filename = f"melodi/data/{track['id']}.json"
@@ -259,6 +264,7 @@ def build(root=ROOT):
             if track.get('play_order'):
                 comment += (' ' if comment else '') + 'Repetisjonane i notane er med.'
             item['tracks'].append(dict(id=track['id'], tempo=track['tempo'], beat_unit=track['beat_unit'], revision=revision, content_hash=content_hash, variant=track.get('variant', ''), file=filename,
+                optional_pickup_duration=pickup_duration, book_system_starts=book_system_starts,
                 score_images=track.get('score_images', []), musicxml=f"melodi/data/{track['id']}.musicxml",
                 source_pages=pages, source_url=f"https://www.nb.no/items/{source['book']['nb_id']}?page={pages[0]}", comment=comment))
         catalog.append(item)

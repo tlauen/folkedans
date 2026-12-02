@@ -119,3 +119,22 @@ test("Feilmelding krev kommentar, versjonsidentitet og gyldig tempo", () => {
       .success,
   );
 });
+
+test("MusicXML-linjeskift blir bevarte utan å endre avspelinga eller hente layoutressursar", () => {
+  const input = falk.xml
+    .replace(
+      '<measure number="4" implicit="yes">',
+      '<measure number="4" implicit="yes"><print new-system="yes" staff-spacing="999"/>',
+    )
+    .replace(
+      '<measure number="8" implicit="yes">',
+      '<measure number="8" implicit="yes"><print new-page="yes"/>',
+    );
+  const parsed = readMusicXml(input);
+  assert.equal(
+    (parsed.xml.match(/<print new-system="yes"\/>/g) || []).length,
+    2,
+  );
+  assert.equal(parsed.xml.includes("staff-spacing"), false);
+  assert.deepEqual(parsed.song, readMusicXml(falk.xml).song);
+});

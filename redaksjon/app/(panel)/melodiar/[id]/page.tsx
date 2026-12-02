@@ -103,6 +103,12 @@ export default async function MelodyPage({
           tempo={track.tempo}
           beatUnit={track.beat_unit}
           sourceUrl={base.source_url}
+          optionalPickupDuration={base.optional_pickup_duration}
+          bookSystemStarts={
+            selected.content_hash === base.content_hash
+              ? base.book_system_starts
+              : []
+          }
         />
         {canEdit && selected.id !== track.active_revision && (
           <form action={approveMusicXml} className="editor-form">

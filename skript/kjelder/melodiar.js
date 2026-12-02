@@ -18,6 +18,11 @@ window.DANSEMELODIAR = [
         "content_hash": "518ce5e1f0ecac3a4984c0926e76d03d0097fb786826bb5bd75fc4a14778dfe6",
         "variant": "",
         "file": "melodi/data/falkvord-lommannsson.json",
+        "optional_pickup_duration": 0.5,
+        "book_system_starts": [
+          4,
+          8
+        ],
         "score_images": [
           "melodi/notar/falkvord-lommannsson.jpg"
         ],
@@ -48,6 +53,8 @@ window.DANSEMELODIAR = [
         "content_hash": "2a900472249ee5b09011807c10fef1364f0dce74adcca3832e37166d24bd6895",
         "variant": "",
         "file": "melodi/data/villemann-og-magnill.json",
+        "optional_pickup_duration": 1.0,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/villemann-og-magnill.musicxml",
         "source_pages": [
@@ -76,6 +83,8 @@ window.DANSEMELODIAR = [
         "content_hash": "45c6ddd06133a001e69f63aec475bb8cde484665f0c865b95f2ecb57eb2d5193",
         "variant": "Tone I",
         "file": "melodi/data/horpa-tone-1.json",
+        "optional_pickup_duration": 0.25,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/horpa-tone-1.musicxml",
         "source_pages": [
@@ -92,6 +101,8 @@ window.DANSEMELODIAR = [
         "content_hash": "a54e1b0414505a8b88f68bf5802456eac08effc2c5bf79759f23f86da4dec11e",
         "variant": "Tone II",
         "file": "melodi/data/horpa-tone-2.json",
+        "optional_pickup_duration": 0.5,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/horpa-tone-2.musicxml",
         "source_pages": [
@@ -120,6 +131,8 @@ window.DANSEMELODIAR = [
         "content_hash": "acf78181e91772a3cd20682b0687a40266c35b83ff0149d6e10f571831435d03",
         "variant": "",
         "file": "melodi/data/liti-kjersti.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/liti-kjersti.musicxml",
         "source_pages": [
@@ -148,6 +161,8 @@ window.DANSEMELODIAR = [
         "content_hash": "97c0aba8a101109ed4f33aa1c952d6a93a5ead3fabaf6f50ba2ee43fd9befc85",
         "variant": "",
         "file": "melodi/data/tre-sma-moyar.json",
+        "optional_pickup_duration": 1.0,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/tre-sma-moyar.musicxml",
         "source_pages": [
@@ -176,6 +191,8 @@ window.DANSEMELODIAR = [
         "content_hash": "01edb3994d46cec42f27b3e3966c8bce90a6ce6eca0ac3f57537f88be6d9900e",
         "variant": "",
         "file": "melodi/data/herre-per-i-rikje.json",
+        "optional_pickup_duration": 0.5,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/herre-per-i-rikje.musicxml",
         "source_pages": [
@@ -204,6 +221,8 @@ window.DANSEMELODIAR = [
         "content_hash": "060466d1033f1f129b6ad1bee25869f11e794ebccaeff0da3d23f14adfb9607f",
         "variant": "",
         "file": "melodi/data/inga-litimor.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/inga-litimor.musicxml",
         "source_pages": [
@@ -232,6 +251,8 @@ window.DANSEMELODIAR = [
         "content_hash": "cdd98ad5e434d79f16ac4ac38cfc1b18f18f21b0a9c9772644bad8a01fe12094",
         "variant": "",
         "file": "melodi/data/dvergemoy.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/dvergemoy.musicxml",
         "source_pages": [
@@ -262,6 +283,8 @@ window.DANSEMELODIAR = [
         "content_hash": "fa9ee0ee043cf43c945e23bb8e84b3fcf23aa0a7912728ec37730583ea86e200",
         "variant": "",
         "file": "melodi/data/nordlandsvise.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/nordlandsvise.musicxml",
         "source_pages": [
@@ -290,6 +313,8 @@ window.DANSEMELODIAR = [
         "content_hash": "3809bd66609729433ce9e1322450b64a5db52f5406da1f983fbb328fca52a9e1",
         "variant": "Dansemåte I",
         "file": "melodi/data/krakevisa-i.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/krakevisa-i.musicxml",
         "source_pages": [
@@ -306,6 +331,8 @@ window.DANSEMELODIAR = [
         "content_hash": "0cbd17d1ccbaddf0258d7456e3e6222bd5a4499d49b5d933c5eb066a66097904",
         "variant": "Dansemåte II",
         "file": "melodi/data/krakevisa-ii.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/krakevisa-ii.musicxml",
         "source_pages": [
@@ -334,6 +361,8 @@ window.DANSEMELODIAR = [
         "content_hash": "24a3cfe93fc48d90a8b448444e64fe4b2e819a6b554191284d23d5be60cb3fd2",
         "variant": "Dansemåte I",
         "file": "melodi/data/per-spelmann-i.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/per-spelmann-i.musicxml",
         "source_pages": [
@@ -350,6 +379,8 @@ window.DANSEMELODIAR = [
         "content_hash": "ff121d4132434c3bccaab9413833e859bb034b59130b0087847f456010126e72",
         "variant": "Dansemåte II",
         "file": "melodi/data/per-spelmann-ii.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/per-spelmann-ii.musicxml",
         "source_pages": [
@@ -378,6 +409,8 @@ window.DANSEMELODIAR = [
         "content_hash": "a8b5099cfde042f3036194631e01e7afe51c45a29ef6e8419c555ae6023ec323",
         "variant": "",
         "file": "melodi/data/lavgrisen.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/lavgrisen.musicxml",
         "source_pages": [
@@ -406,6 +439,8 @@ window.DANSEMELODIAR = [
         "content_hash": "ca5b0e8e0579e255275be8215aec30028c2abfc848c343277a72bf25d30106d3",
         "variant": "",
         "file": "melodi/data/katta-rodd.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/katta-rodd.musicxml",
         "source_pages": [
@@ -434,6 +469,8 @@ window.DANSEMELODIAR = [
         "content_hash": "a786a3363121abcf46fb445e04b25a3bcb9053a9f8c17b784bbf8f263ad95856",
         "variant": "",
         "file": "melodi/data/bind-deg-ein-blomekrans.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/bind-deg-ein-blomekrans.musicxml",
         "source_pages": [
@@ -462,6 +499,8 @@ window.DANSEMELODIAR = [
         "content_hash": "62884a218eb9f432b3aac1cf65e50bccbccf59a27ea4502e0a0b8aa9d2118074",
         "variant": "Tone I",
         "file": "melodi/data/ormen-lange-i.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/ormen-lange-i.musicxml",
         "source_pages": [
@@ -478,6 +517,8 @@ window.DANSEMELODIAR = [
         "content_hash": "c6cc44e1ce00e12d21d3109cd72ec13fce16de64da45175aab3f3acdd70dc8de",
         "variant": "Tone II",
         "file": "melodi/data/ormen-lange-ii.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/ormen-lange-ii.musicxml",
         "source_pages": [
@@ -506,6 +547,8 @@ window.DANSEMELODIAR = [
         "content_hash": "1839f2425a8e4acd4064944117f877f5106897b4fef3b3097280d3f32eabcd84",
         "variant": "",
         "file": "melodi/data/gamle-grendi.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/gamle-grendi.musicxml",
         "source_pages": [
@@ -534,6 +577,8 @@ window.DANSEMELODIAR = [
         "content_hash": "62f51565614ece47b617a8a53262435cae0b3696b2deb7e82b83e8680c639ddd",
         "variant": "",
         "file": "melodi/data/ung-aslaug.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/ung-aslaug.musicxml",
         "source_pages": [
@@ -562,6 +607,8 @@ window.DANSEMELODIAR = [
         "content_hash": "c739b0642f351dd319630dda309ab7ddc5cbbac84deb8069ba75f5ec7a278a66",
         "variant": "",
         "file": "melodi/data/varde.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/varde.musicxml",
         "source_pages": [
@@ -590,6 +637,8 @@ window.DANSEMELODIAR = [
         "content_hash": "fa69a7164559d3cac16eb7f769a6e1b7728c439a91d4c4febd3859e99dd1676a",
         "variant": "",
         "file": "melodi/data/lerka.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/lerka.musicxml",
         "source_pages": [
@@ -618,6 +667,8 @@ window.DANSEMELODIAR = [
         "content_hash": "d65fc1683dcd373ceb6277822dcfe51226b30fc88363cae1ceaa179d20a6a6bf",
         "variant": "",
         "file": "melodi/data/forste-tur.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [],
         "score_images": [],
         "musicxml": "melodi/data/forste-tur.musicxml",
         "source_pages": [
