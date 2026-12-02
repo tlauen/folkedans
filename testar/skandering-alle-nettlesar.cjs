@@ -20,12 +20,25 @@ const assert=require('node:assert/strict');
   const page=await browser.newPage({viewport:{width:1300,height:1000}}),errors=[],writes=[];
   page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(r.method()==='POST'&&r.url().includes('/api/melodies/'))writes.push(r.url());});
   await page.route('**/gateway.umami.is/**',r=>r.abort());
+  let settingsState='approved';
+  const usesLiveSettings=Boolean(process.env.FOLKEDANS_BASE_URL);
+  if(!usesLiveSettings)await page.route('**/api/melodies/*',route=>{
+   const tempo=slug==='falkvord-lommannsson'?65:95;
+   const beat_unit=slug==='falkvord-lommannsson'?1.5:1;
+   return route.fulfill({status:settingsState==='unavailable'?503:200,contentType:'application/json',
+    headers:{'access-control-allow-origin':'*'},body:JSON.stringify({tempo:settingsState==='changed'?70:settingsState==='invalid'?0:tempo,beat_unit})});
+  });
   await page.addInitScript(()=>{window.played=[];const f=AudioContext.prototype.createBufferSource;AudioContext.prototype.createBufferSource=function(){const s=f.call(this),start=s.start.bind(s);s.start=(...a)=>{window.played.push({start:a[0],rate:s.playbackRate.value});return start(...a)};return s}});
   await page.goto(`${base}/melodi/${slug}/heile-songen/`);
   await page.waitForFunction(()=>document.getElementById('scan-player')?.dataset.ready==='true');
   const data=await page.evaluate(async()=>await(await fetch(new URL('vers.json?v=20261202-14',location.href))).json());
   assert.equal(data.karaoke.verses.length,count);assert.equal(await page.locator('.scan-verse').count(),count);assert.equal(await page.locator('[data-note=seek]').getAttribute('max'),String(duration));
   assert.equal(await page.locator('[data-note=variant]').isVisible(),false);
+  const expectedSettings=usesLiveSettings
+   ?await(await page.request.get('https://folkedans-redaksjon.vercel.app/api/melodies/'+data.tracks[0].id)).json()
+   :{tempo:slug==='falkvord-lommannsson'?65:95,beat_unit:slug==='falkvord-lommannsson'?1.5:1};
+  assert.equal(await page.locator('[data-note=tempo]').inputValue(),String(expectedSettings.tempo));
+  assert.equal(await page.evaluate(()=>window.scanPlayer.song.beat_unit),expectedSettings.beat_unit);
   for(const verse of data.karaoke.verses){
    const tokens=verse.lines.flatMap(l=>l.tokens).filter(t=>t.kind==='syllable');
    for(const t of [tokens[0],tokens.at(-1)]){
@@ -50,6 +63,9 @@ const assert=require('node:assert/strict');
   await page.getByRole('button',{name:'Spel heile songen',exact:true}).click();
   await page.getByRole('button',{name:'Pause',exact:true}).waitFor();
   assert.equal(await page.evaluate(()=>window.played.length),data.karaoke.events.filter(e=>e.midi!==null&&!e.optional_pickup).length);
+  const audible=data.karaoke.events.filter(e=>e.midi!==null&&!e.optional_pickup);
+  const gap=await page.evaluate(()=>window.played[1].start-window.played[0].start);
+  assert.ok(Math.abs(gap-(audible[1].start-audible[0].start)*60/(expectedSettings.tempo*expectedSettings.beat_unit))<1e-5,'Editorial tempo governs the actual audio clock');
   await page.getByRole('button',{name:'Stopp',exact:true}).click();
   await page.locator('[data-note=pickup]').selectOption('note');
   await page.waitForFunction(()=>!document.querySelector('[data-note=pickup]').disabled);
@@ -73,6 +89,15 @@ const assert=require('node:assert/strict');
   const accessibility=await page.evaluate(async()=>(await axe.run(document.querySelector('main'))).violations.filter(v=>['critical','serious'].includes(v.impact)).map(v=>v.id));
   assert.deepEqual(accessibility,[],slug+' accessibility');
   assert.deepEqual(errors,[]);assert.deepEqual(writes,[]);
+
+  if(!usesLiveSettings&&slug==='falkvord-lommannsson'){
+   for(const [state,tempo] of [['changed',70],['unavailable',80],['invalid',80]]){
+    settingsState=state;await page.reload();
+    await page.waitForFunction(()=>document.getElementById('scan-player')?.dataset.ready==='true');
+    assert.equal(await page.locator('[data-note=tempo]').inputValue(),String(tempo),state);
+    assert.equal(await page.evaluate(()=>window.scanPlayer.song.tempo),tempo,state);
+   }
+  }
   console.log('OK',slug,count,'vers',duration,'firedelar, piano, markør, opptakter, versstart, kjeldebilete og mobil');await page.close();
  }
  }finally{await browser.close();if(server.listening)await new Promise(r=>server.close(r))}

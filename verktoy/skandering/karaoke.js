@@ -5,6 +5,26 @@
     const response = await fetch(new URL('vers.json?v=20261202-14', location.href));
     if (!response.ok) throw Error('Songen kunne ikkje hentast.');
     const data = await response.json();
+    // Rhythm and pitches come from the checked scansion; playback settings are editorial.
+    const primary = data.tracks[0];
+    const local = ['localhost', '127.0.0.1'].includes(location.hostname);
+    const apiRoot = window.DANSEMELODI_API || (local
+      ? 'http://127.0.0.1:3000/api/melodies/'
+      : 'https://folkedans-redaksjon.vercel.app/api/melodies/');
+    try {
+      const settingsResponse = await fetch(new URL(primary.id, apiRoot), {
+        signal: AbortSignal.timeout(2500), cache: 'no-store', credentials: 'omit',
+      });
+      if (settingsResponse.ok) {
+        const settings = await settingsResponse.json();
+        if (Number.isInteger(settings.tempo) && settings.tempo >= 40 && settings.tempo <= 160
+            && [1, 1.5, 3].includes(settings.beat_unit)) {
+          primary.tempo = settings.tempo;
+          primary.beat_unit = settings.beat_unit;
+        }
+      }
+    } catch {} // Keep the checked playback settings when the editorial service is unavailable.
+
     const verses = data.karaoke.verses;
     const host = document.getElementById('scan-player');
     const lyrics = document.getElementById('scan-lyrics');

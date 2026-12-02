@@ -98,7 +98,8 @@ const root=path.resolve(__dirname,'..');
     await page.getByRole('button',{name:'Pause',exact:true}).click();
     await page.locator('#vers-9').scrollIntoViewIfNeeded();
     await page.screenshot({path:'/tmp/folkedans-karaoke-mobil.png'});
-    assert.deepEqual(api,[]);
+    assert.equal(api.length,1);
+    assert.ok(api[0].endsWith('/api/melodies/falkvord-lommannsson'));
     assert.deepEqual(errors,[]);
     console.log('OK: førsteversnotar, ni vers med skandering, heile visa i eitt strekk, stavingstiming, melismar, pause/stopp, spoling, versstart, opptakter og mobil.');
   } finally {await browser.close();}

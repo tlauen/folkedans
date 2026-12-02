@@ -7,7 +7,8 @@ og pianolyden som nettsida. Notane til første vers står øvst, og alle
 versa med skandering står etter kvarandre. «Spel heile songen» spelar alle
 versa med omkvede og markerer gjeldande staving. MusicXML-nedlastinga gjeld
 første vers.
-Han går ikkje gjennom melodi-API-en og sender ikkje røyster eller rettingar.
+Tempo og slageining blir henta frå melodi-API-en. Visinga sender ikkje røyster
+eller rettingar.
 Skanderingsavskriftene er eigne, kontrollerte avspelingar. Opplasta MusicXML
 og redaksjonelle val i den vanlege førsteversspelaren blir ikkje overskrivne.
 
@@ -95,7 +96,7 @@ bindebogar over taktstrekar og bokas linjebrot.
 
 Horpa brukar tone II i vers 20–22, 25–27 og 33, og tone I i dei andre versa.
 Dette følgjer både forklaringa på side 82 og dei uttrykkelege overskriftene
-på side 85–86. Skifta skjer på same avspelingsklokke; tempoeininga er ein
+på side 85–86. Skifta skjer på same avspelingsklokke; i grunnavskrifta er tempoeininga ein
 firedel for begge melodiane. Dei to notereferansane blir viste kvar for seg.
 
 Karaokevisinga er tilgjengeleg frå songens eiga side og frå pop-up-spelaren.
@@ -107,3 +108,9 @@ I Villemann er `body` takt 1, takt 2 før omkvedet, opptakt til andre
 verselinje, takt 5 og takt 6 før siste omkvede. I Horpa er det første
 verselinje, opptakt til andre verselinje og andre verselinje. Tom opptakt
 er pause; ho blir ikkje fylt med ein ny teksttone.
+
+Standardtempo og slageining blir henta frå melodi-API-en for den første
+melodien i songen ved kvar opning, med same adresse og tidsgrense som den
+vanlege spelaren. Desse innstillingane styrer den felles avspelingsklokka
+også etter opptaktsendring. Dersom API-en er utilgjengeleg eller gir ugyldige
+innstillingar, brukar spelaren dei kontrollerte verdiane i avskrifta.
