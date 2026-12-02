@@ -75,7 +75,15 @@ export type Proposal = {
   reviewer_id: string | null;
   created_at: string;
 };
-export const recordFeedbackIssues = ["title", "tsb", "both"] as const;
+export const recordFeedbackIssues = [
+  "title",
+  "tsb",
+  "both",
+  "person",
+  "source",
+  "place",
+  "other",
+] as const;
 export type RecordFeedbackIssue = (typeof recordFeedbackIssues)[number];
 export const recordFeedbackStatuses = [
   "new",
@@ -119,7 +127,7 @@ export const recordFeedbackInput = z.object({
   reason: z
     .string()
     .trim()
-    .min(10, "Forklar kva du meiner er feil, med minst ti teikn.")
+    .min(10, "Forklar bidraget eller tilbakemeldinga med minst ti teikn.")
     .max(10000),
   evidence: z.string().trim().max(10000),
   contact_name: z.string().trim().max(150),

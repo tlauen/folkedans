@@ -20,11 +20,12 @@ class PagesFeedbackLinkTests(unittest.TestCase):
             'Føreslå ei endring</a><span>Hjelp oss.</span></p>'
         )
         updated = feedback_link(source, '/ballade/ei_ballade/oppskrift2/')
-        self.assertIn('Meld feil på tittel eller TSB', updated)
-        href = updated.split('Meld feil på tittel eller TSB')[0].rsplit('href="', 1)[1]
+        self.assertIn('Send bidrag eller tilbakemelding', updated)
+        href = updated.split('Send bidrag eller tilbakemelding')[0].rsplit('href="', 1)[1]
         query = parse_qs(urlsplit(unescape(href.rstrip('">'))).query)
         self.assertEqual(query['oppskrift'], ['/ballade/ei_ballade/oppskrift2/'])
-        self.assertEqual(query['tilbakemelding'], ['1'])
+        self.assertNotIn('tilbakemelding', query)
+        self.assertEqual(updated.count('ballade-bidra-knapp'), 1)
         self.assertEqual(feedback_link(updated, '/ballade/ei_ballade/oppskrift2/'), updated)
 
     def test_staging_adds_link_to_existing_recipe_pages(self):
@@ -43,7 +44,7 @@ class PagesFeedbackLinkTests(unittest.TestCase):
                 "oppskrift=%2Fballade%2Fei_ballade%2Foppskrift2%2F",
                 updated,
             )
-            self.assertIn("tilbakemelding=1", updated)
+            self.assertNotIn("tilbakemelding=1", updated)
 
     def test_staging_warns_and_skips_missing_public_directories(self):
         with tempfile.TemporaryDirectory() as temporary:

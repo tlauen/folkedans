@@ -29,6 +29,10 @@ const feedbackIssueNames: Record<RecordFeedbackIssue, string> = {
   title: "Balladetittelen",
   tsb: "TSB-nummeret",
   both: "Både balladetittelen og TSB-nummeret",
+  person: "Personopplysningar",
+  source: "Kjeldeopplysningar",
+  place: "Stadopplysningar",
+  other: "Andre bidrag eller tilbakemeldingar",
 };
 export default function ProposalForm({
   entity,
@@ -64,7 +68,7 @@ export default function ProposalForm({
     [name, setName] = useState(""),
     [email, setEmail] = useState(""),
     [credit, setCredit] = useState(false),
-    [issue, setIssue] = useState<RecordFeedbackIssue>("title"),
+    [issue, setIssue] = useState<RecordFeedbackIssue>("other"),
     [submitted, setSubmitted] = useState(false);
   async function search(q: string) {
     try {
@@ -159,7 +163,7 @@ export default function ProposalForm({
         <h2>Takk for meldinga</h2>
         <p>Redaksjonen går gjennom tilbakemeldinga di.</p>
         <p>
-          Meldt som feil på {feedbackIssueNames[issue].toLowerCase()} for BIN{" "}
+          Meldinga gjeld {feedbackIssueNames[issue].toLowerCase()} for BIN{" "}
           {recordFeedback.bin} · TSB {recordFeedback.tsb}.
         </p>
       </section>
@@ -181,7 +185,7 @@ export default function ProposalForm({
         {recordFeedback ? (
           <>
             <fieldset>
-              <legend>Kva meiner du er feil?</legend>
+              <legend>Kva gjeld bidraget?</legend>
               <p>
                 {recordFeedback.title}
                 {recordFeedback.bin && <> · BIN {recordFeedback.bin}</>} · TSB{" "}
@@ -210,7 +214,8 @@ export default function ProposalForm({
               <label>
                 Forklaring
                 <span className="hint">
-                  Skriv kva som bør rettast og kva du meiner er rett.
+                  Skriv kva du vil bidra med, kva som bør rettast, eller kva du
+                  vil gi tilbakemelding om.
                 </span>
                 <textarea
                   required={step === 1}
@@ -493,7 +498,7 @@ export default function ProposalForm({
                 {recordFeedback.title} · BIN {recordFeedback.bin} · TSB{" "}
                 {recordFeedback.tsb}
               </dd>
-              <dt>Feil gjeld</dt>
+              <dt>Bidraget gjeld</dt>
               <dd>{feedbackIssueNames[issue]}</dd>
               <dt>Forklaring</dt>
               <dd className="preserve">{reason}</dd>

@@ -67,6 +67,12 @@ test("arkivtilbakemelding krev gyldig oppskriftstype og ei forklaring", () => {
     contact_email: "",
   };
   assert.equal(recordFeedbackInput.safeParse(feedback).success, true);
+  for (const issue of ["person", "source", "place", "other"]) {
+    assert.equal(
+      recordFeedbackInput.safeParse({ ...feedback, issue }).success,
+      true,
+    );
+  }
   assert.equal(
     recordFeedbackInput.safeParse({ ...feedback, issue: "text" }).success,
     false,

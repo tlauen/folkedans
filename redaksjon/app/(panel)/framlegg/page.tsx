@@ -37,6 +37,10 @@ export default async function Cases({
     title: "Feil på balladetittel",
     tsb: "Feil på TSB-nummer",
     both: "Feil på tittel og TSB-nummer",
+    person: "Personopplysningar",
+    source: "Kjeldeopplysningar",
+    place: "Stadopplysningar",
+    other: "Andre bidrag eller tilbakemeldingar",
   };
   const feedback = kind
     ? []
@@ -47,8 +51,7 @@ export default async function Cases({
     <>
       <PageTitle title="Framlegg til vurdering">
         <p>
-          Endringsframlegg og meldingar om moglege feil i balladetitlar og
-          TSB-nummer.
+          Bidrag, endringsframlegg, feilmeldingar og tilbakemeldingar.
         </p>
       </PageTitle>
       <Messages error={q.feil} />
@@ -102,7 +105,7 @@ export default async function Cases({
       )}
       {!kind && (
         <section aria-labelledby="arkivmeldingar">
-          <h2 id="arkivmeldingar">Meldingar om tittel og TSB</h2>
+          <h2 id="arkivmeldingar">Bidrag og tilbakemeldingar om oppskrifter</h2>
           {feedback.length ? (
             feedback.map((item) => (
               <article className="card" key={item.id}>

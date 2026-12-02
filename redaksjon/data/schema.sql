@@ -88,7 +88,7 @@ CREATE TABLE IF NOT EXISTS record_feedback (
  record_url text NOT NULL,
  record_bin text NOT NULL DEFAULT '',
  record_tsb text NOT NULL,
- issue text NOT NULL CHECK(issue IN ('title','tsb','both')),
+ issue text NOT NULL CHECK(issue IN ('title','tsb','both','person','source','place','other')),
  reason text NOT NULL,
  evidence text NOT NULL DEFAULT '',
  contact_name text NOT NULL DEFAULT '',
@@ -98,6 +98,9 @@ CREATE TABLE IF NOT EXISTS record_feedback (
  created_at timestamptz NOT NULL DEFAULT now(),
  updated_at timestamptz NOT NULL DEFAULT now()
 );
+ALTER TABLE record_feedback DROP CONSTRAINT IF EXISTS record_feedback_issue_check;
+ALTER TABLE record_feedback ADD CONSTRAINT record_feedback_issue_check
+ CHECK(issue IN ('title','tsb','both','person','source','place','other'));
 ALTER TABLE record_feedback DROP CONSTRAINT IF EXISTS record_feedback_status_check;
 ALTER TABLE record_feedback ADD CONSTRAINT record_feedback_status_check
  CHECK(status IN ('new','reviewing','resolved','rejected','closed'));

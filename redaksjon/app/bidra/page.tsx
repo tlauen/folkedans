@@ -8,7 +8,7 @@ import {
   entityLinks,
   contributionRecord,
 } from "@/lib/store";
-import { kinds, kindNames, roleNames, type Kind } from "@/lib/domain";
+import { kinds, kindNames, type Kind } from "@/lib/domain";
 import { PageTitle, Footer } from "@/app/components";
 import ProposalForm from "@/app/proposal-form";
 export const dynamic = "force-dynamic";
@@ -29,7 +29,6 @@ export default async function Page({
   const ready = configured();
   const record =
     p.oppskrift && ready ? await contributionRecord(p.oppskrift) : null;
-  const recordFeedback = p.tilbakemelding === "1";
   if (p.oppskrift && ready && !record) notFound();
   const entity = p.id
     ? ready
@@ -46,24 +45,12 @@ export default async function Page({
         <Link href="https://folkedans.net/ballade/">← Balladearkivet</Link>
         <PageTitle
           eyebrow="Hjelp oss å rydde i arkivet"
-          title={
-            recordFeedback
-              ? "Meld frå om feil i balladetittel eller TSB"
-              : "Bidra med kunnskapen din"
-          }
+          title="Bidra med kunnskapen din"
         >
-          {recordFeedback ? (
-            <p>
-              Hjelp oss med å rette balladetitlar og TSB-nummer. Redaksjonen
-              vurderer meldinga før arkivet eventuelt blir endra.
-            </p>
-          ) : (
-            <p>
-              Veit du kven ein person er, kvar ei oppskrift kjem frå, eller kva
-              kjelde som er brukt? Send eit framlegg. Fagfolk i redaksjonen
-              vurderer det.
-            </p>
-          )}
+          <p>
+            Send bidrag, meld feil eller gi ei tilbakemelding om oppskrifta.
+            Redaksjonen vurderer meldinga før noko blir endra.
+          </p>
         </PageTitle>
         {!ready && (
           <p className="notice">
@@ -80,71 +67,15 @@ export default async function Page({
                 {/oppskrift(\d+)/.exec(record.url)?.[1]}
               </a>
             </h2>
-            {!entity && !p.ny && !recordFeedback && (
-              <>
-                <p>Kva opplysningar vil du føreslå ei endring i?</p>
-                <div className="case-list">
-                  {record.entries.map((e) => (
-                    <Link
-                      className="case-row"
-                      key={e.role}
-                      href={
-                        "/bidra?" +
-                        new URLSearchParams({
-                          id: e.id,
-                          kind: e.kind,
-                          oppskrift: record.url,
-                        })
-                      }
-                    >
-                      <span>
-                        <small>{roleNames[e.role]}</small>
-                        <strong>{e.label}</strong>
-                        <small>Originaltekst: {e.raw}</small>
-                      </span>
-                      <span>Føreslå endring →</span>
-                    </Link>
-                  ))}
-                </div>
-              </>
-            )}
-            {!recordFeedback && (
-              <p>
-                <Link
-                  href={
-                    "/bidra?" +
-                    new URLSearchParams({
-                      oppskrift: record.url,
-                      tilbakemelding: "1",
-                    })
-                  }
-                >
-                  Meld frå om feil på tittel eller TSB-nummer
-                </Link>
-              </p>
-            )}
           </section>
         )}
-        {record && recordFeedback ? (
+        {record ? (
           <ProposalForm kind="person" recordFeedback={record} />
         ) : entity || p.ny ? (
           <>
-            <Link
-              href={
-                record
-                  ? "/bidra?" + new URLSearchParams({ oppskrift: record.url })
-                  : "/bidra?kind=" + kind
-              }
-            >
-              ← Vel ei anna oppføring
-            </Link>
+            <Link href={"/bidra?kind=" + kind}>← Vel ei anna oppføring</Link>
             {ready ? (
               <ProposalForm
-                initialEvidence={
-                  record
-                    ? "Gjeld oppskrifta: https://folkedans.net" + record.url
-                    : ""
-                }
                 entity={entity || undefined}
                 kind={entity?.kind || kind}
                 links={entity ? await entityLinks(entity.id) : []}
@@ -153,7 +84,7 @@ export default async function Page({
               <h2>{entity?.label || "Ny oppføring"}</h2>
             )}
           </>
-        ) : record ? null : (
+        ) : (
           <>
             <nav className="tabs" aria-label="Type oppføring">
               {kinds.map((k) => (

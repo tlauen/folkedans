@@ -11,23 +11,17 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def feedback_link(content, record_url):
-    if "tilbakemelding=1" in content:
-        return content
-    query = urlencode({"oppskrift": record_url, "tilbakemelding": "1"})
-    link = (
+    query = urlencode({"oppskrift": record_url})
+    block = (
+        '<section class="ballade-bidra" aria-labelledby="bidrag-oppskrift-tittel">'
+        '<div><h2 id="bidrag-oppskrift-tittel">Bidra med kunnskapen din</h2>'
+        '<p>Føreslå endringar, meld feil eller bidra med opplysningar om oppskrifta.</p></div>'
         '<a class="ballade-bidra-knapp" href="'
         + escape("https://folkedans-redaksjon.vercel.app/bidra?" + query, quote=True)
-        + '">Meld feil på tittel eller TSB</a>'
+        + '">Send bidrag eller tilbakemelding</a></section>'
     )
-    updated, count = re.subn(
-        r'(<a class="ballade-bidra-knapp" href="[^"]+">Føreslå ei endring</a>)',
-        r"\1" + link,
-        content,
-        count=1,
-    )
-    if count != 1 and 'class="ballade-bidra"' in content:
-        raise ValueError("Oppskrifta manglar endringslenkje for arkivtilbakemelding")
-    return updated
+    content = re.sub(r'<section class="ballade-bidra" aria-labelledby="bidrag-tittel">.*?</section>', '', content, flags=re.S)
+    return re.sub(r'<p class="ballade-bidra">.*?</p>|<section class="ballade-bidra" aria-labelledby="bidrag-oppskrift-tittel">.*?</section>', lambda _: block, content, flags=re.S)
 
 
 def add_feedback_links(archive):

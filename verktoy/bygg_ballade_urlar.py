@@ -185,14 +185,11 @@ def render(path):
         content = ('<div class="ballade-oppskrift" data-bin="' + bin_match[1] + '" data-tsb="' + row['tsb'] + '" lang="' + escape(assessment['language'], quote=True) + '">' + content + '</div>')
         content += '<p class="ballade-referanse">Balladearkivet 1997 · BIN ' + bin_match[1] + ' · TSB ' + row['tsb'] + '</p>'
         contribute_url = 'https://folkedans-redaksjon.vercel.app/bidra?' + urlencode({'oppskrift': row['url']})
-        feedback_url = 'https://folkedans-redaksjon.vercel.app/bidra?' + urlencode({'oppskrift': row['url'], 'tilbakemelding': '1'})
         content += ('<section class="ballade-bidra" aria-labelledby="bidrag-oppskrift-tittel">'
-                    '<div><h2 id="bidrag-oppskrift-tittel">Hjelp oss med opplysingar</h2>'
-                    '<p>Personar, kjelder og stader. Meld òg frå om feil på balladetittel eller TSB-nummer.</p></div>'
+                    '<div><h2 id="bidrag-oppskrift-tittel">Bidra med kunnskapen din</h2>'
+                    '<p>Føreslå endringar, meld feil eller bidra med opplysningar om oppskrifta.</p></div>'
                     '<a class="ballade-bidra-knapp" href="' + escape(contribute_url, quote=True)
-                    + '">Føreslå ei endring</a>'
-                    '<a class="ballade-bidra-knapp" href="' + escape(feedback_url, quote=True)
-                    + '">Meld feil på tittel eller TSB</a></section>')
+                    + '">Send bidrag eller tilbakemelding</a></section>')
         content += navigation(geo_by_source[path])
         content += person_navigation(root.parent, geo_by_source[path])
     if path not in geo_by_source:
@@ -211,6 +208,8 @@ def render(path):
         crumbs += '<li><a href="/ballade/' + routes[parent['path']] + '/">' + escape(parent['title']) + '</a></li>'
     crumbs += '<li aria-current="page">' + escape(own['title'] if own else title) + '</li>'
     page = template.replace('<title>Balladearkivet – folkedans.net</title>', '<title>' + escape(title) + ' – Balladearkivet – folkedans.net</title>')
+    if path in geo_by_source:
+        page = re.sub(r'<section class="ballade-bidra" aria-labelledby="bidrag-tittel">.*?</section>', '', page, flags=re.S)
     page = re.sub(r'(<ol id="brodsmular">).*?(</ol>)', lambda m: m[1] + crumbs + m[2], page, flags=re.S)
     page = page.replace('<div id="ballade-lesar" class="ballade-tekst" hidden></div>', '<div id="ballade-lesar" class="ballade-tekst">' + content + '</div>')
     if path == 'lister/tema_titler/tsb_tema.html':
