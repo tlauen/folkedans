@@ -3,6 +3,7 @@
   "private": true,
   "scripts": {
     "test": "node --test testar/nettstad.test.cjs testar/lyd.test.cjs testar/melodi.test.cjs",
+    "test:skandering": "node testar/skandering-alle-nettlesar.cjs",
     "test:melodi": "node testar/melodi-nettlesar.cjs",
     "test:browser": "node testar/nettlesar.cjs",
     "test:ballade": "node testar/ballade-nettlesar.cjs",

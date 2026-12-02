@@ -254,10 +254,10 @@ def document(title, content, depth):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{escape(title)} – folkedans.net</title>
   <link rel="stylesheet" href="{prefix}stilar/hovud.css?v=20261130-uu1">
-  <link rel="stylesheet" href="{prefix}stilar/notespelar.css?v=20261202-12">
-  <script src="{prefix}skript/kjelder/melodiar.js?v=20261202-12" defer></script>
+  <link rel="stylesheet" href="{prefix}stilar/notespelar.css?v=20261202-13">
+  <script src="{prefix}skript/kjelder/melodiar.js?v=20261202-13" defer></script>
   <script src="{prefix}skript/melodi-register.js?v=1" defer></script>
-  <script src="{prefix}skript/notespelar.js?v=20261202-12" defer></script>
+  <script src="{prefix}skript/notespelar.js?v=20261202-13" defer></script>
 </head>
 <body>
   <!-- felles-topp:start -->
@@ -292,6 +292,8 @@ def build(root=ROOT):
         if not selected:
             raise ValueError(f"Manglar avskrift: {group['title']}")
         item = dict(group, source_code='NF:S', source_title=source['book']['title'], tracks=[])
+        if group['id'] in ('falkvord-lommannsson','villemann-og-magnill','horpa'):
+            item['karaoke_url'] = f"melodi/{group['id']}/heile-songen/"
         for track in selected:
             claimed.add(track['id'])
             playback = timeline(track)
@@ -319,9 +321,10 @@ def build(root=ROOT):
         catalog.append(item)
         directory = root / 'melodi' / group['id']
         directory.mkdir(exist_ok=True)
+        karaoke_link = f'\n    <p><a class="note-download" href="/{item["karaoke_url"]}">Spel heile songen med skandering</a></p>' if item.get('karaoke_url') else ''
         content = f'''    <p><a href="/#songdans">Dansane</a> · <a href="/melodi/">Alle melodiane</a></p>
     <h1>{escape(group['title'])}</h1>
-    <p>Lytt til melodien og følg notane. Du kan justere tempoet og gjenta avspelinga.</p>
+    <p>Lytt til melodien og følg notane. Du kan justere tempoet og gjenta avspelinga.</p>{karaoke_link}
     <div data-note-song="{escape(group['id'], quote=True)}" class="note-player"></div>
     <noscript><p>Slå på JavaScript for å spele notane. Kjelde: <a href="{escape(item['tracks'][0]['source_url'], quote=True)}">Nasjonalbiblioteket</a>.</p></noscript>'''
         (directory / 'index.html').write_text(document(group['title'], content, 2))

@@ -28,7 +28,7 @@
     if (window.folkedansNotar) return Promise.resolve(window.folkedansNotar);
     return (notationLibrary ??= new Promise((resolve, reject) => {
       const script = document.createElement("script");
-      script.src = new URL("skript/notar.js?v=20261202-12", register.root);
+      script.src = new URL("skript/notar.js?v=20261202-13", register.root);
       script.onload = () => resolve(window.folkedansNotar);
       script.onerror = () => {
         notationLibrary = null;
@@ -64,8 +64,9 @@
   }
 
   class Player {
-    constructor(element) {
+    constructor(element, options = {}) {
       this.element = element;
+      this.options = options;
       this.number = ++playerNumber;
       this.nodes = new Set();
       this.position = 0;
@@ -111,7 +112,7 @@
         <p class="note-score-status" data-note="score-status" role="status"></p>
         <div class="note-score" role="region" aria-label="Notar med framheving av gjeldande note"><div data-note="notation" class="note-notation"></div></div>
         <details class="note-original note-disclosure"><summary>Vis notebiletet frå boka</summary><div class="note-scores" data-note="scores"></div></details>
-        <div class="note-resources"><a class="note-download" data-note="musicxml" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg><span>Last ned MusicXML</span></a><a data-note="page">Opne eiga avspelingsside</a></div>
+        <div class="note-resources"><a class="note-download" data-note="musicxml" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg><span>Last ned MusicXML</span></a><a data-note="karaoke" hidden>Spel heile songen med skandering</a><a data-note="page">Opne eiga avspelingsside</a></div>
         <details class="note-feedback note-disclosure"><summary>Gi tilbakemelding om melodi eller tempo</summary>
           <form data-note="feedback">
             <p>Hjelp oss å rette melodien og finne eit godt standardtempo.</p>
@@ -135,6 +136,7 @@
         ]),
       );
       const c = this.controls;
+      c.play.textContent = this.options.playLabel || "Spel melodi";
       c.play.addEventListener("click", () =>
         this.playing ? this.pause("På pause.") : this.play(),
       );
@@ -151,8 +153,7 @@
       c.seek.addEventListener("input", () => {
         this.position = Number(c.seek.value);
         if (this.playing) this.schedule();
-        else c.play.textContent = this.position ? "Hald fram" : "Spel melodi";
-        this.score?.paint(this.position, true);
+        else c.play.textContent = this.position ? "Hald fram" : (this.options.playLabel || "Spel melodi");
         this.paint();
       });
       c.right.addEventListener("click", () => this.vote("right"));
@@ -188,6 +189,8 @@
         : `${group.source_title}, side ${group.table_page}.`;
       c.feedback.closest("details").hidden = Boolean(group.preview);
       c.summary.hidden = Boolean(group.preview);
+      c.karaoke.hidden = !group.karaoke_url;
+      if (group.karaoke_url) c.karaoke.href = new URL(group.karaoke_url, register.root);
       c.page.hidden = Boolean(group.preview) || !this.element.closest("dialog");
       this.load(
         group.tracks.some((t) => t.id === preferred)
@@ -330,6 +333,7 @@
         c.pickup.disabled = !this.pickupDuration;
         c.status.textContent = "Klar til avspeling.";
         this.paint();
+        this.options.onReady?.();
       } catch (error) {
         if (token === this.loadToken) {
           c.status.textContent =
@@ -340,13 +344,16 @@
     }
 
     performanceScore(lib) {
-      return this.pickupDuration && this.controls.pickup.value === "silence"
+      const parsed = this.pickupDuration && this.controls.pickup.value === "silence"
         ? lib.readMusicXml(
             lib.withSilentPickup(this.baseScore.xml),
             this.baseScore.song.tempo,
             this.baseScore.song.beat_unit,
           )
         : this.baseScore;
+      return this.options.performance
+        ? { ...parsed, song: this.options.performance(parsed.song) }
+        : parsed;
     }
 
     async changePickup() {
@@ -617,7 +624,8 @@
         beat = this.currentPosition(),
         seconds = beat * this.secondsPerQuarter();
       c.phrase.hidden = true;
-      this.score?.paint(beat, this.playing);
+      this.score?.paint(this.options.scorePosition ? this.options.scorePosition(beat) : beat, this.playing);
+      this.options.onPosition?.({ beat, playing: this.playing, duration: this.song.duration });
       c["suggested-tempo"].textContent = this.tempo;
       c.seek.value = beat;
       c.seek.setAttribute(
@@ -631,7 +639,7 @@
           this.position = 0;
           this.schedule();
         } else {
-          this.stop("Melodien er ferdig.");
+          this.stop(this.options.finishedMessage || "Melodien er ferdig.");
           return;
         }
       }
@@ -646,14 +654,14 @@
       this.controls.play.disabled = !this.song;
       this.controls.play.textContent = this.position
         ? "Hald fram"
-        : "Spel melodi";
+        : (this.options.playLabel || "Spel melodi");
       this.controls.status.textContent = message;
       this.paint();
     }
     stop(message = "Klar til avspeling.") {
       this.pause(message);
       this.position = 0;
-      this.controls.play.textContent = "Spel melodi";
+      this.controls.play.textContent = this.options.playLabel || "Spel melodi";
       this.controls.stop.disabled = true;
       this.paint();
     }
@@ -716,8 +724,8 @@
       activePlayer.pause("På pause medan sida er i bakgrunnen.");
   });
   window.danseMelodiPlayer = {
-    mount(element, group, preferred) {
-      const player = new Player(element);
+    mount(element, group, preferred, options) {
+      const player = new Player(element, options);
       player.setGroup(group, preferred);
       return player;
     },

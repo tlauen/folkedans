@@ -29,6 +29,9 @@ def outputs(root):
     files.extend((root / 'ballade/arkiv').rglob('*'))
     files.extend((root / 'melodi/data').glob('*.json'))
     files.extend((root / 'melodi/data').glob('*.musicxml'))
+    files.extend((root / 'melodi').glob('*/heile-songen/*.json'))
+    files.extend((root / 'melodi').glob('*/heile-songen/*.musicxml'))
+    files.extend(root / name for name in ['skript/skandering.js', 'stilar/skandering.css'])
     files.append(root / 'skript/kjelder/melodiar.js')
     files.append(root / 'redaksjon/data/melodiar.json')
     files.extend(root / name for name in ['ballade/personregister.json', 'ballade/tilgjenge-oversyn.json', 'ballade/geografi/oversyn.json', 'ballade/sok.json', 'ballade/sok-titlar.json', 'ballade/sok-oppskrifter.json', 'ballade/urlar.json', 'ballade/genererte-sider.json', 'innhald/innhald.json', 'balladearkiv/lokal-kontroll.json'])
@@ -65,7 +68,7 @@ def main():
     with tempfile.TemporaryDirectory(prefix='folkedans-bygg-') as directory:
         stage = Path(directory) / 'folkedans'
         shutil.copytree(ROOT, stage, ignore=ignored)
-        for script in ['balladearkiv/bygg_lokalt.py', 'balladearkiv/lag_sok.py', 'verktoy/bygg_ballade_urlar.py', 'verktoy/bygg_lyd.py', 'verktoy/bygg_geografi.py', 'verktoy/bygg_personregister.py', 'verktoy/bygg_balladesok.py', 'verktoy/bygg_melodiar.py', 'verktoy/bygg_felles.py', 'verktoy/kontroller.py']:
+        for script in ['balladearkiv/bygg_lokalt.py', 'balladearkiv/lag_sok.py', 'verktoy/bygg_ballade_urlar.py', 'verktoy/bygg_lyd.py', 'verktoy/bygg_geografi.py', 'verktoy/bygg_personregister.py', 'verktoy/bygg_balladesok.py', 'verktoy/bygg_melodiar.py', 'verktoy/bygg_skandering.py', 'verktoy/bygg_felles.py', 'verktoy/kontroller.py']:
             subprocess.run([sys.executable, str(stage / script)], cwd=stage, check=True)
         changed = [relative for relative in outputs(stage) if not (ROOT / relative).exists() or (ROOT / relative).read_bytes() != (stage / relative).read_bytes()]
         retired = json.loads((stage / 'ballade/genererte-sider.json').read_text()).get('retired', [])

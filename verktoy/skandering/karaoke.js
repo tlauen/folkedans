@@ -1,0 +1,223 @@
+/* Heile avspelinga brukar same pianospelar og klokke som notemarkøren. */
+(async () => {
+  const status = document.getElementById('scan-status');
+  try {
+    const response = await fetch(new URL('vers.json', location.href));
+    if (!response.ok) throw Error('Songen kunne ikkje hentast.');
+    const data = await response.json();
+    const verses = data.karaoke.verses;
+    const host = document.getElementById('scan-player');
+    const lyrics = document.getElementById('scan-lyrics');
+    const list = document.getElementById('scan-verses');
+    const cues = [], sections = [];
+    let secondaryScore;
+    let player, currentCue = null, currentVerse = -1, wasPlaying = false, followedLine = null;
+
+    // Stack component strokes for one tone; side-by-side stacks are separate tones.
+    function signsElement(signs, tuplets = []) {
+      const row = document.createElement('span');
+      row.className = 'scan-signs';
+      if (tuplets.some(Boolean)) {
+        row.classList.add('scan-tuplet');
+        const count = document.createElement('span');
+        count.className = 'scan-tuplet-count'; count.textContent = '3'; row.append(count);
+      }
+      row.setAttribute('aria-hidden', 'true');
+      for (const code of signs) {
+        const stack = document.createElement('span');
+        stack.className = 'scan-stack';
+        stack.dataset.sign = code;
+        for (const symbol of code) {
+          const stroke = document.createElement('span');
+          stroke.className = 'scan-stroke ' + ({'.':'scan-stroke-dot','|':'scan-stroke-eighth','-':'scan-stroke-quarter'}[symbol]);
+          stack.append(stroke);
+        }
+        row.append(stack);
+      }
+      return row;
+    }
+
+    for (const verse of verses) {
+      const section = document.createElement('li');
+      section.className = 'scan-verse';
+      section.id = `vers-${verse.number}`;
+      section.dataset.verse = verse.number;
+      const heading = document.createElement('div');
+      heading.className = 'scan-verse-heading';
+      const title = document.createElement('h3');
+      title.textContent = `Vers ${verse.number}` + (data.tracks.length > 1 ? ` · ${data.tracks.find(t => t.id === verse.track_id).variant}` : '');
+      const start = document.createElement('button');
+      start.type = 'button';
+      start.className = 'scan-start';
+      start.textContent = 'Spel herfrå';
+      start.setAttribute('aria-label', `Spel frå vers ${verse.number}`);
+      start.disabled = true;
+      start.addEventListener('click', () => {
+        player.pause();
+        player.position = verse.start;
+        player.paint();
+        player.play();
+      });
+      heading.append(title, start);
+      section.append(heading);
+      for (const line of verse.lines) {
+        if (line.chorus) {
+          const label = document.createElement('p');
+          label.className = 'scan-chorus-label';
+          label.textContent = 'Omkvede';
+          section.append(label);
+        }
+        const paragraph = document.createElement('p');
+        paragraph.className = 'scan-line';
+        for (const token of line.tokens) {
+          if (token.kind === 'bar') {
+            const bar = document.createElement('span');
+            bar.className = 'scan-bar';
+            bar.textContent = '/';
+            bar.setAttribute('aria-hidden', 'true');
+            paragraph.append(bar);
+            continue;
+          }
+          const span = document.createElement('span');
+          span.className = 'scan-syllable' + (token.kind === 'pause' ? ' scan-pause' : '');
+          span.dataset.start = token.start;
+          span.dataset.end = token.end;
+          span.append(signsElement(token.signs, token.tuplets));
+          const word = document.createElement('span');
+          word.textContent = token.text === null ? '–' : token.text.replace(/-$/, '');
+          span.append(word);
+          paragraph.append(span);
+          if (!token.text?.endsWith('-')) paragraph.append(document.createTextNode(' '));
+          cues.push({...token, span, paragraph, verse: verse.number});
+        }
+        section.append(paragraph);
+      }
+      const source = document.createElement('details');
+      source.className = 'scan-source';
+      const summary = document.createElement('summary');
+      summary.textContent = 'Jamfør med skanderinga i boka';
+      const image = document.createElement('img');
+      image.src = verse.source_image || new URL(`vers-${verse.number}-kjelde.jpg`, location.href).href;
+      image.alt = `Skandering av vers ${verse.number}, frå songdansboka side ${verse.printed_page || 126}.`;
+      image.loading = 'lazy';
+      source.append(summary, image);
+      section.append(source);
+      list.append(section);
+      sections.push(section);
+    }
+    cues.sort((a,b) => a.start - b.start);
+
+    const parsed = data.tracks.map(track => window.folkedansNotar.readMusicXml(track.preview_xml, track.tempo, track.beat_unit).song);
+    function performance(firstVerse) {
+      const silentPickup = firstVerse.events[0].midi === null;
+      const events = data.karaoke.events || parsed.flatMap((song, index) => song.events.map(event => ({
+        ...event, start: verses[index].start + event.start,
+        optional_pickup: verses[index].optional_pickup && event.start === 0,
+      })));
+      return {...firstVerse, duration: data.karaoke.duration,
+        events: events.map(event => ({...event, midi: silentPickup && event.optional_pickup ? null : event.midi}))};
+    }
+    function verseAt(beat) {
+      let index = 0;
+      while (index + 1 < verses.length && verses[index + 1].start <= beat) index++;
+      return verses[index];
+    }
+
+    const followLabel = document.createElement('label');
+    followLabel.className = 'note-repeat';
+    const follow = document.createElement('input');
+    follow.type = 'checkbox';
+    follow.id = 'scan-follow';
+    follow.checked = true;
+    followLabel.append(follow, document.createTextNode(' Følg teksten'));
+    const progress = document.createElement('p');
+    progress.className = 'scan-current';
+    progress.setAttribute('role', 'status');
+    progress.setAttribute('aria-live', 'polite');
+
+    function position({beat, playing}) {
+      const started = playing && !wasPlaying;
+      wasPlaying = playing;
+      let verseIndex = 0;
+      while (verseIndex + 1 < verses.length && verses[verseIndex + 1].start <= beat) verseIndex++;
+      const verse = verses[verseIndex];
+      if (secondaryScore) secondaryScore.paint(verse.track_id === data.tracks[1].id ? beat - verse.start : parsed[1].duration);
+      if (verseIndex !== currentVerse) {
+        sections[currentVerse]?.classList.remove('is-current-verse');
+        currentVerse = verseIndex;
+        sections[currentVerse].classList.add('is-current-verse');
+        progress.textContent = `Vers ${currentVerse + 1} av ${verses.length}`;
+      }
+      let low = 0, high = cues.length;
+      while (low < high) {
+        const middle = Math.floor((low + high) / 2);
+        if (cues[middle].start <= beat + 1e-6) low = middle + 1;
+        else high = middle;
+      }
+      const candidate = cues[low - 1];
+      const next = candidate && candidate.end > beat + 1e-6 && candidate.kind === 'syllable' ? candidate : null;
+      if (next !== currentCue) {
+        currentCue?.span.classList.remove('is-singing');
+        currentCue?.span.removeAttribute('aria-current');
+        currentCue = next;
+        next?.span.classList.add('is-singing');
+        next?.span.setAttribute('aria-current', 'true');
+      }
+      if (!next) return;
+      if (playing && follow.checked && (started || followedLine !== next.paragraph)) {
+        followedLine = next.paragraph;
+        const top = host.querySelector('.note-controls').getBoundingClientRect().height + 24;
+        const box = next.paragraph.getBoundingClientRect();
+        if (box.top < top || box.bottom > innerHeight - 40) {
+          window.scrollBy({top: box.top - top, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+        }
+      }
+    }
+
+    player = window.danseMelodiPlayer.mount(host, {...data, tracks: [data.tracks[0]]}, undefined, {
+      playLabel: 'Spel heile songen',
+      finishedMessage: 'Songen er ferdig.',
+      performance,
+      scorePosition: beat => {
+        const verse = verseAt(beat);
+        return verse.track_id && verse.track_id !== data.tracks[0].id ? parsed[0].duration : beat - verse.start;
+      },
+      onPosition: position,
+      onReady: async () => {
+        if (data.karaoke.events && data.tracks.length > 1) {
+          try {
+            const second = data.tracks[1];
+            const section = document.createElement('section');
+            section.className = 'scan-secondary-score';
+            const heading = document.createElement('h2'); heading.className = 'scan-notation-title'; heading.textContent = `Notar – ${second.variant}`;
+            const notation = document.createElement('div'); notation.className = 'note-notation';
+            const download = host.querySelector('[data-note=musicxml]').cloneNode(true);
+            download.removeAttribute('data-note');
+            download.href = new URL(second.musicxml, window.danseMelodiar.root); download.download = `${second.id}.musicxml`;
+            download.querySelector('span').textContent = `Last ned MusicXML (${second.variant})`;
+            const original = document.createElement('details'); original.className = 'scan-source';
+            const summary = document.createElement('summary'); summary.textContent = 'Vis notebiletet frå boka'; original.append(summary);
+            for (const path of second.score_images || []) { const image = document.createElement('img'); image.src = new URL(path, window.danseMelodiar.root); image.alt = `Notar til ${data.title}, ${second.variant}, frå boka.`; original.append(image); }
+            section.append(heading, notation, download, original);
+            host.querySelector('.note-original').after(section);
+            secondaryScore = await window.folkedansNotar.createScore(notation, second.preview_xml, window.danseMelodiar.root, {bookSystemStarts: second.book_system_starts});
+            secondaryScore.paint(parsed[1].duration);
+          } catch (error) { status.textContent = error.message; return; }
+        }
+        for (const button of host.querySelectorAll('.scan-start')) button.disabled = false;
+        status.textContent = ''; host.dataset.ready = 'true';
+      },
+    });
+    window.scanPlayer = player;
+    window.scanKaraoke = {verses, cues};
+    host.querySelector('.note-controls').append(followLabel, progress);
+    host.querySelector('[data-note=source]').textContent = data.source_description || 'Norske folkedansar: songdansar (1985), side 120 og 126.';
+    const scoreTitle = document.createElement('h2');
+    scoreTitle.className = 'scan-notation-title';
+    scoreTitle.textContent = data.karaoke.events && data.tracks.length > 1 ? `Notar – ${data.tracks[0].variant}` : 'Notar til første vers';
+    host.querySelector('.note-score').before(scoreTitle);
+    host.querySelector('.note-original summary').textContent = 'Vis notebiletet frå boka';
+    host.querySelector('[data-note=musicxml] span').textContent = 'Last ned MusicXML (første vers)';
+    host.append(lyrics);
+  } catch (error) { status.textContent = error.message; }
+})();

@@ -33,7 +33,8 @@ window.DANSEMELODIAR = [
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=120",
         "comment": ""
       }
-    ]
+    ],
+    "karaoke_url": "melodi/falkvord-lommannsson/heile-songen/"
   },
   {
     "id": "villemann-og-magnill",
@@ -68,7 +69,8 @@ window.DANSEMELODIAR = [
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=77",
         "comment": ""
       }
-    ]
+    ],
+    "karaoke_url": "melodi/villemann-og-magnill/heile-songen/"
   },
   {
     "id": "horpa",
@@ -125,7 +127,8 @@ window.DANSEMELODIAR = [
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=82",
         "comment": ""
       }
-    ]
+    ],
+    "karaoke_url": "melodi/horpa/heile-songen/"
   },
   {
     "id": "liti-kjersti",

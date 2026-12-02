@@ -1,0 +1,377 @@
+{
+  "id": "horpa",
+  "title": "Horpa",
+  "pages": [
+    82,
+    83,
+    84,
+    85,
+    86
+  ],
+  "melody_explanation": "Tone II: vers 20–22, 25–27 og 33. Tone I: dei andre versa. Melodiskifta følgjer merkinga i boka.",
+  "verses": [
+    {
+      "number": 1,
+      "track_id": "horpa-tone-1",
+      "pickup": "",
+      "body": [
+        "Sys-:de ter:s ta-:dq la:s til:s sys-:u,u ter:u så::dq",
+        "",
+        "«Me:u,u vil:u ok-:u kon:u til:u Sjo-:u,u ar-:u å.»:dh"
+      ],
+      "printed_page": 83
+    },
+    {
+      "number": 2,
+      "track_id": "horpa-tone-1",
+      "pickup": "",
+      "body": [
+        "«Hot:de skò:s me:dq ’kon:s til:s Sjo-:u,u ar-:u å?:dq",
+        "me:s",
+        "ha-:u va:u der:u ing-:u,u ji:u kle-:u de:u å:u två.»:dh"
+      ],
+      "printed_page": 83
+    },
+    {
+      "number": 3,
+      "track_id": "horpa-tone-1",
+      "pickup": "",
+      "body": [
+        "«Me:de vil:s två:dq ’kon:s kvi-:s,u,u,u te,:dq",
+        "me:s",
+        "er:u,u tvo:u sys-:u,u tar:u li-:u,u,u ke.»:dh"
+      ],
+      "printed_page": 83
+    },
+    {
+      "number": 4,
+      "track_id": "horpa-tone-1",
+      "pickup": "",
+      "body": [
+        "«Du:de må:s två:dq deg:s,s nott:u,u og:u dag,:dq",
+        "du:s",
+        "tvær:u in-:u kje:u av:u,u det:u Gud:u,u deg:u gav.:dh"
+      ],
+      "printed_page": 83
+    },
+    {
+      "number": 5,
+      "track_id": "horpa-tone-1",
+      "pickup": "",
+      "body": [
+        "«Om:de du:s tvær:dq deg:s,s kvit:u,u som:u krit,:dq",
+        "",
+        "al-:u li:u så:u vert:u du:u di:u sys-:u,u ter:u lik.»:dh"
+      ],
+      "printed_page": 84
+    },
+    {
+      "number": 6,
+      "track_id": "horpa-tone-1",
+      "pickup": "Den:s",
+      "body": [
+        "yng-:e re:s gjekk:s fy-:dq re:s,s som:u,u ei:u sol,:dq",
+        "den:s",
+        "el-:u dre:u gjekk:u et-:u ter:u som:u orm:u,u i:u jord.:dh"
+      ],
+      "printed_page": 84
+    },
+    {
+      "number": 7,
+      "track_id": "horpa-tone-1",
+      "pickup": "",
+      "body": [
+        "Då:de dei:s kom:dq til:s Sjo-:s,u,u ar-:u å,:dq",
+        "så:s",
+        "for:u,u dei:u til:u,u å:u vas-:u ke:u å:u två.:dh"
+      ],
+      "printed_page": 84
+    },
+    {
+      "number": 8,
+      "track_id": "horpa-tone-1",
+      "pickup": "Den:s",
+      "body": [
+        "yng-:de re:s set-:dq te:s seg:s på:u,u ein:u stein,:dq",
+        "den:s",
+        "el-:u,u dre:u sku-:u va:u ho:u ut:u,u fyr:u mein.:dh"
+      ],
+      "printed_page": 84
+    },
+    {
+      "number": 9,
+      "track_id": "horpa-tone-1",
+      "pickup": "Ho:s",
+      "body": [
+        "ret-:de te:s opp:dq si:s kvi-:s,u,u te:u hand::dq",
+        "«Å:s",
+        "hjar-:u,u te:u sys-:u,u ter,:u hjelp:u,u i:u land!»:dh"
+      ],
+      "printed_page": 84
+    },
+    {
+      "number": 10,
+      "track_id": "horpa-tone-1",
+      "pickup": "",
+      "body": [
+        "«Ligg:de du:s der:dq og:s,s få:u,u du:u skam,:dq",
+        "",
+        "eg:u,u vil:u ha-:u va:u din:u fes-:u,u tar-:u mann.»:dh"
+      ],
+      "printed_page": 84
+    },
+    {
+      "number": 11,
+      "track_id": "horpa-tone-1",
+      "pickup": "",
+      "body": [
+        "«Eg:de skò:s gje-:dq va:s deg:s gull:u,u og:u jord,:dq",
+        "om:s",
+        "du:u,u vil:u hjel-:u pe:u meg:u opp:u att:u or:u fjord!»:dh"
+      ],
+      "printed_page": 84
+    },
+    {
+      "number": 12,
+      "track_id": "horpa-tone-1",
+      "pickup": "",
+      "body": [
+        "«In-:de kje:s hjel-:dq per:s eg:s deg:u,u i:u land,:dq",
+        "",
+        "ut-:u an:u eg:u fær:u,u din:u fes-:u,u,u tar-:q mann!»:h"
+      ],
+      "printed_page": 84
+    },
+    {
+      "number": 13,
+      "track_id": "horpa-tone-1",
+      "pickup": "",
+      "body": [
+        "«Fyrr:e du:s skò:s få:dq min:s,s fes-:u,u tar-:u mann,:dq",
+        "",
+        "fyrr:u skò:u eg:u re-:u ka:u så:u langt:u,u eg:u kan.»:dh"
+      ],
+      "printed_page": 84
+    },
+    {
+      "number": 14,
+      "track_id": "horpa-tone-1",
+      "pickup": "Der:s",
+      "body": [
+        "gjekk:de tvo:s pil-:dq gri-:s mar:s ut:u,u med:u å,:dq",
+        "dei:s",
+        "såg:u,u det:u lik-:u jet:u på:u sand-:u,u en:u låg.:dh"
+      ],
+      "printed_page": 84
+    },
+    {
+      "number": 15,
+      "track_id": "horpa-tone-1",
+      "pickup": "Dei:s",
+      "body": [
+        "to-:de ke:s hen-:dq nar:s kvi-:s,u,u te:u kropp,:dq",
+        "der:s",
+        "gjor-:u de:u dei:u av:u,u ein:u hor-:u,u,u pe-:q stokk.:h"
+      ],
+      "printed_page": 84
+    },
+    {
+      "number": 16,
+      "track_id": "horpa-tone-1",
+      "pickup": "Dei:s",
+      "body": [
+        "to-:de ke:s hen-:dq nar:s fes-:s,u,u tar-:u ring:dq",
+        "og:s",
+        "gyl-:u,u te:u hor-:u,u pa:u rundt:u,u i-:u kring.:dh"
+      ],
+      "printed_page": 85
+    },
+    {
+      "number": 17,
+      "track_id": "horpa-tone-1",
+      "pickup": "Dei:s",
+      "body": [
+        "to-:de ke:s hen-:dq nar:s gu-:s,u,u le:u hår,:dq",
+        "",
+        "gjor-:u de:u dei:u hor-:u,u pe-:u streng-:u,u jir:u små.:dh"
+      ],
+      "printed_page": 85
+    },
+    {
+      "number": 18,
+      "track_id": "horpa-tone-1",
+      "pickup": "Så:s",
+      "body": [
+        "reis-:de te:s dei:dq til:s bryl-:s,u laups-:u,u gard,:dq",
+        "så:s",
+        "for:u dei:u til:u på:u,u,u hor-:u,u pa:u slå.:dh"
+      ],
+      "printed_page": 85
+    },
+    {
+      "number": 19,
+      "track_id": "horpa-tone-1",
+      "pickup": "Dei:s",
+      "body": [
+        "set-:de te:s seg:dq i:s du-:s,u,u ra-:u gått::dq",
+        "",
+        "«Lys-:u ter:u de:u høy-:u re:u ein:u hor-:u,u pe-:u slått?»:dh"
+      ],
+      "printed_page": 85
+    },
+    {
+      "number": 20,
+      "track_id": "horpa-tone-2",
+      "pickup": "",
+      "body": [
+        "Hor-:q pa:q slo:q det:e,e fys-:dq,e ste::dq",
+        "",
+        "«Bru-:q ri:e ho:e var:q mi:e,e sys-:h te.»:h"
+      ],
+      "printed_page": 85
+    },
+    {
+      "number": 21,
+      "track_id": "horpa-tone-2",
+      "pickup": "",
+      "body": [
+        "Hor-:q pa:q slo:q det:e,e a-:dq,e re::dq",
+        "",
+        "«Bru-:q ri:e ho:e var:q min:e,e ba-:h ne.»:h"
+      ],
+      "printed_page": 85
+    },
+    {
+      "number": 22,
+      "track_id": "horpa-tone-2",
+      "pickup": "",
+      "body": [
+        "Hor-:q pa:q slo:q det:e,e tre’-:dq,e e::dq",
+        "",
+        "«Brud-:q go-:e men:e var:q min:e,e be-:h le.»:h"
+      ],
+      "printed_page": 85
+    },
+    {
+      "number": 23,
+      "track_id": "horpa-tone-1",
+      "pickup": "",
+      "body": [
+        "Mæl-:e te:s no:s bru-:dq ri,:s,s raud:u som:u,u blod::dq",
+        "«Hav:s",
+        "ut:u,u den:u hor-:u pa,:u ho:u gje-:u re:u u-:u ljod!»:dh"
+      ],
+      "printed_page": 85
+    },
+    {
+      "number": 24,
+      "track_id": "horpa-tone-1",
+      "pickup": "",
+      "body": [
+        "Sva-:e ra:s det:s brud-:dq go-:s men,:s bleik:u,u som:u bast::dq",
+        "«Slå:s",
+        "meir:u,u på:u hor-:u pa,:u og:u slå:u,u vel:u fast!»:dh"
+      ],
+      "printed_page": 85
+    },
+    {
+      "number": 25,
+      "track_id": "horpa-tone-2",
+      "pickup": "",
+      "body": [
+        "Hor-:q pa:q slo:q det:e,e fjor-:dq,e de::dq",
+        "",
+        "«Bru-:q ri:e ho:e meg:q for-:e,e gjor-:h de.»:h"
+      ],
+      "printed_page": 85
+    },
+    {
+      "number": 26,
+      "track_id": "horpa-tone-2",
+      "pickup": "",
+      "body": [
+        "Hor-:q pa:q slo:q det:e,e fem-:dq,e te::dq",
+        "",
+        "«Bru-:q ri:e på:e å:q meg:e,e spen-:h te.»:h"
+      ],
+      "printed_page": 86
+    },
+    {
+      "number": 27,
+      "track_id": "horpa-tone-2",
+      "pickup": "",
+      "body": [
+        "Hor-:q pa:q slo:q det:e,e set-:dq,e te::dq",
+        "",
+        "«Brud-:q go-:e men:e meg:q for-:e,e gjet-:h te.»:h"
+      ],
+      "printed_page": 86
+    },
+    {
+      "number": 28,
+      "track_id": "horpa-tone-1",
+      "pickup": "",
+      "body": [
+        "Bru-:de ri:s tro:dq på:s spi-:s le-:u manns:u,u fot,:dq",
+        "så:s",
+        "blo-:u,u det:u sprang:u av:u,u nag-:u,u le-:u rot.:dh"
+      ],
+      "printed_page": 86
+    },
+    {
+      "number": 29,
+      "track_id": "horpa-tone-1",
+      "pickup": "",
+      "body": [
+        "Bru-:de ri:s tro:dq på:s spi-:s le-:u manns:u,u tå::dq",
+        "«De:s",
+        "slå:u,u den:u hor-:u pa:u i:u styk-:u,u kje:u små!»:dh"
+      ],
+      "printed_page": 86
+    },
+    {
+      "number": 30,
+      "track_id": "horpa-tone-1",
+      "pickup": "Dei:s",
+      "body": [
+        "to-:de ke:s hor-:dq pa:s og:s slo:u i-:u mot:u jord,:dq",
+        "så:s",
+        "blei:u de-:u rav:u ei:u,u,u jom-:u,u fru:u god.:dh"
+      ],
+      "printed_page": 86
+    },
+    {
+      "number": 31,
+      "track_id": "horpa-tone-1",
+      "pickup": "",
+      "body": [
+        "Brud-:e go-:s men:s hei-:dq tar:s på:s svei-:u nar:u,u två::dq",
+        "«De:s",
+        "gang-:u gje:u åt:u sko-:u gjen:u og:u hog-:u,u ge:u bål!»:dh"
+      ],
+      "printed_page": 86
+    },
+    {
+      "number": 32,
+      "track_id": "horpa-tone-1",
+      "pickup": "",
+      "body": [
+        "«Ble’-:de a:s or:dq og:s ble’-:s,u,u a:u eik:dq",
+        "",
+        "ble’-:u a:u den:u ve-:u den:u som:u bren-:u,u ner:u heit.»:dh"
+      ],
+      "printed_page": 86
+    },
+    {
+      "number": 33,
+      "track_id": "horpa-tone-2",
+      "pickup": "Det:e",
+      "body": [
+        "var:q kje:q pil-:q gri-:e mar,:e det:dq var:e likt,:dq",
+        "det:q",
+        "var:q tvo:e,e eng-:q lar:e av:e Pa-:q ra-:q dis.:h"
+      ],
+      "printed_page": 86
+    }
+  ]
+}

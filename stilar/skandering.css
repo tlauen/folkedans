@@ -1,0 +1,55 @@
+/* Clip horizontal overflow without creating a nested scroll container. */
+html, body { overflow-x: clip; }
+.scan-local { font-weight: 700; color: #8a180f; }
+.scan-intro, .scan-help { max-width: 65ch; }
+#scan-player { max-width: 100%; }
+#scan-player > .note-controls {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: var(--farge-bakgrunn, #fbf9f4);
+  padding: .75rem 0;
+  border-bottom: 1px solid var(--farge-kant, #ddd);
+}
+.scan-current { flex-basis: 100%; margin: 0; font-size: .95rem; }
+.scan-notation-title { margin: 2rem 0 .75rem; font-size: 1.3rem; }
+#scan-lyrics { margin-top: 3rem; }
+#scan-verses { list-style: none; margin: 1rem 0; padding: 0; }
+.scan-verse { border-left: 4px solid transparent; padding: .5rem 0 1.5rem 1.2rem; margin: 0 0 2rem; scroll-margin-top: 13rem; }
+.scan-verse.is-current-verse { border-left-color: var(--farge-accent, #930b00); }
+.scan-verse-heading { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: .65rem; }
+.scan-verse-heading h3 { margin: 0; font-size: 1.2rem; }
+.scan-start { font-size: .95rem !important; padding: .35rem .7rem !important; }
+.scan-line { font-family: Georgia, 'Times New Roman', serif; font-size: 1.3rem; line-height: 1.5; margin: .6rem 0; }
+.scan-syllable { display: inline-flex; flex-direction: column; align-items: center; vertical-align: bottom; padding: .1rem .05rem; border-radius: 3px; }
+.scan-signs { display: inline-flex; align-items: flex-end; justify-content: center; gap: .16rem; height: .95em; padding-bottom: .12em; }
+.scan-stack { display: inline-flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: .07em; }
+.scan-stroke { display: block; background: currentColor; }
+.scan-stroke-dot { width: .12em; height: .12em; border-radius: 50%; }
+.scan-stroke-eighth { width: .08em; height: .36em; }
+.scan-stroke-quarter { width: .65em; height: .07em; }
+.scan-syllable.is-singing { background: #ffe099; color: #4d1108; box-shadow: inset 0 -3px #90170b; }
+.scan-pause { color: #666; }
+.scan-bar { color: #777; padding: 0 .3em; font-size: .85em; }
+.scan-chorus-label { color: #555; font: .85rem system-ui, sans-serif; margin: 1.1rem 0 -.3rem; }
+.scan-source { margin-top: 1rem; font-size: .9rem; }
+.scan-source img { display: block; width: 100%; max-width: 900px; height: auto; margin-top: 1rem; }
+.scan-source summary, .scan-about summary { cursor: pointer; padding: .5rem 0; }
+.scan-about { margin: 2rem 0; max-width: 70ch; }
+@media (max-width: 540px) {
+  #scan-player > .note-controls { gap: .55rem; margin-top: .7rem; padding: .5rem 0; }
+  #scan-player > .note-controls > label:not(.note-repeat) { min-width: 130px; }
+  #scan-player > .note-controls .note-transport { flex-basis: 100%; }
+  #scan-player > .note-controls .note-repeat { min-height: 32px; }
+  #scan-player > .note-controls small { font-size: .75rem; }
+  .scan-verse { padding-left: .7rem; }
+  .scan-line { font-size: 1.2rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.scan-tuplet { position: relative; border-top: 1px solid; border-radius: 45% 45% 0 0; margin-top: .25em; height: .8em; }
+.scan-tuplet-count { position: absolute; top: -.85em; left: 40%; font-size: .5em; background: var(--farge-bakgrunn, #fbf9f4); padding: 0 .15em; }
+.scan-secondary-score { margin: 2rem 0; }
+
+/* The transport is the sticky navigation while following a long song. */
+.scan-song-page #topp-include { position: static; }

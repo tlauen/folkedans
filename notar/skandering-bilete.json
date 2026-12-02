@@ -1,0 +1,107 @@
+[
+  {
+    "file": "melodi/skandering/kjelder/villemann-og-magnill-78.jpg",
+    "printed_page": 78,
+    "source_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0078/full/1400,/0/native.jpg",
+    "sha256": "e5cbf73678f918695eb9ba9dfff07ac97d48c69f809289f42321aa61d150e28b"
+  },
+  {
+    "file": "melodi/skandering/kjelder/villemann-og-magnill-79.jpg",
+    "printed_page": 79,
+    "source_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0079/full/1400,/0/native.jpg",
+    "sha256": "a286da57048d120e0396c0597ef8ad5d3be2fa21ec3fed0b47d47088e6cb698f"
+  },
+  {
+    "file": "melodi/skandering/kjelder/villemann-og-magnill-80.jpg",
+    "printed_page": 80,
+    "source_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0080/full/1400,/0/native.jpg",
+    "sha256": "cbd4b5cd1068cdba1e0900306a8fdca78bc3a4aff4c4cbbc8a4f178535118073"
+  },
+  {
+    "file": "melodi/skandering/kjelder/horpa-83.jpg",
+    "printed_page": 83,
+    "source_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0083/full/1400,/0/native.jpg",
+    "sha256": "d2895503ab78a11f66824d85213c7353e6489c4e86888a5b5f9f1adc5bd7d6f9"
+  },
+  {
+    "file": "melodi/skandering/kjelder/horpa-84.jpg",
+    "printed_page": 84,
+    "source_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0084/full/1400,/0/native.jpg",
+    "sha256": "319ea0344bce8f11c6b03ad1f739ac901e990d6fe273ff131095f060d7235fc5"
+  },
+  {
+    "file": "melodi/skandering/kjelder/horpa-85.jpg",
+    "printed_page": 85,
+    "source_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0085/full/1400,/0/native.jpg",
+    "sha256": "c44990a04f398d170c4cca2e53679ade608e1a8b74d9680ebd7d7dc5f8852cdf"
+  },
+  {
+    "file": "melodi/skandering/kjelder/horpa-86.jpg",
+    "printed_page": 86,
+    "source_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0086/full/1400,/0/native.jpg",
+    "sha256": "31a91ce3c9431ca33528c80ca24543a437cfbfbf8180784cba0098d0ef0d70fa"
+  },
+  {
+    "file": "melodi/skandering/kjelder/falkvord-vers-1.jpg",
+    "printed_page": 126,
+    "verse": 1,
+    "source": "notar/skandering-falkvord.json",
+    "sha256": "90d9eea59b97f11cf1d464778f671a63cdeb859141b69255c5ccc3093667250c"
+  },
+  {
+    "file": "melodi/skandering/kjelder/falkvord-vers-2.jpg",
+    "printed_page": 126,
+    "verse": 2,
+    "source": "notar/skandering-falkvord.json",
+    "sha256": "b4fc5c2acfd575259d132ea7bacc03d68ed163c18f5f1b29f108525389a53339"
+  },
+  {
+    "file": "melodi/skandering/kjelder/falkvord-vers-3.jpg",
+    "printed_page": 126,
+    "verse": 3,
+    "source": "notar/skandering-falkvord.json",
+    "sha256": "22e7fdbea90a1cf56bf75ba22cdd39dfd889d97d46a8ba85cd2b48ff94ebede2"
+  },
+  {
+    "file": "melodi/skandering/kjelder/falkvord-vers-4.jpg",
+    "printed_page": 126,
+    "verse": 4,
+    "source": "notar/skandering-falkvord.json",
+    "sha256": "be3597319ef4edfb6c187a996cf1763606dab10fd7f8157309714240916a8c38"
+  },
+  {
+    "file": "melodi/skandering/kjelder/falkvord-vers-5.jpg",
+    "printed_page": 126,
+    "verse": 5,
+    "source": "notar/skandering-falkvord.json",
+    "sha256": "5b27860210f5d171782d76eb15b7d3a9b89a5d66504680ce6c3fd1ae157d7760"
+  },
+  {
+    "file": "melodi/skandering/kjelder/falkvord-vers-6.jpg",
+    "printed_page": 126,
+    "verse": 6,
+    "source": "notar/skandering-falkvord.json",
+    "sha256": "63c40cb84e2137addda6b2c1132b27adb1144fd7d8ccf896032d1cbd0f80f245"
+  },
+  {
+    "file": "melodi/skandering/kjelder/falkvord-vers-7.jpg",
+    "printed_page": 126,
+    "verse": 7,
+    "source": "notar/skandering-falkvord.json",
+    "sha256": "3c8dddedf40f923c88de096b74b8a0c37b47090a0d369391dcb4afd512476b46"
+  },
+  {
+    "file": "melodi/skandering/kjelder/falkvord-vers-8.jpg",
+    "printed_page": 126,
+    "verse": 8,
+    "source": "notar/skandering-falkvord.json",
+    "sha256": "03274be562bbbb08f494a2a687e6b20545bb612d111df4d97e5bf1dc024ac3dd"
+  },
+  {
+    "file": "melodi/skandering/kjelder/falkvord-vers-9.jpg",
+    "printed_page": 126,
+    "verse": 9,
+    "source": "notar/skandering-falkvord.json",
+    "sha256": "5127a97b40672c51227eb28dad96a30f5da7cfb35b3a4c51b889b0b9adb1e139"
+  }
+]
