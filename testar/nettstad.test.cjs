@@ -35,6 +35,25 @@ function app(fetch, prepare) {
 }
 const response = text => ({ok: true, text: async () => text});
 
+test('Melodi-kolonnen sorterer etter om rada har melodilenke', async () => {
+  const d = app(async () => response('Namn\nA utan melodi\nB med melodi\nC utan melodi'), w => {
+    w.danseMelodiar = {
+      forRow: row => row.namn === 'B med melodi' ? {id:'b', title:row.namn} : undefined,
+      url: () => '/melodi/b/'
+    };
+  });
+  try {
+    await until(() => d.window.document.querySelector('#dansTabell tbody a.melodi-knapp'));
+    const table = d.window.jQuery('#dansTabell').DataTable();
+    table.order([3, 'desc']).draw();
+    assert.equal(table.rows({order:'applied'}).data()[0].namn, 'B med melodi');
+    table.order([3, 'asc']).draw();
+    assert.equal(table.rows({order:'applied'}).data()[2].namn, 'B med melodi');
+    assert(d.window.document.querySelector('#dansTabell tbody a.melodi-knapp'));
+    assert.equal(table.settings()[0].aoColumns[3].bSortable, true);
+  } finally { d.window.close(); }
+});
+
 test('Gamal nettverksfeil endrar ikkje ny kategori', async () => {
   let rejectOld;
   const d = app(url => url.endsWith('/a.csv') ? new Promise((_, reject) => rejectOld = reject) : Promise.resolve(response('Namn\nNy kategori')));

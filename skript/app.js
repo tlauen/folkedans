@@ -483,7 +483,11 @@
         { title: "Namn", data: "namn" },
         { title: "Kjelde", data: "kjelde_html" },
         { title: "Sidetal", data: "sidetal_vis" },
-        { title: "Melodi", data: "melodi_html", orderable: false, searchable: false },
+        {
+          title: "Melodi", data: "melodi_html", searchable: false,
+          // Sorter etter om rada har melodilenke, uavhengig av lenkjeteksten.
+          render: (html, type) => type === "sort" || type === "type" ? Number(Boolean(html)) : html
+        },
         { title: "Vers", data: "vers_vis" },
         { title: "Brigde", data: "brigde", className: "brigde-kolonne" },
         { title: "Kategori", data: "kategori" },
@@ -491,7 +495,7 @@
       ],
       columnDefs: [
         { targets: [0, 4, 6], render: jQuery.fn.dataTable.render.text() },
-        { targets: [1, 2, 3, 5, 7], render: (d) => d }, // HTML
+        { targets: [1, 2, 5, 7], render: (d) => d }, // HTML
         { targets: [2, 4], type: "tal-tomt-nedst" }   // numerisk + tomt nederst
       ],
 
