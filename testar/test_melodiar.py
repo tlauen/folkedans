@@ -35,6 +35,23 @@ class Melodies(unittest.TestCase):
         with self.assertRaises(ValueError):
             builder.timeline(track)
 
+    def test_optional_pickup_precedes_lyrics_and_musicxml_matches_playback(self):
+        import xml.etree.ElementTree as ET
+        source = json.loads((ROOT/'notar/songdansar.json').read_text())
+        for track in source['tracks']:
+            data = builder.timeline(track)
+            score = ET.fromstring(builder.musicxml(track))
+            duration = sum(int(n.text) for n in score.findall('.//note/duration'))/192
+            self.assertAlmostEqual(duration, data['duration'], places=7, msg=track['id'])
+            if track.get('optional_pickup'):
+                self.assertEqual(data['events'][0]['measure'], 0)
+                self.assertEqual(data['measures'][0]['phrase'], 'Opptakt')
+                self.assertEqual(score.find('.//measure').get('implicit'), 'yes')
+        falkvord = builder.timeline(source['tracks'][0])
+        self.assertEqual(falkvord['duration'], 33)
+        self.assertEqual(falkvord['measures'][1]['start'], .5)
+        self.assertEqual(falkvord['measures'][1]['phrase'], 'Det var Torstein')
+
     def test_all_requested_songs_have_valid_monophonic_playback(self):
         source = json.loads((ROOT/'notar/songdansar.json').read_text())
         self.assertEqual(len(source['songs']), 20)

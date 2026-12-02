@@ -8,13 +8,16 @@
     "test:ballade": "node testar/ballade-nettlesar.cjs",
     "test:a11y": "node testar/tilgjenge-nettlesar.cjs",
     "test:lyd": "node testar/lyd-nettlesar.cjs",
-    "test:tema": "node testar/tema-nettlesar.cjs"
+    "test:tema": "node testar/tema-nettlesar.cjs",
+    "build:notes": "node verktoy/bygg_notebibliotek.mjs"
   },
   "devDependencies": {
     "axe-core": "4.14.1",
     "datatables.net": "1.13.8",
+    "esbuild": "0.25.12",
     "jquery": "3.7.1",
     "jsdom": "31.0.1",
+    "opensheetmusicdisplay": "1.9.9",
     "papaparse": "5.4.1",
     "playwright": "1.56.1"
   }

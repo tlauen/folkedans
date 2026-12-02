@@ -412,10 +412,106 @@
         ]
       ],
       "ties": [],
-      "optional_pickup": true,
-      "notes": "Valfri opptakt er utelaten. Denne Songdansar-avskrifta vart vurdert som svært god av brukaren ved lytting.",
+      "optional_pickup": [
+        [
+          "A4",
+          0.5
+        ]
+      ],
+      "notes": "Songdansar-avskrifta vart vurdert som svært god av brukaren ved lytting.",
       "uncertainties": [],
-      "review": "user-listened"
+      "review": "user-listened",
+      "phrases": [
+        "Det var Torstein",
+        "Davidsson, han",
+        "ville til bryllaups",
+        "bjode; og",
+        "det var Falkvord",
+        "Lommannsson, han",
+        "let sine hestar ring-",
+        "skoe.",
+        "Riddaren vågar han",
+        "livet sitt fyr ei",
+        "jomfru."
+      ],
+      "score_images": [
+        "melodi/notar/falkvord-lommannsson.jpg"
+      ],
+      "key_fifths": -1,
+      "lyrics": [
+        [
+          "Det",
+          "var",
+          "Tor-",
+          "stein",
+          null
+        ],
+        [
+          "Da-",
+          "vids-",
+          "son,",
+          "han"
+        ],
+        [
+          "vil-",
+          "le",
+          "til",
+          "bryl-",
+          null,
+          "laups"
+        ],
+        [
+          "bjo-",
+          "de;",
+          "og"
+        ],
+        [
+          "det",
+          "var",
+          "Falk-",
+          "vord",
+          null
+        ],
+        [
+          "Lom-",
+          "manns-",
+          "son,",
+          "han"
+        ],
+        [
+          "let",
+          "si-",
+          "ne",
+          "hes-",
+          "tar",
+          "ring-"
+        ],
+        [
+          "sko-",
+          "e.",
+          null
+        ],
+        [
+          "Rid-",
+          "dar-",
+          "en",
+          "vå-",
+          "gar",
+          "han"
+        ],
+        [
+          "liv-",
+          "et",
+          "sitt",
+          "fyr",
+          "ei",
+          null
+        ],
+        [
+          "jom-",
+          "fru."
+        ]
+      ]
     },
     {
       "id": "villemann-og-magnill",

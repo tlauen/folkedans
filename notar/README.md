@@ -1,7 +1,7 @@
 # Manuelle noteavskrifter til Dansane
 
 `songdansar.json` er kjelda for pianospelaren i tabellen under Dansane.
-Ho inneheld dei 20 songane brukaren valde frå *Norske folkedansar:
+Ho inneheld grunnavskriftene til dei 20 songane brukaren valde frå *Norske folkedansar:
 songdansar* (1985), med 24 avspelingar: to tonar til både Horpa og Ormen
 Lange, og to dansemåtar til Kråkevisa og Per Spelmann.
 
@@ -27,8 +27,10 @@ utan at den visuelle kontrollen blir framstilt som ei musikalsk godkjenning.
   nullbaserte. Fraseringsbogar mellom ulike tonar er ikkje bindebogar.
 - `play_order` er nullbasert rekkjefølgje ved repetisjonar. Bind deg ein
   blomekrans spelar begge dei repeterte delane to gonger.
-- Obligatoriske opptaktar er med. Valfrie opptaktar i parentes er utelatne
-  og dokumenterte. Fermatar og ritardando har ikkje fått oppdikta varigheit.
+- Obligatoriske opptaktar er med. Valfrie opptaktar i parentes blir òg spelte, før første takt.
+  `optional_pickup` inneheld dei skrivne notane i opptakten. Fermatar og ritardando har ikkje fått oppdikta varigheit.
+- `phrases` inneheld éin kontrollert tekstfrase per takt. `score_images`
+  peikar til lokale notebilete. Desse er førebels lagde inn for Falkvord.
 - `uncertainties` må vere tom før bygging. Eit uavklart lesepunkt skal løysast
   mot kjelda, ikkje skjulast ved å tvinge taktsummen til å stemme.
 - `tempo` er slag per minutt med lengd `beat_unit` i firedelsslag. Til dømes
@@ -36,11 +38,13 @@ utan at den visuelle kontrollen blir framstilt som ei musikalsk godkjenning.
   avspelingsinnstilling der ikkje ei presis metronomangiving er gitt.
 
 Køyr `python3 verktoy/bygg.py` etter endringar. `bygg_melodiar.py` lagar
-`melodi/data/*.json`, `skript/kjelder/melodiar.js` og spelarsidene under
+`melodi/data/*.json`, `melodi/data/*.musicxml`, `skript/kjelder/melodiar.js` og spelarsidene under
 `melodi/`. Desse skal ikkje redigerast direkte. Bygginga kontrollerer
 bindebogar og avspelingsrekkjefølgje utan å fylle inn manglande notar.
 
-Nettsida køyrer utan serverkode. Notefila blir henta først når spelaren
+Den statiske nettsida kan spele grunnfilene utan serverkode. Når redaksjonstenesta
+er tilgjengeleg, blir godkjend melodiversjon og standardtempo henta derfrå.
+Notefila blir henta først når spelaren
 blir opna; pianoopptaka først ved avspeling. Pianoopptaka er Salamander
 Grand Piano av Alexander Holm, CC BY 3.0, henta frå Tonejs/audio. Dei ligg
 uendra under `melodi/piano/`, saman med opphavsteksten. Spelet tilpassar
@@ -56,3 +60,31 @@ av feil bindebogar, triolar og repetisjonar. `npm run test:melodi` prøver
 alle 24 utgåvene i ein ekte nettlesar, med lokale filer og syntetiske
 tabellrader. Han kontrollerer òg fokus, Escape/lukking, mobil, feil ved
 henting, variantbyte, tempo/pause/stopp, gjentaking og tilgjenge med axe.
+
+MusicXML er eksportert frå dei manuelle avskriftene, med opptakter,
+bindebogar og utskrivne repetisjonar. Dette er ikkje den urørte automatiske
+MusicXML-tolkinga frå den gamle demoen. `lyrics` knyter kontrollerte stavingar
+til kvar skriven note. Bindestrek på slutten av ei staving tyder at ordet held
+fram; `null` er ein note utan ei ny staving. Dette er lagt inn frå boknotane
+for Falkvord. For andre melodiar kan `phrases` framleis vere takttekst; me
+gjettar ikkje korleis teksten skal fordelast på notane.
+
+Notemarkøren og lyden brukar same kontrollerte MusicXML-tidslinje. Enkle
+repetisjonar blir skrivne ut før både teikning og avspeling. Opptakter og
+ufullstendige avslutningstaktar blir ikkje fylte med ekstra pausar.
+OpenSheetMusicDisplay 1.9.9 teiknar notane lokalt i nettlesaren. Biblioteket
+ligg under `skript/vendor/` med MIT-lisensen. XML-lesaren er fast-xml-parser,
+også med vedlagd MIT-lisens. Berre opning av spelaren lastar notebiblioteka.
+
+Etter endringar i XML-lesaren, notevisinga eller spelaren: køyr `npm ci` i
+både rotmappa og `redaksjon/`, og så `npm run build:notes` frå rotmappa.
+Dette oppdaterer dei innsjeka nettlesarfilene og dei identiske filene for
+prøvelytting i redaksjonspanelet. `python3 verktoy/bygg_melodiar.py` lagar òg
+`redaksjon/data/melodiar.json` som grunnlag for den versjonerte importen.
+Vanleg gjenbygging endrar ikkje redaksjonelt godkjende filer i databasen.
+
+På localhost peikar spelaren til `http://127.0.0.1:3000/api/melodies/`; på
+nettet brukar han den eksisterande redaksjonsappen. `window.DANSEMELODI_API`
+kan setjast før spelarskriptet for eit eige testmiljø. Dersom tenesta ikkje
+svarar, kan grunnfila framleis spelast. Ei tilbakemelding er først send når
+tenaren har stadfesta lagring; ei utilgjengeleg teneste gir feilmelding.

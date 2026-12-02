@@ -1,5 +1,6 @@
 import { readFile } from "node:fs/promises";
 import pg from "pg";
+import { seedMelodies } from "../lib/melody-seed.ts";
 import { publicPath, type Kind } from "../lib/domain.ts";
 if (!process.env.DATABASE_URL || !process.env.ADMIN_EMAIL)
   throw Error("DATABASE_URL og ADMIN_EMAIL må vere sette.");
@@ -57,6 +58,7 @@ try {
       e.id,
       publicPath(e.kind, e.label, e.id),
     ]);
+  await seedMelodies(db);
   await db.query("COMMIT");
   console.log(
     "Databaseskjema og offentlege arkivopplysningar er klare. Eksisterande endringar er tekne vare på.",

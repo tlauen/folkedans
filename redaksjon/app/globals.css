@@ -726,3 +726,11 @@ footer p {
   border-radius: 999px;
   background: var(--soft);
 }
+
+/* The same score player is used on Pages and in editorial previews. */
+.note-player { --farge-accent:#206a49; --farge-kant:#d5d9d5; --farge-mjuk-tekst:#526158; --farge-kontrollkant:#7d8b81; }
+.melody-versions { display:flex;gap:.75rem;flex-wrap:wrap; }
+.melody-versions a { padding:.5rem;border:1px solid #c7d1ca;border-radius:4px; }
+.melody-versions [aria-current=page] { background:#e3f1e8;font-weight:700; }
+.melody-feedback-item { border-top:1px solid #ccd5ce;padding-block:1rem; }
+.preserve-lines { white-space:pre-wrap; }

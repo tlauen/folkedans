@@ -12,13 +12,21 @@ window.DANSEMELODIAR = [
     "tracks": [
       {
         "id": "falkvord-lommannsson",
+        "tempo": 80,
+        "beat_unit": 1.5,
+        "revision": "base-518ce5e1f0ecac3a4984c0926e76d03d0097fb786826bb5bd75fc4a14778dfe6",
+        "content_hash": "518ce5e1f0ecac3a4984c0926e76d03d0097fb786826bb5bd75fc4a14778dfe6",
         "variant": "",
         "file": "melodi/data/falkvord-lommannsson.json",
+        "score_images": [
+          "melodi/notar/falkvord-lommannsson.jpg"
+        ],
+        "musicxml": "melodi/data/falkvord-lommannsson.musicxml",
         "source_pages": [
           120
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=120",
-        "comment": "Valfri opptakt er utelaten."
+        "comment": ""
       }
     ]
   },
@@ -34,13 +42,19 @@ window.DANSEMELODIAR = [
     "tracks": [
       {
         "id": "villemann-og-magnill",
+        "tempo": 100,
+        "beat_unit": 1,
+        "revision": "base-2a900472249ee5b09011807c10fef1364f0dce74adcca3832e37166d24bd6895",
+        "content_hash": "2a900472249ee5b09011807c10fef1364f0dce74adcca3832e37166d24bd6895",
         "variant": "",
         "file": "melodi/data/villemann-og-magnill.json",
+        "score_images": [],
+        "musicxml": "melodi/data/villemann-og-magnill.musicxml",
         "source_pages": [
           77
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=77",
-        "comment": "Valfri opptakt er utelaten."
+        "comment": ""
       }
     ]
   },
@@ -56,23 +70,35 @@ window.DANSEMELODIAR = [
     "tracks": [
       {
         "id": "horpa-tone-1",
+        "tempo": 100,
+        "beat_unit": 1,
+        "revision": "base-45c6ddd06133a001e69f63aec475bb8cde484665f0c865b95f2ecb57eb2d5193",
+        "content_hash": "45c6ddd06133a001e69f63aec475bb8cde484665f0c865b95f2ecb57eb2d5193",
         "variant": "Tone I",
         "file": "melodi/data/horpa-tone-1.json",
+        "score_images": [],
+        "musicxml": "melodi/data/horpa-tone-1.musicxml",
         "source_pages": [
           82
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=82",
-        "comment": "Valfri opptakt er utelaten."
+        "comment": ""
       },
       {
         "id": "horpa-tone-2",
+        "tempo": 100,
+        "beat_unit": 1,
+        "revision": "base-a54e1b0414505a8b88f68bf5802456eac08effc2c5bf79759f23f86da4dec11e",
+        "content_hash": "a54e1b0414505a8b88f68bf5802456eac08effc2c5bf79759f23f86da4dec11e",
         "variant": "Tone II",
         "file": "melodi/data/horpa-tone-2.json",
+        "score_images": [],
+        "musicxml": "melodi/data/horpa-tone-2.musicxml",
         "source_pages": [
           82
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=82",
-        "comment": "Valfri opptakt er utelaten."
+        "comment": ""
       }
     ]
   },
@@ -88,8 +114,14 @@ window.DANSEMELODIAR = [
     "tracks": [
       {
         "id": "liti-kjersti",
+        "tempo": 100,
+        "beat_unit": 1,
+        "revision": "base-acf78181e91772a3cd20682b0687a40266c35b83ff0149d6e10f571831435d03",
+        "content_hash": "acf78181e91772a3cd20682b0687a40266c35b83ff0149d6e10f571831435d03",
         "variant": "",
         "file": "melodi/data/liti-kjersti.json",
+        "score_images": [],
+        "musicxml": "melodi/data/liti-kjersti.musicxml",
         "source_pages": [
           104
         ],
@@ -110,13 +142,19 @@ window.DANSEMELODIAR = [
     "tracks": [
       {
         "id": "tre-sma-moyar",
+        "tempo": 100,
+        "beat_unit": 1,
+        "revision": "base-97c0aba8a101109ed4f33aa1c952d6a93a5ead3fabaf6f50ba2ee43fd9befc85",
+        "content_hash": "97c0aba8a101109ed4f33aa1c952d6a93a5ead3fabaf6f50ba2ee43fd9befc85",
         "variant": "",
         "file": "melodi/data/tre-sma-moyar.json",
+        "score_images": [],
+        "musicxml": "melodi/data/tre-sma-moyar.musicxml",
         "source_pages": [
           116
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=116",
-        "comment": "Valfri opptakt er utelaten."
+        "comment": ""
       }
     ]
   },
@@ -132,13 +170,19 @@ window.DANSEMELODIAR = [
     "tracks": [
       {
         "id": "herre-per-i-rikje",
+        "tempo": 80,
+        "beat_unit": 1.5,
+        "revision": "base-01edb3994d46cec42f27b3e3966c8bce90a6ce6eca0ac3f57537f88be6d9900e",
+        "content_hash": "01edb3994d46cec42f27b3e3966c8bce90a6ce6eca0ac3f57537f88be6d9900e",
         "variant": "",
         "file": "melodi/data/herre-per-i-rikje.json",
+        "score_images": [],
+        "musicxml": "melodi/data/herre-per-i-rikje.musicxml",
         "source_pages": [
           131
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=131",
-        "comment": "Valfri opptakt er utelaten."
+        "comment": ""
       }
     ]
   },
@@ -154,8 +198,14 @@ window.DANSEMELODIAR = [
     "tracks": [
       {
         "id": "inga-litimor",
+        "tempo": 100,
+        "beat_unit": 1,
+        "revision": "base-060466d1033f1f129b6ad1bee25869f11e794ebccaeff0da3d23f14adfb9607f",
+        "content_hash": "060466d1033f1f129b6ad1bee25869f11e794ebccaeff0da3d23f14adfb9607f",
         "variant": "",
         "file": "melodi/data/inga-litimor.json",
+        "score_images": [],
+        "musicxml": "melodi/data/inga-litimor.musicxml",
         "source_pages": [
           150
         ],
@@ -176,8 +226,14 @@ window.DANSEMELODIAR = [
     "tracks": [
       {
         "id": "dvergemoy",
+        "tempo": 100,
+        "beat_unit": 1,
+        "revision": "base-cdd98ad5e434d79f16ac4ac38cfc1b18f18f21b0a9c9772644bad8a01fe12094",
+        "content_hash": "cdd98ad5e434d79f16ac4ac38cfc1b18f18f21b0a9c9772644bad8a01fe12094",
         "variant": "",
         "file": "melodi/data/dvergemoy.json",
+        "score_images": [],
+        "musicxml": "melodi/data/dvergemoy.musicxml",
         "source_pages": [
           168,
           169
@@ -200,8 +256,14 @@ window.DANSEMELODIAR = [
     "tracks": [
       {
         "id": "nordlandsvise",
+        "tempo": 100,
+        "beat_unit": 1,
+        "revision": "base-fa9ee0ee043cf43c945e23bb8e84b3fcf23aa0a7912728ec37730583ea86e200",
+        "content_hash": "fa9ee0ee043cf43c945e23bb8e84b3fcf23aa0a7912728ec37730583ea86e200",
         "variant": "",
         "file": "melodi/data/nordlandsvise.json",
+        "score_images": [],
+        "musicxml": "melodi/data/nordlandsvise.musicxml",
         "source_pages": [
           183
         ],
@@ -222,8 +284,14 @@ window.DANSEMELODIAR = [
     "tracks": [
       {
         "id": "krakevisa-i",
+        "tempo": 80,
+        "beat_unit": 1.5,
+        "revision": "base-3809bd66609729433ce9e1322450b64a5db52f5406da1f983fbb328fca52a9e1",
+        "content_hash": "3809bd66609729433ce9e1322450b64a5db52f5406da1f983fbb328fca52a9e1",
         "variant": "Dansemåte I",
         "file": "melodi/data/krakevisa-i.json",
+        "score_images": [],
+        "musicxml": "melodi/data/krakevisa-i.musicxml",
         "source_pages": [
           196
         ],
@@ -232,8 +300,14 @@ window.DANSEMELODIAR = [
       },
       {
         "id": "krakevisa-ii",
+        "tempo": 80,
+        "beat_unit": 1.5,
+        "revision": "base-0cbd17d1ccbaddf0258d7456e3e6222bd5a4499d49b5d933c5eb066a66097904",
+        "content_hash": "0cbd17d1ccbaddf0258d7456e3e6222bd5a4499d49b5d933c5eb066a66097904",
         "variant": "Dansemåte II",
         "file": "melodi/data/krakevisa-ii.json",
+        "score_images": [],
+        "musicxml": "melodi/data/krakevisa-ii.musicxml",
         "source_pages": [
           196
         ],
@@ -254,8 +328,14 @@ window.DANSEMELODIAR = [
     "tracks": [
       {
         "id": "per-spelmann-i",
+        "tempo": 80,
+        "beat_unit": 1.5,
+        "revision": "base-24a3cfe93fc48d90a8b448444e64fe4b2e819a6b554191284d23d5be60cb3fd2",
+        "content_hash": "24a3cfe93fc48d90a8b448444e64fe4b2e819a6b554191284d23d5be60cb3fd2",
         "variant": "Dansemåte I",
         "file": "melodi/data/per-spelmann-i.json",
+        "score_images": [],
+        "musicxml": "melodi/data/per-spelmann-i.musicxml",
         "source_pages": [
           200
         ],
@@ -264,8 +344,14 @@ window.DANSEMELODIAR = [
       },
       {
         "id": "per-spelmann-ii",
+        "tempo": 80,
+        "beat_unit": 1.5,
+        "revision": "base-ff121d4132434c3bccaab9413833e859bb034b59130b0087847f456010126e72",
+        "content_hash": "ff121d4132434c3bccaab9413833e859bb034b59130b0087847f456010126e72",
         "variant": "Dansemåte II",
         "file": "melodi/data/per-spelmann-ii.json",
+        "score_images": [],
+        "musicxml": "melodi/data/per-spelmann-ii.musicxml",
         "source_pages": [
           200
         ],
@@ -286,8 +372,14 @@ window.DANSEMELODIAR = [
     "tracks": [
       {
         "id": "lavgrisen",
+        "tempo": 100,
+        "beat_unit": 1,
+        "revision": "base-a8b5099cfde042f3036194631e01e7afe51c45a29ef6e8419c555ae6023ec323",
+        "content_hash": "a8b5099cfde042f3036194631e01e7afe51c45a29ef6e8419c555ae6023ec323",
         "variant": "",
         "file": "melodi/data/lavgrisen.json",
+        "score_images": [],
+        "musicxml": "melodi/data/lavgrisen.musicxml",
         "source_pages": [
           206
         ],
@@ -308,8 +400,14 @@ window.DANSEMELODIAR = [
     "tracks": [
       {
         "id": "katta-rodd",
+        "tempo": 100,
+        "beat_unit": 1,
+        "revision": "base-ca5b0e8e0579e255275be8215aec30028c2abfc848c343277a72bf25d30106d3",
+        "content_hash": "ca5b0e8e0579e255275be8215aec30028c2abfc848c343277a72bf25d30106d3",
         "variant": "",
         "file": "melodi/data/katta-rodd.json",
+        "score_images": [],
+        "musicxml": "melodi/data/katta-rodd.musicxml",
         "source_pages": [
           256
         ],
@@ -330,8 +428,14 @@ window.DANSEMELODIAR = [
     "tracks": [
       {
         "id": "bind-deg-ein-blomekrans",
+        "tempo": 100,
+        "beat_unit": 1,
+        "revision": "base-a786a3363121abcf46fb445e04b25a3bcb9053a9f8c17b784bbf8f263ad95856",
+        "content_hash": "a786a3363121abcf46fb445e04b25a3bcb9053a9f8c17b784bbf8f263ad95856",
         "variant": "",
         "file": "melodi/data/bind-deg-ein-blomekrans.json",
+        "score_images": [],
+        "musicxml": "melodi/data/bind-deg-ein-blomekrans.musicxml",
         "source_pages": [
           266
         ],
@@ -352,8 +456,14 @@ window.DANSEMELODIAR = [
     "tracks": [
       {
         "id": "ormen-lange-i",
+        "tempo": 80,
+        "beat_unit": 1.5,
+        "revision": "base-62884a218eb9f432b3aac1cf65e50bccbccf59a27ea4502e0a0b8aa9d2118074",
+        "content_hash": "62884a218eb9f432b3aac1cf65e50bccbccf59a27ea4502e0a0b8aa9d2118074",
         "variant": "Tone I",
         "file": "melodi/data/ormen-lange-i.json",
+        "score_images": [],
+        "musicxml": "melodi/data/ormen-lange-i.musicxml",
         "source_pages": [
           282
         ],
@@ -362,8 +472,14 @@ window.DANSEMELODIAR = [
       },
       {
         "id": "ormen-lange-ii",
+        "tempo": 80,
+        "beat_unit": 1.5,
+        "revision": "base-c6cc44e1ce00e12d21d3109cd72ec13fce16de64da45175aab3f3acdd70dc8de",
+        "content_hash": "c6cc44e1ce00e12d21d3109cd72ec13fce16de64da45175aab3f3acdd70dc8de",
         "variant": "Tone II",
         "file": "melodi/data/ormen-lange-ii.json",
+        "score_images": [],
+        "musicxml": "melodi/data/ormen-lange-ii.musicxml",
         "source_pages": [
           282
         ],
@@ -384,8 +500,14 @@ window.DANSEMELODIAR = [
     "tracks": [
       {
         "id": "gamle-grendi",
+        "tempo": 100,
+        "beat_unit": 1,
+        "revision": "base-1839f2425a8e4acd4064944117f877f5106897b4fef3b3097280d3f32eabcd84",
+        "content_hash": "1839f2425a8e4acd4064944117f877f5106897b4fef3b3097280d3f32eabcd84",
         "variant": "",
         "file": "melodi/data/gamle-grendi.json",
+        "score_images": [],
+        "musicxml": "melodi/data/gamle-grendi.musicxml",
         "source_pages": [
           292
         ],
@@ -406,8 +528,14 @@ window.DANSEMELODIAR = [
     "tracks": [
       {
         "id": "ung-aslaug",
+        "tempo": 100,
+        "beat_unit": 1,
+        "revision": "base-62f51565614ece47b617a8a53262435cae0b3696b2deb7e82b83e8680c639ddd",
+        "content_hash": "62f51565614ece47b617a8a53262435cae0b3696b2deb7e82b83e8680c639ddd",
         "variant": "",
         "file": "melodi/data/ung-aslaug.json",
+        "score_images": [],
+        "musicxml": "melodi/data/ung-aslaug.musicxml",
         "source_pages": [
           304
         ],
@@ -428,8 +556,14 @@ window.DANSEMELODIAR = [
     "tracks": [
       {
         "id": "varde",
+        "tempo": 100,
+        "beat_unit": 1,
+        "revision": "base-c739b0642f351dd319630dda309ab7ddc5cbbac84deb8069ba75f5ec7a278a66",
+        "content_hash": "c739b0642f351dd319630dda309ab7ddc5cbbac84deb8069ba75f5ec7a278a66",
         "variant": "",
         "file": "melodi/data/varde.json",
+        "score_images": [],
+        "musicxml": "melodi/data/varde.musicxml",
         "source_pages": [
           320
         ],
@@ -450,8 +584,14 @@ window.DANSEMELODIAR = [
     "tracks": [
       {
         "id": "lerka",
+        "tempo": 100,
+        "beat_unit": 1,
+        "revision": "base-fa69a7164559d3cac16eb7f769a6e1b7728c439a91d4c4febd3859e99dd1676a",
+        "content_hash": "fa69a7164559d3cac16eb7f769a6e1b7728c439a91d4c4febd3859e99dd1676a",
         "variant": "",
         "file": "melodi/data/lerka.json",
+        "score_images": [],
+        "musicxml": "melodi/data/lerka.musicxml",
         "source_pages": [
           318
         ],
@@ -472,8 +612,14 @@ window.DANSEMELODIAR = [
     "tracks": [
       {
         "id": "forste-tur",
+        "tempo": 100,
+        "beat_unit": 1,
+        "revision": "base-d65fc1683dcd373ceb6277822dcfe51226b30fc88363cae1ceaa179d20a6a6bf",
+        "content_hash": "d65fc1683dcd373ceb6277822dcfe51226b30fc88363cae1ceaa179d20a6a6bf",
         "variant": "",
         "file": "melodi/data/forste-tur.json",
+        "score_images": [],
+        "musicxml": "melodi/data/forste-tur.musicxml",
         "source_pages": [
           347
         ],

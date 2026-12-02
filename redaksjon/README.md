@@ -93,3 +93,59 @@ har versjonskontroll. Global på/av krev administrator. Import og seinare
 migreringar overskriv aldri vurderingar. Signelita D294 er ei lydside; ho
 blir berre lagt til søk og register medan lyd er på, og tel ikkje som ei
 ny tekstoppskrift. Utan JavaScript er det opphavlege tekstarkivet tilgjengeleg.
+
+### Melodiar, tilbakemeldingar og MusicXML
+
+Menyen **Melodiar** viser dei 24 melodivariantane frå Songdansar. Publikum kan
+melde at ei avspeling verkar rett eller feil, og føreslå tempoet dei lyttar til.
+Feilmelding krev ein kommentar. Meldinga blir knytt til kontrollsummen og ID-en
+til den konkrete melodiversjonen og posisjonen i firedelsslag. Nytt forsøk etter
+nettverksfeil brukar same innsendings-ID og lagar ikkje duplikat. Tenaren har ei
+grense på tolv innsendingar per time per avsendar. Dette er faglege
+publikumstilbakemeldingar, ikkje ei autentisert avstemming med éi røyst per person.
+Kontaktopplysningar blir ikkje etterspurde. Avsendaradressa blir berre brukt som
+ein salta hash for den kortvarige innsendingsteljaren, og blir ikkje lagra i saka.
+
+Redaktørar med publiseringsrett for kjelder kan velje standardtempo, laste opp ei
+retta fil, prøvelytte og godkjenne. Ei opplasting blir lagra som utkast og endrar
+ikkje gjeldande melodi. Lyd, notar, markør og nedlasting brukar den godkjende
+MusicXML-fila. Kvar versjon og kvar avgjerd blir bevart; redaktøren kan gå tilbake
+til ei tidlegare godkjend fil. Gamle tilbakemeldingar flyttar ikkje til den nye
+versjonen. Samtidige endringar og utkast baserte på eit forelda grunnlag blir
+stoppa med beskjed om å laste sida på nytt.
+
+Berre ukomprimert `.musicxml` eller `.xml` på høgst 500 kB blir godteken.
+Lesaren støttar éi melodistemme, pausar, bindebogar, punkteringar, triolar,
+taktartsskifte, vanlege toneartar, tekststavingar og enkle repetisjonar.
+Akkordar, fleire stemmer/system, forsiringstonar, transponerande instrument,
+D.C./D.S., nøsta repetisjonar og ulike repetisjonsavslutningar blir avviste med
+forklaring. Slike forløp må skrivast ut som éi samanhengande melodistemme først.
+Programmet legg ikkje til notar for å fylle ein takt. Standardtempo blir valt i
+panelet; tempo- og layoutinstruksjonar i opplastingsfila blir ikkje brukte.
+Ukjent markup, lenkjer og eksterne ressursar blir fjerna før notevising.
+
+`GET /api/melodies/:id` opplyser om gjeldande fil og tempo. Filer ligg på ei
+uforanderleg versjonsadresse under `/api/melodies/:id/versions/:revision`.
+Berre godkjende filer er offentlege. `POST /api/melodies/feedback` tek imot
+validerte, versjonsbundne tilbakemeldingar. API-et tillèt lesing og anonyme
+innsendingar frå den statiske nettsida, utan innloggingsinformasjonskapslar.
+Godkjenning og tempoendring invaliderer tenarcachen. Ein spelar som er open,
+brukar ferdig den lasta versjonen; neste opning hentar gjeldande versjon.
+
+Før utrulling må det eksisterande migreringsskriptet køyrast mot rett miljø:
+`node --env-file=.env.local --experimental-strip-types scripts/migrate.ts`
+frå `redaksjon/`. Det importerer grunnfilene utan å overskrive redaksjonelle val.
+Ingen produksjonsmigrering blir utført av bygging eller vanleg appstart.
+`npm test` prøver heile melodiflyten i ein isolert PostgreSQL-motor (PGlite),
+også utan leverandørnøklar. Dei eksisterande leverandørtestane krev framleis
+sitt eigne testdatabaseoppsett.
+
+Røystetala er synlege ved tempoveljaren i både popup og eiga avspelingsside.
+`GET /api/melodies/:id/summary?revision=…` gir berre tal på tommel opp/ned
+og tempoa med flest forslag, med røystetal. Kommentarar, innsendings-ID-ar og
+redaksjonsnotat blir ikkje eksporterte. Tala gjeld den avspelte versjonen og
+omfattar alle tilbakemeldingar utan status «avvist». Ved delt førsteplass
+blir alle dei mest føreslåtte tempoa viste. Innsending og redaksjonell
+vurdering invaliderer cachen; innsending oppdaterer tala i den opne spelaren.
+Tala tel innsende røyster, ikkje verifiserte unike personar.
+Ei utilgjengeleg teneste blir aldri vist som null røyster.

@@ -1,0 +1,121 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readMusicXml } from "../lib/musicxml.ts";
+import { melodyFeedbackInput } from "../lib/melody-input.ts";
+import tracks from "../data/melodiar.json" with { type: "json" };
+import { readFileSync } from "node:fs";
+const falk = tracks.find((t) => t.id === "falkvord-lommannsson")!;
+
+test("Alle 24 MusicXML-filer gir same tonar og lengder som dei kontrollerte avskriftene", () => {
+  for (const t of tracks) {
+    const parsed = readMusicXml(t.xml, t.tempo, t.beat_unit);
+    const expected = JSON.parse(
+      readFileSync(
+        new URL("../../melodi/data/" + t.id + ".json", import.meta.url),
+        "utf8",
+      ),
+    );
+    assert.equal(parsed.song.events.length, expected.events.length, t.id);
+    parsed.song.events.forEach((n, index) => {
+      const e = expected.events[index];
+      assert.equal(n.midi, e.midi, t.id);
+      assert.ok(Math.abs(n.start - e.start) < 1e-6, t.id);
+      assert.ok(Math.abs(n.duration - e.duration) < 1e-6, t.id);
+    });
+    assert.ok(Math.abs(parsed.song.duration - expected.duration) < 1e-6, t.id);
+    assert.deepEqual(
+      readMusicXml(parsed.xml, t.tempo, t.beat_unit).song,
+      parsed.song,
+    );
+  }
+});
+test("Opptakt og tekststavingar blir tekne vare på i fila til notemarkøren", () => {
+  const parsed = readMusicXml(falk.xml, falk.tempo, falk.beat_unit);
+  assert.equal(parsed.song.duration, 33);
+  assert.equal(parsed.song.events[1].start, 0.5);
+  assert.match(parsed.xml, /<syllabic>begin<\/syllabic><text>Tor<\/text>/);
+  assert.match(parsed.xml, /<syllabic>end<\/syllabic><text>stein<\/text>/);
+});
+test("Innebygd markup, lenkjer og framande entitetar blir aldri sende til noteteiknaren", () => {
+  const malicious = falk.xml
+    .replace(
+      "<work-title>Falkvord Lommannsson</work-title>",
+      "<work-title>&lt;img src=x onerror=alert(1)&gt;</work-title>",
+    )
+    .replace(
+      "<note>",
+      '<note onclick="alert(1)"><image source="https://example.org/tracker"/>',
+    );
+  const clean = readMusicXml(malicious).xml;
+  assert.ok(!clean.includes("onclick"));
+  assert.ok(!clean.includes("source="));
+  assert.ok(!clean.includes("<img"));
+  assert.throws(
+    () =>
+      readMusicXml(
+        '<!DOCTYPE score-partwise [<!ENTITY x SYSTEM "file:///etc/passwd">]>' +
+          falk.xml,
+      ),
+    /entitet/,
+  );
+  assert.throws(() => readMusicXml("<bad>"), /gyldig/);
+});
+test("Akkordar, to stemmer, feil bindebogar og motstridande rytme blir avviste", () => {
+  assert.throws(
+    () => readMusicXml(falk.xml.replace("<note>", "<note><chord/>")),
+    /melodistemme/,
+  );
+  assert.throws(
+    () => readMusicXml(falk.xml.replace("<note>", "<note><voice>2</voice>")),
+    /melodistemme/,
+  );
+  assert.throws(
+    () => readMusicXml(falk.xml.replace("<note>", '<note><tie type="stop"/>')),
+    /Bindebogen/,
+  );
+  assert.throws(
+    () =>
+      readMusicXml(
+        falk.xml.replace("<type>eighth</type>", "<type>half</type>"),
+      ),
+    /stemmer/,
+  );
+  assert.throws(
+    () =>
+      readMusicXml(
+        falk.xml.replace("<duration>96</duration>", "<duration>-1</duration>"),
+      ),
+    /notelengd/,
+  );
+});
+test("Enkel repetisjon blir skriven ut for både lyd og notemarkør", () => {
+  const xml =
+    '<score-partwise><part><measure><attributes><divisions>1</divisions></attributes><barline><repeat direction="forward"/></barline><note><pitch><step>C</step><octave>4</octave></pitch><duration>1</duration></note></measure><measure><note><pitch><step>D</step><octave>4</octave></pitch><duration>1</duration></note><barline><repeat direction="backward"/></barline></measure></part></score-partwise>';
+  const parsed = readMusicXml(xml);
+  assert.deepEqual(
+    parsed.song.events.map((n) => n.midi),
+    [60, 62, 60, 62],
+  );
+  assert.equal(parsed.xml.includes("<repeat"), false);
+});
+test("Feilmelding krev kommentar, versjonsidentitet og gyldig tempo", () => {
+  const input = {
+    track_id: falk.id,
+    revision: falk.revision,
+    content_hash: falk.content_hash,
+    rating: "right",
+    tempo: null,
+    beat: 0.5,
+    comment: "",
+    submission_id: "a6b8b412-9a4c-43d9-aa14-0d32efc48451",
+  };
+  assert.ok(melodyFeedbackInput.safeParse(input).success);
+  assert.ok(
+    !melodyFeedbackInput.safeParse({ ...input, rating: "wrong" }).success,
+  );
+  assert.ok(!melodyFeedbackInput.safeParse({ ...input, tempo: 900 }).success);
+  assert.ok(
+    !melodyFeedbackInput.safeParse({ ...input, content_hash: "unknown" })
+      .success,
+  );
+});

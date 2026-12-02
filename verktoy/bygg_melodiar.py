@@ -6,6 +6,7 @@ står i notar/songdansar.json. Nettlesaren treng berre dei ferdige JSON-filene.
 from fractions import Fraction
 from html import escape
 import json
+import hashlib
 from pathlib import Path
 import re
 
@@ -42,6 +43,17 @@ def timeline(track):
             raise ValueError(f"Ugyldig bindeboge: {track['id']} {tie}")
         ties[second] = first
     events, played, offset, previous = [], [], Fraction(0), None
+    pickup = track.get('optional_pickup', [])
+    if pickup:
+        if not isinstance(pickup, list):
+            raise ValueError(f"Opptakten må ha notar: {track['id']}")
+        for pitch, length in pickup:
+            duration = Fraction(str(length))
+            if duration <= 0:
+                raise ValueError('Opptakten må ha positiv notelengd')
+            events.append(dict(start=offset, duration=duration, midi=midi(pitch), measure=0))
+            offset += duration
+        played.append(dict(source_measure=0, start=Fraction(0), duration=offset, phrase='Opptakt'))
     for measure_index in order:
         start = offset
         for note_index, (pitch, length) in enumerate(measures[measure_index]):
@@ -57,13 +69,129 @@ def timeline(track):
                 events.append(dict(start=offset, duration=duration, midi=midi(pitch), measure=measure_index+1))
             offset += duration
             previous = identity
-        played.append(dict(source_measure=measure_index+1, start=start, duration=offset-start))
+        measure = dict(source_measure=measure_index+1, start=start, duration=offset-start)
+        if track.get('phrases'):
+            if len(track['phrases']) != len(measures):
+                raise ValueError(f"Tekstfrasane passar ikkje til taktane: {track['id']}")
+            measure['phrase'] = track['phrases'][measure_index]
+        played.append(measure)
     for event in events:
         event['start'], event['duration'] = float(event['start']), float(event['duration'])
     for measure in played:
         measure['start'], measure['duration'] = float(measure['start']), float(measure['duration'])
     return dict(id=track['id'], tempo=track['tempo'], beat_unit=track['beat_unit'],
                 duration=float(offset), events=events, measures=played)
+
+
+def musicxml(track):
+    """Eksporter den kontrollerte avskrifta i avspelingsrekkjefølgje.
+
+    Repetisjonane er skrivne ut. Opptakten står i takt 0, og bindebogar
+    blir tekne vare på. Tekstfrasar er takttekst, ikkje gjetta noteplassering.
+    """
+    import xml.etree.ElementTree as ET
+    score = ET.Element('score-partwise', version='4.0')
+    work = ET.SubElement(score, 'work')
+    ET.SubElement(work, 'work-title').text = track['title']
+    parts = ET.SubElement(score, 'part-list')
+    part_info = ET.SubElement(parts, 'score-part', id='P1')
+    ET.SubElement(part_info, 'part-name').text = track['title']
+    part = ET.SubElement(score, 'part', id='P1')
+    order = track.get('play_order', list(range(len(track['measures']))))
+    sequence = [(index, track['measures'][index]) for index in order]
+    if track.get('optional_pickup'):
+        sequence.insert(0, (-1, track['optional_pickup']))
+    changes = {item['measure']: item['meter'] for item in track.get('meter_changes', [])}
+    meter = track['meter']
+    for sequence_index, (source_index, notes) in enumerate(sequence):
+        attributes = {'number': str(sequence_index if track.get('optional_pickup') else sequence_index+1), 'implicit': 'yes'}
+        if source_index == -1:
+            attributes['implicit'] = 'yes'
+        measure = ET.SubElement(part, 'measure', attributes)
+        source_meter = track['meter']
+        for number, value in sorted(changes.items()):
+            if number <= source_index+1:
+                source_meter = value
+        if sequence_index == 0 or source_meter != meter:
+            attr = ET.SubElement(measure, 'attributes')
+            ET.SubElement(attr, 'divisions').text = '192'
+            key = ET.SubElement(attr, 'key')
+            ET.SubElement(key, 'fifths').text = str(track.get('key_fifths', 0))
+            time = ET.SubElement(attr, 'time')
+            ET.SubElement(time, 'beats').text = str(source_meter[0])
+            ET.SubElement(time, 'beat-type').text = str(source_meter[1])
+            if sequence_index == 0:
+                clef = ET.SubElement(attr, 'clef')
+                ET.SubElement(clef, 'sign').text = 'G'
+                ET.SubElement(clef, 'line').text = '2'
+            meter = source_meter
+        if sequence_index == 0:
+            direction = ET.SubElement(measure, 'direction')
+            dtype = ET.SubElement(direction, 'direction-type')
+            ET.SubElement(dtype, 'words').text = 'Tempo for avspeling'
+            ET.SubElement(direction, 'sound', tempo=str(track['tempo']*track['beat_unit']))
+        if source_index >= 0 and track.get('phrases') and not track.get('lyrics'):
+            direction = ET.SubElement(measure, 'direction')
+            dtype = ET.SubElement(direction, 'direction-type')
+            ET.SubElement(dtype, 'words').text = track['phrases'][source_index]
+        for note_index, (pitch, length) in enumerate(notes):
+            note = ET.SubElement(measure, 'note')
+            if pitch is None:
+                ET.SubElement(note, 'rest')
+            else:
+                step, accidental, octave = re.fullmatch(r'([A-G])([b#]?)([0-8])', pitch).groups()
+                p = ET.SubElement(note, 'pitch')
+                ET.SubElement(p, 'step').text = step
+                if accidental:
+                    ET.SubElement(p, 'alter').text = str({'b': -1, '#': 1}[accidental])
+                ET.SubElement(p, 'octave').text = octave
+            ET.SubElement(note, 'duration').text = str(round(float(length)*192))
+            identity = [source_index, note_index]
+            tied = []
+            for tie in track.get('ties', []):
+                if identity == tie['to']:
+                    tied.append('stop')
+                if identity == tie['from']:
+                    tied.append('start')
+            for kind in tied:
+                ET.SubElement(note, 'tie', type=kind)
+            length_fraction = Fraction(str(length)).limit_denominator(192)
+            types = ['whole', 'half', 'quarter', 'eighth', '16th', '32nd', '64th', '128th']
+            candidates = [(name, dots, Fraction(4, 2**i) * (2-Fraction(1, 2**dots)))
+                          for i, name in enumerate(types) for dots in range(3)]
+            match = next(((name, dots, False) for name, dots, value in candidates if value == length_fraction), None)
+            if match is None:
+                match = next(((name, dots, True) for name, dots, value in candidates if value*Fraction(2,3) == length_fraction), None)
+            if match is None:
+                raise ValueError(f'Ukjend notelengd: {length}')
+            name, dots, triplet = match
+            ET.SubElement(note, 'type').text = name
+            for _ in range(dots):
+                ET.SubElement(note, 'dot')
+            if triplet:
+                modification = ET.SubElement(note, 'time-modification')
+                ET.SubElement(modification, 'actual-notes').text = '3'
+                ET.SubElement(modification, 'normal-notes').text = '2'
+            if tied:
+                notation = ET.SubElement(note, 'notations')
+                for kind in tied:
+                    ET.SubElement(notation, 'tied', type=kind)
+            if source_index >= 0 and track.get('lyrics'):
+                words = track['lyrics'][source_index]
+                if len(words) != len(notes):
+                    raise ValueError(f"Songteksten passar ikkje til notane: {track['id']}")
+                word = words[note_index]
+                if word:
+                    lyric = ET.SubElement(note, 'lyric', number='1')
+                    # A melisma may separate two syllables belonging to the same word.
+                    earlier = [w for row in track['lyrics'][:source_index] for w in row if w]
+                    earlier += [w for w in words[:note_index] if w]
+                    continuation = bool(earlier and earlier[-1].endswith('-'))
+                    syllabic = ('middle' if continuation else 'begin') if word.endswith('-') else ('end' if continuation else 'single')
+                    ET.SubElement(lyric, 'syllabic').text = syllabic
+                    ET.SubElement(lyric, 'text').text = word.rstrip('-')
+    ET.indent(score)
+    return '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(score, encoding='unicode') + '\n'
 
 
 def document(title, content, depth):
@@ -75,10 +203,10 @@ def document(title, content, depth):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{escape(title)} – folkedans.net</title>
   <link rel="stylesheet" href="{prefix}stilar/hovud.css?v=20261130-uu1">
-  <link rel="stylesheet" href="{prefix}stilar/notespelar.css?v=1">
-  <script src="{prefix}skript/kjelder/melodiar.js?v=1" defer></script>
+  <link rel="stylesheet" href="{prefix}stilar/notespelar.css?v=20261202-8">
+  <script src="{prefix}skript/kjelder/melodiar.js?v=20261202-8" defer></script>
   <script src="{prefix}skript/melodi-register.js?v=1" defer></script>
-  <script src="{prefix}skript/notespelar.js?v=1" defer></script>
+  <script src="{prefix}skript/notespelar.js?v=20261202-8" defer></script>
 </head>
 <body>
   <!-- felles-topp:start -->
@@ -106,6 +234,7 @@ def build(root=ROOT):
     data_dir = root / 'melodi/data'
     data_dir.mkdir(parents=True, exist_ok=True)
     catalog = []
+    editorial_tracks = []
     claimed = set()
     for group in groups:
         selected = [track for track in tracks if track['table_page'] == group['table_page']]
@@ -115,28 +244,38 @@ def build(root=ROOT):
         for track in selected:
             claimed.add(track['id'])
             playback = timeline(track)
+            xml = musicxml(track)
+            content_hash = hashlib.sha256(xml.encode()).hexdigest()
+            revision = 'base-' + content_hash
+            (data_dir / f"{track['id']}.musicxml").write_text(xml)
+            editorial_tracks.append(dict(id=track['id'], title=track['title'], variant=track.get('variant', ''),
+                group_id=group['id'], tempo=track['tempo'], beat_unit=track['beat_unit'],
+                revision=revision, content_hash=content_hash, xml=xml,
+                source_url=f"https://www.nb.no/items/{source['book']['nb_id']}?page={track['source_pages'][0]}"))
             filename = f"melodi/data/{track['id']}.json"
             (root / filename).write_text(json.dumps(playback, ensure_ascii=False, separators=(',', ':')) + '\n')
             pages = track['source_pages']
-            comment = 'Valfri opptakt er utelaten.' if track.get('optional_pickup') else ''
+            comment = ''
             if track.get('play_order'):
                 comment += (' ' if comment else '') + 'Repetisjonane i notane er med.'
-            item['tracks'].append(dict(id=track['id'], variant=track.get('variant', ''), file=filename,
+            item['tracks'].append(dict(id=track['id'], tempo=track['tempo'], beat_unit=track['beat_unit'], revision=revision, content_hash=content_hash, variant=track.get('variant', ''), file=filename,
+                score_images=track.get('score_images', []), musicxml=f"melodi/data/{track['id']}.musicxml",
                 source_pages=pages, source_url=f"https://www.nb.no/items/{source['book']['nb_id']}?page={pages[0]}", comment=comment))
         catalog.append(item)
         directory = root / 'melodi' / group['id']
         directory.mkdir(exist_ok=True)
-        content = f'''    <p><a href="../../#songdans">Dansane</a> · <a href="../">Alle melodiane</a></p>
+        content = f'''    <p><a href="/#songdans">Dansane</a> · <a href="/melodi/">Alle melodiane</a></p>
     <h1>{escape(group['title'])}</h1>
-    <p>Spel melodien frå {escape(source['book']['title'])}. Du kan justere tempoet og gjenta melodien.</p>
+    <p>Lytt til melodien og følg notane. Du kan justere tempoet og gjenta avspelinga.</p>
     <div data-note-song="{escape(group['id'], quote=True)}" class="note-player"></div>
-    <noscript><p>Slå på JavaScript for å spele notane.</p></noscript>
-    <p>Melodien er avskriven frå notane i boka. <a href="{escape(item['tracks'][0]['source_url'], quote=True)}" target="_blank" rel="noopener">Opne notekjelda hos Nasjonalbiblioteket</a>.</p>'''
+    <noscript><p>Slå på JavaScript for å spele notane. Kjelde: <a href="{escape(item['tracks'][0]['source_url'], quote=True)}">Nasjonalbiblioteket</a>.</p></noscript>'''
         (directory / 'index.html').write_text(document(group['title'], content, 2))
     if claimed != set(ids):
         raise ValueError('Ei avskrift manglar tilknyting til ein song')
     (root / 'skript/kjelder/melodiar.js').write_text('// Generert av verktoy/bygg_melodiar.py.\nwindow.DANSEMELODIAR = ' + json.dumps(catalog, ensure_ascii=False, indent=2) + ';\n')
-    listing = '\n'.join(f'      <li><a href="{group["id"]}/">{escape(group["title"])}</a></li>' for group in groups)
+    (root / 'redaksjon/data').mkdir(parents=True, exist_ok=True)
+    (root / 'redaksjon/data/melodiar.json').write_text(json.dumps(editorial_tracks, ensure_ascii=False, indent=2) + '\n')
+    listing = '\n'.join(f'      <li><a href="/melodi/{group["id"]}/">{escape(group["title"])}</a></li>' for group in groups)
     content = f'''    <p><a href="../#songdans">Til Dansane</a></p>
     <h1>Spel notar</h1>
     <p>Melodiar frå Norske folkedansar: songdansar, spelte med pianolyd. Du finn òg avspelinga i kolonnen «Melodi» under Dansane.</p>

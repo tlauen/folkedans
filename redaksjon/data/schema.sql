@@ -105,3 +105,35 @@ ALTER TABLE record_feedback DROP CONSTRAINT IF EXISTS record_feedback_status_che
 ALTER TABLE record_feedback ADD CONSTRAINT record_feedback_status_check
  CHECK(status IN ('new','reviewing','resolved','rejected','closed'));
 CREATE INDEX IF NOT EXISTS record_feedback_status ON record_feedback(status,created_at DESC);
+
+-- Melodifiler er versjonerte. Publikum kan aldri endre aktiv versjon eller tempo.
+CREATE TABLE IF NOT EXISTS melody_tracks (
+ id text PRIMARY KEY,title text NOT NULL,variant text NOT NULL DEFAULT '',group_id text NOT NULL,
+ beat_unit double precision NOT NULL CHECK(beat_unit>0),tempo integer NOT NULL CHECK(tempo BETWEEN 40 AND 160),
+ active_revision text NOT NULL,version integer NOT NULL DEFAULT 1
+);
+CREATE TABLE IF NOT EXISTS melody_versions (
+ id text PRIMARY KEY,track_id text NOT NULL REFERENCES melody_tracks(id),xml text NOT NULL,
+ content_hash text NOT NULL CHECK(content_hash ~ '^[a-f0-9]{64}$'),data jsonb NOT NULL,
+ status text NOT NULL CHECK(status IN ('draft','approved')),reason text NOT NULL DEFAULT '',
+ base_version integer NOT NULL,created_by uuid REFERENCES editors(id),approved_by uuid REFERENCES editors(id),
+ created_at timestamptz NOT NULL DEFAULT now(),approved_at timestamptz,
+ UNIQUE(track_id,id)
+);
+DO $$ BEGIN
+ IF NOT EXISTS(SELECT 1 FROM pg_constraint WHERE conname='melody_active_version' AND conrelid='redaksjon.melody_tracks'::regclass) THEN
+  ALTER TABLE melody_tracks ADD CONSTRAINT melody_active_version
+   FOREIGN KEY(id,active_revision) REFERENCES melody_versions(track_id,id) DEFERRABLE INITIALLY DEFERRED;
+ END IF;
+END $$;
+CREATE TABLE IF NOT EXISTS melody_feedback (
+ id uuid PRIMARY KEY DEFAULT gen_random_uuid(),track_id text NOT NULL,revision text NOT NULL,
+ content_hash text NOT NULL,rating text CHECK(rating IN ('right','wrong')),
+ tempo integer CHECK(tempo BETWEEN 40 AND 160),beat double precision NOT NULL CHECK(beat>=0),
+ comment text NOT NULL DEFAULT '' CHECK(length(comment)<=2000),submission_id uuid NOT NULL UNIQUE,
+ status text NOT NULL DEFAULT 'new' CHECK(status IN ('new','resolved','rejected')),decision text NOT NULL DEFAULT '',
+ created_at timestamptz NOT NULL DEFAULT now(),
+ FOREIGN KEY(track_id,revision) REFERENCES melody_versions(track_id,id),
+ CHECK(rating IS NOT NULL OR tempo IS NOT NULL),CHECK(rating IS DISTINCT FROM 'wrong' OR length(comment)>=3)
+);
+CREATE INDEX IF NOT EXISTS melody_feedback_version ON melody_feedback(track_id,revision,created_at DESC);

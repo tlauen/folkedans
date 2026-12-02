@@ -23,3 +23,40 @@ test('Notar blir knytte til rett bok, side og namneform',()=>{
   assert.equal(register.url(register.forRow(row)),'https://example.org/prosjekt/melodi/falkvord-lommannsson/');
   dom.window.close();
 });
+
+test('Falkvord koplar boknotar, MusicXML og markør til same avspelingsposisjon',async()=>{
+  const dom=new JSDOM('<div data-note-song="falkvord-lommannsson"></div>',{url:'https://example.org/',runScripts:'outside-only',pretendToBeVisual:true});
+  const w=dom.window;
+  w.fetch=async url=>{if(new URL(url).hostname!=='example.org')throw Error('Isolert test');return {ok:true,text:async()=>fs.readFileSync(path.join(root,new URL(url).pathname),'utf8')};};
+  w.eval(fs.readFileSync(path.join(root,'skript/notar.js'),'utf8'));
+  const readMusicXml=w.folkedansNotar.readMusicXml;
+  w.folkedansNotar={readMusicXml,createScore:async el=>({paint:beat=>{el.dataset.beat=beat;},destroy:()=>{}})};
+  w.eval(fs.readFileSync(path.join(root,'skript/kjelder/melodiar.js'),'utf8'));
+  w.danseMelodiar={root:new URL('https://example.org/'),groups:w.DANSEMELODIAR};
+  w.eval(fs.readFileSync(path.join(root,'skript/notespelar.js'),'utf8'));
+  await new Promise(resolve=>setImmediate(resolve));
+  const control=name=>w.document.querySelector(`[data-note="${name}"]`);
+  assert.equal(control('status').textContent,'Klar til avspeling.');
+  assert.equal(control('phrase').hidden,true);
+  assert.equal(control('scores').querySelector('img').src,'https://example.org/melodi/notar/falkvord-lommannsson.jpg');
+  assert.equal(control('scores').querySelector('a'),null);
+  assert.equal(w.document.querySelectorAll('a[href*="nb.no/items/"]').length,1);
+  assert.equal(control('page').hidden,true);
+  assert.match(control('musicxml').href,/falkvord-lommannsson\.musicxml\?v=/);
+  for(const [beat,phrase] of [[.5,'Det var Torstein'],[3.5,'Davidsson, han'],[30.5,'jomfru.']]){
+    control('seek').value=beat;control('seek').dispatchEvent(new w.Event('input'));
+    assert.equal(control('notation').firstElementChild.dataset.beat,String(beat));
+  }
+  control('stop').dispatchEvent(new w.Event('click'));
+  assert.equal(control('phrase').hidden,true);
+  dom.window.close();
+});
+
+test('Redaksjonell prøvelytting brukar same spelar, notevising og piano som nettsida',()=>{
+  for(const file of ['skript/notar.js','skript/notespelar.js','skript/vendor/osmd.min.js','stilar/notespelar.css']){
+    assert.deepEqual(fs.readFileSync(path.join(root,file)),fs.readFileSync(path.join(root,'redaksjon/public',file)),file);
+  }
+  for(const file of fs.readdirSync(path.join(root,'melodi/piano'))){
+    assert.deepEqual(fs.readFileSync(path.join(root,'melodi/piano',file)),fs.readFileSync(path.join(root,'redaksjon/public/melodi/piano',file)),file);
+  }
+});

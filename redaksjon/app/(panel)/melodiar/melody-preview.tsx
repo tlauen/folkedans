@@ -1,0 +1,75 @@
+"use client";
+import { useEffect, useRef, useState } from "react";
+declare global {
+  interface Window {
+    danseMelodiar: any;
+    danseMelodiPlayer: any;
+  }
+}
+let playerScript: Promise<void> | undefined;
+function loadPlayer() {
+  return (playerScript ??= new Promise<void>((resolve, reject) => {
+    window.danseMelodiar = { root: new URL("/", location.href), groups: [] };
+    const script = document.createElement("script");
+    script.src = "/skript/notespelar.js?v=20261202-8";
+    script.onload = () => resolve();
+    script.onerror = () => {
+      playerScript = undefined;
+      reject(Error("Spelaren kunne ikkje lastast."));
+    };
+    document.head.append(script);
+  }));
+}
+export default function MelodyPreview({
+  xml,
+  title,
+  tempo,
+  beatUnit,
+  sourceUrl,
+}: {
+  xml: string;
+  title: string;
+  tempo: number;
+  beatUnit: number;
+  sourceUrl: string;
+}) {
+  const host = useRef<HTMLDivElement>(null),
+    [error, setError] = useState("");
+  useEffect(() => {
+    let cancelled = false,
+      player: any;
+    loadPlayer()
+      .then(() => {
+        if (cancelled || !host.current) return;
+        player = window.danseMelodiPlayer.mount(host.current, {
+          id: "preview",
+          title,
+          preview: true,
+          tracks: [
+            {
+              id: "preview",
+              preview_xml: xml,
+              tempo,
+              beat_unit: beatUnit,
+              musicxml: "",
+              source_url: sourceUrl,
+            },
+          ],
+        });
+      })
+      .catch((e) => {
+        if (!cancelled) setError(e.message);
+      });
+    return () => {
+      cancelled = true;
+      player?.destroy();
+    };
+  }, [xml, title, tempo, beatUnit, sourceUrl]);
+  return (
+    <>
+      <link rel="stylesheet" href="/stilar/notespelar.css?v=20261202-8" />
+      {error && <p role="alert">{error}</p>}
+      <div ref={host} className="note-player" />
+    </>
+  );
+}
