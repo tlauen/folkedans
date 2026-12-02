@@ -243,3 +243,33 @@ test("Migrering, tilbakemelding, opplasting, godkjenning og tilbakeføring i iso
     await engine.close();
   }
 });
+
+test('Eksplisitt grunnoppdatering bevarer redaksjonsval, tempo og gamle tilbakemeldingar', async () => {
+  const engine = new PGlite();
+  const transaction = (work: any) => engine.transaction(async db => {
+    await db.exec('SET LOCAL search_path TO redaksjon,public');
+    return work({query: (sql: string, values?: any[])=>db.query(sql,values)});
+  });
+  try {
+    await engine.exec(await readFile(new URL('../data/schema.sql', import.meta.url),'utf8'));
+    await transaction(seedMelodies);
+    const {upgradeMelodyBases}=await import('../lib/melody-seed.ts');
+    const dverg=tracks.find(t=>t.id==='dvergemoy')!;
+    const oldRevision='base-'+'1'.repeat(64), oldHash='1'.repeat(64);
+    const other=tracks.find(t=>t.id==='horpa-tone-1')!;
+    const previous=tracks.map(t=>({...t,...(t.id===dverg.id?{revision:oldRevision,beat_unit:1}:t.id===other.id?{revision:'base-'+'2'.repeat(64)}:{})}));
+    await transaction(async (db: any)=>{
+      await db.query("INSERT INTO melody_versions(id,track_id,xml,content_hash,data,status,base_version,reason) SELECT $1,track_id,xml,$2,data,'approved',1,'Syntetisk førversjon' FROM melody_versions WHERE id=$3",[oldRevision,oldHash,dverg.revision]);
+      await db.query('UPDATE melody_tracks SET active_revision=$1,beat_unit=1,tempo=115 WHERE id=$2',[oldRevision,dverg.id]);
+      await db.query("INSERT INTO melody_feedback(track_id,revision,content_hash,rating,beat,submission_id) VALUES($1,$2,$3,'right',0,$4)",[dverg.id,oldRevision,oldHash,randomUUID()]);
+    });
+    const result=await transaction((db: any)=>upgradeMelodyBases(db,previous));
+    assert.deepEqual(result,{updated:[dverg.id],skipped:[other.id]});
+    const state=await engine.query('SELECT active_revision,beat_unit,tempo,version FROM redaksjon.melody_tracks WHERE id=$1',[dverg.id]);
+    assert.deepEqual(state.rows[0],{active_revision:dverg.revision,beat_unit:3,tempo:115,version:2});
+    assert.equal((await engine.query<{n:number}>('SELECT count(*)::int AS n FROM redaksjon.melody_feedback WHERE revision=$1',[oldRevision])).rows[0].n,1);
+    assert.equal((await engine.query<{n:number}>('SELECT count(*)::int AS n FROM redaksjon.melody_versions WHERE id=$1',[oldRevision])).rows[0].n,1);
+    const repeat=await transaction((db: any)=>upgradeMelodyBases(db,previous));
+    assert.deepEqual(repeat.updated,[],'running twice never replaces a newer choice');
+  } finally {await engine.close();}
+});

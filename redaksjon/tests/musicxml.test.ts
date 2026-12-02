@@ -9,6 +9,7 @@ const falk = tracks.find((t) => t.id === "falkvord-lommannsson")!;
 test("Alle 24 MusicXML-filer gir same tonar og lengder som dei kontrollerte avskriftene", () => {
   for (const t of tracks) {
     const parsed = readMusicXml(t.xml, t.tempo, t.beat_unit);
+    assert.ok((parsed.xml.match(/<lyric /g) || []).length > 15, t.id + ': lyric survives canonicalization');
     const expected = JSON.parse(
       readFileSync(
         new URL("../../melodi/data/" + t.id + ".json", import.meta.url),

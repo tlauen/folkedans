@@ -10,6 +10,24 @@ spec.loader.exec_module(builder)
 
 
 class Melodies(unittest.TestCase):
+    def test_every_melody_has_syllables_on_notes_and_dvergemoy_counts_song_beats(self):
+        import xml.etree.ElementTree as ET
+        source = json.loads((ROOT/'notar/songdansar.json').read_text())
+        for track in source['tracks']:
+            self.assertEqual(len(track['lyrics']), len(track['measures']), track['id'])
+            score = ET.fromstring(builder.musicxml(track))
+            self.assertGreater(len(score.findall('.//lyric/text')), 15, track['id'])
+            for words, notes in zip(track['lyrics'], track['measures']):
+                self.assertEqual(len(words), len(notes), track['id'])
+                self.assertTrue(all(word is None or pitch is not None for word, (pitch, _) in zip(words, notes)), track['id'])
+            for tie in track.get('ties', []):
+                measure, note = tie['to']
+                self.assertIsNone(track['lyrics'][measure][note], track['id'])
+        dverg = next(t for t in source['tracks'] if t['id'] == 'dvergemoy')
+        self.assertEqual(dverg['beat_unit'], 3)
+        self.assertAlmostEqual(builder.timeline(dverg)['duration'] * 60 / (dverg['tempo'] * dverg['beat_unit']), 24)
+        self.assertEqual(ET.fromstring(builder.musicxml(dverg)).find('.//sound').get('tempo'), '300')
+
     def test_book_breaks_follow_pickups_and_unfolded_repeats(self):
         tracks = {t['id']: t for t in json.loads((ROOT/'notar/songdansar.json').read_text())['tracks']}
         self.assertEqual(builder.book_breaks(tracks['falkvord-lommannsson']), [4, 8])

@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { unstable_cache } from "next/cache";
 import { activeMelody } from "@/lib/melodies";
 import { melodyHeaders, melodyError } from "@/lib/melody-http";
-const cached = unstable_cache(activeMelody, ["active-melody-v1"], {
+const cached = unstable_cache(activeMelody, ["active-melody-v2"], {
   tags: ["melodies"],
   revalidate: 300,
 });
@@ -19,6 +19,7 @@ export async function GET(
         revision: track.revision,
         content_hash: track.content_hash,
         tempo: track.tempo,
+        beat_unit: track.beat_unit,
         xml_url: `/api/melodies/${id}/versions/${track.revision}`,
       },
       { headers: melodyHeaders },

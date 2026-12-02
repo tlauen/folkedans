@@ -8,6 +8,7 @@ const root=path.resolve(__dirname,'..');
 const box={window:{}};
 vm.runInNewContext(fs.readFileSync(path.join(root,'skript/kjelder/melodiar.js'),'utf8'),box);
 const groups=JSON.parse(JSON.stringify(box.window.DANSEMELODIAR));
+const sourceTracks=JSON.parse(fs.readFileSync(path.join(root,'notar/songdansar.json'),'utf8')).tracks;
 const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kjelde:g.source_code,Sidetal:g.table_page,Vers:'1'})).concat([
   {Namn:'Feil bok – Falkvord Lommannsson',Kjelde:'ND',Sidetal:120},
   {Namn:'Falkvord Lommannsson',Kjelde:'NF:S',Sidetal:121}
@@ -78,6 +79,9 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
         if(group.tracks.length>1)await dialog.locator('[data-note=variant]').selectOption(track.id);
         await dialog.locator('[data-note=status]').filter({hasText:'Klar til avspeling.'}).waitFor();
         assert.equal(await dialog.locator('[data-note=pickup-label]').isVisible(),track.optional_pickup_duration>0,track.id);
+        const renderedText=await dialog.locator('[data-note=notation] svg text').allTextContents();
+        const syllables=sourceTracks.find(t=>t.id===track.id).lyrics.flat().filter(Boolean).map(w=>w.replace(/-$/,''));
+        for(const syllable of new Set(syllables))assert.ok(renderedText.includes(syllable),track.id+': visible lyric '+syllable);
         const layout=await page.evaluate(async t=>{
           const xml=await (await fetch('/'+t.musicxml)).text();
           const parsed=window.folkedansNotar.readMusicXml(xml,t.tempo,t.beat_unit);
@@ -105,6 +109,19 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
         await dialog.getByRole('button',{name:'Spel melodi',exact:true}).click();
         await dialog.locator('[data-note=status]').filter({hasText:'Spelar melodien.'}).waitFor();
         assert.ok(await page.evaluate(n=>window.noteSources.length>n&&window.noteSources.slice(n).every(s=>s.duration>0&&s.rate>0),before),track.id);
+        if(track.id==='dvergemoy'){
+          assert.match(await dialog.locator('[data-note=tempo-unit]').textContent(),/punktert halvnote/);
+          const delays=await page.evaluate(n=>window.noteSources.slice(n,n+2).map(s=>s.startDelay),before);
+          assert.ok(Math.abs(delays[1]-delays[0]-.4)<.04,'Dvergemøy: the first half note lasts 0.4 seconds at 100 song beats/min.');
+          await dialog.getByRole('button',{name:'Stopp',exact:true}).click();
+          await dialog.locator('[data-note=tempo]').evaluate(n=>{n.value=160;n.dispatchEvent(new Event('input'));});
+          const beforeFast=await page.evaluate(()=>window.noteSources.length);
+          await dialog.getByRole('button',{name:'Spel melodi',exact:true}).click();
+          await dialog.locator('[data-note=status]').filter({hasText:'Spelar melodien.'}).waitFor();
+          const fast=await page.evaluate(n=>window.noteSources.slice(n,n+2).map(s=>s.startDelay),beforeFast);
+          assert.ok(Math.abs(fast[1]-fast[0]-.25)<.04,'At 160 song beats/min the first half note lasts 0.25 seconds.');
+          assert.equal(await dialog.locator('[data-note=tempo-value]').textContent(),'160');
+        }
         await dialog.getByRole('button',{name:'Stopp',exact:true}).click();
         assert.equal(await dialog.locator('[data-note=seek]').inputValue(),'0');versions++;
       }

@@ -108,6 +108,13 @@ def musicxml(track):
     blir tekne vare på. Tekstfrasar er takttekst, ikkje gjetta noteplassering.
     """
     import xml.etree.ElementTree as ET
+    lyrics = track.get('lyrics')
+    if lyrics is not None:
+        if len(lyrics) != len(track['measures']):
+            raise ValueError(f"Songteksten passar ikkje til taktane: {track['id']}")
+        for words, notes in zip(lyrics, track['measures']):
+            if len(words) != len(notes) or any(word and pitch is None for word, (pitch, _) in zip(words, notes)):
+                raise ValueError(f"Songteksten passar ikkje til notane: {track['id']}")
     score = ET.Element('score-partwise', version='4.0')
     work = ET.SubElement(score, 'work')
     ET.SubElement(work, 'work-title').text = track['title']
@@ -221,10 +228,10 @@ def document(title, content, depth):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{escape(title)} – folkedans.net</title>
   <link rel="stylesheet" href="{prefix}stilar/hovud.css?v=20261130-uu1">
-  <link rel="stylesheet" href="{prefix}stilar/notespelar.css?v=20261202-10">
-  <script src="{prefix}skript/kjelder/melodiar.js?v=20261202-10" defer></script>
+  <link rel="stylesheet" href="{prefix}stilar/notespelar.css?v=20261202-11">
+  <script src="{prefix}skript/kjelder/melodiar.js?v=20261202-11" defer></script>
   <script src="{prefix}skript/melodi-register.js?v=1" defer></script>
-  <script src="{prefix}skript/notespelar.js?v=20261202-10" defer></script>
+  <script src="{prefix}skript/notespelar.js?v=20261202-11" defer></script>
 </head>
 <body>
   <!-- felles-topp:start -->

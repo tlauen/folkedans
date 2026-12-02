@@ -37,6 +37,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>Ung</text>
+        </lyric>
       </note>
     </measure>
     <measure number="2" implicit="yes">
@@ -47,6 +51,10 @@
         </pitch>
         <duration>48</duration>
         <type>16th</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>Ås</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -63,6 +71,10 @@
         </pitch>
         <duration>48</duration>
         <type>16th</type>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>laug</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -80,6 +92,10 @@
         <duration>288</duration>
         <type>quarter</type>
         <dot />
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>gjekk</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -88,6 +104,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>i</text>
+        </lyric>
       </note>
     </measure>
     <measure number="3" implicit="yes">
@@ -98,6 +118,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>bjør</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -106,6 +130,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>middle</syllabic>
+          <text>ke</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -115,6 +143,10 @@
         <duration>288</duration>
         <type>quarter</type>
         <dot />
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>skog,</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -123,6 +155,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>så</text>
+        </lyric>
       </note>
     </measure>
     <measure number="4" implicit="yes">
@@ -133,6 +169,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>tir</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -141,6 +181,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>øygd,</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -149,6 +193,10 @@
         </pitch>
         <duration>384</duration>
         <type>half</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>frisk</text>
+        </lyric>
       </note>
     </measure>
     <measure number="5" implicit="yes">
@@ -159,6 +207,10 @@
         </pitch>
         <duration>192</duration>
         <type>quarter</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -167,6 +219,10 @@
         </pitch>
         <duration>192</duration>
         <type>quarter</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>raud,</text>
+        </lyric>
       </note>
       <note>
         <rest />
@@ -180,6 +236,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>ho</text>
+        </lyric>
       </note>
     </measure>
     <measure number="6" implicit="yes">
@@ -190,6 +250,10 @@
         </pitch>
         <duration>48</duration>
         <type>16th</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>tyk</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -206,6 +270,10 @@
         </pitch>
         <duration>48</duration>
         <type>16th</type>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>te</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -223,6 +291,10 @@
         <duration>288</duration>
         <type>quarter</type>
         <dot />
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>mest,</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -231,6 +303,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>at</text>
+        </lyric>
       </note>
     </measure>
     <measure number="7" implicit="yes">
@@ -241,6 +317,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>al</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -249,6 +329,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>le</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -258,6 +342,10 @@
         <duration>288</duration>
         <type>quarter</type>
         <dot />
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>gret,</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -266,6 +354,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>der</text>
+        </lyric>
       </note>
     </measure>
     <measure number="8" implicit="yes">
@@ -276,6 +368,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>som</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -284,6 +380,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>ho</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -292,6 +392,10 @@
         </pitch>
         <duration>384</duration>
         <type>half</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>gle</text>
+        </lyric>
       </note>
     </measure>
     <measure number="9" implicit="yes">
@@ -302,6 +406,10 @@
         </pitch>
         <duration>192</duration>
         <type>quarter</type>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>da</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -310,6 +418,10 @@
         </pitch>
         <duration>192</duration>
         <type>quarter</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>baud.</text>
+        </lyric>
       </note>
       <note>
         <rest />
@@ -323,6 +435,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>Kva</text>
+        </lyric>
       </note>
     </measure>
     <measure number="10" implicit="yes">
@@ -333,6 +449,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>er</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -341,6 +461,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>det</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -350,6 +474,10 @@
         <duration>288</duration>
         <type>quarter</type>
         <dot />
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>vel</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -358,6 +486,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>dei</text>
+        </lyric>
       </note>
     </measure>
     <measure number="11" implicit="yes">
@@ -368,6 +500,10 @@
         </pitch>
         <duration>48</duration>
         <type>16th</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>sy</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -384,6 +520,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>ta</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -393,6 +533,10 @@
         <duration>288</duration>
         <type>quarter</type>
         <dot />
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>for</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -401,6 +545,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>i</text>
+        </lyric>
       </note>
     </measure>
     <measure number="12" implicit="yes">
@@ -411,6 +559,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>ver</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -419,6 +571,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>di</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -427,6 +583,10 @@
         </pitch>
         <duration>384</duration>
         <type>half</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>vid</text>
+        </lyric>
       </note>
     </measure>
     <measure number="13" implicit="yes">
@@ -437,6 +597,10 @@
         </pitch>
         <duration>192</duration>
         <type>quarter</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -445,6 +609,10 @@
         </pitch>
         <duration>192</duration>
         <type>quarter</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>stor?</text>
+        </lyric>
       </note>
       <note>
         <rest />
@@ -458,6 +626,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>når</text>
+        </lyric>
       </note>
     </measure>
     <measure number="14" implicit="yes">
@@ -468,6 +640,10 @@
         </pitch>
         <duration>48</duration>
         <type>16th</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>so</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -484,6 +660,10 @@
         </pitch>
         <duration>48</duration>
         <type>16th</type>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>li</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -501,6 +681,10 @@
         <duration>288</duration>
         <type>quarter</type>
         <dot />
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>skin</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -509,6 +693,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
       </note>
     </measure>
     <measure number="15" implicit="yes">
@@ -519,6 +707,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>hjar</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -527,6 +719,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>ta</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -536,6 +732,10 @@
         <duration>288</duration>
         <type>quarter</type>
         <dot />
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>brenn,</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -544,6 +744,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
       </note>
     </measure>
     <measure number="16" implicit="yes">
@@ -554,6 +758,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>kjær</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -562,6 +770,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>middle</syllabic>
+          <text>lei</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -570,6 +782,10 @@
         </pitch>
         <duration>384</duration>
         <type>half</type>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>ken</text>
+        </lyric>
       </note>
     </measure>
     <measure number="17" implicit="yes">
@@ -580,6 +796,10 @@
         </pitch>
         <duration>192</duration>
         <type>quarter</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>fær</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -589,6 +809,10 @@
         <duration>288</duration>
         <type>quarter</type>
         <dot />
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>ord.</text>
+        </lyric>
       </note>
     </measure>
   </part>

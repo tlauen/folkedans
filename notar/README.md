@@ -66,8 +66,8 @@ bindebogar og utskrivne repetisjonar. Dette er ikkje den urørte automatiske
 MusicXML-tolkinga frå den gamle demoen. `lyrics` knyter kontrollerte stavingar
 til kvar skriven note. Bindestrek på slutten av ei staving tyder at ordet held
 fram; `null` er ein note utan ei ny staving. Dette er lagt inn frå boknotane
-for Falkvord. For andre melodiar kan `phrases` framleis vere takttekst; me
-gjettar ikkje korleis teksten skal fordelast på notane.
+for alle dei 24 melodivariantane, med første vers og omkvede. Teksten blir
+med i MusicXML-nedlastinga og i den felles notevisinga.
 
 Notemarkøren og lyden brukar same kontrollerte MusicXML-tidslinje. Enkle
 repetisjonar blir skrivne ut før både teikning og avspeling. Opptakter og
@@ -110,3 +110,8 @@ flyttar røyster. Metadataa gjeld berre den kjende grunnavskrifta. Erstatningsfi
 kan ha eigne MusicXML-linjeskift (`print new-system` eller `new-page`); desse
 blir bevarte i den trygge XML-lesaren. På smale skjermar kan teiknaren lage
 ekstra linjebrot for å unngå indre rullefelt og uleseleg små notar.
+
+Dvergemøy står i 6/4. Tempoet tel punkterte halvnotar (`beat_unit: 3`),
+med to songslag per takt, slik det nummererte stegmønsteret i boknotane viser.
+100 slag/min svarar til 300 firedelar/min, ikkje 100 firedelar/min.
+Spelaren viser noteverdien tempoet gjeld for alle melodiane.

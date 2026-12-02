@@ -47,6 +47,10 @@
         </pitch>
         <duration>192</duration>
         <type>quarter</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>Vil</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -55,6 +59,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>le</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -63,6 +71,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>mann</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -71,6 +83,10 @@
         </pitch>
         <duration>192</duration>
         <type>quarter</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>og</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -79,6 +95,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>hass</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -97,6 +117,10 @@
         </pitch>
         <duration>192</duration>
         <type>quarter</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>møy</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -109,6 +133,10 @@
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>så</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -129,6 +157,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>prud,</text>
+        </lyric>
       </note>
       <note>
         <rest />
@@ -142,6 +174,10 @@
         </pitch>
         <duration>192</duration>
         <type>quarter</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>hei</text>
+        </lyric>
       </note>
     </measure>
     <measure number="3" implicit="yes">
@@ -152,6 +188,10 @@
         </pitch>
         <duration>192</duration>
         <type>quarter</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>fa</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -164,6 +204,10 @@
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
+        <lyric number="1">
+          <syllabic>middle</syllabic>
+          <text>gra</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -176,6 +220,10 @@
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>ste</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -188,6 +236,10 @@
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>lin</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -200,6 +252,10 @@
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
+        <lyric number="1">
+          <syllabic>middle</syllabic>
+          <text>de</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -212,6 +268,10 @@
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
+        <lyric number="1">
+          <syllabic>middle</syllabic>
+          <text>lau</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -224,6 +284,10 @@
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>vi</text>
+        </lyric>
       </note>
     </measure>
     <measure number="4" implicit="yes">
@@ -234,6 +298,10 @@
         </pitch>
         <duration>384</duration>
         <type>half</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>al</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -242,6 +310,10 @@
         </pitch>
         <duration>192</duration>
         <type>quarter</type>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>le,</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -258,6 +330,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>dei</text>
+        </lyric>
       </note>
     </measure>
     <measure number="5" implicit="yes">
@@ -268,6 +344,10 @@
         </pitch>
         <duration>192</duration>
         <type>quarter</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>lei</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -276,6 +356,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>ka</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -284,6 +368,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>gull</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -292,6 +380,10 @@
         </pitch>
         <duration>192</duration>
         <type>quarter</type>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>tavl</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -308,6 +400,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>i</text>
+        </lyric>
       </note>
     </measure>
     <measure number="6" implicit="yes">
@@ -318,6 +414,10 @@
         </pitch>
         <duration>192</duration>
         <type>quarter</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>hen</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -326,6 +426,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>nar</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -342,6 +446,10 @@
         </pitch>
         <duration>96</duration>
         <type>eighth</type>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>bur.</text>
+        </lyric>
       </note>
       <note>
         <rest />
@@ -359,6 +467,10 @@
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>Ved</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -371,6 +483,10 @@
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>de</text>
+        </lyric>
       </note>
     </measure>
     <measure number="7" implicit="yes">
@@ -381,6 +497,10 @@
         </pitch>
         <duration>192</duration>
         <type>quarter</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>ro</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -393,6 +513,10 @@
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>ne</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -405,6 +529,10 @@
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>det</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -413,6 +541,10 @@
         </pitch>
         <duration>192</duration>
         <type>quarter</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>lys</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -425,6 +557,10 @@
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>te</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -437,6 +573,10 @@
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
         </time-modification>
+        <lyric number="1">
+          <syllabic>single</syllabic>
+          <text>å</text>
+        </lyric>
       </note>
     </measure>
     <measure number="8" implicit="yes">
@@ -447,6 +587,10 @@
         </pitch>
         <duration>192</duration>
         <type>quarter</type>
+        <lyric number="1">
+          <syllabic>begin</syllabic>
+          <text>vin</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -455,6 +599,10 @@
         </pitch>
         <duration>384</duration>
         <type>half</type>
+        <lyric number="1">
+          <syllabic>end</syllabic>
+          <text>ne.</text>
+        </lyric>
       </note>
     </measure>
   </part>

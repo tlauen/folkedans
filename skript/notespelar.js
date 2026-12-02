@@ -28,7 +28,7 @@
     if (window.folkedansNotar) return Promise.resolve(window.folkedansNotar);
     return (notationLibrary ??= new Promise((resolve, reject) => {
       const script = document.createElement("script");
-      script.src = new URL("skript/notar.js?v=20261202-10", register.root);
+      script.src = new URL("skript/notar.js?v=20261202-11", register.root);
       script.onload = () => resolve(window.folkedansNotar);
       script.onerror = () => {
         notationLibrary = null;
@@ -83,6 +83,7 @@
           </div>
           <label>Tempo <output data-note="tempo-value">80</output> slag/min
             <input type="range" data-note="tempo" min="40" max="160" step="5" value="80">
+            <small data-note="tempo-unit"></small>
           </label>
           <label class="note-pickup" data-note="pickup-label" hidden>Valfri opptakt
             <select data-note="pickup" disabled><option value="note">Spel note</option><option value="silence">Stille opptakt</option></select>
@@ -264,7 +265,7 @@
         const baseScore = lib.readMusicXml(
           xml,
           version?.tempo || track.tempo,
-          track.beat_unit,
+          version?.beat_unit || track.beat_unit,
         );
         if (token !== this.loadToken) return;
         this.baseScore = baseScore;
@@ -284,6 +285,9 @@
         c["pickup-label"].hidden = !this.pickupDuration;
         const parsed = this.performanceScore(lib);
         const song = parsed.song;
+        c["tempo-unit"].textContent = `Eitt slag er ${
+          { 1: "ein firedelsnote", 1.5: "ein punktert firedelsnote", 3: "ein punktert halvnote" }[song.beat_unit] || `${song.beat_unit} firedelar`
+        }.`;
         this.track = track;
         this.revision = version?.revision || track.revision;
         this.versionHash = version?.content_hash || track.content_hash;
