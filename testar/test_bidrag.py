@@ -28,8 +28,10 @@ class ContributionTests(unittest.TestCase):
         for row in rows:
             html = (ROOT / row['url'].lstrip('/') / 'index.html').read_text()
             self.assertEqual(html.count('class="ballade-bidra"'), 1, row['url'])
-            self.assertEqual(html.count('Hjelp oss med opplysingar'), 1, row['url'])
+            self.assertEqual(html.count('Bidra med kunnskapen din'), 1, row['url'])
             self.assertNotIn('id="bidrag-tittel"', html, row['url'])
+            self.assertEqual(html.count('class="ballade-bidra-knapp"'), 1, row['url'])
+            self.assertNotIn('tilbakemelding=1', html, row['url'])
             self.assertIn(urlencode({'oppskrift': row['url']}), html, row['url'])
 
 
