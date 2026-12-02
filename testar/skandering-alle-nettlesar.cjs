@@ -45,11 +45,15 @@ const assert=require('node:assert/strict');
     assert.ok(await page.locator(`${active} [data-current-note]`).count()>0,`marker tune ${verse.track_id}`);
    }
   }
+  assert.equal(await page.locator('[data-note=pickup]').inputValue(),'silence');
   await page.evaluate(()=>window.scanPlayer.stop());
   await page.getByRole('button',{name:'Spel heile songen',exact:true}).click();
   await page.getByRole('button',{name:'Pause',exact:true}).waitFor();
-  assert.equal(await page.evaluate(()=>window.played.length),data.karaoke.events.filter(e=>e.midi!==null).length);
+  assert.equal(await page.evaluate(()=>window.played.length),data.karaoke.events.filter(e=>e.midi!==null&&!e.optional_pickup).length);
   await page.getByRole('button',{name:'Stopp',exact:true}).click();
+  await page.locator('[data-note=pickup]').selectOption('note');
+  await page.waitForFunction(()=>!document.querySelector('[data-note=pickup]').disabled);
+  assert.ok(await page.evaluate(()=>window.scanPlayer.song.events.filter(e=>e.optional_pickup).every(e=>e.midi!==null)));
   await page.locator('[data-note=pickup]').selectOption('silence');
   await page.waitForFunction(()=>!document.querySelector('[data-note=pickup]').disabled);
   const mismatch=await page.evaluate(()=>window.scanPlayer.song.events.filter(e=>e.optional_pickup&&e.midi!==null).length);assert.equal(mismatch,0);

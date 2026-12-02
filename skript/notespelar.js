@@ -28,7 +28,7 @@
     if (window.folkedansNotar) return Promise.resolve(window.folkedansNotar);
     return (notationLibrary ??= new Promise((resolve, reject) => {
       const script = document.createElement("script");
-      script.src = new URL("skript/notar.js?v=20261202-13", register.root);
+      script.src = new URL("skript/notar.js?v=20261202-15", register.root);
       script.onload = () => resolve(window.folkedansNotar);
       script.onerror = () => {
         notationLibrary = null;
@@ -87,7 +87,7 @@
             <small data-note="tempo-unit"></small>
           </label>
           <label class="note-pickup" data-note="pickup-label" hidden>Valfri opptakt
-            <select data-note="pickup" disabled><option value="note">Spel note</option><option value="silence">Stille opptakt</option></select>
+            <select data-note="pickup" disabled><option value="note">Spel note</option><option value="silence" selected>Stille opptakt</option></select>
           </label>
           <label class="note-repeat"><input type="checkbox" data-note="repeat"> Gjenta</label>
         </div>

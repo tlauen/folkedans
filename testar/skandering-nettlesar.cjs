@@ -59,7 +59,7 @@ const root=path.resolve(__dirname,'..');
     await seek(0);
     await page.getByRole('button',{name:'Spel heile songen',exact:true}).click();
     await page.getByRole('button',{name:'Pause',exact:true}).waitFor();
-    const expected=first.karaoke.events.filter(e=>e.midi!==null).length;
+    const expected=first.karaoke.events.filter(e=>e.midi!==null&&!e.optional_pickup).length;
     assert.equal(await page.evaluate(()=>window.notes.length),expected,'All nine verses are scheduled on the real piano.');
     await seek(32.5);
     await page.waitForFunction(()=>document.querySelector('.scan-current')?.textContent==='Vers 2 av 9');

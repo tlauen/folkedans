@@ -182,7 +182,7 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
     assert.equal(await dialog.getByRole('link',{name:'Opne eiga avspelingsside',exact:true}).count(),1);
     assert.notEqual(await dialog.getByRole('link',{name:'Last ned MusicXML',exact:true}).getAttribute('download'),null);
     assert.ok((await dialog.locator('[data-note=musicxml]').getAttribute('href')).includes('falkvord-lommannsson.musicxml?v='));
-    assert.equal(await dialog.locator('[data-note=pickup]').inputValue(),'note');
+    assert.equal(await dialog.locator('[data-note=pickup]').inputValue(),'silence');
     await dialog.locator('[data-note=pickup]').selectOption('silence');
     await page.waitForFunction(()=>!document.querySelector('dialog [data-note=pickup]').disabled);
     const beforeSilent=await page.evaluate(()=>window.noteSources.length);
@@ -307,6 +307,8 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
     await page.locator('[data-note=status]').filter({hasText:'Klar til avspeling.'}).waitFor();
     assert.equal(await page.locator('[data-note=tempo]').inputValue(),'95');
     assert.match(await page.locator('[data-note=musicxml]').getAttribute('href'),/test-approved/);
+    await page.locator('[data-note=pickup]').selectOption('note');
+    await page.waitForFunction(()=>!document.querySelector('[data-note=pickup]').disabled);
     await page.getByRole('button',{name:'Spel melodi',exact:true}).click();
     await page.getByRole('button',{name:'Pause',exact:true}).waitFor();
     assert.ok(await page.evaluate(()=>Math.abs(window.noteSources[0].rate-2**(1/12))<1e-6),'Corrected G4 is played from the F#4 sample.');
@@ -340,6 +342,8 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
     assert.equal(await page.locator('[data-note=tempo]').inputValue(),'80','Draft retains its own preview settings.');
     assert.equal(await page.locator('.note-feedback').isHidden(),true);
     assert.equal(await page.locator('.note-feedback-summary').isHidden(),true);
+    await page.locator('[data-note=pickup]').selectOption('note');
+    await page.waitForFunction(()=>!document.querySelector('[data-note=pickup]').disabled);
     await page.getByRole('button',{name:'Spel melodi',exact:true}).click();
     await page.getByRole('button',{name:'Pause',exact:true}).waitFor();
     assert.ok(await page.evaluate(()=>Math.abs(window.noteSources[0].rate-2**(-1/12))<1e-6),'Draft B4 is played, instead of the approved public G4.');
