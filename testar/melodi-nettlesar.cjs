@@ -71,7 +71,8 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
         assert.equal(await dialog.locator('[data-note=seek]').inputValue(),'0');versions++;
       }
       await page.keyboard.press('Escape');
-      assert.ok(await trigger.evaluate(n=>n===document.activeElement),'Fokus tilbake etter Escape');
+      await dialog.waitFor({state:'hidden'});
+      await page.waitForFunction(link=>link===document.activeElement,await trigger.elementHandle());
     }
     console.log(`OK: ${groups.length} rette tabellkoplingar og ${versions} spelbare utgåver med dekoda piano.`);
 
@@ -135,4 +136,11 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
     assert.deepEqual(errors,[]);
     console.log('OK: pause/stopp, tempo, slutt, gjentaking, feilhenting med nytt forsøk, tom kolonne, modal/tastatur, Horpa-variantar, mobil og ingen alvorlege axe-funn.');
   }finally{await browser.close();}
-})().catch(error=>{console.error(error);process.exitCode=1;});
+})().catch(error=>{
+  console.error(error);
+  if(process.env.GITHUB_ACTIONS){
+    const message=String(error.stack||error).replaceAll('%','%25').replaceAll('\r','%0D').replaceAll('\n','%0A');
+    console.error('::error file=testar/melodi-nettlesar.cjs::'+message);
+  }
+  process.exitCode=1;
+});
