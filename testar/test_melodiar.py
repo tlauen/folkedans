@@ -59,6 +59,26 @@ class Melodies(unittest.TestCase):
             for image in track['score_images']:
                 self.assertTrue((ROOT/image).is_file(), image)
 
+    def test_first_book_expansion_keeps_source_rhythm_and_phrase_slurs(self):
+        import xml.etree.ElementTree as ET
+        tracks = {t['id']: t for t in json.loads((ROOT/'notar/songdansar.json').read_text())['tracks']}
+        # Lengths read from the printed bars, including pickups and final rests.
+        expected = {'jomfruva-ingebjor': (1,69), 'heimo-og-nykkjen': (1,21),
+                    'gudmund-og-signeliti': (0,32), 'olav-liljekrans': (-2,28),
+                    'margjit-hjukse': (-2,28)}
+        for name, (key, duration) in expected.items():
+            self.assertEqual(tracks[name]['key_fifths'], key, name)
+            self.assertEqual(builder.timeline(tracks[name])['duration'], duration, name)
+        jom = tracks['jomfruva-ingebjor']
+        xml = ET.fromstring(builder.musicxml(jom))
+        self.assertEqual(len(xml.findall('.//slur')),4)
+        self.assertEqual(len(xml.findall('.//tied')),4)
+        self.assertEqual(tracks['olav-liljekrans']['measures'][-1], [['D4',2],['D4',1],[None,.5]])
+        for name in ['olav-liljekrans','margjit-hjukse']:
+            xml = ET.fromstring(builder.musicxml(tracks[name]))
+            self.assertIn('noko seinare', [n.text for n in xml.findall('.//words')])
+            self.assertEqual(len(xml.findall('.//sound')),1,'No invented metronome change')
+
     def test_ties_hold_a_note_across_a_bar_and_triplets_keep_time(self):
         track = dict(id='test', tempo=80, beat_unit=1, measures=[
             [['C4', 1/3], ['D4', 2/3], ['E4', 1]], [['E4', 2], [None, 1]]],
@@ -116,7 +136,7 @@ class Melodies(unittest.TestCase):
 
     def test_all_requested_songs_have_valid_monophonic_playback(self):
         source = json.loads((ROOT/'notar/songdansar.json').read_text())
-        self.assertEqual(len(source['songs']), 20)
+        self.assertEqual(len(source['songs']), 25)
         self.assertEqual(len({track['id'] for track in source['tracks']}), len(source['tracks']))
         for group in source['songs']:
             tracks = [t for t in source['tracks'] if t['table_page']==group['table_page']]

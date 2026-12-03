@@ -127,6 +127,25 @@ def musicxml(track):
     blir tekne vare på. Tekstfrasar er takttekst, ikkje gjetta noteplassering.
     """
     import xml.etree.ElementTree as ET
+    slur_marks = {}
+    occupied = {}
+    for slur in track.get('slurs', []):
+        start, stop = tuple(slur['from']), tuple(slur['to'])
+        number = slur.get('number', 1)
+        if type(number) is not int or not 1 <= number <= 16 or start >= stop:
+            raise ValueError('Ugyldig fraseringsboge')
+        for endpoint in (start, stop):
+            if len(endpoint) != 2 or any(type(n) is not int for n in endpoint):
+                raise ValueError('Ugyldig fraseringsboge')
+            m, n = endpoint
+            if not (0 <= m < len(track['measures']) and 0 <= n < len(track['measures'][m])) or track['measures'][m][n][0] is None:
+                raise ValueError('Fraseringsbogen må peike på skrivne tonar')
+        for other_start, other_stop in occupied.setdefault(number, []):
+            if start < other_stop and stop > other_start:
+                raise ValueError('Overlappande fraseringsbogar må ha ulike nummer')
+        occupied[number].append((start, stop))
+        slur_marks.setdefault(start, []).append(('start', number))
+        slur_marks.setdefault(stop, []).append(('stop', number))
     lyrics = track.get('lyrics')
     if lyrics is not None:
         if len(lyrics) != len(track['measures']):
@@ -179,6 +198,11 @@ def musicxml(track):
             dtype = ET.SubElement(direction, 'direction-type')
             ET.SubElement(dtype, 'words').text = track['phrases'][source_index]
         for note_index, (pitch, length) in enumerate(notes):
+            for mark in track.get('directions', []):
+                if mark['at'] == [source_index, note_index]:
+                    direction = ET.SubElement(measure, 'direction', placement='above')
+                    dtype = ET.SubElement(direction, 'direction-type')
+                    ET.SubElement(dtype, 'words').text = mark['text']
             note = ET.SubElement(measure, 'note')
             if pitch is None:
                 ET.SubElement(note, 'rest')
@@ -216,10 +240,13 @@ def musicxml(track):
                 modification = ET.SubElement(note, 'time-modification')
                 ET.SubElement(modification, 'actual-notes').text = '3'
                 ET.SubElement(modification, 'normal-notes').text = '2'
-            if tied:
+            slurred = slur_marks.get((source_index, note_index), [])
+            if tied or slurred:
                 notation = ET.SubElement(note, 'notations')
                 for kind in tied:
                     ET.SubElement(notation, 'tied', type=kind)
+                for kind, number in sorted(slurred, key=lambda mark: mark[0] != 'stop'):
+                    ET.SubElement(notation, 'slur', type=kind, number=str(number))
             if source_index >= 0 and track.get('lyrics'):
                 words = track['lyrics'][source_index]
                 if len(words) != len(notes):
@@ -255,9 +282,9 @@ def document(title, content, depth):
   <title>{escape(title)} – folkedans.net</title>
   <link rel="stylesheet" href="{prefix}stilar/hovud.css?v=20261130-uu1">
   <link rel="stylesheet" href="{prefix}stilar/notespelar.css?v=20261202-17">
-  <script src="{prefix}skript/kjelder/melodiar.js?v=20261203-18" defer></script>
+  <script src="{prefix}skript/kjelder/melodiar.js?v=20261203-19" defer></script>
   <script src="{prefix}skript/melodi-register.js?v=1" defer></script>
-  <script src="{prefix}skript/notespelar.js?v=20261202-17" defer></script>
+  <script src="{prefix}skript/notespelar.js?v=20261203-19" defer></script>
 </head>
 <body>
   <!-- felles-topp:start -->

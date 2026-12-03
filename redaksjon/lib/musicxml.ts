@@ -280,6 +280,13 @@ export function readMusicXml(
           throw Error("Ein tone ligg utanfor pianoet.");
         pitchXml = `<pitch><step>${step}</step><alter>${alter}</alter><octave>${octave}</octave></pitch>`;
       }
+      // Slurs are engraving only. They must never merge played notes as ties do.
+      const slurs = list(n.notations).flatMap((notation) => list(notation.slur)).map((slur) => {
+        const type = text(slur["@type"]), number = Number(text(slur["@number"]) || 1);
+        if (!["start", "stop"].includes(type) || !Number.isInteger(number) || number < 1 || number > 16)
+          throw Error("Ugyldig fraseringsboge.");
+        return `<slur type="${type}" number="${number}"/>`;
+      });
       const ties = list(n.tie).map((t) => text(t["@type"]));
       if (ties.some((t) => !["start", "stop"].includes(t)))
         throw Error("Ugyldig bindeboge.");
@@ -353,8 +360,8 @@ export function readMusicXml(
       body += `<note>${pitchXml}<duration>${Math.round(duration * 192)}</duration>${ties.map((t) => `<tie type="${t}"/>`).join("")}<type>${type}</type>${"<dot/>".repeat(dots)}`;
       if (actual)
         body += `<time-modification><actual-notes>${actual}</actual-notes><normal-notes>${normal}</normal-notes></time-modification>`;
-      if (ties.length)
-        body += `<notations>${ties.map((t) => `<tied type="${t}"/>`).join("")}</notations>`;
+      if (ties.length || slurs.length)
+        body += `<notations>${ties.map((t) => `<tied type="${t}"/>`).join("")}${slurs.join("")}</notations>`;
       for (const lyric of list(n.lyric).slice(0, 4)) {
         const syllable = text(lyric.text).slice(0, 120),
           syllabic = text(lyric.syllabic);

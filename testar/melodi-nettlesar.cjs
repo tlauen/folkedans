@@ -155,8 +155,8 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
       await page.waitForFunction(link=>link===document.activeElement,await trigger.elementHandle());
     }
     console.log(`OK: ${groups.length} rette tabellkoplingar og ${versions} spelbare utgåver med dekoda piano.`);
-    assert.ok(await page.evaluate(()=>window.audioSessionTypes.length>=24&&window.audioSessionTypes.every(t=>t==='playback')),'Select the music playback session on each play.');
-    assert.ok(await page.evaluate(()=>window.sessionAtResume.length>=24&&window.sessionAtResume.every(t=>t==='playback')),'Configure the session before resuming audio.');
+    assert.ok(await page.evaluate(n=>window.audioSessionTypes.length>=n&&window.audioSessionTypes.every(t=>t==='playback'),versions),'Select the music playback session on each play.');
+    assert.ok(await page.evaluate(n=>window.sessionAtResume.length>=n&&window.sessionAtResume.every(t=>t==='playback'),versions),'Configure the session before resuming audio.');
     await page.evaluate(()=>Object.defineProperty(navigator,'audioSession',{configurable:true,value:undefined}));
 
     const repeatedNotes=await page.evaluate(async()=>{

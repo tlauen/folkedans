@@ -6,7 +6,7 @@ import tracks from "../data/melodiar.json" with { type: "json" };
 import { readFileSync } from "node:fs";
 const falk = tracks.find((t) => t.id === "falkvord-lommannsson")!;
 
-test("Alle 24 MusicXML-filer gir same tonar og lengder som dei kontrollerte avskriftene", () => {
+test("Alle MusicXML-filer gir same tonar og lengder som dei kontrollerte avskriftene", () => {
   for (const t of tracks) {
     const parsed = readMusicXml(t.xml, t.tempo, t.beat_unit);
     assert.ok((parsed.xml.match(/<lyric /g) || []).length > 15, t.id + ': lyric survives canonicalization');
@@ -146,4 +146,16 @@ test("MusicXML-linjeskift blir bevarte utan å endre avspelinga eller hente layo
   );
   assert.equal(parsed.xml.includes("staff-spacing"), false);
   assert.deepEqual(parsed.song, readMusicXml(falk.xml).song);
+});
+
+
+test("Fraseringsbogar blir bevarte utan å slå saman ulike tonar", () => {
+  const t = tracks.find(t => t.id === "jomfruva-ingebjor")!;
+  const parsed = readMusicXml(t.xml, t.tempo, t.beat_unit);
+  assert.equal((parsed.xml.match(/<slur type="start"/g) || []).length, 2);
+  assert.equal((parsed.xml.match(/<slur type="stop"/g) || []).length, 2);
+  assert.equal(parsed.song.events.length, JSON.parse(readFileSync(new URL("../../melodi/data/jomfruva-ingebjor.json", import.meta.url), "utf8")).events.length);
+  assert.throws(() => readMusicXml(t.xml.replace('slur type="start"', 'slur type="invalid"')), /fraseringsboge/);
+  assert.throws(() => readMusicXml(t.xml.replace('slur type="start" number="1"', 'slur type="start" number="99"')), /fraseringsboge/);
+  assert.ok(!readMusicXml(t.xml.replace('slur type="start"', 'slur onclick="alert(1)" type="start"')).xml.includes("onclick"));
 });

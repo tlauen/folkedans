@@ -376,5 +376,75 @@
       1200,
       1280
     ]
+  },
+  {
+    "file": "melodi/notar/jomfruva-ingebjor.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0072/full/2200,/0/native.jpg",
+    "size": [
+      2552,
+      3824
+    ],
+    "crop": [
+      190,
+      290,
+      2500,
+      1300
+    ]
+  },
+  {
+    "file": "melodi/notar/heimo-og-nykkjen.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0088/full/2200,/0/native.jpg",
+    "size": [
+      2552,
+      3824
+    ],
+    "crop": [
+      210,
+      330,
+      2440,
+      1050
+    ]
+  },
+  {
+    "file": "melodi/notar/gudmund-og-signeliti.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0092/full/2200,/0/native.jpg",
+    "size": [
+      2560,
+      3824
+    ],
+    "crop": [
+      190,
+      300,
+      2440,
+      1240
+    ]
+  },
+  {
+    "file": "melodi/notar/olav-liljekrans.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0096/full/2200,/0/native.jpg",
+    "size": [
+      2552,
+      3824
+    ],
+    "crop": [
+      205,
+      2000,
+      2440,
+      2760
+    ]
+  },
+  {
+    "file": "melodi/notar/margjit-hjukse.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0100/full/2200,/0/native.jpg",
+    "size": [
+      2560,
+      3816
+    ],
+    "crop": [
+      205,
+      330,
+      2440,
+      1350
+    ]
   }
 ]

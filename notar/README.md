@@ -1,8 +1,8 @@
 # Manuelle noteavskrifter til Dansane
 
 `songdansar.json` er kjelda for pianospelaren i tabellen under Dansane.
-Ho inneheld grunnavskriftene til dei 20 songane brukaren valde frå *Norske folkedansar:
-songdansar* (1985), med 24 avspelingar: to tonar til både Horpa og Ormen
+Ho inneheld grunnavskriftene til 25 songar frå *Norske folkedansar:
+songdansar* (1985), med 29 avspelingar: to tonar til både Horpa og Ormen
 Lange, og to dansemåtar til Kråkevisa og Per Spelmann.
 
 Brukaren opplyser at Noregs Ungdomslag eig rettane til boka og at brukaren
@@ -10,8 +10,8 @@ har løyve til å bruke innhaldet. Dette er ikkje ein fri lisens til boka.
 NB-bok-ID er `e9e39468a63b5e2ab61f1590c22353aa`. Kvar avskrift har eigne
 sidereferansar. Den eksisterande tabellkjelda er `NF:S`.
 
-Avskriftene er lagde inn manuelt frå NB-sidebileta og kontrollerte visuelt
-av ein annan lesar. Oppdaga tone- og forteiknsfeil er retta. Berre Falkvord
+Avskriftene er lagde inn manuelt frå NB-sidebileta og kontrollerte visuelt.
+Dei første 24 avskriftene fekk òg kontroll av ein annan lesar. Oppdaga tone- og forteiknsfeil er retta. Berre Falkvord
 er vurdert av brukaren ved lytting; dei andre er klargjorde for lytting,
 utan at den visuelle kontrollen blir framstilt som ei musikalsk godkjenning.
 
@@ -30,6 +30,9 @@ utan at den visuelle kontrollen blir framstilt som ei musikalsk godkjenning.
   åttandedel. Lengder er i firedelsslag, uavhengig av taktart. `null` er pause.
 - `ties` koplar saman to skrivne notar til éin halden tone. Indeksane er
   nullbaserte. Fraseringsbogar mellom ulike tonar er ikkje bindebogar.
+- `slurs` brukar dei same nullbaserte endepunkta som `ties`, men er grafiske
+  fraseringsbogar og slår ikkje saman tonar. `directions` tek vare på
+  kjeldetekst ved ein note, som «noko seinare», utan oppdikta tempoendring.
 - `play_order` er nullbasert rekkjefølgje ved repetisjonar. Bind deg ein
   blomekrans spelar begge dei repeterte delane to gonger.
 - Obligatoriske opptaktar er med. Valfrie opptaktar i parentes blir òg spelte, før første takt.
@@ -62,7 +65,7 @@ GitHub Pages-utgåva.
 
 `npm test` og Python-testane dekkjer mellom anna kjeldekoplingar, avvising
 av feil bindebogar, triolar og repetisjonar. `npm run test:melodi` prøver
-alle 24 utgåvene i ein ekte nettlesar, med lokale filer og syntetiske
+alle 29 utgåvene i ein ekte nettlesar, med lokale filer og syntetiske
 tabellrader. Han kontrollerer òg fokus, Escape/lukking, mobil, feil ved
 henting, variantbyte, tempo/pause/stopp, gjentaking og tilgjenge med axe.
 
@@ -71,7 +74,7 @@ bindebogar og repetisjonsteikn. Dette er ikkje den urørte automatiske
 MusicXML-tolkinga frå den gamle demoen. `lyrics` knyter kontrollerte stavingar
 til kvar skriven note. Bindestrek på slutten av ei staving tyder at ordet held
 fram; `null` er ein note utan ei ny staving. Dette er lagt inn frå boknotane
-for alle dei 24 melodivariantane, med første vers og omkvede. Teksten blir
+for alle dei 29 melodivariantane, med første vers og omkvede. Teksten blir
 med i MusicXML-nedlastinga og i den felles notevisinga.
 
 Notemarkøren og lyden brukar same kontrollerte MusicXML-tidslinje. Enkle
@@ -98,13 +101,13 @@ tenaren har stadfesta lagring; ei utilgjengeleg teneste gir feilmelding.
 
 ## Valfri opptakt og linjeskift i boka
 
-For dei seks dokumenterte valfrie opptaktene kan lyttaren velje «Spel note»
+For dei dokumenterte valfrie opptaktene kan lyttaren velje «Spel note»
 eller «Stille opptakt». Det stille valet lagar ein pause med same lengd,
 og endrar verken innkomsten til første heile takt eller den lagra notefila.
 Obligatoriske opptakter får ikkje dette valet. Dersom ei erstatningsfil har
 fjerna opptakta eller bunde henne saman med neste takt, blir valet skjult.
 
-Alle 24 grunnavskriftene har kontrollerte linjeskift og notebilete frå boka.
+Alle 29 grunnavskriftene har kontrollerte linjeskift og notebilete frå boka.
 Utsnitta er dokumenterte med kjeldeadresse, biletstorleik og klipperamme
 (venstre, topp, høgre, botn i pikslar) i `boknotar.json`.
 
@@ -128,3 +131,17 @@ Spelaren viser noteverdien tempoet gjeld for alle melodiane.
 rekkjefølgje som `play_order`. Bind deg ein blomekrans viser 16 taktar;
 1–8 og 9–16 blir spelte to gonger kvar. MusicXML-nedlastinga har dei same
 repetisjonsteikna. Opplasta filer med enkle repetisjonar får òg kompakt vising.
+
+
+## Dei sju første songane i boka
+
+Denne runden omfattar Jomfruva Ingebjør (72), Villemann og Magnill (77),
+Horpa (82), Heimo og nykkjen (88), Gudmund og Signeliti (92),
+Olav Liljekrans (96) og Margjit Hjukse (100). Villemann og Magnill og Horpa
+var alt med; dei fem andre er nye avskrifter med første vers og omkvede,
+faste forteikn og dokumenterte notebilete.
+
+Tempoa i denne utvidinga er forslag til avspeling, ikkje metronomtal frå
+boka. Visuell kontroll og tekniske testar er ikkje ei musikalsk godkjenning.
+Skandering for dei seinare versa er ikkje lagd inn i denne utvidinga.
+Påbyrja arbeid med dei neste songane ligg separat i `utkast/neste-songar/`.

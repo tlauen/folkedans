@@ -166,6 +166,46 @@
       "aliases": [
         "Første tur"
       ]
+    },
+    {
+      "id": "jomfruva-ingebjor",
+      "title": "Jomfruva Ingebjør",
+      "table_page": 72,
+      "aliases": [
+        "Jomfruva Ingebjør"
+      ]
+    },
+    {
+      "id": "heimo-og-nykkjen",
+      "title": "Heimo og nykkjen",
+      "table_page": 88,
+      "aliases": [
+        "Heimo og nykkjen"
+      ]
+    },
+    {
+      "id": "gudmund-og-signeliti",
+      "title": "Gudmund og Signeliti",
+      "table_page": 92,
+      "aliases": [
+        "Gudmund og Signeliti"
+      ]
+    },
+    {
+      "id": "olav-liljekrans",
+      "title": "Olav Liljekrans",
+      "table_page": 96,
+      "aliases": [
+        "Olav Liljekrans"
+      ]
+    },
+    {
+      "id": "margjit-hjukse",
+      "title": "Margjit Hjukse",
+      "table_page": 100,
+      "aliases": [
+        "Margjit Hjukse"
+      ]
     }
   ],
   "tracks": [
@@ -9811,6 +9851,1498 @@
         ]
       ],
       "key_fifths": 0
+    },
+    {
+      "id": "jomfruva-ingebjor",
+      "title": "Jomfruva Ingebjør",
+      "variant": "",
+      "source_pages": [
+        72
+      ],
+      "source_code": "NF:S",
+      "table_page": 72,
+      "aliases": [
+        "Jomfruva Ingebjør"
+      ],
+      "meter": [
+        6,
+        4
+      ],
+      "beat_unit": 3,
+      "tempo": 80,
+      "key_fifths": 1,
+      "measures": [
+        [
+          [
+            "B3",
+            1
+          ]
+        ],
+        [
+          [
+            "E4",
+            1
+          ],
+          [
+            "E4",
+            1
+          ],
+          [
+            "E4",
+            1
+          ],
+          [
+            "D#4",
+            1
+          ],
+          [
+            "D#4",
+            1
+          ],
+          [
+            "E4",
+            1
+          ]
+        ],
+        [
+          [
+            "F#4",
+            2
+          ],
+          [
+            "G4",
+            1
+          ],
+          [
+            "E4",
+            2
+          ],
+          [
+            "F#4",
+            1
+          ]
+        ],
+        [
+          [
+            "G4",
+            1
+          ],
+          [
+            "A4",
+            1
+          ],
+          [
+            "B4",
+            1
+          ],
+          [
+            "A4",
+            1
+          ],
+          [
+            "A4",
+            1
+          ],
+          [
+            "G4",
+            1
+          ]
+        ],
+        [
+          [
+            "F#4",
+            3
+          ],
+          [
+            "F#4",
+            1
+          ],
+          [
+            null,
+            1
+          ],
+          [
+            "F#4",
+            1
+          ]
+        ],
+        [
+          [
+            "F#4",
+            1
+          ],
+          [
+            "F#4",
+            1
+          ],
+          [
+            "G4",
+            1
+          ],
+          [
+            "E4",
+            1
+          ],
+          [
+            "E4",
+            1
+          ],
+          [
+            "E4",
+            1
+          ]
+        ],
+        [
+          [
+            "D4",
+            1
+          ],
+          [
+            "D4",
+            1
+          ],
+          [
+            "C4",
+            1
+          ],
+          [
+            "B3",
+            2
+          ],
+          [
+            "F#4",
+            1
+          ]
+        ],
+        [
+          [
+            "F#4",
+            1
+          ],
+          [
+            "G4",
+            1
+          ],
+          [
+            "E4",
+            1
+          ],
+          [
+            "B3",
+            1
+          ],
+          [
+            "D#4",
+            1
+          ],
+          [
+            "F#4",
+            1
+          ]
+        ],
+        [
+          [
+            "E4",
+            3
+          ],
+          [
+            "E4",
+            2
+          ],
+          [
+            null,
+            1
+          ]
+        ],
+        [
+          [
+            "G4",
+            3
+          ],
+          [
+            "A4",
+            2
+          ],
+          [
+            "B4",
+            1
+          ]
+        ],
+        [
+          [
+            "F#4",
+            2
+          ],
+          [
+            "G4",
+            1
+          ],
+          [
+            "D#4",
+            1
+          ],
+          [
+            "E4",
+            1
+          ],
+          [
+            "F#4",
+            1
+          ]
+        ],
+        [
+          [
+            "E4",
+            3
+          ],
+          [
+            "E4",
+            3
+          ]
+        ],
+        [
+          [
+            null,
+            1
+          ],
+          [
+            null,
+            1
+          ]
+        ]
+      ],
+      "lyrics": [
+        [
+          "Eg"
+        ],
+        [
+          "veit",
+          "meg",
+          "ein",
+          "æ-",
+          "de-",
+          "li"
+        ],
+        [
+          "sko-",
+          null,
+          "ge",
+          null
+        ],
+        [
+          "sun-",
+          "na",
+          "og",
+          "ves-",
+          "ta",
+          "fyr"
+        ],
+        [
+          "fjord:",
+          null,
+          null,
+          "der"
+        ],
+        [
+          "vek-",
+          "s’e",
+          "så",
+          "man-",
+          "ge",
+          "dei"
+        ],
+        [
+          "æ-",
+          "de-",
+          "li",
+          "tre,",
+          "dei"
+        ],
+        [
+          "ve-",
+          "nast",
+          "på",
+          "jor-",
+          "di",
+          "som"
+        ],
+        [
+          "gror.",
+          null,
+          null
+        ],
+        [
+          "Hò-",
+          "re",
+          "skò"
+        ],
+        [
+          "svei-",
+          "nen",
+          "fin-",
+          "ne",
+          "jom-"
+        ],
+        [
+          "fru-",
+          "va?"
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "ties": [
+        {
+          "from": [
+            4,
+            0
+          ],
+          "to": [
+            4,
+            1
+          ]
+        },
+        {
+          "from": [
+            8,
+            0
+          ],
+          "to": [
+            8,
+            1
+          ]
+        }
+      ],
+      "slurs": [
+        {
+          "from": [
+            2,
+            0
+          ],
+          "to": [
+            2,
+            1
+          ]
+        },
+        {
+          "from": [
+            2,
+            2
+          ],
+          "to": [
+            2,
+            3
+          ]
+        }
+      ],
+      "repeats": "Ingen repetisjonsteikn i notane; eitt vers med omkvede.",
+      "notes": "Eitt kryss (Fiss). Dissait i takt 1 gjeld begge D4-notane i same takt. Fast B3-firedelsopptakt. To melismar i takt 2 har ulike tonar og fraseringsbogar; bogane i takt 4 og 8 er bindebogar. Siste trykte takt er 3/4 med to firedelspausar; ikkje fylt ut. Slaget tel ein punktert halvnote; tempoet 80 er eit avspelingsforslag.",
+      "uncertainties": [],
+      "review": "manual-visual-check",
+      "book_system_starts": [
+        5,
+        9
+      ],
+      "score_images": [
+        "melodi/notar/jomfruva-ingebjor.jpg"
+      ],
+      "meter_changes": [
+        {
+          "measure": 13,
+          "meter": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heimo-og-nykkjen",
+      "title": "Heimo og nykkjen",
+      "variant": "",
+      "source_pages": [
+        88
+      ],
+      "source_code": "NF:S",
+      "table_page": 88,
+      "aliases": [
+        "Heimo og nykkjen"
+      ],
+      "meter": [
+        3,
+        8
+      ],
+      "beat_unit": 1.5,
+      "tempo": 80,
+      "key_fifths": 1,
+      "measures": [
+        [
+          [
+            "B4",
+            1
+          ],
+          [
+            "B4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "A4",
+            1
+          ],
+          [
+            "F#4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "G4",
+            1
+          ],
+          [
+            "G4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "F#4",
+            1
+          ],
+          [
+            "D#4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "F#4",
+            1
+          ]
+        ],
+        [
+          [
+            "F#4",
+            1
+          ],
+          [
+            "G4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "B4",
+            1
+          ],
+          [
+            "B4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "F#4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "G4",
+            1
+          ],
+          [
+            "G4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "E4",
+            1
+          ],
+          [
+            "B4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "A4",
+            1
+          ],
+          [
+            "A4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "F#4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "E4",
+            1.5
+          ]
+        ],
+        [
+          [
+            "E4",
+            1
+          ]
+        ]
+      ],
+      "lyrics": [
+        [
+          "Hei-",
+          "mo"
+        ],
+        [
+          "kvad,",
+          "det"
+        ],
+        [
+          "song",
+          "i"
+        ],
+        [
+          "li,",
+          "med"
+        ],
+        [
+          "min-",
+          "ne,"
+        ],
+        [
+          null,
+          "det"
+        ],
+        [
+          "høyr-",
+          "de"
+        ],
+        [
+          "nyk-",
+          "kjen,",
+          "på"
+        ],
+        [
+          "ha-",
+          "vet"
+        ],
+        [
+          "skrid.",
+          "Tvæ"
+        ],
+        [
+          "ro-",
+          "sir"
+        ],
+        [
+          "sø-",
+          "ve",
+          "der"
+        ],
+        [
+          "in-"
+        ],
+        [
+          "ne."
+        ]
+      ],
+      "ties": [
+        {
+          "from": [
+            4,
+            1
+          ],
+          "to": [
+            5,
+            0
+          ]
+        }
+      ],
+      "slurs": [],
+      "repeats": "Ingen repetisjonsteikn i notane; eitt vers med omkvede.",
+      "notes": "Eitt kryss (Fiss). Valfri E4-åttandedelsopptakt. Laus Diss i takt 4. Fiss i takt 5–6 er bunden, utan nytt anslag. Siste takt er éin firedel, og opptakta utfyller 3/8. Tempo 80 punkterte firedelar er eit avspelingsforslag.",
+      "uncertainties": [],
+      "review": "manual-visual-check",
+      "book_system_starts": [
+        9
+      ],
+      "score_images": [
+        "melodi/notar/heimo-og-nykkjen.jpg"
+      ],
+      "optional_pickup": [
+        [
+          "E4",
+          0.5
+        ]
+      ]
+    },
+    {
+      "id": "gudmund-og-signeliti",
+      "title": "Gudmund og Signeliti",
+      "variant": "",
+      "source_pages": [
+        92
+      ],
+      "source_code": "NF:S",
+      "table_page": 92,
+      "aliases": [
+        "Gudmund og Signeliti"
+      ],
+      "meter": [
+        4,
+        4
+      ],
+      "beat_unit": 1,
+      "tempo": 100,
+      "key_fifths": 0,
+      "measures": [
+        [
+          [
+            "G4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "E4",
+            0.75
+          ],
+          [
+            "F4",
+            0.25
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "F4",
+            1
+          ],
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "E4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "F4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "F4",
+            0.5
+          ],
+          [
+            "G4",
+            2
+          ]
+        ],
+        [
+          [
+            "C5",
+            0.75
+          ],
+          [
+            "D5",
+            0.25
+          ],
+          [
+            "C5",
+            0.5
+          ],
+          [
+            "B4",
+            0.5
+          ],
+          [
+            "C5",
+            1
+          ],
+          [
+            "G4",
+            1
+          ]
+        ],
+        [
+          [
+            "A4",
+            0.75
+          ],
+          [
+            "B4",
+            0.25
+          ],
+          [
+            "C5",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "B4",
+            1.5
+          ],
+          [
+            "G4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "G4",
+            1
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "F4",
+            0.5
+          ],
+          [
+            "G4",
+            1
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "E4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "G4",
+            1
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "F4",
+            0.5
+          ],
+          [
+            "G4",
+            1.5
+          ],
+          [
+            "E4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "F4",
+            1
+          ],
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "E4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "D4",
+            2
+          ],
+          [
+            "C4",
+            1
+          ],
+          [
+            null,
+            0.5
+          ]
+        ]
+      ],
+      "lyrics": [
+        [
+          "Herr"
+        ],
+        [
+          "Gud-",
+          null,
+          "mund",
+          "han",
+          "ta-",
+          "la",
+          "til"
+        ],
+        [
+          "li-",
+          null,
+          "ten",
+          "små-",
+          "svein:"
+        ],
+        [
+          "fa-",
+          "ger",
+          "fel-",
+          "l’e",
+          "sol",
+          "og"
+        ],
+        [
+          "blo-",
+          "mar",
+          "al-",
+          null,
+          "le.",
+          "Du"
+        ],
+        [
+          "sa-",
+          "lar",
+          "min",
+          "gan-",
+          "gar,",
+          "og"
+        ],
+        [
+          "ver",
+          "in-",
+          "kje",
+          "sein!",
+          "For"
+        ],
+        [
+          "den",
+          null,
+          "som",
+          "så",
+          "vel",
+          "kun-",
+          "ne"
+        ],
+        [
+          "lei-",
+          "ke.",
+          null
+        ]
+      ],
+      "ties": [],
+      "slurs": [],
+      "repeats": "Ingen repetisjonsteikn i notane; eitt vers med omkvede.",
+      "notes": "Ingen faste forteikn. Fast G4-åttandedelsopptakt. Dei beama melismane på Gud, li og den er bevarte. Punktert åttandedel + sekstendel i takt 1, 3 og 4. Siste takt er 3½ firedelar og utfyller opptakta. Tempo 100 firedelar er eit avspelingsforslag.",
+      "uncertainties": [],
+      "review": "manual-visual-check",
+      "book_system_starts": [
+        5,
+        8
+      ],
+      "score_images": [
+        "melodi/notar/gudmund-og-signeliti.jpg"
+      ]
+    },
+    {
+      "id": "olav-liljekrans",
+      "title": "Olav Liljekrans",
+      "variant": "",
+      "source_pages": [
+        96
+      ],
+      "source_code": "NF:S",
+      "table_page": 96,
+      "aliases": [
+        "Olav Liljekrans"
+      ],
+      "meter": [
+        4,
+        4
+      ],
+      "beat_unit": 1,
+      "tempo": 100,
+      "key_fifths": -2,
+      "measures": [
+        [
+          [
+            "A4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "A4",
+            1
+          ],
+          [
+            "Bb4",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            1
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "C#5",
+            0.5
+          ]
+        ],
+        [
+          [
+            "D5",
+            1
+          ],
+          [
+            "D5",
+            2
+          ],
+          [
+            "C5",
+            1
+          ]
+        ],
+        [
+          [
+            "Bb4",
+            1
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "F#4",
+            0.5
+          ],
+          [
+            "G4",
+            1.5
+          ],
+          [
+            "A4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "G4",
+            1
+          ],
+          [
+            "Eb4",
+            0.5
+          ],
+          [
+            "D4",
+            0.5
+          ],
+          [
+            "C4",
+            1
+          ],
+          [
+            "D4",
+            1
+          ]
+        ],
+        [
+          [
+            "G4",
+            1
+          ],
+          [
+            "G4",
+            2
+          ],
+          [
+            "A4",
+            1
+          ]
+        ],
+        [
+          [
+            "G4",
+            1
+          ],
+          [
+            "Eb4",
+            0.5
+          ],
+          [
+            "D4",
+            0.5
+          ],
+          [
+            "C4",
+            1
+          ],
+          [
+            "C4",
+            0.5
+          ],
+          [
+            "D4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "D4",
+            2
+          ],
+          [
+            "D4",
+            1
+          ],
+          [
+            null,
+            0.5
+          ]
+        ]
+      ],
+      "lyrics": [
+        [
+          "Å"
+        ],
+        [
+          "O-",
+          "lav",
+          "han",
+          "rei",
+          "i-",
+          "vi"
+        ],
+        [
+          "rjo-",
+          "e,",
+          "med"
+        ],
+        [
+          "kvi-",
+          "ta-",
+          "re",
+          "hònd,",
+          "han"
+        ],
+        [
+          "vil",
+          "til",
+          "sitt",
+          "bryl-",
+          "laup"
+        ],
+        [
+          "bjo-",
+          "de.",
+          "Så"
+        ],
+        [
+          "mod",
+          "kjem",
+          null,
+          "O-",
+          "lav",
+          "av"
+        ],
+        [
+          "el-",
+          "vo.",
+          null
+        ]
+      ],
+      "ties": [],
+      "slurs": [],
+      "repeats": "Ingen repetisjonsteikn i notane; eitt vers med omkvede.",
+      "notes": "To b (Bess og Ess). Fast A4-åttandedelsopptakt. Lause Ciss i takt 1 og Fiss i takt 3. Melisma på kjem i takt 6. Noko seinare står ved omkvedet, utan oppdikta metronomendring. Siste takt er 3½ firedelar og utfyller opptakta. Tempo 100 firedelar er eit avspelingsforslag.",
+      "uncertainties": [],
+      "review": "manual-visual-check",
+      "book_system_starts": [
+        6
+      ],
+      "score_images": [
+        "melodi/notar/olav-liljekrans.jpg"
+      ],
+      "directions": [
+        {
+          "at": [
+            6,
+            0
+          ],
+          "text": "noko seinare"
+        }
+      ]
+    },
+    {
+      "id": "margjit-hjukse",
+      "title": "Margjit Hjukse",
+      "variant": "",
+      "source_pages": [
+        100
+      ],
+      "source_code": "NF:S",
+      "table_page": 100,
+      "aliases": [
+        "Margjit Hjukse"
+      ],
+      "meter": [
+        4,
+        4
+      ],
+      "beat_unit": 1,
+      "tempo": 100,
+      "key_fifths": -2,
+      "measures": [
+        [
+          [
+            "D4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "D4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "G4",
+            1
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "Bb4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "Bb4",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            0.25
+          ],
+          [
+            "G4",
+            0.25
+          ],
+          [
+            "F#4",
+            2
+          ]
+        ],
+        [
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "F#4",
+            0.5
+          ],
+          [
+            "D4",
+            1
+          ],
+          [
+            "D4",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "A4",
+            1
+          ],
+          [
+            "Bb4",
+            0.5
+          ],
+          [
+            "Bb4",
+            0.5
+          ],
+          [
+            "C5",
+            1
+          ],
+          [
+            "D5",
+            0.5
+          ],
+          [
+            "Bb4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "Bb4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "G4",
+            0.75
+          ],
+          [
+            "G4",
+            0.25
+          ],
+          [
+            "F#4",
+            1
+          ],
+          [
+            "D4",
+            0.5
+          ],
+          [
+            "D4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "D4",
+            1
+          ],
+          [
+            "Bb4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "D4",
+            0.5
+          ],
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "F#4",
+            0.75
+          ],
+          [
+            "F#4",
+            0.25
+          ]
+        ],
+        [
+          [
+            "G4",
+            2
+          ],
+          [
+            "G4",
+            1
+          ],
+          [
+            null,
+            0.5
+          ]
+        ]
+      ],
+      "lyrics": [
+        [
+          "Å"
+        ],
+        [
+          "Hjuk-",
+          null,
+          "se",
+          "den",
+          "stol-",
+          "ta-",
+          "ste"
+        ],
+        [
+          "gard",
+          "i",
+          "Sau-",
+          "he-",
+          "rad",
+          "var,"
+        ],
+        [
+          "ti-",
+          "di",
+          "fell",
+          "meg",
+          "lon-",
+          "g’e",
+          "stolt"
+        ],
+        [
+          "Mar-",
+          "gjit",
+          "var",
+          "dot-",
+          "t’r",
+          "i"
+        ],
+        [
+          "op-",
+          null,
+          "på",
+          "den",
+          "gard.",
+          "Det",
+          "er"
+        ],
+        [
+          "eg",
+          "som",
+          "ber",
+          "sor-",
+          null,
+          "gji",
+          "så"
+        ],
+        [
+          "tron-",
+          "g’e.",
+          null
+        ]
+      ],
+      "ties": [],
+      "slurs": [],
+      "repeats": "Ingen repetisjonsteikn i notane; eitt vers med omkvede.",
+      "notes": "To b (Bess og Ess). Fast D4-åttandedelsopptakt. Naturleg E4 i takt 3 og 6, og lause Fiss. Fisset gjeld òg siste sekstendel i takt 6. Melismar på Hjuk, op og sor. Noko seinare ved Det er er teke med utan oppdikta tempofall. Siste takt er 3½ firedelar og utfyller opptakta. Tempo 100 firedelar er eit avspelingsforslag.",
+      "uncertainties": [],
+      "review": "manual-visual-check",
+      "book_system_starts": [
+        4,
+        7
+      ],
+      "score_images": [
+        "melodi/notar/margjit-hjukse.jpg"
+      ],
+      "directions": [
+        {
+          "at": [
+            5,
+            5
+          ],
+          "text": "noko seinare"
+        }
+      ]
     }
   ]
 }

@@ -810,5 +810,178 @@ window.DANSEMELODIAR = [
         "comment": ""
       }
     ]
+  },
+  {
+    "id": "jomfruva-ingebjor",
+    "title": "Jomfruva Ingebjør",
+    "table_page": 72,
+    "aliases": [
+      "Jomfruva Ingebjør"
+    ],
+    "source_code": "NF:S",
+    "source_title": "Norske folkedansar: songdansar (1985)",
+    "tracks": [
+      {
+        "id": "jomfruva-ingebjor",
+        "tempo": 80,
+        "beat_unit": 3,
+        "revision": "base-262515fda00c82e15e22ef81adc94388eae65ed2e1bc102fe6dcb17e34e66485",
+        "content_hash": "262515fda00c82e15e22ef81adc94388eae65ed2e1bc102fe6dcb17e34e66485",
+        "variant": "",
+        "file": "melodi/data/jomfruva-ingebjor.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [
+          4,
+          8
+        ],
+        "score_images": [
+          "melodi/notar/jomfruva-ingebjor.jpg"
+        ],
+        "musicxml": "melodi/data/jomfruva-ingebjor.musicxml",
+        "source_pages": [
+          72
+        ],
+        "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=72",
+        "comment": ""
+      }
+    ]
+  },
+  {
+    "id": "heimo-og-nykkjen",
+    "title": "Heimo og nykkjen",
+    "table_page": 88,
+    "aliases": [
+      "Heimo og nykkjen"
+    ],
+    "source_code": "NF:S",
+    "source_title": "Norske folkedansar: songdansar (1985)",
+    "tracks": [
+      {
+        "id": "heimo-og-nykkjen",
+        "tempo": 80,
+        "beat_unit": 1.5,
+        "revision": "base-cc41e49976f06404277f8a61c6a426d54c1e43cc6ba7997679526d5c75270868",
+        "content_hash": "cc41e49976f06404277f8a61c6a426d54c1e43cc6ba7997679526d5c75270868",
+        "variant": "",
+        "file": "melodi/data/heimo-og-nykkjen.json",
+        "optional_pickup_duration": 0.5,
+        "book_system_starts": [
+          9
+        ],
+        "score_images": [
+          "melodi/notar/heimo-og-nykkjen.jpg"
+        ],
+        "musicxml": "melodi/data/heimo-og-nykkjen.musicxml",
+        "source_pages": [
+          88
+        ],
+        "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=88",
+        "comment": ""
+      }
+    ]
+  },
+  {
+    "id": "gudmund-og-signeliti",
+    "title": "Gudmund og Signeliti",
+    "table_page": 92,
+    "aliases": [
+      "Gudmund og Signeliti"
+    ],
+    "source_code": "NF:S",
+    "source_title": "Norske folkedansar: songdansar (1985)",
+    "tracks": [
+      {
+        "id": "gudmund-og-signeliti",
+        "tempo": 100,
+        "beat_unit": 1,
+        "revision": "base-a77ef96bdd1586f2be2010afc8dca9365fb3e1f5ceb9ed764bc28f9ac70e982b",
+        "content_hash": "a77ef96bdd1586f2be2010afc8dca9365fb3e1f5ceb9ed764bc28f9ac70e982b",
+        "variant": "",
+        "file": "melodi/data/gudmund-og-signeliti.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [
+          4,
+          7
+        ],
+        "score_images": [
+          "melodi/notar/gudmund-og-signeliti.jpg"
+        ],
+        "musicxml": "melodi/data/gudmund-og-signeliti.musicxml",
+        "source_pages": [
+          92
+        ],
+        "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=92",
+        "comment": ""
+      }
+    ]
+  },
+  {
+    "id": "olav-liljekrans",
+    "title": "Olav Liljekrans",
+    "table_page": 96,
+    "aliases": [
+      "Olav Liljekrans"
+    ],
+    "source_code": "NF:S",
+    "source_title": "Norske folkedansar: songdansar (1985)",
+    "tracks": [
+      {
+        "id": "olav-liljekrans",
+        "tempo": 100,
+        "beat_unit": 1,
+        "revision": "base-2b920efa00ec27c8542141edf18fe13ee82a38d3e170aeaa7a9fdf6cc93a9fe6",
+        "content_hash": "2b920efa00ec27c8542141edf18fe13ee82a38d3e170aeaa7a9fdf6cc93a9fe6",
+        "variant": "",
+        "file": "melodi/data/olav-liljekrans.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [
+          5
+        ],
+        "score_images": [
+          "melodi/notar/olav-liljekrans.jpg"
+        ],
+        "musicxml": "melodi/data/olav-liljekrans.musicxml",
+        "source_pages": [
+          96
+        ],
+        "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=96",
+        "comment": ""
+      }
+    ]
+  },
+  {
+    "id": "margjit-hjukse",
+    "title": "Margjit Hjukse",
+    "table_page": 100,
+    "aliases": [
+      "Margjit Hjukse"
+    ],
+    "source_code": "NF:S",
+    "source_title": "Norske folkedansar: songdansar (1985)",
+    "tracks": [
+      {
+        "id": "margjit-hjukse",
+        "tempo": 100,
+        "beat_unit": 1,
+        "revision": "base-06efc570d57444cbf8074aa16b6d2810007fd543d5c1d5ed9291e1345efd8698",
+        "content_hash": "06efc570d57444cbf8074aa16b6d2810007fd543d5c1d5ed9291e1345efd8698",
+        "variant": "",
+        "file": "melodi/data/margjit-hjukse.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [
+          3,
+          6
+        ],
+        "score_images": [
+          "melodi/notar/margjit-hjukse.jpg"
+        ],
+        "musicxml": "melodi/data/margjit-hjukse.musicxml",
+        "source_pages": [
+          100
+        ],
+        "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=100",
+        "comment": ""
+      }
+    ]
   }
 ];
