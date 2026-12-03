@@ -20,6 +20,11 @@ utan at den visuelle kontrollen blir framstilt som ei musikalsk godkjenning.
 - `songs` koplar tabellnamn/alias, kjeldekode og nøyaktig sidetal til ein song.
   Namnet åleine er ikkje nok: ei rad frå ei anna bok skal ikkje få denne
   melodien. `Nordlandsvise` har òg aliaset `Nordlandsvisa`, som tabellen brukar.
+- `key_fifths` er obligatorisk i alle grunnavskrifter og følgjer dei faste
+  forteikna i boka: negativt tal for b, positivt for kryss, og 0 når boka
+  ikkje har faste forteikn. MusicXML får dette i `<key><fifths>…</fifths></key>`.
+  Tonehøgda til kvar note blir framleis lagra eksplisitt; lause forteikn og
+  naturlege tonar blir ikkje endra når tonearten blir oppgitt.
 - `tracks` inneheld melodivariantar, taktartar, sidereferansar og avskrift.
   Ein tone er til dømes `["Bb4", 0.5]`: Bess i oktav 4, med lengd lik ein
   åttandedel. Lengder er i firedelsslag, uavhengig av taktart. `null` er pause.

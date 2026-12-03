@@ -255,7 +255,7 @@ def document(title, content, depth):
   <title>{escape(title)} – folkedans.net</title>
   <link rel="stylesheet" href="{prefix}stilar/hovud.css?v=20261130-uu1">
   <link rel="stylesheet" href="{prefix}stilar/notespelar.css?v=20261202-17">
-  <script src="{prefix}skript/kjelder/melodiar.js?v=20261202-17" defer></script>
+  <script src="{prefix}skript/kjelder/melodiar.js?v=20261203-18" defer></script>
   <script src="{prefix}skript/melodi-register.js?v=1" defer></script>
   <script src="{prefix}skript/notespelar.js?v=20261202-17" defer></script>
 </head>
@@ -279,6 +279,11 @@ def build(root=ROOT):
     source = json.loads((root / 'notar/songdansar.json').read_text())
     groups = source['songs']
     tracks = source['tracks']
+    # Every checked source explicitly declares the book's key signature, including zero.
+    for track in tracks:
+        fifths = track.get('key_fifths')
+        if type(fifths) is not int or not -7 <= fifths <= 7:
+            raise ValueError(f"Manglar gyldige faste forteikn: {track['id']}")
     ids = [track['id'] for track in tracks]
     if len(ids) != len(set(ids)) or any(not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', name) for name in ids):
         raise ValueError('Melodi-ID-ar må vere unike, lesbare filnamn')

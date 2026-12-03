@@ -13,7 +13,7 @@
       <attributes>
         <divisions>192</divisions>
         <key>
-          <fifths>0</fifths>
+          <fifths>3</fifths>
         </key>
         <time>
           <beats>4</beats>
@@ -540,7 +540,7 @@
       <attributes>
         <divisions>192</divisions>
         <key>
-          <fifths>0</fifths>
+          <fifths>3</fifths>
         </key>
         <time>
           <beats>2</beats>
@@ -670,7 +670,7 @@
       <attributes>
         <divisions>192</divisions>
         <key>
-          <fifths>0</fifths>
+          <fifths>3</fifths>
         </key>
         <time>
           <beats>4</beats>
@@ -1400,7 +1400,7 @@
       <attributes>
         <divisions>192</divisions>
         <key>
-          <fifths>0</fifths>
+          <fifths>3</fifths>
         </key>
         <time>
           <beats>2</beats>
@@ -1544,7 +1544,7 @@
       <attributes>
         <divisions>192</divisions>
         <key>
-          <fifths>0</fifths>
+          <fifths>3</fifths>
         </key>
         <time>
           <beats>4</beats>

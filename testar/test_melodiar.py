@@ -28,6 +28,26 @@ class Melodies(unittest.TestCase):
         self.assertAlmostEqual(builder.timeline(dverg)['duration'] * 60 / (dverg['tempo'] * dverg['beat_unit']), 24)
         self.assertEqual(ET.fromstring(builder.musicxml(dverg)).find('.//sound').get('tempo'), '300')
 
+    def test_fixed_key_signatures_follow_the_book_without_changing_notes(self):
+        import copy
+        import xml.etree.ElementTree as ET
+        tracks = {t['id']:t for t in json.loads((ROOT/'notar/songdansar.json').read_text())['tracks']}
+        expected = {'horpa-tone-1':-2,'horpa-tone-2':-2,'liti-kjersti':1,
+                    'tre-sma-moyar':-1,'dvergemoy':-3,'krakevisa-i':-1,
+                    'lavgrisen':2,'lerka':3,'varde':3,'ormen-lange-ii':2,
+                    'villemann-og-magnill':0,'herre-per-i-rikje':0}
+        for name,fifths in expected.items():
+            self.assertEqual(tracks[name]['key_fifths'],fifths,name)
+        for track in tracks.values():
+            self.assertIs(type(track['key_fifths']),int)
+            score = ET.fromstring(builder.musicxml(track))
+            self.assertEqual(int(score.find('.//key/fifths').text),track['key_fifths'],track['id'])
+            plain = copy.deepcopy(track)
+            plain['key_fifths']=0
+            other = ET.fromstring(builder.musicxml(plain))
+            self.assertEqual([ET.tostring(n) for n in score.findall('.//note')],
+                             [ET.tostring(n) for n in other.findall('.//note')],track['id'])
+
     def test_book_breaks_follow_pickups_and_unfolded_repeats(self):
         tracks = {t['id']: t for t in json.loads((ROOT/'notar/songdansar.json').read_text())['tracks']}
         self.assertEqual(builder.book_breaks(tracks['falkvord-lommannsson']), [4, 8])

@@ -89,6 +89,8 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
         await dialog.locator('[data-note=status]').filter({hasText:'Klar til avspeling.'}).waitFor();
         assert.equal(await dialog.locator('[data-note=pickup-label]').isVisible(),track.optional_pickup_duration>0,track.id);
         const renderedText=await dialog.locator('[data-note=notation] svg text').allTextContents();
+        const keyGlyphs=await dialog.locator('[data-note=notation] .vf-keysignature').evaluateAll(groups=>groups[0]?.querySelectorAll('path').length||0);
+        assert.equal(keyGlyphs,Math.abs(sourceTracks.find(t=>t.id===track.id).key_fifths),track.id+': visible fixed key signature');
         const syllables=sourceTracks.find(t=>t.id===track.id).lyrics.flat().filter(Boolean).map(w=>w.replace(/-$/,''));
         for(const syllable of new Set(syllables))assert.ok(renderedText.includes(syllable),track.id+': visible lyric '+syllable);
         const layout=await page.evaluate(async t=>{

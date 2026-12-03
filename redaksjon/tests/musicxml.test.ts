@@ -30,6 +30,12 @@ test("Alle 24 MusicXML-filer gir same tonar og lengder som dei kontrollerte avsk
     );
   }
 });
+test("Faste forteikn blir bevarte utan å transponere tonar eller miste oppløysingar", () => {
+  const xml='<score-partwise><part><measure><attributes><divisions>1</divisions><key><fifths>-1</fifths></key><time><beats>3</beats><beat-type>4</beat-type></time></attributes><note><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>1</duration></note><note><pitch><step>B</step><alter>0</alter><octave>4</octave></pitch><duration>1</duration></note><note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration></note></measure></part></score-partwise>';
+  const parsed=readMusicXml(xml);
+  assert.match(parsed.xml,/<key><fifths>-1<\/fifths><\/key>/);
+  assert.deepEqual(parsed.song.events.map(n=>n.midi),[70,71,66]);
+});
 test("Opptakt og tekststavingar blir tekne vare på i fila til notemarkøren", () => {
   const parsed = readMusicXml(falk.xml, falk.tempo, falk.beat_unit);
   assert.equal(parsed.song.duration, 33);

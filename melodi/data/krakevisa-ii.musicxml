@@ -13,7 +13,7 @@
       <attributes>
         <divisions>192</divisions>
         <key>
-          <fifths>0</fifths>
+          <fifths>-1</fifths>
         </key>
         <time>
           <beats>6</beats>

@@ -814,7 +814,8 @@
           "vin-",
           "ne."
         ]
-      ]
+      ],
+      "key_fifths": 0
     },
     {
       "id": "horpa-tone-1",
@@ -1135,7 +1136,8 @@
           null,
           null
         ]
-      ]
+      ],
+      "key_fifths": -2
     },
     {
       "id": "horpa-tone-2",
@@ -1446,7 +1448,8 @@
           "de.",
           null
         ]
-      ]
+      ],
+      "key_fifths": -2
     },
     {
       "id": "liti-kjersti",
@@ -1839,7 +1842,8 @@
         [
           "det."
         ]
-      ]
+      ],
+      "key_fifths": 1
     },
     {
       "id": "tre-sma-moyar",
@@ -2092,7 +2096,8 @@
           "lan-",
           "å."
         ]
-      ]
+      ],
+      "key_fifths": -1
     },
     {
       "id": "herre-per-i-rikje",
@@ -2492,7 +2497,8 @@
           "gjest",
           "meg."
         ]
-      ]
+      ],
+      "key_fifths": 0
     },
     {
       "id": "inga-litimor",
@@ -2850,7 +2856,8 @@
         [
           "na."
         ]
-      ]
+      ],
+      "key_fifths": -1
     },
     {
       "id": "dvergemoy",
@@ -3309,7 +3316,8 @@
           null,
           "e."
         ]
-      ]
+      ],
+      "key_fifths": -3
     },
     {
       "id": "nordlandsvise",
@@ -3739,7 +3747,8 @@
           "a?",
           null
         ]
-      ]
+      ],
+      "key_fifths": 1
     },
     {
       "id": "krakevisa-i",
@@ -4021,7 +4030,8 @@
           "tu",
           "ra."
         ]
-      ]
+      ],
+      "key_fifths": -1
     },
     {
       "id": "krakevisa-ii",
@@ -4372,7 +4382,8 @@
           null,
           null
         ]
-      ]
+      ],
+      "key_fifths": -1
     },
     {
       "id": "per-spelmann-i",
@@ -4756,7 +4767,8 @@
           "la",
           "mi!"
         ]
-      ]
+      ],
+      "key_fifths": 0
     },
     {
       "id": "per-spelmann-ii",
@@ -5288,7 +5300,8 @@
           "la",
           "mi!"
         ]
-      ]
+      ],
+      "key_fifths": 0
     },
     {
       "id": "lavgrisen",
@@ -5538,7 +5551,8 @@
           null,
           null
         ]
-      ]
+      ],
+      "key_fifths": 2
     },
     {
       "id": "katta-rodd",
@@ -5842,7 +5856,8 @@
           "fem-",
           "te."
         ]
-      ]
+      ],
+      "key_fifths": 1
     },
     {
       "id": "bind-deg-ein-blomekrans",
@@ -6218,7 +6233,8 @@
           "end": 16,
           "times": 2
         }
-      ]
+      ],
+      "key_fifths": -1
     },
     {
       "id": "ormen-lange-i",
@@ -6584,7 +6600,8 @@
           null,
           "ting."
         ]
-      ]
+      ],
+      "key_fifths": -1
     },
     {
       "id": "gamle-grendi",
@@ -7064,7 +7081,8 @@
           "nar.",
           null
         ]
-      ]
+      ],
+      "key_fifths": -1
     },
     {
       "id": "ung-aslaug",
@@ -7497,7 +7515,8 @@
           "fær",
           "ord."
         ]
-      ]
+      ],
+      "key_fifths": 0
     },
     {
       "id": "lerka",
@@ -7893,7 +7912,8 @@
           "ti!",
           null
         ]
-      ]
+      ],
+      "key_fifths": 3
     },
     {
       "id": "varde",
@@ -8776,7 +8796,8 @@
           null,
           null
         ]
-      ]
+      ],
+      "key_fifths": 3
     },
     {
       "id": "ormen-lange-ii",
@@ -9223,7 +9244,8 @@
           null,
           null
         ]
-      ]
+      ],
+      "key_fifths": 2
     },
     {
       "id": "forste-tur",
@@ -9787,7 +9809,8 @@
         [
           "frå."
         ]
-      ]
+      ],
+      "key_fifths": 0
     }
   ]
 }
