@@ -281,10 +281,10 @@ def document(title, content, depth):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{escape(title)} – folkedans.net</title>
   <link rel="stylesheet" href="{prefix}stilar/hovud.css?v=20261130-uu1">
-  <link rel="stylesheet" href="{prefix}stilar/notespelar.css?v=20261202-17">
+  <link rel="stylesheet" href="{prefix}stilar/notespelar.css?v=20261204-1">
   <script src="{prefix}skript/kjelder/melodiar.js?v=20261203-19" defer></script>
   <script src="{prefix}skript/melodi-register.js?v=1" defer></script>
-  <script src="{prefix}skript/notespelar.js?v=20261203-19" defer></script>
+  <script src="{prefix}skript/notespelar.js?v=20261204-1" defer></script>
 </head>
 <body>
   <!-- felles-topp:start -->
@@ -353,10 +353,10 @@ def build(root=ROOT):
         catalog.append(item)
         directory = root / 'melodi' / group['id']
         directory.mkdir(exist_ok=True)
-        karaoke_link = f'\n    <p><a class="note-download" href="/{item["karaoke_url"]}">Spel heile songen med skandering</a></p>' if item.get('karaoke_url') else ''
+        karaoke_link = f'\n    <p><a class="note-whole-song" href="/{item["karaoke_url"]}">Spel heile songen med skandering</a></p>' if item.get('karaoke_url') else ''
         content = f'''    <p><a href="/#songdans">Dansane</a> · <a href="/melodi/">Alle melodiane</a></p>
-    <h1>{escape(group['title'])}</h1>
-    <p>Lytt til melodien og følg notane. Du kan justere tempoet og gjenta avspelinga.</p>{karaoke_link}
+    <h1>{escape(group['title'])}</h1>{karaoke_link}
+    <p>Lytt til melodien og følg notane. Du kan justere tempoet og gjenta avspelinga.</p>
     <div data-note-song="{escape(group['id'], quote=True)}" class="note-player"></div>
     <noscript><p>Slå på JavaScript for å spele notane. Kjelde: <a href="{escape(item['tracks'][0]['source_url'], quote=True)}">Nasjonalbiblioteket</a>.</p></noscript>'''
         (directory / 'index.html').write_text(document(group['title'], content, 2))

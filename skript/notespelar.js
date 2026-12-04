@@ -74,6 +74,7 @@
       this.loadToken = 0;
       this.playToken = 0;
       element.innerHTML = `
+        <a class="note-whole-song" data-note="karaoke" hidden>Spel heile songen med skandering</a>
         <div class="note-variant"><label>Melodi <select data-note="variant"></select></label></div>
         <p class="note-source"><span data-note="source"></span> <a data-note="book" target="_blank" rel="noopener">Kjelde hos Nasjonalbiblioteket</a></p>
         <p class="note-comment" data-note="comment"></p>
@@ -112,7 +113,7 @@
         <p class="note-score-status" data-note="score-status" role="status"></p>
         <div class="note-score" role="region" aria-label="Notar med framheving av gjeldande note"><div data-note="notation" class="note-notation"></div></div>
         <details class="note-original note-disclosure"><summary>Vis notebiletet frå boka</summary><div class="note-scores" data-note="scores"></div></details>
-        <div class="note-resources"><a class="note-download" data-note="musicxml" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg><span>Last ned MusicXML</span></a><a data-note="karaoke" hidden>Spel heile songen med skandering</a><a data-note="page">Opne eiga avspelingsside</a></div>
+        <div class="note-resources"><a class="note-download" data-note="musicxml" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg><span>Last ned MusicXML</span></a><a data-note="page">Opne eiga avspelingsside</a></div>
         <details class="note-feedback note-disclosure"><summary>Gi tilbakemelding om melodi eller tempo</summary>
           <form data-note="feedback">
             <p>Hjelp oss å rette melodien og finne eit godt standardtempo.</p>
@@ -189,7 +190,7 @@
         : `${group.source_title}, side ${group.table_page}.`;
       c.feedback.closest("details").hidden = Boolean(group.preview);
       c.summary.hidden = Boolean(group.preview);
-      c.karaoke.hidden = !group.karaoke_url;
+      c.karaoke.hidden = !group.karaoke_url || !this.element.closest("dialog");
       if (group.karaoke_url) c.karaoke.href = new URL(group.karaoke_url, register.root);
       c.page.hidden = Boolean(group.preview) || !this.element.closest("dialog");
       this.load(

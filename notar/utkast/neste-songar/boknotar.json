@@ -1,0 +1,44 @@
+[
+  {
+    "file": "melodi/notar/liten-lavrans.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0109/full/2200,/0/native.jpg",
+    "size": [
+      2560,
+      3776
+    ],
+    "crop": [
+      190,
+      280,
+      2440,
+      1420
+    ]
+  },
+  {
+    "file": "melodi/notar/haugebonden.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0112/full/2200,/0/native.jpg",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      190,
+      300,
+      2440,
+      1690
+    ]
+  },
+  {
+    "file": "melodi/notar/haugebonden-stordans.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0112/full/2200,/0/native.jpg",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      190,
+      1710,
+      1580,
+      2190
+    ]
+  }
+]

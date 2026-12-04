@@ -316,3 +316,31 @@ table.dataTable .brigde-kolonne {
 .note-controls > .note-pickup {
   flex: 0 1 180px;
 }
+
+.note-whole-song {
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  max-width: 100%;
+  min-height: 48px;
+  padding: 0.7rem 1rem;
+  border-radius: 5px;
+  background: var(--farge-accent);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+.note-whole-song[hidden] {
+  display: none;
+}
+.note-player > .note-whole-song {
+  margin-bottom: 1rem;
+}
+.note-whole-song:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+.note-whole-song:focus-visible {
+  outline: 3px solid var(--farge-accent);
+  outline-offset: 3px;
+}
