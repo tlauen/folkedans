@@ -11,7 +11,7 @@ function loadPlayer() {
   return (playerScript ??= new Promise<void>((resolve, reject) => {
     window.danseMelodiar = { root: new URL("/", location.href), groups: [] };
     const script = document.createElement("script");
-    script.src = "/skript/notespelar.js?v=20261204-9";
+    script.src = "/skript/notespelar.js?v=20261204-10";
     script.onload = () => resolve();
     script.onerror = () => {
       playerScript = undefined;
@@ -97,7 +97,7 @@ export default function MelodyPreview({
   ]);
   return (
     <>
-      <link rel="stylesheet" href="/stilar/notespelar.css?v=20261204-2" />
+      <link rel="stylesheet" href="/stilar/notespelar.css?v=20261204-3" />
       {error && <p role="alert">{error}</p>}
       <div ref={host} className="note-player" />
     </>

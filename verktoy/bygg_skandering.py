@@ -307,8 +307,8 @@ def public_document(source):
     stop = html.index('\n</head>', start)
     html = html[:start] + '''  <link rel="stylesheet" href="/stilar/skandering.css?v=20261202-14">
   <script>window.danseMelodiar={root:new URL('/',location.href),groups:[]};</script>
-  <script src="/skript/notar.js?v=20261204-21" defer></script>
-  <script src="/skript/notespelar.js?v=20261204-9" defer></script>
+  <script src="/skript/notar.js?v=20261204-22" defer></script>
+  <script src="/skript/notespelar.js?v=20261204-10" defer></script>
   <script src="/skript/skandering.js?v=20261204-5" defer></script>''' + html[stop:]
     return '\n'.join(line.rstrip() for line in html.replace('<body>', '<body class="scan-song-page">').split('\n'))
 

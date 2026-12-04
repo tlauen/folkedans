@@ -92,7 +92,7 @@ async function createScore(
   // Inline styling also covers score views outside the main player stylesheet.
   Object.assign(marker.style, {
     position: "absolute", pointerEvents: "none", boxSizing: "border-box",
-    background: "rgb(0 95 204 / 12%)", border: "2px solid #005fcc",
+    background: "rgb(139 0 0 / 12%)", border: "2px solid #8b0000",
     borderLeftWidth: "4px", borderRadius: "4px", zIndex: "2",
     boxShadow: "0 0 0 2px rgb(255 255 255 / 85%)",
   });
@@ -190,7 +190,7 @@ async function createScore(
     clearHighlight();
     highlighted = printedNotes[index];
     for (const note of highlighted) {
-      note.setColor("#005fcc", coloring);
+      note.setColor("#8b0000", coloring);
       note.getSVGGElement()?.setAttribute("data-current-note", "true");
     }
     placeMarker();

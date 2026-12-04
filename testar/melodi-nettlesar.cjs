@@ -225,7 +225,7 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
     await dialog.locator('[data-note=seek]').evaluate(n=>{n.value='.5';n.dispatchEvent(new Event('input'));});
     assert.equal(await dialog.locator('[data-note=notation] [data-beat]').getAttribute('data-beat'),'0.5');
     assert.equal(await dialog.locator('[data-current-note]').count(),1);
-    assert.ok(await dialog.locator('[data-current-note]').evaluate(n=>n.outerHTML.includes('#005fcc')));
+    assert.ok(await dialog.locator('[data-current-note]').evaluate(n=>n.outerHTML.includes('#8b0000')));
     assert.ok(await dialog.locator('.note-position-marker').isVisible());
     assert.equal(await dialog.locator('img[id^=cursorImg]:visible').count(),0);
     await dialog.locator('[data-note=seek]').evaluate(n=>{n.value='0';n.dispatchEvent(new Event('input'));});
