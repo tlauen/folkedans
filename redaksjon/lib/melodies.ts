@@ -17,6 +17,7 @@ export type MelodyTrack = {
   tempo: number;
   active_revision: string;
   version: number;
+  superseded_by?: string | null;
   instrument?: string;
   source_label?: string;
   source_url?: string;
@@ -34,9 +35,10 @@ export type MelodyVersion = {
   base_version: number;
   created_at: string;
 };
-export async function melodyTracks() {
+export async function melodyTracks(includeSuperseded = false) {
   return rows<MelodyTrack>(
-    "SELECT * FROM melody_tracks ORDER BY title,variant,id",
+    "SELECT * FROM melody_tracks WHERE ($1::boolean OR superseded_by IS NULL) ORDER BY title,variant,id",
+    [includeSuperseded],
   );
 }
 export async function melodyVersions(id: string) {

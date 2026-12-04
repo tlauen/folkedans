@@ -63,6 +63,8 @@ async function createScore(
     cursorsOptions: [{ type: 1, color: "#197348", alpha: 0.85, follow: false }],
   });
   osmd.setLogLevel("error");
+  // Index each written note once; playback repeats use our validated timeline.
+  osmd.EngravingRules.CursorIgnoreRepetitions = true;
   // Book breaks belong to the checked source layout, not to the public melody revision.
   // Editors' own MusicXML breaks are preserved by readMusicXml when a score is replaced.
   if (options.bookSystemStarts?.length) {
@@ -111,6 +113,15 @@ async function createScore(
     if (destroyed || element.clientWidth < 100) return;
     clearHighlight();
     osmd.render();
+    // OSMD still skips alternate endings when CursorIgnoreRepetitions is set.
+    // Temporarily remove iterator instructions after engraving, keeping the
+    // printed repeat signs and brackets intact for the next render.
+    const instructions: { target: any[]; saved: any[] }[] = [];
+    for (const measure of osmd.Sheet.SourceMeasures) {
+      for (const target of [measure.FirstRepetitionInstructions, measure.LastRepetitionInstructions]) {
+        instructions.push({ target, saved: target.splice(0) });
+      }
+    }
     osmd.cursor.reset();
     times.length = 0;
     printedNotes.length = 0;
@@ -125,6 +136,7 @@ async function createScore(
       }
       osmd.cursor.next();
     }
+    for (const { target, saved } of instructions) target.push(...saved);
     osmd.cursor.hide();
     currentIndex = -1;
     paint(position);

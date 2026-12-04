@@ -245,12 +245,17 @@ byggjer CSV under `skript/kjelder/lister/`, melodikoplingar og nye notesider.
 `bygg.py` tek med dette steget og kontrollerer utdata isolert.
 
 Fandango frå Austlandet, *Norske folkedansar: turdansar* (1991), trykt side 205,
-er pilot med separate 2/4- og valsavsnitt. Valsen brukar punktert halvnote = 56,
-til svarande firedel = 168, innanfor boka sitt område 162–180. Første avsnitt
+er pilot med éin samanhengande melodi. Siste notelinje skiftar til 3/4 og
+firedel = 168, innanfor boka sitt område 162–180. Første avsnitt
 brukar firedel = 100 (boka 92–108). Forsiringane blir viste som forsiringar og får
 kort avspelingslengd frå hovudtonen. Første-/andreendingar blir bevarte i notane
 og utvida i lydtidslinja. Det er ei visuell KI-avskrift, ikkje ei musikalsk
-brukargodkjenning ved gjennomlytting. `verktoy/lag_fandango.py` lagar pilotkjelda.
+brukargodkjenning ved gjennomlytting. Bokas fem notelinjer og originalbiletet
+er med for jamføring. `verktoy/lag_fandango.py` lagar pilotkjelda.
+Den samla melodien har ID `fandango-austlandet`; dei to gamle ID-ane er
+merkte med `superseded_by`. Dei er framleis tilgjengelege med historikk og
+tilbakemeldingar, men blir ikkje tekne med i det offentlege melodiuttrekket.
+`consolidateFandango` utfører den repeterbare samlinga.
 Feleprøvene er VSCO 2 CE Solo Violin (CC0); kjelde, versjon og tilpassingar ligg i
 `melodi/fele/OPPHAV.txt` og full lisens er vedlagd.
 

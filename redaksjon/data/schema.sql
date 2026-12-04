@@ -197,3 +197,7 @@ CREATE TABLE IF NOT EXISTS redaksjon.dance_publication_state (
  id integer PRIMARY KEY CHECK(id=1),live_revision text NOT NULL DEFAULT '',live_at timestamptz,commit_sha text NOT NULL DEFAULT ''
 );
 INSERT INTO redaksjon.dance_publication_state(id) VALUES(1) ON CONFLICT DO NOTHING;
+
+-- Keep retired parts and their feedback addressable while publishing one tune.
+ALTER TABLE redaksjon.melody_tracks ADD COLUMN IF NOT EXISTS superseded_by text
+ REFERENCES redaksjon.melody_tracks(id);

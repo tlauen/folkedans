@@ -107,3 +107,20 @@ test('Notekreditering følgjer spelt versjon og blir tømd ved fallback',async()
   assert.equal(credit.textContent,'','Fallback must not credit a previous editor');
   player.destroy();dom.window.close();
 });
+
+test('Temposkifte bevarer lydtid, søking og relativ tempojustering',async()=>{
+ const dom=new JSDOM('<div id="host"></div>',{url:'https://example.org/',runScripts:'outside-only',pretendToBeVisual:true});
+ const w=dom.window;
+ w.danseMelodiar={root:new URL('https://example.org/'),groups:[]};
+ w.eval(fs.readFileSync(path.join(root,'skript/notespelar.js'),'utf8'));
+ const player=w.danseMelodiPlayer.mount(w.document.querySelector('#host'),{id:'test',title:'Test',preview:true,tracks:[{id:'test',preview_xml:'x'}]});
+ player.song={tempo:100,beat_unit:1,duration:20,tempo_changes:[{start:10,quarter_tempo:168}]};player.tempo=100;
+ assert.equal(player.performanceTime(10),6);
+ assert.ok(Math.abs(player.performanceTime(20)-(6+600/168))<1e-8);
+ assert.ok(Math.abs(player.performanceBeat(player.performanceTime(15))-15)<1e-8);
+ player.tempo=50;
+ assert.ok(Math.abs(player.performanceTime(20)-2*(6+600/168))<1e-8);
+ player.song.tempo_changes=[{start:0,quarter_tempo:120}];
+ assert.equal(player.performanceTime(10),12,'Source tempo does not override chosen tempo');
+ player.destroy();dom.window.close();
+});

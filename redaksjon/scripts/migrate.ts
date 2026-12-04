@@ -1,6 +1,6 @@
 import { readFile } from "node:fs/promises";
 import pg from "pg";
-import { seedDances, seedTurdansPilot } from "../lib/dance-seed.ts";
+import { seedDances, consolidateFandango } from "../lib/dance-seed.ts";
 import { seedMelodies } from "../lib/melody-seed.ts";
 import { seedAdministrator } from "../lib/editor-seed.ts";
 import { publicPath, type Kind } from "../lib/domain.ts";
@@ -59,7 +59,7 @@ try {
     ]);
   await seedMelodies(db);
   await seedDances(db);
-  await seedTurdansPilot(db);
+  await consolidateFandango(db);
   await db.query("COMMIT");
   console.log(
     "Databaseskjema og offentlege arkivopplysningar er klare. Eksisterande endringar er tekne vare på.",

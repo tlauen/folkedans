@@ -1214,8 +1214,8 @@ window.DANSEMELODIAR = [
     ],
     "tracks": [
       {
-        "id": "fandango-austlandet-bytomfot",
-        "variant": "Bytomfotsteg og gåsteg (2/4)",
+        "id": "fandango-austlandet",
+        "variant": "",
         "tempo": 100,
         "beat_unit": 1,
         "instrument": "violin",
@@ -1224,30 +1224,14 @@ window.DANSEMELODIAR = [
           "agent": "Codex"
         },
         "contributor": "",
-        "revision": "base-c3be89fa42a30385a5175dd4b2e629f611bb0b73b56fb5ac29fd461bae51212e",
-        "content_hash": "c3be89fa42a30385a5175dd4b2e629f611bb0b73b56fb5ac29fd461bae51212e",
-        "musicxml": "melodi/data/fandango-austlandet-bytomfot.musicxml",
+        "revision": "base-a3192b9f21a0ae96631f916c737037a327df06e58b94602584e6e4ca920c1016",
+        "content_hash": "a3192b9f21a0ae96631f916c737037a327df06e58b94602584e6e4ca920c1016",
+        "musicxml": "melodi/data/fandango-austlandet.musicxml",
         "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=205",
         "comment": "Norske folkedansar: turdansar (1991), side 205",
-        "score_images": []
-      },
-      {
-        "id": "fandango-austlandet-vals",
-        "variant": "Vals (3/4)",
-        "tempo": 56,
-        "beat_unit": 3,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-04",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-56167caae2852d2da6a5887fe1e4947fd1923222a9a3faf949ecacf1000b261d",
-        "content_hash": "56167caae2852d2da6a5887fe1e4947fd1923222a9a3faf949ecacf1000b261d",
-        "musicxml": "melodi/data/fandango-austlandet-vals.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=205",
-        "comment": "Norske folkedansar: turdansar (1991), side 205",
-        "score_images": []
+        "score_images": [
+          "melodi/notar/fandango-austlandet.jpg"
+        ]
       }
     ]
   }

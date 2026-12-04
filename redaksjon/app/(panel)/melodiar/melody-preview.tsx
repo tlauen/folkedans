@@ -11,7 +11,7 @@ function loadPlayer() {
   return (playerScript ??= new Promise<void>((resolve, reject) => {
     window.danseMelodiar = { root: new URL("/", location.href), groups: [] };
     const script = document.createElement("script");
-    script.src = "/skript/notespelar.js?v=20261204-7";
+    script.src = "/skript/notespelar.js?v=20261204-8";
     script.onload = () => resolve();
     script.onerror = () => {
       playerScript = undefined;
@@ -21,6 +21,7 @@ function loadPlayer() {
   }));
 }
 export default function MelodyPreview({
+  scoreImages = [],
   xml,
   title,
   tempo,
@@ -32,6 +33,7 @@ export default function MelodyPreview({
   instrument = "piano",
   contributor = "",
 }: {
+  scoreImages?: string[];
   xml: string;
   title: string;
   tempo: number;
@@ -62,6 +64,7 @@ export default function MelodyPreview({
               instrument,
               contributor,
               preview_xml: xml,
+              score_images: scoreImages,
               tempo,
               beat_unit: beatUnit,
               musicxml: "",
@@ -81,6 +84,7 @@ export default function MelodyPreview({
     };
   }, [
     xml,
+    scoreImages,
     title,
     tempo,
     beatUnit,

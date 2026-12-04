@@ -10,6 +10,7 @@ from bygg_melodiar import document
 ROOT=Path(__file__).resolve().parents[1]
 
 def build(root=ROOT):
+    source_scores={t['id']:t.get('score_images',[]) for t in json.loads((root/'redaksjon/data/turdans-pilot.json').read_text())}
     snapshot=json.loads((root/'redaksjon/data/publisert-folkedans.json').read_text())
     out=root/'skript/kjelder/lister';out.mkdir(parents=True,exist_ok=True)
     for category in ['songdans','turdans','songleik','bygdedans','runddans','dans1900']:
@@ -50,7 +51,7 @@ def build(root=ROOT):
         for l in snapshot['links']:
             if l['group_id']==group['id'] and l['row_id'] not in group['row_ids']:group['row_ids'].append(l['row_id'])
         xml='melodi/data/'+track['id']+'.musicxml';(root/xml).write_text(track['xml'])
-        group['tracks'].append(dict(id=track['id'],variant=track['variant'],tempo=track['tempo'],beat_unit=track['beat_unit'],instrument=track['instrument'],generation=track.get('generation'),contributor=track['contributor'],revision=track['revision'],content_hash=track['content_hash'],musicxml=xml,source_url=track['source_url'],comment=track['source_label'],score_images=[]))
+        group['tracks'].append(dict(id=track['id'],variant=track['variant'],tempo=track['tempo'],beat_unit=track['beat_unit'],instrument=track['instrument'],generation=track.get('generation'),contributor=track['contributor'],revision=track['revision'],content_hash=track['content_hash'],musicxml=xml,source_url=track['source_url'],comment=track['source_label'],score_images=track.get('score_images',source_scores.get(track['id'],[]))))
         directory=root/'melodi'/group['id'];directory.mkdir(exist_ok=True)
         content=f'<p><a href="/">Til danselistene</a></p><h1>{escape(group["title"])}</h1><div data-note-song="{escape(group["id"],quote=True)}" class="note-player"></div>'
         (directory/'index.html').write_text(document(group['title'],content,2))

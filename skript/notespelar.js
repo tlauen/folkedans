@@ -29,7 +29,7 @@
     if (window.folkedansNotar) return Promise.resolve(window.folkedansNotar);
     return (notationLibrary ??= new Promise((resolve, reject) => {
       const script = document.createElement("script");
-      script.src = new URL("skript/notar.js?v=20261203-19", register.root);
+      script.src = new URL("skript/notar.js?v=20261204-20", register.root);
       script.onload = () => resolve(window.folkedansNotar);
       script.onerror = () => {
         notationLibrary = null;
@@ -550,15 +550,34 @@
     secondsPerQuarter() {
       return 60 / (this.tempo * this.song.beat_unit);
     }
+    // Convert written quarter beats using the source's relative tempo changes.
+    performanceTime(beat) {
+      let previous = 0, factor = 1, total = 0;
+      for (const change of this.song.tempo_changes || []) {
+        if (change.start > beat) break;
+        total += (change.start - previous) * factor;
+        previous = change.start;
+        const initial = this.song.tempo_changes?.find(c => c.start === 0)?.quarter_tempo || this.song.tempo * this.song.beat_unit;
+        factor = initial / change.quarter_tempo;
+      }
+      return (total + (beat - previous) * factor) * this.secondsPerQuarter();
+    }
+    performanceBeat(seconds) {
+      let low = 0, high = this.song.duration;
+      for (let i = 0; i < 40; i++) {
+        const middle = (low + high) / 2;
+        if (this.performanceTime(middle) < seconds) low = middle;
+        else high = middle;
+      }
+      return (low + high) / 2;
+    }
     currentPosition() {
       return this.playing
         ? Math.max(
             0,
             Math.min(
               this.song.duration,
-              this.anchorBeat +
-                (context.currentTime - this.anchorTime) /
-                  this.secondsPerQuarter(),
+              this.performanceBeat(this.performanceTime(this.anchorBeat) + context.currentTime - this.anchorTime),
             ),
           )
         : this.position;
@@ -584,10 +603,9 @@
         const sample = this.loadedSamples.get(nearest(note.midi, this.instrument)[0]);
         const start =
           this.anchorTime +
-          Math.max(0, note.start - this.position) * this.secondsPerQuarter();
+          Math.max(0, this.performanceTime(note.start) - this.performanceTime(this.position));
         const duration =
-          (note.start + note.duration - Math.max(note.start, this.position)) *
-          this.secondsPerQuarter();
+          this.performanceTime(note.start + note.duration) - this.performanceTime(Math.max(note.start, this.position));
         const source = context.createBufferSource(),
           gain = context.createGain();
         source.buffer = sample.buffer;
@@ -668,7 +686,7 @@
       if (!this.song) return;
       const c = this.controls,
         beat = this.currentPosition(),
-        seconds = beat * this.secondsPerQuarter();
+        seconds = this.performanceTime(beat);
       c.phrase.hidden = true;
       this.score?.paint(this.options.scorePosition ? this.options.scorePosition(beat) : beat, this.playing);
       this.options.onPosition?.({ beat, playing: this.playing, duration: this.song.duration });
@@ -676,11 +694,11 @@
       c.seek.value = beat;
       c.seek.setAttribute(
         "aria-valuetext",
-        `${clock(seconds)} av ${clock(this.song.duration * this.secondsPerQuarter())}`,
+        `${clock(seconds)} av ${clock(this.performanceTime(this.song.duration))}`,
       );
-      c.time.textContent = `${clock(seconds)} / ${clock(this.song.duration * this.secondsPerQuarter())}`;
+      c.time.textContent = `${clock(seconds)} / ${clock(this.performanceTime(this.song.duration))}`;
       if (!this.playing) return;
-      if (beat >= this.song.duration) {
+      if (beat >= this.song.duration - 1e-6) {
         if (c.repeat.checked) {
           this.position = 0;
           this.schedule();

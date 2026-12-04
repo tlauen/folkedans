@@ -1,4 +1,5 @@
 import Link from "next/link";
+import pilot from "@/data/turdans-pilot.json";
 import { notFound } from "next/navigation";
 import { requireEditor } from "@/lib/auth";
 import { mayPublishMelodies } from "@/lib/domain";
@@ -28,7 +29,7 @@ export default async function MelodyPage({
   const { id } = await params,
     q = await searchParams,
     user = await requireEditor("folkedans");
-  const track = (await melodyTracks()).find((t) => t.id === id);
+  const track = (await melodyTracks(true)).find((t) => t.id === id);
   if (!track) notFound();
   const [versions, feedback, scansion] = await Promise.all([
     melodyVersions(id),
@@ -68,6 +69,7 @@ export default async function MelodyPage({
           </a>
         </p>
       </PageTitle>
+      {track.superseded_by && <p>Denne tidlegare melodidelen er erstatta av <Link href={"/melodiar/" + track.superseded_by}>den samla melodien</Link>. Historikk og tilbakemeldingar er bevarte her.</p>}
       <Messages error={q.feil} saved={q.lagra} />
       {canEdit && (
         <section className="card narrow">
@@ -121,6 +123,7 @@ export default async function MelodyPage({
         <MelodyPreview
           key={selected.id}
           xml={selected.xml}
+          scoreImages={pilot.find(t => t.group_id === track.group_id)?.score_images || []}
           title={track.title}
           tempo={track.tempo}
           instrument={track.instrument}

@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { randomUUID } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { PGlite } from "@electric-sql/pglite";
-import { seedDances, seedTurdansPilot } from "../lib/dance-seed.ts";
+import { seedDances, seedTurdansPilot, consolidateFandango } from "../lib/dance-seed.ts";
 import { seedMelodies } from "../lib/melody-seed.ts";
 import { readMusicXml } from "../lib/musicxml.ts";
 test("Lister: import, konfliktar, rettar, ny melodi og repeterbar migrering", async () => {
@@ -42,6 +42,20 @@ test("Lister: import, konfliktar, rettar, ny melodi og repeterbar migrering", as
     await transaction(seedMelodies);
     await transaction(seedDances);
     await transaction(seedTurdansPilot);
+    // Preserve the historical parts and feedback while replacing the published tune.
+    for (const id of ["fandango-austlandet-bytomfot", "fandango-austlandet-vals"]) {
+      await query("INSERT INTO melody_tracks(id,title,group_id,tempo,beat_unit,active_revision) SELECT $1,title,group_id,tempo,beat_unit,NULL FROM melody_tracks WHERE id='fandango-austlandet'", [id]);
+      await query("INSERT INTO melody_versions(id,track_id,xml,content_hash,data,status,base_version) SELECT $1,$2,xml,content_hash,data,status,base_version FROM melody_versions WHERE track_id='fandango-austlandet'", ["historical-"+id,id]);
+      await query("UPDATE melody_tracks SET active_revision=$2 WHERE id=$1", [id,"historical-"+id]);
+    }
+    await query("INSERT INTO melody_feedback(track_id,revision,content_hash,rating,beat,comment,submission_id) SELECT track_id,id,content_hash,'wrong',3,'Bevar denne historiske meldinga',$1 FROM melody_versions WHERE track_id='fandango-austlandet-vals'", [randomUUID()]);
+    const historical = (await query("SELECT * FROM melody_feedback ORDER BY id")).rows;
+    await transaction(consolidateFandango);
+    await transaction(consolidateFandango);
+    assert.deepEqual((await query("SELECT * FROM melody_feedback ORDER BY id")).rows,historical);
+    assert.equal((await melodies.melodyTracks()).filter(t => t.group_id==='fandango-fra-austlandet').length,1);
+    assert.equal((await melodies.melodyTracks(true)).filter(t => t.group_id==='fandango-fra-austlandet').length,3);
+    assert.equal((await dances.publicDances()).tracks.filter(t => t.group_id==='fandango-fra-austlandet').length,1);
     const all = await dances.danceRows();
     assert.equal(all.length, 850);
     assert.equal((await dances.danceRows("turdans")).length, 183);
@@ -236,12 +250,12 @@ test("Lister: import, konfliktar, rettar, ny melodi og repeterbar migrering", as
     assert.equal((await dances.syncDanceSource("songleik", fetcher)).added, 0);
     const pilot = (
       await query(
-        "SELECT t.*,v.xml FROM melody_tracks t JOIN melody_versions v ON v.id=t.active_revision WHERE t.id='fandango-austlandet-bytomfot'",
+        "SELECT t.*,v.xml FROM melody_tracks t JOIN melody_versions v ON v.id=t.active_revision WHERE t.id='fandango-austlandet'",
       )
     ).rows[0];
     assert.equal(pilot.instrument, "violin");
     const parsed = readMusicXml(pilot.xml, pilot.tempo, pilot.beat_unit);
-    assert.equal(parsed.song.duration, 64.5);
+    assert.equal(parsed.song.duration, 112.5);
     assert.ok(parsed.song.events.every((n) => n.duration > 0));
     assert.deepEqual(readMusicXml(parsed.xml).song.events, parsed.song.events);
     const created = await create.createMelody(

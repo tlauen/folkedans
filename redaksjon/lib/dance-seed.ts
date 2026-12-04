@@ -88,3 +88,14 @@ export async function seedTurdansPilot(db: {
     );
   }
 }
+
+/** Retire the two pilot parts without moving versions or feedback to a different score. */
+export async function consolidateFandango(db: {
+  query: (sql: string, args?: any[]) => Promise<any>;
+}) {
+  await seedTurdansPilot(db);
+  await db.query(
+    "UPDATE melody_tracks SET superseded_by='fandango-austlandet' WHERE id=ANY($1::text[]) AND superseded_by IS NULL",
+    [["fandango-austlandet-bytomfot", "fandango-austlandet-vals"]],
+  );
+}

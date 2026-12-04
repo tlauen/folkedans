@@ -10,6 +10,7 @@ export type MelodyData = {
   tempo: number;
   beat_unit: number;
   duration: number;
+  tempo_changes?: { start: number; quarter_tempo: number }[];
   events: MelodyEvent[];
   measures: { source_measure: number; start: number; duration: number }[];
 };
@@ -93,6 +94,7 @@ export function readMusicXml(
     repeatStart: boolean;
     repeatEnd: number;
     systemStart: boolean;
+    quarterTempo?: number;
     ending: number[];
     endingStart: string;
     endingStop: string;
@@ -198,6 +200,7 @@ export function readMusicXml(
         throw Error("D.C. og D.S. må skrivast ut før opplasting.");
     }
     prepared.push({
+      quarterTempo: list(measure.direction).map(d => d.sound?.['@tempo']).filter(v => v != null).map(v => positive(v, 'tempo'))[0],
       notes,
       settings: { ...settings },
       implicit: measure["@implicit"] === "yes",
@@ -258,6 +261,9 @@ export function readMusicXml(
     const m = prepared[sourceIndex],
       start = offset,
       s = m.settings;
+    if (m.quarterTempo) {
+      (song.tempo_changes ??= []).push({ start, quarter_tempo: m.quarterTempo });
+    }
     body += `<measure number="${hasPickup ? index : index + 1}" implicit="yes">`;
     if (m.systemStart && index > 0) body += '<print new-system="yes"/>';
     const attributes: string[] = [];
@@ -282,6 +288,7 @@ export function readMusicXml(
       );
     if (attributes.length)
       body += `<attributes>${attributes.join("")}</attributes>`;
+    if (m.quarterTempo) body += `<direction><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>${m.quarterTempo}</per-minute></metronome></direction-type><sound tempo="${m.quarterTempo}"/></direction>`;
     previousSettings = s;
     for (const n of m.notes) {
       const duration = Math.round(n.quarter * 192) / 192;

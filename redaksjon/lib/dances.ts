@@ -495,12 +495,12 @@ export async function publicDances() {
     ).rows,
     links: (
       await db.query(
-        "SELECT l.* FROM dance_melody_links l JOIN dance_rows r ON r.id=l.row_id AND r.active WHERE EXISTS(SELECT 1 FROM melody_tracks t WHERE t.group_id=l.group_id AND t.active_revision IS NOT NULL) ORDER BY row_id,group_id",
+        "SELECT l.* FROM dance_melody_links l JOIN dance_rows r ON r.id=l.row_id AND r.active WHERE EXISTS(SELECT 1 FROM melody_tracks t WHERE t.group_id=l.group_id AND t.active_revision IS NOT NULL AND t.superseded_by IS NULL) ORDER BY row_id,group_id",
       )
     ).rows,
     tracks: (
       await db.query(
-        `SELECT t.id,t.title,t.variant,t.group_id,t.tempo,t.beat_unit,t.instrument,t.source_label,t.source_url,COALESCE(NULLIF(t.contributor,''),e.name,'') AS contributor,t.generation,v.id AS revision,v.xml,v.content_hash FROM melody_tracks t JOIN melody_versions v ON v.id=t.active_revision AND v.status='approved' LEFT JOIN editors e ON e.id=v.created_by ORDER BY t.id`,
+        `SELECT t.id,t.title,t.variant,t.group_id,t.tempo,t.beat_unit,t.instrument,t.source_label,t.source_url,COALESCE(NULLIF(t.contributor,''),e.name,'') AS contributor,t.generation,v.id AS revision,v.xml,v.content_hash FROM melody_tracks t JOIN melody_versions v ON v.id=t.active_revision AND v.status='approved' LEFT JOIN editors e ON e.id=v.created_by WHERE t.superseded_by IS NULL ORDER BY t.id`,
       )
     ).rows,
   }));

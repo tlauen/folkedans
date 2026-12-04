@@ -159,3 +159,14 @@ test("Fraseringsbogar blir bevarte utan å slå saman ulike tonar", () => {
   assert.throws(() => readMusicXml(t.xml.replace('slur type="start" number="1"', 'slur type="start" number="99"')), /fraseringsboge/);
   assert.ok(!readMusicXml(t.xml.replace('slur type="start"', 'slur onclick="alert(1)" type="start"')).xml.includes("onclick"));
 });
+
+test("Fandango er éin melodi med bokas linjer, avslutningar og taktartsskifte", () => {
+  const t = JSON.parse(readFileSync(new URL('../data/turdans-pilot.json', import.meta.url), 'utf8'))[0];
+  const parsed = readMusicXml(t.xml, t.tempo, t.beat_unit);
+  const order = parsed.song.measures.map(m => m.source_measure);
+  assert.deepEqual(order, [1,...Array.from({length:8},(_,i)=>i+2),...Array.from({length:7},(_,i)=>i+2),10,...Array.from({length:8},(_,i)=>i+11),...Array.from({length:7},(_,i)=>i+11),19,...Array.from({length:8},(_,i)=>i+20),...Array.from({length:8},(_,i)=>i+20)]);
+  assert.equal((parsed.xml.match(/new-system="yes"/g)||[]).length, 4);
+  assert.match(parsed.xml, /<beats>3<\/beats>/);
+  assert.equal(parsed.song.tempo_changes?.[0].quarter_tempo, 168);
+  assert.deepEqual(readMusicXml(parsed.xml, t.tempo, t.beat_unit).song, parsed.song);
+});

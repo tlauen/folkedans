@@ -54,16 +54,26 @@ def xml(data,beats,isvals=False):
   if i in endings:E.SubElement(E.SubElement(m,'barline',location='right'),'ending',number=endings[i],type='stop')
   if (isvals and i==7) or (not isvals and i in [8,17]):E.SubElement(E.SubElement(m,'barline',location='right'),'repeat',direction='backward')
  return '<?xml version="1.0" encoding="UTF-8"?>'+E.tostring(root,encoding='unicode')
-out=[]
-for key,variant,data,beats,tempo,unit in [('bytomfot','Bytomfotsteg og gåsteg (2/4)',first,2,100,1),('vals','Vals (3/4)',vals,3,56,3)]:
- value=xml(data,beats,key=='vals');id='fandango-austlandet-'+key
- out.append(dict(id=id,title='Fandango frå Austlandet',variant=variant,group_id='fandango-fra-austlandet',tempo=tempo,beat_unit=unit,instrument='violin',source_label='Norske folkedansar: turdansar (1991), side 205',source_url='https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=205',contributor='',generation={'date':'2026-12-04','agent':'Codex'},xml=value,revision='base-'+hashlib.sha256(value.encode()).hexdigest(),content_hash=hashlib.sha256(value.encode()).hexdigest(),reason='Visuell avskrift frå side 205. To avsnitt med eigne tempo. Forsiringane får ei kort avspelingslengd teken frå hovudtonen. Klar til musikalsk prøvelytting.'))
+# One tune, with a change of metre on the final printed system.
+root=E.fromstring(xml(first,2));part=root.find('part')
+for i,m in enumerate(list(part)):
+ if i in [5,10,15]: E.SubElement(m,'print',{'new-system':'yes'})
+for i,m in enumerate(E.fromstring(xml(vals,3,True)).find('part')):
+ m.set('number',str(19+i))
+ if i==0:
+  E.SubElement(m,'print',{'new-system':'yes'})
+  E.SubElement(E.SubElement(m,'direction'),'sound',tempo='168')
+ part.append(m)
+root.find('work/work-title').text='Fandango frå Austlandet'
+value='<?xml version="1.0" encoding="UTF-8"?>'+E.tostring(root,encoding='unicode')
+id='fandango-austlandet'
+out=[dict(id=id,title='Fandango frå Austlandet',variant='',group_id='fandango-fra-austlandet',tempo=100,beat_unit=1,instrument='violin',source_label='Norske folkedansar: turdansar (1991), side 205',source_url='https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=205',contributor='',generation={'date':'2026-12-04','agent':'Codex'},xml=value,revision='',content_hash='',score_images=['melodi/notar/fandango-austlandet.jpg'],reason='Samla melodi med taktartsskifte frå 2/4 til 3/4 og dei fem notelinjene frå boka. Klar til musikalsk prøvelytting.')]
 Path('redaksjon/data/turdans-pilot.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
 
 
 # Use the same canonical form and content hash as uploads and the renderer.
 import subprocess
-subprocess.run(['node','--experimental-strip-types','--input-type=module','-e',"""
+subprocess.run(['node','--experimental-strip-types','--input-type=module','-e',r"""
 import {readMusicXml} from './redaksjon/lib/musicxml.ts';import fs from 'node:fs';import {createHash}from'node:crypto';
 const file='redaksjon/data/turdans-pilot.json',tracks=JSON.parse(fs.readFileSync(file));
 for(const t of tracks){t.xml=readMusicXml(t.xml,t.tempo,t.beat_unit).xml;t.content_hash=createHash('sha256').update(t.xml).digest('hex');t.revision='base-'+t.content_hash;}
