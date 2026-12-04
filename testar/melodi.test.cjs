@@ -74,3 +74,35 @@ test('Redaksjonell prøvelytting brukar same spelar, notevising og piano som net
     assert.deepEqual(fs.readFileSync(path.join(root,'melodi/piano',file)),fs.readFileSync(path.join(root,'redaksjon/public/melodi/piano',file)),file);
   }
 });
+
+
+test('Notekreditering følgjer spelt versjon og blir tømd ved fallback',async()=>{
+  const dom=new JSDOM('<div id="player"></div>',{url:'https://example.org/',runScripts:'outside-only',pretendToBeVisual:true}),w=dom.window;
+  let available=true;
+  w.fetch=async url=>{
+    const u=new URL(url);
+    if(u.pathname.endsWith('/summary'))throw Error('Isolert test');
+    if(u.hostname!=='example.org'){
+      if(!available)throw Error('Utilgjengeleg');
+      return {ok:true,json:async()=>({revision:'approved-test',score_update:{date:'2026-12-04T12:00:00Z',person:'Test <redaktør>'}})};
+    }
+    return {ok:true,text:async()=>fs.readFileSync(path.join(root,u.pathname),'utf8')};
+  };
+  w.eval(fs.readFileSync(path.join(root,'skript/notar.js'),'utf8'));
+  w.folkedansNotar.createScore=async()=>({paint(){},destroy(){}});
+  w.eval(fs.readFileSync(path.join(root,'skript/kjelder/melodiar.js'),'utf8'));
+  w.danseMelodiar={root:new URL('https://example.org/'),groups:[]};
+  w.eval(fs.readFileSync(path.join(root,'skript/notespelar.js'),'utf8'));
+  const group=w.DANSEMELODIAR[0],player=w.danseMelodiPlayer.mount(w.document.querySelector('#player'),group);
+  await player.load(group.tracks[0].id);
+  const credit=w.document.querySelector('[data-note="score-update"]');
+  assert.match(w.document.querySelector('.note-credit').textContent,/KI-genererte basert på den oppgjevne bokkjelda/);
+  assert.equal(credit.textContent,'Notane blei oppdaterte 4. desember 2026 av Test <redaktør>.');
+  assert.equal(credit.children.length,0,'Names are text, never HTML');
+  assert.equal(credit.hidden,false);
+  available=false;
+  await player.load(group.tracks[0].id);
+  assert.equal(credit.hidden,true);
+  assert.equal(credit.textContent,'','Fallback must not credit a previous editor');
+  player.destroy();dom.window.close();
+});

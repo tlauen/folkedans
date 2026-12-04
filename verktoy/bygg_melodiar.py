@@ -284,7 +284,7 @@ def document(title, content, depth):
   <link rel="stylesheet" href="{prefix}stilar/notespelar.css?v=20261204-1">
   <script src="{prefix}skript/kjelder/melodiar.js?v=20261203-19" defer></script>
   <script src="{prefix}skript/melodi-register.js?v=1" defer></script>
-  <script src="{prefix}skript/notespelar.js?v=20261204-1" defer></script>
+  <script src="{prefix}skript/notespelar.js?v=20261204-2" defer></script>
 </head>
 <body>
   <!-- felles-topp:start -->

@@ -26,6 +26,15 @@ test("Migrering, tilbakemelding, opplasting, godkjenning og tilbakeføring i iso
     },
   });
   const melodies = await import("../lib/melodies.ts");
+  const active = async (id: string) => {
+    const previous = process.env.DATABASE_URL;
+    process.env.DATABASE_URL = "synthetic-local";
+    try { return await melodies.activeMelody(id); }
+    finally {
+      if (previous === undefined) delete process.env.DATABASE_URL;
+      else process.env.DATABASE_URL = previous;
+    }
+  };
   try {
     const schema = await readFile(
       new URL("../data/schema.sql", import.meta.url),
@@ -175,7 +184,11 @@ test("Migrering, tilbakemelding, opplasting, godkjenning og tilbakeføring i iso
       () => melodies.approveMelody("reader@test.invalid", falk.id, revision, 1),
       /publiseringsrett/,
     );
+    assert.equal((await active(falk.id)).score_update, null, "Draft uploads must not receive public credit");
     await melodies.approveMelody("admin@test.invalid", falk.id, revision, 1);
+    const update = (await active(falk.id)).score_update!;
+    assert.equal(update.person, "Testadmin");
+    assert.ok(Number.isFinite(new Date(update.date).getTime()));
     assert.equal(
       (await melodies.melodyTracks()).find((t) => t.id === falk.id)!
         .active_revision,

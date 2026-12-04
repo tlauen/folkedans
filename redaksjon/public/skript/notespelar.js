@@ -129,6 +129,7 @@
             <p data-note="feedback-status" role="status"></p>
           </form>
         </details>
+        <p class="note-credit">Notane er KI-genererte basert på den oppgjevne bokkjelda. <span data-note="score-update" hidden></span></p>
         <p class="note-credit">Piano: <a href="https://github.com/Tonejs/audio/tree/master/salamander" target="_blank" rel="noopener">Salamander Grand Piano</a> av Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>.</p>`;
       this.controls = Object.fromEntries(
         [...element.querySelectorAll("[data-note]")].map((node) => [
@@ -215,6 +216,8 @@
       c.status.textContent = "Hentar melodien …";
       c["score-status"].textContent = "Hentar notar …";
       c["feedback-status"].textContent = "";
+      c["score-update"].hidden = true;
+      c["score-update"].textContent = "";
       c["summary-status"].textContent = "Hentar røystetal …";
       c["summary-body"].hidden = true;
       c["feedback-comment"].value = "";
@@ -272,6 +275,15 @@
           version?.beat_unit || track.beat_unit,
         );
         if (token !== this.loadToken) return;
+        const update = version?.score_update;
+        if (update && typeof update.person === "string" && update.person.trim() &&
+            typeof update.date === "string" && Number.isFinite(Date.parse(update.date))) {
+          const date = new Intl.DateTimeFormat("nn-NO", {
+            day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Oslo",
+          }).format(new Date(update.date));
+          c["score-update"].textContent = `Notane blei oppdaterte ${date} av ${update.person}.`;
+          c["score-update"].hidden = false;
+        }
         this.baseScore = baseScore;
         const firstMeasure = this.baseScore.song.measures[0];
         const expectedPickup = track.optional_pickup_duration || 0;

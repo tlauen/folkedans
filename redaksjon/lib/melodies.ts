@@ -45,6 +45,7 @@ export async function activeMelody(id: string) {
   if (!process.env.DATABASE_URL)
     return {
       ...base,
+      score_update: null,
       data: readMusicXml(base.xml, base.tempo, base.beat_unit).song,
     };
   const result = await rows<{
@@ -54,13 +55,22 @@ export async function activeMelody(id: string) {
     tempo: number;
     beat_unit: number;
     data: MelodyData;
+    score_updated_at: string;
+    score_updated_by: string | null;
   }>(
-    "SELECT v.id AS revision,v.content_hash,v.xml,t.tempo,t.beat_unit,v.data FROM melody_tracks t JOIN melody_versions v ON v.id=t.active_revision AND v.track_id=t.id WHERE t.id=$1",
+    "SELECT v.id AS revision,v.content_hash,v.xml,t.tempo,t.beat_unit,v.data,v.created_at AS score_updated_at,e.name AS score_updated_by FROM melody_tracks t JOIN melody_versions v ON v.id=t.active_revision AND v.track_id=t.id LEFT JOIN editors e ON e.id=v.created_by WHERE t.id=$1",
     [id],
   );
   if (!result[0])
     throw new AppError("Melodien er ikkje klargjord i redaksjonen enno.", 503);
-  return result[0];
+  const { score_updated_at, score_updated_by, ...track } = result[0];
+  return {
+    ...track,
+    // Seeded book transcriptions have no uploader. Credit the active file, not a later draft.
+    score_update: score_updated_by
+      ? { date: score_updated_at, person: score_updated_by }
+      : null,
+  };
 }
 export async function publicMelodyVersion(id: string, revision: string) {
   const base = baseTracks.find((t) => t.id === id && t.revision === revision);
