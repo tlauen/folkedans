@@ -6,6 +6,7 @@ import {
   melodyTracks,
   melodyVersions,
   melodyFeedback,
+  scansionFeedback,
   baseTracks,
 } from "@/lib/melodies";
 import { PageTitle, Messages } from "@/app/components";
@@ -28,9 +29,10 @@ export default async function MelodyPage({
     user = await requireEditor();
   const track = (await melodyTracks()).find((t) => t.id === id);
   if (!track) notFound();
-  const [versions, feedback] = await Promise.all([
+  const [versions, feedback, scansion] = await Promise.all([
     melodyVersions(id),
     melodyFeedback(id),
+    scansionFeedback(track.group_id),
   ]);
   const selected = versions.find(
     (v) => v.id === (q.preview || track.active_revision),
@@ -211,6 +213,72 @@ export default async function MelodyPage({
           <p>Viser dei 200 nyaste tilbakemeldingane.</p>
         )}
       </section>
+      {scansion.length > 0 && (
+        <section className="card">
+          <h2>Tilbakemeldingar om skanderinga</h2>
+          <p>Gjeld heile songen, med eige versnummer og skanderingsversjon.</p>
+          {scansion.map((f) => (
+            <article className="melody-feedback-item" key={f.id}>
+              <p>
+                <strong>Vers {f.scansion.verse}</strong> ·{" "}
+                {f.rating === "right"
+                  ? "Verkar rett"
+                  : f.rating === "wrong"
+                    ? "Meld feil"
+                    : "Tempoforslag"}
+                {f.tempo !== null ? ` · ${f.tempo} slag/min` : ""}
+              </p>
+              <p>
+                <a
+                  href={`https://folkedans.net/melodi/${track.group_id}/heile-songen/#vers-${f.scansion.verse}`}
+                >
+                  Opne verset
+                </a>{" "}
+                · Ved {f.scansion.beat.toFixed(2)} firedelsslag i songen
+              </p>
+              <details>
+                <summary>Versjonen meldinga gjeld</summary>
+                <code>{f.scansion.revision}</code>
+              </details>
+              <p className="preserve-lines">{f.comment}</p>
+              {canEdit ? (
+                <form action={decideMelodyFeedback} className="editor-form">
+                  <input type="hidden" name="track_id" value={id} />
+                  <input type="hidden" name="id" value={f.id} />
+                  <label>
+                    Status
+                    <select name="status" defaultValue={f.status}>
+                      <option value="new">Ny</option>
+                      <option value="resolved">Følgd opp</option>
+                      <option value="rejected">Avvist</option>
+                    </select>
+                  </label>
+                  <label>
+                    Oppfølging
+                    <textarea
+                      name="decision"
+                      maxLength={2000}
+                      defaultValue={f.decision}
+                    />
+                  </label>
+                  <button>Lagre vurdering</button>
+                </form>
+              ) : (
+                <p>
+                  {f.status === "resolved"
+                    ? "Følgd opp"
+                    : f.status === "rejected"
+                      ? "Avvist"
+                      : "Ny"}
+                </p>
+              )}
+            </article>
+          ))}
+          {scansion.length === 200 && (
+            <p>Viser dei 200 nyaste tilbakemeldingane.</p>
+          )}
+        </section>
+      )}
       {canEdit && (
         <section className="card">
           <h2>Last opp retta MusicXML</h2>

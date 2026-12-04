@@ -72,6 +72,32 @@ class Scansion(unittest.TestCase):
         self.assertEqual(tokens[-1]['signs'], ['|'])
         self.assertEqual(tokens[-1]['end'] - tokens[-1]['start'], .5)
 
+    def test_previous_feedback_versions_survive_isolated_regeneration(self):
+        import copy
+        import shutil
+        import tempfile
+        from bygg import copy_feedback_history
+        with tempfile.TemporaryDirectory() as directory:
+            source, stage = Path(directory)/'source', Path(directory)/'stage'
+            relative = Path('redaksjon/data/skandering.json')
+            previous = copy.deepcopy(json.loads((ROOT/relative).read_text())[0])
+            previous['revision'] = 'scansion-' + '0'*64
+            (source/relative).parent.mkdir(parents=True)
+            (source/relative).write_text(json.dumps([previous]))
+            (stage/'notar').mkdir(parents=True)
+            (stage/'skript').mkdir()
+            (stage/'stilar').mkdir()
+            for name in ['songdansar', 'skandering-falkvord', 'skandering-villemann-og-magnill', 'skandering-horpa']:
+                shutil.copyfile(ROOT/f'notar/{name}.json', stage/f'notar/{name}.json')
+            copy_feedback_history(source, stage)
+            builder.build_public(stage)
+            registry = json.loads((stage/relative).read_text())
+            self.assertEqual(registry[0], previous)
+            self.assertEqual(len(registry), 4)
+            first = (stage/relative).read_bytes()
+            builder.build_public(stage)
+            self.assertEqual((stage/relative).read_bytes(), first)
+
     def test_ambiguous_pitch_merges_and_invalid_lengths_are_rejected(self):
         with self.assertRaisesRegex(ValueError, 'Uavklart toneval'):
             builder.scan_measure([['C4',.5],['D4',.5]], [['hei',['-']]], self.source['symbol_values'])

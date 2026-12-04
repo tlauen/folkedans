@@ -137,3 +137,6 @@ CREATE TABLE IF NOT EXISTS melody_feedback (
  CHECK(rating IS NOT NULL OR tempo IS NOT NULL),CHECK(rating IS DISTINCT FROM 'wrong' OR length(comment)>=3)
 );
 CREATE INDEX IF NOT EXISTS melody_feedback_version ON melody_feedback(track_id,revision,created_at DESC);
+
+-- Skanderingsmeldingar deler mottak og oppfølging med melodimeldingar, men ikkje røystetal.
+ALTER TABLE melody_feedback ADD COLUMN IF NOT EXISTS scansion jsonb;

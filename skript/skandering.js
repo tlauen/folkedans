@@ -2,7 +2,7 @@
 (async () => {
   const status = document.getElementById('scan-status');
   try {
-    const response = await fetch(new URL('vers.json?v=20261204-4', location.href));
+    const response = await fetch(new URL('vers.json?v=20261204-5', location.href));
     if (!response.ok) throw Error('Songen kunne ikkje hentast.');
     const data = await response.json();
     // Rhythm and pitches come from the checked scansion; playback settings are editorial.
@@ -78,7 +78,23 @@
         player.paint();
         player.play();
       });
-      heading.append(title, start);
+      const report = document.createElement('button');
+      report.type = 'button'; report.className = 'scan-report'; report.disabled = true;
+      report.textContent = 'Gi tilbakemelding';
+      report.setAttribute('aria-label', `Gi tilbakemelding om vers ${verse.number}`);
+      report.addEventListener('click', () => {
+        const beat = player.currentPosition();
+        player.pause();
+        if (verseAt(beat).number !== verse.number) player.position = verse.start;
+        player.paint();
+        player.rating = null; player.vote('wrong');
+        const form = host.querySelector('[data-note=feedback]');
+        form.closest('details').open = true;
+        form.querySelector('textarea').focus({preventScroll: true});
+        const top = host.querySelector('.note-controls').getBoundingClientRect().height + 24;
+        window.scrollBy({top: form.closest('details').getBoundingClientRect().top - top, behavior: 'instant'});
+      });
+      heading.append(title, start, report);
       section.append(heading);
       for (const line of verse.lines) {
         if (line.chorus) {
@@ -195,6 +211,16 @@
     }
 
     player = window.danseMelodiPlayer.mount(host, {...data, tracks: [data.tracks[0]]}, undefined, {
+      feedbackContext: beat => {
+        const verse = verseAt(beat);
+        const track = data.tracks.find(t => t.id === verse.track_id) || data.tracks[0];
+        return {...track.feedback_base, beat: 0,
+          scansion: {...data.feedback, verse: verse.number, beat}};
+      },
+      feedbackPositionLabel: beat => {
+        const verse = verseAt(beat);
+        return `Gjeld vers ${verse.number}, ved ${(beat - verse.start).toFixed(2)} firedelsslag i verset.`;
+      },
       playLabel: 'Spel heile songen',
       finishedMessage: 'Songen er ferdig.',
       performance,
@@ -224,7 +250,7 @@
             secondaryScore.paint(parsed[1].duration);
           } catch (error) { status.textContent = error.message; return; }
         }
-        for (const button of host.querySelectorAll('.scan-start')) button.disabled = false;
+        for (const button of host.querySelectorAll('.scan-start, .scan-report')) button.disabled = false;
         status.textContent = ''; host.dataset.ready = 'true';
       },
     });

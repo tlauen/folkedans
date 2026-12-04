@@ -114,9 +114,9 @@
         <div class="note-score" role="region" aria-label="Notar med framheving av gjeldande note"><div data-note="notation" class="note-notation"></div></div>
         <details class="note-original note-disclosure"><summary>Vis notebiletet frå boka</summary><div class="note-scores" data-note="scores"></div></details>
         <div class="note-resources"><a class="note-download" data-note="musicxml" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12m-5-5 5 5 5-5M5 16v5h14v-5"/></svg><span>Last ned MusicXML</span></a><a data-note="page">Opne eiga avspelingsside</a></div>
-        <details class="note-feedback note-disclosure"><summary>Gi tilbakemelding om melodi eller tempo</summary>
+        <details class="note-feedback note-disclosure"><summary data-note="feedback-title">Gi tilbakemelding om melodi eller tempo</summary>
           <form data-note="feedback">
-            <p>Hjelp oss å rette melodien og finne eit godt standardtempo.</p>
+            <p data-note="feedback-intro">Hjelp oss å rette melodien og finne eit godt standardtempo.</p>
             <div class="note-votes" role="group" aria-label="Vurder avspelinga">
               <button type="button" data-note="right" aria-pressed="false">👍 Verkar rett</button>
               <button type="button" data-note="wrong" aria-pressed="false">👎 Eg høyrer ein feil her</button>
@@ -124,7 +124,7 @@
             <p data-note="feedback-position"></p>
             <label class="note-repeat"><input type="checkbox" data-note="suggest-tempo"> Føreslå tempoet eg lyttar til: <span data-note="suggested-tempo">80</span> slag/min</label>
             <label>Kommentar <textarea data-note="feedback-comment" maxlength="2000" rows="3"></textarea></label>
-            <p>Tilbakemeldinga gjeld denne melodiversjonen og blir vurdert av redaksjonen.</p>
+            <p data-note="feedback-version">Tilbakemeldinga gjeld denne melodiversjonen og blir vurdert av redaksjonen.</p>
             <button type="submit" class="note-submit" data-note="send-feedback">Send tilbakemelding</button>
             <p data-note="feedback-status" role="status"></p>
           </form>
@@ -139,6 +139,12 @@
       );
       const c = this.controls;
       c.play.textContent = this.options.playLabel || "Spel melodi";
+      if (this.options.feedbackContext) {
+        c["feedback-title"].textContent = "Gi tilbakemelding om skanderinga";
+        c.wrong.textContent = "👎 Eg ser eller høyrer ein feil";
+        c["feedback-intro"].textContent = "Meld feil i tekst, rytme eller avspeling. Meldinga blir knytt til verset og staden du lyttar til.";
+        c["feedback-version"].textContent = "Tilbakemeldinga gjeld denne skanderingsversjonen og blir vurdert av redaksjonen.";
+      }
       c.play.addEventListener("click", () =>
         this.playing ? this.pause("På pause.") : this.play(),
       );
@@ -189,7 +195,7 @@
       c.source.textContent = group.preview
         ? "Prøvelytting av vald melodiversjon."
         : `${group.source_title}, side ${group.table_page}.`;
-      c.feedback.closest("details").hidden = Boolean(group.preview);
+      c.feedback.closest("details").hidden = Boolean(group.preview) && !this.options.feedbackContext;
       c.summary.hidden = Boolean(group.preview);
       c.karaoke.hidden = !group.karaoke_url || !this.element.closest("dialog");
       if (group.karaoke_url) c.karaoke.href = new URL(group.karaoke_url, register.root);
@@ -474,6 +480,8 @@
         this.rating === "wrong"
           ? `Feilen er ved ${clock(this.feedbackBeat * this.secondsPerQuarter())}. Skriv gjerne kva du høyrer.`
           : "";
+      if (this.options.feedbackPositionLabel)
+        c["feedback-position"].textContent = this.options.feedbackPositionLabel(this.feedbackBeat);
       c["feedback-comment"].required = this.rating === "wrong";
       this.feedbackKey = null;
     }
@@ -502,6 +510,7 @@
             beat: this.feedbackBeat ?? this.currentPosition(),
             comment: c["feedback-comment"].value,
             submission_id: this.feedbackKey,
+            ...this.options.feedbackContext?.(this.feedbackBeat ?? this.currentPosition()),
           }),
           signal: AbortSignal.timeout(10000),
         });
@@ -511,7 +520,7 @@
           throw Error(result.error || "Tilbakemeldinga kunne ikkje lagrast.");
         c["feedback-status"].textContent =
           "Takk! Tilbakemeldinga er sendt til redaksjonen.";
-        this.loadSummary(token);
+        if (!this.options.feedbackContext) this.loadSummary(token);
       } catch (error) {
         if (token !== this.loadToken) return;
         c["feedback-status"].textContent =

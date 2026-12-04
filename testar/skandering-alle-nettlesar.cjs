@@ -89,6 +89,35 @@ const assert=require('node:assert/strict');
   const accessibility=await page.evaluate(async()=>(await axe.run(document.querySelector('main'))).violations.filter(v=>['critical','serious'].includes(v.impact)).map(v=>v.id));
   assert.deepEqual(accessibility,[],slug+' accessibility');
   assert.deepEqual(errors,[]);assert.deepEqual(writes,[]);
+  // Only synthetic local runs submit feedback. Live checks remain read-only.
+  if(!usesLiveSettings){
+   const payloads=[];
+   await page.route('**/api/melodies/feedback',async route=>{
+    payloads.push(route.request().postDataJSON());
+    await route.fulfill({status:payloads.length===1?503:201,contentType:'application/json',headers:{'access-control-allow-origin':'*'},body:JSON.stringify(payloads.length===1?{error:'Prøv igjen – syntetisk nettverksfeil.'}:{id:'synthetic-scansion'})});
+   });
+   const chosen=data.karaoke.verses.find(v=>v.track_id&&v.track_id!==data.tracks[0].id)||data.karaoke.verses[2];
+   await page.locator('[data-note=seek]').evaluate((n,b)=>{n.value=b;n.dispatchEvent(new Event('input'));},chosen.start+1);
+   await page.getByRole('button',{name:`Gi tilbakemelding om vers ${chosen.number}`,exact:true}).click();
+   assert.match(await page.locator('[data-note=feedback-position]').textContent(),new RegExp(`vers ${chosen.number}`));
+   await page.locator('[data-note=feedback-comment]').fill('Syntetisk kontroll av tekst og rytme.');
+   await page.screenshot({path:`/tmp/skandering-tilbakemelding-${slug}.png`});
+   await page.locator('[data-note=send-feedback]').click();
+   await page.locator('[data-note=feedback-status]').filter({hasText:'syntetisk nettverksfeil'}).waitFor();
+   await page.locator('[data-note=send-feedback]').click();
+   await page.locator('[data-note=feedback-status]').filter({hasText:'Takk!'}).waitFor();
+   assert.deepEqual(payloads[0],payloads[1],'A retry retains both context and submission ID');
+   const payload=payloads[0],track=data.tracks.find(t=>t.id===chosen.track_id)||data.tracks[0];
+   assert.equal(payload.track_id,track.feedback_base.track_id);
+   assert.equal(payload.revision,track.feedback_base.revision);
+   assert.equal(payload.scansion.revision,data.feedback.revision);
+   assert.equal(payload.scansion.verse,chosen.number);
+   assert.equal(payload.scansion.beat,chosen.start+1);
+   assert.equal(payload.rating,'wrong');
+   assert.equal(await page.locator('[data-note=summary]').isHidden(),true);
+   assert.deepEqual(errors,[]);
+  }
+
 
   if(!usesLiveSettings&&slug==='falkvord-lommannsson'){
    for(const [state,tempo] of [['changed',70],['unavailable',80],['invalid',80]]){

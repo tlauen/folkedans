@@ -149,3 +149,20 @@ blir alle dei mest føreslåtte tempoa viste. Innsending og redaksjonell
 vurdering invaliderer cachen; innsending oppdaterer tala i den opne spelaren.
 Tala tel innsende røyster, ikkje verifiserte unike personar.
 Ei utilgjengeleg teneste blir aldri vist som null røyster.
+
+### Tilbakemeldingar om skandering
+
+Heile-song-spelaren brukar same mottak som melodispelaren. Skanderingsmeldingar
+blir viste i ei eiga liste under Melodiar → songen, og kan følgjast opp med
+same fagrettar som melodimeldingar. Dei tel ikkje med i røystetal eller
+tempoforslag for førsteversnotane.
+
+`redaksjon/data/skandering.json` blir bygd frå dei kontrollerte avskriftene og
+beheld tidlegare versjonsidentitetar. Mottaket kontrollerer song, vers,
+avspelingsstad og versjon før lagring. Lokale nettlesartestar sender berre
+syntetiske meldingar til eit simulert mottak; live-testar sender ingenting.
+
+Før denne apputgåva blir teken i bruk, køyr den additive migreringa
+`data/migrations/20261204-skandering.sql` på den eksisterande databasen. Ho legg
+til eitt valfritt JSON-felt på `melody_feedback`. Full `npm run migrate` tek
+òg med utvidinga. Ingen eksisterande meldingar, notar eller tempo blir endra.

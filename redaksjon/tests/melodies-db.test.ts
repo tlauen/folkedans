@@ -5,6 +5,7 @@ import { readFile } from "node:fs/promises";
 import { PGlite } from "@electric-sql/pglite";
 import { seedMelodies } from "../lib/melody-seed.ts";
 import tracks from "../data/melodiar.json" with { type: "json" };
+import scansions from "../data/skandering.json" with { type: "json" };
 
 test("Migrering, tilbakemelding, opplasting, godkjenning og tilbakeføring i isolert PostgreSQL", async () => {
   const engine = new PGlite();
@@ -71,6 +72,27 @@ test("Migrering, tilbakemelding, opplasting, godkjenning og tilbakeføring i iso
         tempo_count: 0,
       },
     );
+    const scan = scansions.find(s => s.song_id === 'falkvord-lommannsson')!;
+    const scansionInput = {...input, ...scan.tracks[0], beat: 0, submission_id: randomUUID(),
+      scansion: {song_id: scan.song_id, revision: scan.revision, verse: 3, beat: scan.verses[2].start + 1}};
+    const scanId = await melodies.createMelodyFeedback(scansionInput, 'synthetic-scan');
+    assert.equal(await melodies.createMelodyFeedback(scansionInput, 'synthetic-scan'), scanId);
+    const scanFeedback = await melodies.scansionFeedback('falkvord-lommannsson');
+    assert.equal(scanFeedback.length, 1);
+    assert.deepEqual(scanFeedback[0].scansion, scansionInput.scansion);
+    assert.equal((await melodies.melodyFeedback(falk.id)).length, 0);
+    assert.equal((await melodies.publicMelodyFeedback(falk.id, falk.revision)).down, 0, 'Scansion reports never change melody votes');
+    for (const context of [
+      {...scansionInput.scansion, verse: 999},
+      {...scansionInput.scansion, beat: 1},
+      {...scansionInput.scansion, revision: 'scansion-'+'f'.repeat(64)},
+      {...scansionInput.scansion, song_id: 'horpa'},
+    ]) {
+      await assert.rejects(()=>melodies.createMelodyFeedback({...scansionInput, submission_id: randomUUID(), scansion: context}, 'synthetic-scan'), /kjend skandering/);
+    }
+    await assert.rejects(()=>melodies.reviewMelodyFeedback('reader@test.invalid', scanId, 'resolved', ''), /publiseringsrett/);
+    await melodies.reviewMelodyFeedback('admin@test.invalid', scanId, 'resolved', 'Rytmen er retta.');
+    assert.equal((await melodies.scansionFeedback('falkvord-lommannsson'))[0].status, 'resolved');
     const id = await melodies.createMelodyFeedback(input, "synthetic-local");
     assert.equal(
       await melodies.createMelodyFeedback(input, "synthetic-local"),

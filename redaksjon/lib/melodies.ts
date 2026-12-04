@@ -6,6 +6,7 @@ import { readMusicXml, type MelodyData } from "./musicxml.ts";
 import { melodyFeedbackInput } from "./melody-input.ts";
 import baseTracks from "../data/melodiar.json" with { type: "json" };
 import type { PoolClient } from "pg";
+import scansions from "../data/skandering.json" with { type: "json" };
 export { baseTracks };
 export type MelodyTrack = {
   id: string;
@@ -103,6 +104,30 @@ export async function createMelodyFeedback(input: unknown, rateKey: string) {
       parsed.error.issues[0]?.message || "Kontroller tilbakemeldinga.",
     );
   const v = parsed.data;
+  if (v.scansion) {
+    const context = v.scansion;
+    const source = scansions.find(
+      (s) => s.song_id === context.song_id && s.revision === context.revision,
+    );
+    const verse = source?.verses.find((n) => n.number === context.verse);
+    const base = source?.tracks.find((t) => t.track_id === v.track_id);
+    if (
+      !verse ||
+      !base ||
+      verse.track_id !== v.track_id ||
+      base.revision !== v.revision ||
+      base.content_hash !== v.content_hash ||
+      context.beat < verse.start ||
+      context.beat > verse.end ||
+      (context.beat === verse.end &&
+        verse.number !== source!.verses.at(-1)!.number)
+    ) {
+      throw new AppError(
+        "Tilbakemeldinga må gjelde ei kjend skandering og rett vers. Last sida på nytt.",
+        409,
+      );
+    }
+  }
   return transaction(async (db) => {
     const version = (
       await db.query<MelodyVersion>(
@@ -143,8 +168,8 @@ export async function createMelodyFeedback(input: unknown, rateKey: string) {
       );
     await db.query("DELETE FROM rate_limits WHERE bucket<$1", [bucket - 48]);
     const result = await db.query<{ id: string }>(
-      `INSERT INTO melody_feedback(track_id,revision,content_hash,rating,tempo,beat,comment,submission_id)
-      VALUES($1,$2,$3,$4,$5,$6,$7,$8) ON CONFLICT(submission_id) DO UPDATE SET submission_id=EXCLUDED.submission_id RETURNING id`,
+      `INSERT INTO melody_feedback(track_id,revision,content_hash,rating,tempo,beat,comment,submission_id,scansion)
+      VALUES($1,$2,$3,$4,$5,$6,$7,$8,$9) ON CONFLICT(submission_id) DO UPDATE SET submission_id=EXCLUDED.submission_id RETURNING id`,
       [
         v.track_id,
         v.revision,
@@ -154,6 +179,7 @@ export async function createMelodyFeedback(input: unknown, rateKey: string) {
         v.beat,
         v.comment,
         v.submission_id,
+        v.scansion ? JSON.stringify(v.scansion) : null,
       ],
     );
     return result.rows[0].id;
@@ -171,8 +197,32 @@ export async function melodyFeedback(id: string) {
     created_at: string;
     decision: string;
   }>(
-    "SELECT id,revision,rating,tempo,beat,comment,status,created_at,decision FROM melody_feedback WHERE track_id=$1 ORDER BY created_at DESC LIMIT 200",
+    "SELECT id,revision,rating,tempo,beat,comment,status,created_at,decision FROM melody_feedback WHERE track_id=$1 AND scansion IS NULL ORDER BY created_at DESC LIMIT 200",
     [id],
+  );
+}
+
+export async function scansionFeedback(groupId: string) {
+  return rows<{
+    id: string;
+    track_id: string;
+    rating: string | null;
+    tempo: number | null;
+    comment: string;
+    status: string;
+    decision: string;
+    created_at: string;
+    scansion: {
+      song_id: string;
+      revision: string;
+      verse: number;
+      beat: number;
+    };
+  }>(
+    `SELECT f.id,f.track_id,f.rating,f.tempo,f.comment,f.status,f.decision,f.created_at,f.scansion
+     FROM melody_feedback f JOIN melody_tracks t ON t.id=f.track_id
+     WHERE t.group_id=$1 AND f.scansion IS NOT NULL ORDER BY f.created_at DESC LIMIT 200`,
+    [groupId],
   );
 }
 
@@ -196,7 +246,7 @@ export async function publicMelodyFeedback(id: string, revision: string) {
               count(*) FILTER (WHERE rating='wrong')::int AS down,
               tempo, count(*)::int AS suggestions
        FROM melody_feedback
-       WHERE track_id=$1 AND revision=$2 AND status<>'rejected'
+       WHERE track_id=$1 AND revision=$2 AND status<>'rejected' AND scansion IS NULL
        GROUP BY tempo ORDER BY tempo`,
       [id, revision],
     );

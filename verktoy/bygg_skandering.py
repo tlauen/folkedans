@@ -308,14 +308,16 @@ def public_document(source):
     html = html[:start] + '''  <link rel="stylesheet" href="/stilar/skandering.css?v=20261202-14">
   <script>window.danseMelodiar={root:new URL('/',location.href),groups:[]};</script>
   <script src="/skript/notar.js?v=20261202-14" defer></script>
-  <script src="/skript/notespelar.js?v=20261204-3" defer></script>
-  <script src="/skript/skandering.js?v=20261204-4" defer></script>''' + html[stop:]
+  <script src="/skript/notespelar.js?v=20261204-5" defer></script>
+  <script src="/skript/skandering.js?v=20261204-5" defer></script>''' + html[stop:]
     return '\n'.join(line.rstrip() for line in html.replace('<body>', '<body class="scan-song-page">').split('\n'))
 
 
 def build_public(root=ROOT):
     from bygg_melodiar import timeline
     bases = {t['id']:t for t in json.loads((root/'notar/songdansar.json').read_text())['tracks']}
+    registry_path = root/'redaksjon/data/skandering.json'
+    registry = json.loads(registry_path.read_text()) if registry_path.exists() else []
     for slug in ('falkvord-lommannsson','villemann-og-magnill','horpa'):
         source_name = 'falkvord' if slug == 'falkvord-lommannsson' else slug
         source = json.loads((root/f'notar/skandering-{source_name}.json').read_text())
@@ -356,10 +358,29 @@ def build_public(root=ROOT):
                 musicxml=f'melodi/{slug}/heile-songen/{track_id}.musicxml', book_system_starts=book_breaks(track),
                 source_url=f'https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page={source["pages"][0]}',
                 score_images=bases[track_id].get('score_images',[])))
-        group=dict(id=slug,title=source['title'],preview=True,tracks=references,karaoke=karaoke,
+        # Feedback identifies the complete checked scansion, independently of the first-verse score.
+        for track in references:
+            base_xml = musicxml(bases[track['id']])
+            base_hash = hashlib.sha256(base_xml.encode()).hexdigest()
+            track['feedback_base'] = dict(track_id=track['id'], revision='base-'+base_hash, content_hash=base_hash)
+        identity = dict(karaoke=karaoke, tracks=[t['feedback_base'] for t in references])
+        digest = hashlib.sha256(json.dumps(identity, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+        revision = 'scansion-' + digest
+        feedback = dict(song_id=slug, revision=revision)
+        entry = dict(song_id=slug, title=source['title'], revision=revision,
+                     tracks=[t['feedback_base'] for t in references],
+                     verses=[dict(number=v['number'], start=v['start'],
+                                  end=karaoke['verses'][i+1]['start'] if i+1<len(karaoke['verses']) else karaoke['duration'],
+                                  track_id=v.get('track_id',references[0]['id']))
+                             for i,v in enumerate(karaoke['verses'])])
+        if not any(v['revision'] == revision for v in registry):
+            registry.append(entry)
+        group=dict(id=slug,title=source['title'],preview=True,feedback=feedback,tracks=references,karaoke=karaoke,
                    source_description='Norske folkedansar: songdansar (1985), side '+', '.join(map(str,source['pages']))+'.')
         (target/'vers.json').write_text(json.dumps(group,ensure_ascii=False,separators=(',',':'))+'\n')
         (target/'index.html').write_text(public_document(source))
+    registry_path.parent.mkdir(parents=True, exist_ok=True)
+    registry_path.write_text(json.dumps(registry,ensure_ascii=False,indent=2)+'\n')
     shutil.copyfile(Path(__file__).with_name('skandering')/'karaoke.js',root/'skript/skandering.js')
     shutil.copyfile(Path(__file__).with_name('skandering')/'karaoke.css',root/'stilar/skandering.css')
     print('Bygde heile songen med skandering for Falkvord, Villemann og Horpa.')

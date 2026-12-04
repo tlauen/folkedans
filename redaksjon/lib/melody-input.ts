@@ -12,6 +12,17 @@ export const melodyFeedbackInput = z
     beat: z.number().finite().min(0).max(4096),
     comment: z.string().trim().max(2000),
     submission_id: z.uuid(),
+    scansion: z
+      .object({
+        song_id: z
+          .string()
+          .regex(/^[a-z0-9-]+$/)
+          .max(100),
+        revision: z.string().regex(/^scansion-[a-f0-9]{64}$/),
+        verse: z.number().int().positive().max(1000),
+        beat: z.number().finite().min(0).max(10000),
+      })
+      .optional(),
   })
   .refine((v) => v.rating !== null || v.tempo !== null, {
     message: "Vel ei vurdering eller føreslå tempo.",

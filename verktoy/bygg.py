@@ -24,6 +24,16 @@ def ignored(directory, names):
     return [name for name in names if name in excluded]
 
 
+def copy_feedback_history(source, destination):
+    # The editorial app is excluded from staging, but old scansion identities must survive.
+    relative = Path('redaksjon/data/skandering.json')
+    history = source / relative
+    if history.exists():
+        target = destination / relative
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(history, target)
+
+
 def outputs(root):
     files = [path for path in root.rglob('*.html') if not path.is_relative_to(root / 'balladearkiv') and not path.is_relative_to(root / 'node_modules')]
     files.extend((root / 'ballade/arkiv').rglob('*'))
@@ -34,6 +44,7 @@ def outputs(root):
     files.extend(root / name for name in ['skript/skandering.js', 'stilar/skandering.css'])
     files.append(root / 'skript/kjelder/melodiar.js')
     files.append(root / 'redaksjon/data/melodiar.json')
+    files.append(root / 'redaksjon/data/skandering.json')
     files.extend(root / name for name in ['ballade/personregister.json', 'ballade/tilgjenge-oversyn.json', 'ballade/geografi/oversyn.json', 'ballade/sok.json', 'ballade/sok-titlar.json', 'ballade/sok-oppskrifter.json', 'ballade/urlar.json', 'ballade/genererte-sider.json', 'innhald/innhald.json', 'balladearkiv/lokal-kontroll.json'])
     return sorted({path.relative_to(root) for path in files if path.is_file()})
 
@@ -51,6 +62,9 @@ def input_snapshot():
             if name in skipped or path.suffix not in extensions:
                 continue
             snapshot[path.relative_to(ROOT)] = hashlib.sha256(path.read_bytes()).digest()
+    history = ROOT / 'redaksjon/data/skandering.json'
+    if history.exists():
+        snapshot[history.relative_to(ROOT)] = hashlib.sha256(history.read_bytes()).digest()
     return snapshot
 
 
@@ -68,6 +82,7 @@ def main():
     with tempfile.TemporaryDirectory(prefix='folkedans-bygg-') as directory:
         stage = Path(directory) / 'folkedans'
         shutil.copytree(ROOT, stage, ignore=ignored)
+        copy_feedback_history(ROOT, stage)
         for script in ['balladearkiv/bygg_lokalt.py', 'balladearkiv/lag_sok.py', 'verktoy/bygg_ballade_urlar.py', 'verktoy/bygg_lyd.py', 'verktoy/bygg_geografi.py', 'verktoy/bygg_personregister.py', 'verktoy/bygg_balladesok.py', 'verktoy/bygg_melodiar.py', 'verktoy/bygg_skandering.py', 'verktoy/bygg_felles.py', 'verktoy/kontroller.py']:
             subprocess.run([sys.executable, str(stage / script)], cwd=stage, check=True)
         changed = [relative for relative in outputs(stage) if not (ROOT / relative).exists() or (ROOT / relative).read_bytes() != (stage / relative).read_bytes()]
