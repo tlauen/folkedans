@@ -317,7 +317,7 @@ window.DANSEMELODIAR = [
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=150",
         "comment": "",
-        "contributor": "",
+        "contributor": "Torbjørn Bergwitz Lauen",
         "instrument": "piano"
       }
     ],
