@@ -1,14 +1,23 @@
 import { proposeDanceAction } from "@/app/dance-actions";
 import { danceFields, categoryNames } from "@/lib/dance-input";
 import type { DanceRow } from "@/lib/dances";
-export default function DanceForm({ row }: { row?: DanceRow }) {
+export default function DanceForm({
+  row,
+  category,
+}: {
+  row?: DanceRow;
+  category?: string;
+}) {
   return (
     <form className="editor-form" action={proposeDanceAction}>
       <input type="hidden" name="id" value={row?.id || ""} />
       <input type="hidden" name="version" value={row?.version || 0} />
       <label>
         Liste
-        <select name="category" defaultValue={row?.category || "songdans"}>
+        <select
+          name="category"
+          defaultValue={row?.category || category || "songdans"}
+        >
           {Object.entries(categoryNames).map(([k, v]) => (
             <option key={k} value={k}>
               {v}

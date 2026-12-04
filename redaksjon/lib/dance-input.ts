@@ -3,16 +3,16 @@ export const danceCategories = [
   "songdans",
   "turdans",
   "songleik",
-  "bygdedans",
   "runddans",
+  "bygdedans",
   "dans1900",
 ] as const;
 export const categoryNames: Record<string, string> = {
   songdans: "Songdans",
   turdans: "Turdans",
   songleik: "Songleik",
-  bygdedans: "Bygdedans",
   runddans: "Runddans",
+  bygdedans: "Bygdedans",
   dans1900: "1900-talsdans",
 };
 export const danceFields = [

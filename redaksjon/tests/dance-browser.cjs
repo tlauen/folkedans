@@ -28,7 +28,58 @@ module.exports = async ({ base, fixtures }) => {
       p = await c.newPage(),
       errors = [];
     p.on("pageerror", (e) => errors.push(e.message));
-    await p.goto(base + "/folkedans/lister?q=Fandango");
+    await p.goto(base + "/folkedans/lister");
+    await p
+      .getByRole("heading", { name: "Songdans", exact: true, level: 2 })
+      .waitFor();
+    assert.deepEqual(
+      await p
+        .getByRole("navigation", { name: "Dansetypar" })
+        .getByRole("link")
+        .allTextContents(),
+      [
+        "Songdans",
+        "Turdans",
+        "Songleik",
+        "Runddans",
+        "Bygdedans",
+        "1900-talsdans",
+      ],
+    );
+    assert.equal(
+      await p
+        .locator(".case-row")
+        .filter({ hasText: "Fandango frå Austlandet" })
+        .count(),
+      0,
+    );
+    await p
+      .getByRole("navigation", { name: "Dansetypar" })
+      .getByRole("link", { name: "Turdans", exact: true })
+      .click();
+    await p
+      .getByRole("heading", { name: "Turdans", exact: true, level: 2 })
+      .waitFor();
+    for (const name of [
+      "Songdans",
+      "Turdans",
+      "Songleik",
+      "Runddans",
+      "Bygdedans",
+      "1900-talsdans",
+    ]) {
+      await p
+        .getByRole("navigation", { name: "Dansetypar" })
+        .getByRole("link", { name, exact: true })
+        .click();
+      await p.getByRole("heading", { name, exact: true, level: 2 }).waitFor();
+      assert(
+        (await p.locator(".case-row small").allTextContents()).every((text) =>
+          text.trim().startsWith(name + " ·"),
+        ),
+      );
+    }
+    await p.goto(base + "/folkedans/lister?kategori=turdans&q=Fandango");
     await p
       .getByRole("heading", { name: "Lister for folkedans.net" })
       .waitFor();
@@ -45,7 +96,12 @@ module.exports = async ({ base, fixtures }) => {
       .locator("textarea[name=reason]")
       .fill("Syntetisk nettlesarretting av sidetal");
     await p.getByRole("button", { name: "Send framlegg", exact: true }).click();
-    await p.waitForURL("**/folkedans/lister?lagra=1");
+    await p.waitForURL(
+      (url) =>
+        url.pathname === "/folkedans/lister" &&
+        url.searchParams.get("lagra") === "1",
+    );
+    assert.equal(new URL(p.url()).searchParams.get("kategori"), "turdans");
     await p.goto(base + "/folkedans/framlegg");
     const proposal = p
       .locator("article")
@@ -69,13 +125,11 @@ module.exports = async ({ base, fixtures }) => {
     await p
       .locator("textarea[name=reason]")
       .fill("Syntetisk test av opplasting og godkjenning.");
-    await p
-      .locator("input[name=file]")
-      .setInputFiles({
-        name: "fandango.musicxml",
-        mimeType: "application/xml",
-        buffer: Buffer.from(fixtures.xml),
-      });
+    await p.locator("input[name=file]").setInputFiles({
+      name: "fandango.musicxml",
+      mimeType: "application/xml",
+      buffer: Buffer.from(fixtures.xml),
+    });
     await p.getByRole("button", { name: "Last opp og prøvelytt" }).click();
     await p.waitForURL("**/melodiar/melodi-*?preview=*");
     await p
@@ -123,7 +177,7 @@ module.exports = async ({ base, fixtures }) => {
     );
     await p.goto(base + "/folkedans/historikk");
     await p
-      .getByText("Listeframlegg godkjent", { exact: true })
+      .getByText(/^Listeframlegg godkjent/)
       .first()
       .waitFor();
     await p.setViewportSize({ width: 390, height: 844 });

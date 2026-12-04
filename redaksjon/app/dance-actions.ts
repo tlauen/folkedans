@@ -37,7 +37,10 @@ export async function proposeDanceAction(data: FormData) {
   revalidatePath("/folkedans/framlegg");
   redirect(
     "/folkedans/lister?" +
-      new URLSearchParams(fail ? { feil: fail } : { lagra: "1" }),
+      new URLSearchParams({
+        ...(fail ? { feil: fail } : { lagra: "1" }),
+        kategori: field(data, "category"),
+      }),
   );
 }
 export async function decideDanceAction(data: FormData) {
@@ -79,7 +82,10 @@ export async function importGoogleAction(data: FormData) {
   revalidatePath("/folkedans/framlegg");
   redirect(
     "/folkedans/lister?" +
-      new URLSearchParams(fail ? { feil: fail } : { henta: "1" }),
+      new URLSearchParams({
+        ...(fail ? { feil: fail } : { henta: "1" }),
+        kategori: field(data, "category"),
+      }),
   );
 }
 export async function linkDanceAction(data: FormData) {
@@ -99,7 +105,10 @@ export async function linkDanceAction(data: FormData) {
   revalidatePath("/folkedans/historikk");
   redirect(
     "/folkedans/lister?" +
-      new URLSearchParams(fail ? { feil: fail } : { lagra: "1" }),
+      new URLSearchParams({
+        ...(fail ? { feil: fail } : { lagra: "1" }),
+        kategori: field(data, "category"),
+      }),
   );
 }
 export async function toggleGoogleAction(data: FormData) {
@@ -117,6 +126,9 @@ export async function toggleGoogleAction(data: FormData) {
   revalidatePath("/folkedans/lister");
   redirect(
     "/folkedans/lister?" +
-      new URLSearchParams(fail ? { feil: fail } : { lagra: "1" }),
+      new URLSearchParams({
+        ...(fail ? { feil: fail } : { lagra: "1" }),
+        kategori: field(data, "category"),
+      }),
   );
 }

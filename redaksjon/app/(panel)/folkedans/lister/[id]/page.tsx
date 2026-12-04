@@ -49,6 +49,7 @@ export default async function Edit({
             {mayPublishMelodies(user) && (
               <form action={linkDanceAction}>
                 <input type="hidden" name="row_id" value={id} />
+                <input type="hidden" name="category" value={row.category} />
                 <input type="hidden" name="group_id" value={l.group_id} />
                 <input type="hidden" name="remove" value="1" />
                 <button>Fjern melodikopling</button>
@@ -59,6 +60,7 @@ export default async function Edit({
         {mayPublishMelodies(user) && (
           <form action={linkDanceAction} className="editor-form">
             <input type="hidden" name="row_id" value={id} />
+            <input type="hidden" name="category" value={row.category} />
             <label>
               Eksisterande melodi
               <select name="group_id" required>
