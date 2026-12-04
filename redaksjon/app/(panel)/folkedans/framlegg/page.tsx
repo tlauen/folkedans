@@ -3,6 +3,7 @@ import { mayPublishMelodies } from "@/lib/domain";
 import { pendingMelodyFeedback } from "@/lib/melodies";
 import { PageTitle, Messages } from "@/app/components";
 import { decideMelodyFeedback } from "@/app/melody-actions";
+import ListProposals from "./list-proposals";
 export default async function Pending({
   searchParams,
 }: {
@@ -21,6 +22,8 @@ export default async function Pending({
         </p>
       </PageTitle>
       <Messages error={q.feil} saved={q.lagra} />
+      <ListProposals canPublish={mayPublishMelodies(user)} />
+      <h2>Tilbakemeldingar om avspeling</h2>
       {!items.length && (
         <p>
           {page === 1

@@ -14,6 +14,7 @@
     [78, "Fs5"],
     [81, "A5"],
   ];
+  const violinNotes = [[55,"G3"],[57,"A3"],[60,"C4"],[64,"E4"],[67,"G4"],[69,"A4"],[72,"C5"],[76,"E5"],[79,"G5"],[81,"A5"],[84,"C6"]];
   let context, activePlayer, dialog, modalPlayer, returnFocus;
   const samples = new Map();
   let notationLibrary,
@@ -38,29 +39,30 @@
       document.head.append(script);
     }));
   }
-  const nearest = (midi) =>
-    sampleNotes.reduce((a, b) =>
+  const nearest = (midi, instrument = "piano") =>
+    (instrument === "violin" ? violinNotes : sampleNotes).reduce((a, b) =>
       Math.abs(a[0] - midi) <= Math.abs(b[0] - midi) ? a : b,
     );
   const clock = (seconds) =>
     `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, "0")}`;
 
-  async function piano(midi) {
-    const [key, file] = nearest(midi);
-    if (!samples.has(key)) {
-      const request = fetch(new URL(`melodi/piano/${file}.mp3`, register.root))
+  async function instrumentSample(midi, instrument) {
+    const [key, file] = nearest(midi, instrument);
+    const cacheKey = instrument + ":" + key;
+    if (!samples.has(cacheKey)) {
+      const request = fetch(new URL(`melodi/${instrument === "violin" ? "fele" : "piano"}/${file}.${instrument === "violin" ? "wav" : "mp3"}`, register.root))
         .then((response) => {
           if (!response.ok) throw Error("Pianolyden kunne ikkje hentast.");
           return response.arrayBuffer();
         })
         .then((buffer) => context.decodeAudioData(buffer))
         .catch((error) => {
-          samples.delete(key);
+          samples.delete(cacheKey);
           throw error;
         });
-      samples.set(key, request);
+      samples.set(cacheKey, request);
     }
-    return { key, buffer: await samples.get(key) };
+    return { key, buffer: await samples.get(cacheKey) };
   }
 
   class Player {
@@ -78,6 +80,7 @@
         <div class="note-variant"><label>Melodi <select data-note="variant"></select></label></div>
         <p class="note-source"><span data-note="source"></span> <a data-note="book" target="_blank" rel="noopener">Kjelde hos Nasjonalbiblioteket</a></p>
         <p class="note-comment" data-note="comment"></p>
+        <label class="note-instrument">Instrument<select data-note="instrument"><option value="piano">Piano</option><option value="violin">Fele</option></select></label>
         <div class="note-controls">
           <div class="note-transport" role="group" aria-label="Avspeling">
             <button type="button" class="note-play" data-note="play" disabled>Spel melodi</button>
@@ -130,7 +133,7 @@
           </form>
         </details>
         <p class="note-credit"><span data-note="generation">Notane er KI-genererte basert på den oppgjevne bokkjelda.</span> <span data-note="score-update" hidden></span></p>
-        <p class="note-credit">Piano: <a href="https://github.com/Tonejs/audio/tree/master/salamander" target="_blank" rel="noopener">Salamander Grand Piano</a> av Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>.</p>`;
+        <p class="note-credit">Fele: <a href="https://github.com/sgossner/VSCO-2-CE">VSCO 2 CE</a>, CC0 1.0. Piano: <a href="https://github.com/Tonejs/audio/tree/master/salamander" target="_blank" rel="noopener">Salamander Grand Piano</a> av Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>.</p>`;
       this.controls = Object.fromEntries(
         [...element.querySelectorAll("[data-note]")].map((node) => [
           node.dataset.note,
@@ -149,6 +152,7 @@
         this.playing ? this.pause("På pause.") : this.play(),
       );
       c.stop.addEventListener("click", () => this.stop());
+      c.instrument.addEventListener("change", () => { const resume = this.playing; this.pause("Instrumentet er endra."); this.instrument = c.instrument.value; if (resume) this.play(); });
       c.variant.addEventListener("change", () => this.load(c.variant.value));
       c.pickup.addEventListener("change", () => this.changePickup());
       c.tempo.addEventListener("input", () => {
@@ -194,7 +198,7 @@
       c.variant.closest(".note-variant").hidden = group.tracks.length === 1;
       c.source.textContent = group.preview
         ? "Prøvelytting av vald melodiversjon."
-        : `${group.source_title}, side ${group.table_page}.`;
+        : group.custom || group.aggregate ? group.source_title : `${group.source_title}, side ${group.table_page}.`;
       c.feedback.closest("details").hidden = Boolean(group.preview) && !this.options.feedbackContext;
       c.summary.hidden = Boolean(group.preview);
       c.karaoke.hidden = !group.karaoke_url || !this.element.closest("dialog");
@@ -236,8 +240,10 @@
       c["feedback-position"].textContent = "";
       c["send-feedback"].disabled = true;
       const track = this.group.tracks.find((t) => t.id === id);
+      this.instrument = track.instrument === "violin" ? "violin" : "piano";
+      c.instrument.value = this.instrument;
       const generation = track.generation;
-      c.generation.textContent = "Notane er KI-genererte basert på den oppgjevne bokkjelda.";
+      c.generation.textContent = track.contributor ? `Notefil frå ${track.contributor}, basert på den oppgjevne kjelda.` : "Notane er avskrivne frå den oppgjevne kjelda.";
       if (generation?.agent && /^\d{4}-\d{2}-\d{2}$/.test(generation.date) &&
           Number.isFinite(Date.parse(generation.date))) {
         const date = new Intl.DateTimeFormat("nn-NO", {
@@ -245,7 +251,8 @@
         }).format(new Date(`${generation.date}T12:00:00Z`));
         c.generation.textContent = `Notane er KI-genererte ${date} av ${generation.agent}, basert på den oppgjevne bokkjelda.`;
       }
-      c.book.href = track.source_url;
+      c.book.hidden = !track.source_url;
+      c.book.href = track.source_url || "#";
       c.comment.textContent = track.comment || "";
       c.phrase.hidden = true;
       c.phrase.textContent = "";
@@ -257,6 +264,7 @@
       c.musicxml.href = new URL(track.musicxml, register.root);
       c.musicxml.download = `${track.id}.musicxml`;
       c.scores.closest("details").hidden = !track.score_images?.length;
+      c.scores.parentElement.hidden = !(track.score_images || []).length;
       for (const path of track.score_images || []) {
         const image = document.createElement("img");
         image.src = new URL(path, register.root);
@@ -276,6 +284,7 @@
           });
           if (meta.ok) version = await meta.json();
         } catch {} // The checked-in score remains usable while the editorial service is unavailable.
+        if (version?.instrument && ["piano", "violin"].includes(version.instrument)) { this.instrument = version.instrument; c.instrument.value = this.instrument; }
         const xmlUrl = version?.xml_url
           ? new URL(version.xml_url, apiRoot)
           : new URL(track.musicxml, register.root);
@@ -572,7 +581,7 @@
       for (const note of this.song.events) {
         if (note.midi === null || note.start + note.duration <= this.position)
           continue;
-        const sample = this.loadedSamples.get(nearest(note.midi)[0]);
+        const sample = this.loadedSamples.get(nearest(note.midi, this.instrument)[0]);
         const start =
           this.anchorTime +
           Math.max(0, note.start - this.position) * this.secondsPerQuarter();
@@ -582,11 +591,12 @@
         const source = context.createBufferSource(),
           gain = context.createGain();
         source.buffer = sample.buffer;
+        if (this.instrument === "violin") { source.loop = true; source.loopStart = 1; source.loopEnd = 2.5; }
         source.playbackRate.value = 2 ** ((note.midi - sample.key) / 12);
         gain.gain.setValueAtTime(0, start);
         gain.gain.linearRampToValueAtTime(
           0.65,
-          start + Math.min(0.008, duration / 4),
+          start + Math.min(this.instrument === "violin" ? 0.035 : 0.008, duration / 4),
         );
         gain.gain.setValueAtTime(0.65, start + duration);
         gain.gain.linearRampToValueAtTime(0, start + duration + 0.18);
@@ -610,7 +620,7 @@
         c = this.controls;
       c.play.disabled = true;
       c.stop.disabled = false;
-      c.status.textContent = "Lastar pianolyd …";
+      c.status.textContent = this.instrument === "violin" ? "Lastar felelyd …" : "Lastar pianolyd …";
       if (activePlayer && activePlayer !== this)
         activePlayer.pause("På pause. Ein annan melodi er opna.");
       activePlayer = this;
@@ -626,10 +636,10 @@
           ...new Set(
             this.song.events
               .filter((n) => n.midi !== null)
-              .map((n) => nearest(n.midi)[0]),
+              .map((n) => nearest(n.midi, this.instrument)[0]),
           ),
         ];
-        const loaded = await Promise.all(keys.map((key) => piano(key)));
+        const loaded = await Promise.all(keys.map((key) => instrumentSample(key, this.instrument)));
         if (token !== this.playToken) return;
         this.loadedSamples = new Map(
           loaded.map((sample) => [sample.key, sample]),
@@ -647,7 +657,7 @@
         this.paint();
       } catch {
         if (token === this.playToken)
-          c.status.textContent = "Pianolyden kunne ikkje starte. Prøv igjen.";
+          c.status.textContent = "Instrumentlyden kunne ikkje starte. Prøv igjen.";
       } finally {
         if (token === this.playToken) c.play.disabled = false;
       }

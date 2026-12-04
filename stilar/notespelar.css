@@ -344,3 +344,5 @@ table.dataTable .brigde-kolonne {
   outline: 3px solid var(--farge-accent);
   outline-offset: 3px;
 }
+
+.note-player .note-instrument { width: 200px; max-width: 100%; }

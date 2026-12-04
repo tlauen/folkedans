@@ -10,6 +10,11 @@ export default async function Melodies() {
       <PageTitle title="Melodiar">
         <p>Prøvelytt, vurder tilbakemeldingar og last opp retta MusicXML.</p>
       </PageTitle>
+      <p>
+        <a className="button" href="/melodiar/ny">
+          Legg til melodi
+        </a>
+      </p>
       <div className="case-list">
         {tracks.map((t) => (
           <Link className="case-row" key={t.id} href={"/melodiar/" + t.id}>
@@ -18,7 +23,10 @@ export default async function Melodies() {
                 {t.title}
                 {t.variant ? " · " + t.variant : ""}
               </strong>
-              <small>{t.tempo} slag/min</small>
+              <small>
+                {t.tempo} slag/min
+                {!t.active_revision ? " · Utkast – ventar på godkjenning" : ""}
+              </small>
             </span>
             <span>Opne →</span>
           </Link>

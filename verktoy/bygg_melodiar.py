@@ -282,9 +282,9 @@ def document(title, content, depth):
   <title>{escape(title)} – folkedans.net</title>
   <link rel="stylesheet" href="{prefix}stilar/hovud.css?v=20261130-uu1">
   <link rel="stylesheet" href="{prefix}stilar/notespelar.css?v=20261204-1">
-  <script src="{prefix}skript/kjelder/melodiar.js?v=20261204-3" defer></script>
-  <script src="{prefix}skript/melodi-register.js?v=1" defer></script>
-  <script src="{prefix}skript/notespelar.js?v=20261204-5" defer></script>
+  <script src="{prefix}skript/kjelder/melodiar.js?v=20261204-6" defer></script>
+  <script src="{prefix}skript/melodi-register.js?v=2" defer></script>
+  <script src="{prefix}skript/notespelar.js?v=20261204-6" defer></script>
 </head>
 <body>
   <!-- felles-topp:start -->

@@ -45,3 +45,6 @@ for (const file of await readdir("melodi/piano"))
     "melodi/piano/" + file,
     "redaksjon/public/melodi/piano/" + file,
   );
+
+await mkdir("redaksjon/public/melodi/fele", { recursive: true });
+for (const file of await readdir("melodi/fele")) await copyFile("melodi/fele/" + file,"redaksjon/public/melodi/fele/" + file);

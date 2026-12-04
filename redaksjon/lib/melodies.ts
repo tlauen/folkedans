@@ -17,6 +17,11 @@ export type MelodyTrack = {
   tempo: number;
   active_revision: string;
   version: number;
+  instrument?: string;
+  source_label?: string;
+  source_url?: string;
+  contributor?: string;
+  generation?: { date: string; agent: string } | null;
 };
 export type MelodyVersion = {
   id: string;
@@ -42,12 +47,13 @@ export async function melodyVersions(id: string) {
 }
 export async function activeMelody(id: string) {
   const base = baseTracks.find((t) => t.id === id);
-  if (!base) throw new AppError("Melodien finst ikkje.", 404);
+  if (!base && !process.env.DATABASE_URL)
+    throw new AppError("Melodien finst ikkje.", 404);
   if (!process.env.DATABASE_URL)
     return {
       ...base,
       score_update: null,
-      data: readMusicXml(base.xml, base.tempo, base.beat_unit).song,
+      data: readMusicXml(base!.xml, base!.tempo, base!.beat_unit).song,
     };
   const result = await rows<{
     revision: string;
@@ -56,10 +62,11 @@ export async function activeMelody(id: string) {
     tempo: number;
     beat_unit: number;
     data: MelodyData;
+    instrument: string;
     score_updated_at: string;
     score_updated_by: string | null;
   }>(
-    "SELECT v.id AS revision,v.content_hash,v.xml,t.tempo,t.beat_unit,v.data,v.created_at AS score_updated_at,e.name AS score_updated_by FROM melody_tracks t JOIN melody_versions v ON v.id=t.active_revision AND v.track_id=t.id LEFT JOIN editors e ON e.id=v.created_by WHERE t.id=$1",
+    "SELECT v.id AS revision,v.content_hash,v.xml,t.tempo,t.beat_unit,t.instrument,v.data,v.created_at AS score_updated_at,e.name AS score_updated_by FROM melody_tracks t JOIN melody_versions v ON v.id=t.active_revision AND v.track_id=t.id LEFT JOIN editors e ON e.id=v.created_by WHERE t.id=$1",
     [id],
   );
   if (!result[0])
@@ -270,7 +277,9 @@ export async function uploadMelody(
   if (reason.trim().length < 3 || reason.length > 2000)
     throw new AppError("Skriv kort kva som er retta i fila.");
   // Validation happens before opening a database transaction. No network or DTD access.
-  const base = baseTracks.find((t) => t.id === id);
+  const base = (
+    await rows<MelodyTrack>("SELECT * FROM melody_tracks WHERE id=$1", [id])
+  )[0];
   if (!base) throw new AppError("Vel ein kjend melodi.");
   let parsed;
   try {
@@ -480,6 +489,6 @@ export async function melodyHistory() {
     LEFT JOIN melody_tracks t ON t.id=COALESCE(a.after_state->>'track_id',
        a.before_state->>'track_id',a.before_state->>'id')
     WHERE a.event IN ('MusicXML lasta opp','Melodiversjon godkjend',
-       'Standardtempo endra','Meloditilbakemelding vurdert')
+       'Standardtempo endra','Meloditilbakemelding vurdert','Standardinstrument endra')
     ORDER BY a.id DESC LIMIT 100`);
 }

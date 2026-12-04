@@ -1,0 +1,122 @@
+"use server";
+import { requireEditor } from "@/lib/auth";
+import {
+  proposeDance,
+  decideDance,
+  syncDanceSource,
+  linkDanceMelody,
+  setGoogleEnabled,
+} from "@/lib/dances";
+import { danceFields, categoryInput } from "@/lib/dance-input";
+import { mayPublishMelodies } from "@/lib/domain";
+import { revalidatePath } from "next/cache";
+import { redirect } from "next/navigation";
+import { AppError } from "@/lib/store";
+const field = (d: FormData, k: string) => String(d.get(k) || "");
+function error(e: unknown) {
+  return e instanceof AppError
+    ? e.message
+    : "Handlinga kunne ikkje fullførast. Kontroller felta og prøv igjen.";
+}
+export async function proposeDanceAction(data: FormData) {
+  const user = await requireEditor("folkedans");
+  let fail = "";
+  try {
+    await proposeDance(user.email, {
+      row_id: field(data, "id") || undefined,
+      category: field(data, "category"),
+      base_version: Number(data.get("version")),
+      data: Object.fromEntries(danceFields.map((k) => [k, field(data, k)])),
+      reason: field(data, "reason"),
+      action: field(data, "action"),
+    });
+  } catch (e) {
+    fail = error(e);
+  }
+  revalidatePath("/folkedans/lister");
+  revalidatePath("/folkedans/framlegg");
+  redirect(
+    "/folkedans/lister?" +
+      new URLSearchParams(fail ? { feil: fail } : { lagra: "1" }),
+  );
+}
+export async function decideDanceAction(data: FormData) {
+  const user = await requireEditor("folkedans");
+  let fail = "";
+  try {
+    await decideDance(
+      user.email,
+      field(data, "id"),
+      field(data, "status"),
+      field(data, "decision"),
+      field(data, "target") || undefined,
+    );
+  } catch (e) {
+    fail = error(e);
+  }
+  revalidatePath("/folkedans/lister");
+  revalidatePath("/folkedans/framlegg");
+  revalidatePath("/folkedans/historikk");
+  redirect(
+    "/folkedans/framlegg?" +
+      new URLSearchParams(fail ? { feil: fail } : { lagra: "1" }),
+  );
+}
+export async function importGoogleAction(data: FormData) {
+  const user = await requireEditor("folkedans");
+  let fail = "";
+  try {
+    if (!mayPublishMelodies(user))
+      throw new AppError(
+        "Du treng godkjenningsrett for å hente Google-bidrag.",
+        403,
+      );
+    await syncDanceSource(categoryInput.parse(field(data, "category")));
+  } catch (e) {
+    fail = error(e);
+  }
+  revalidatePath("/folkedans/lister");
+  revalidatePath("/folkedans/framlegg");
+  redirect(
+    "/folkedans/lister?" +
+      new URLSearchParams(fail ? { feil: fail } : { henta: "1" }),
+  );
+}
+export async function linkDanceAction(data: FormData) {
+  const user = await requireEditor("folkedans");
+  let fail = "";
+  try {
+    await linkDanceMelody(
+      user.email,
+      field(data, "row_id"),
+      field(data, "group_id"),
+      field(data, "remove") === "1",
+    );
+  } catch (e) {
+    fail = error(e);
+  }
+  revalidatePath("/folkedans/lister");
+  revalidatePath("/folkedans/historikk");
+  redirect(
+    "/folkedans/lister?" +
+      new URLSearchParams(fail ? { feil: fail } : { lagra: "1" }),
+  );
+}
+export async function toggleGoogleAction(data: FormData) {
+  const user = await requireEditor("folkedans");
+  let fail = "";
+  try {
+    await setGoogleEnabled(
+      user.email,
+      field(data, "category"),
+      field(data, "enabled") === "1",
+    );
+  } catch (e) {
+    fail = error(e);
+  }
+  revalidatePath("/folkedans/lister");
+  redirect(
+    "/folkedans/lister?" +
+      new URLSearchParams(fail ? { feil: fail } : { lagra: "1" }),
+  );
+}

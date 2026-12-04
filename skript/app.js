@@ -27,7 +27,7 @@
   const VERSJON = "4";
 
   // Cache-levetid (12 timar)
-  const CACHE_TTL_MS = 12 * 60 * 60 * 1000;
+  const CACHE_TTL_MS = 5 * 60 * 1000;
 
   // Standard: vis berre 25 rader (raskt). “Last inn alle” viser resten.
   const SIDE_LENGD = 25;
@@ -349,7 +349,7 @@
     }
 
     // Browser cache kan framleis hjelpe
-    const res = await fetch(url, { cache: "force-cache" });
+    const res = await fetch(url, { cache: "no-cache" });
     if (!res.ok) throw new Error(`Kunne ikkje hente CSV (HTTP ${res.status}).`);
 
     const text = await res.text();

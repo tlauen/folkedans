@@ -18,6 +18,7 @@ const csv = require('papaparse').unparse([
     const requests = [], errors = [];
     await context.route('**/*', async route => {
       const url = new URL(route.request().url()); requests.push(url.pathname);
+      if (url.pathname.includes('/skript/kjelder/lister/')) return route.fulfill({body:csv,contentType:'text/csv'});
       if (url.hostname === 'local.test') {
         let file = path.resolve(root, '.' + decodeURIComponent(url.pathname));
         if (file !== root && !file.startsWith(root + path.sep)) return route.fulfill({status:404});
@@ -28,7 +29,7 @@ const csv = require('papaparse').unparse([
       if (url.hostname === 'code.jquery.com') return route.fulfill({path:require.resolve('jquery'),contentType:'application/javascript'});
       if (url.hostname === 'cdn.datatables.net' && url.pathname.endsWith('.js')) return route.fulfill({path:require.resolve('datatables.net'),contentType:'application/javascript'});
       if (url.pathname.includes('papaparse')) return route.fulfill({path:require.resolve('papaparse'),contentType:'application/javascript'});
-      if (url.hostname === 'docs.google.com') return route.fulfill({body:csv,contentType:'text/csv',headers:{'access-control-allow-origin':'*'}});
+      if (url.hostname === 'docs.google.com' || url.pathname.includes('/skript/kjelder/lister/')) return route.fulfill({body:csv,contentType:'text/csv',headers:{'access-control-allow-origin':'*'}});
       // Fontar og analyse er ikkje nødvendige for lokal funksjonstest.
       return route.fulfill({body:'',contentType:url.pathname.endsWith('.js')?'application/javascript':'text/css'});
     });

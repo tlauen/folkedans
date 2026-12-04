@@ -27,6 +27,12 @@ def ignored(directory, names):
 def copy_feedback_history(source, destination):
     # The editorial app is excluded from staging, but old scansion identities must survive.
     relative = Path('redaksjon/data/skandering.json')
+    for name in ['publisert-folkedans.json']:
+        data = source / 'redaksjon/data' / name
+        if data.exists():
+            target = destination / 'redaksjon/data' / name
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(data, target)
     history = source / relative
     if history.exists():
         target = destination / relative
@@ -37,6 +43,7 @@ def copy_feedback_history(source, destination):
 def outputs(root):
     files = [path for path in root.rglob('*.html') if not path.is_relative_to(root / 'balladearkiv') and not path.is_relative_to(root / 'node_modules')]
     files.extend((root / 'ballade/arkiv').rglob('*'))
+    files.extend((root / 'skript/kjelder/lister').glob('*.csv'))
     files.extend((root / 'melodi/data').glob('*.json'))
     files.extend((root / 'melodi/data').glob('*.musicxml'))
     files.extend((root / 'melodi').glob('*/heile-songen/*.json'))
@@ -83,7 +90,7 @@ def main():
         stage = Path(directory) / 'folkedans'
         shutil.copytree(ROOT, stage, ignore=ignored)
         copy_feedback_history(ROOT, stage)
-        for script in ['balladearkiv/bygg_lokalt.py', 'balladearkiv/lag_sok.py', 'verktoy/bygg_ballade_urlar.py', 'verktoy/bygg_lyd.py', 'verktoy/bygg_geografi.py', 'verktoy/bygg_personregister.py', 'verktoy/bygg_balladesok.py', 'verktoy/bygg_melodiar.py', 'verktoy/bygg_skandering.py', 'verktoy/bygg_felles.py', 'verktoy/kontroller.py']:
+        for script in ['balladearkiv/bygg_lokalt.py', 'balladearkiv/lag_sok.py', 'verktoy/bygg_ballade_urlar.py', 'verktoy/bygg_lyd.py', 'verktoy/bygg_geografi.py', 'verktoy/bygg_personregister.py', 'verktoy/bygg_balladesok.py', 'verktoy/bygg_melodiar.py', 'verktoy/bygg_folkedans.py', 'verktoy/bygg_skandering.py', 'verktoy/bygg_felles.py', 'verktoy/kontroller.py']:
             subprocess.run([sys.executable, str(stage / script)], cwd=stage, check=True)
         changed = [relative for relative in outputs(stage) if not (ROOT / relative).exists() or (ROOT / relative).read_bytes() != (stage / relative).read_bytes()]
         retired = json.loads((stage / 'ballade/genererte-sider.json').read_text()).get('retired', [])

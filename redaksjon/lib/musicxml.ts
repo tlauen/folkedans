@@ -93,7 +93,11 @@ export function readMusicXml(
     repeatStart: boolean;
     repeatEnd: number;
     systemStart: boolean;
+    ending: number[];
+    endingStart: string;
+    endingStop: string;
   }[] = [];
+  let currentEnding: number[] = [];
   for (const measure of measures) {
     const attrs = measure.attributes || {};
     if (Array.isArray(attrs))
@@ -137,7 +141,8 @@ export function readMusicXml(
       throw Error("Fila må innehalde éi samanhengande melodistemme.");
     const notes: Node[] = list(measure.note).map((n) => ({
       ...n,
-      quarter: positive(n.duration, "notelengd") / divisions,
+      quarter:
+        n.grace != null ? 0 : positive(n.duration, "notelengd") / divisions,
     }));
     if (!notes.length)
       throw Error("Tomme taktar er ikkje støtta. Skriv inn ein pause.");
@@ -145,23 +150,34 @@ export function readMusicXml(
       if (
         ++noteCount > 5000 ||
         n.chord != null ||
-        n.grace != null ||
         (n.voice && text(n.voice) !== "1") ||
         (n.staff && text(n.staff) !== "1")
       )
         throw Error(
           "Fila må ha éi melodistemme utan akkordar eller forsiringstonar.",
         );
-      if (n.quarter > 128 || n.quarter < 1 / 192)
+      if (n.quarter > 128 || (n.grace == null && n.quarter < 1 / 192))
         throw Error("Notelengda er utanfor det støtta området.");
     }
     let repeatStart = false,
       repeatEnd = 0;
+    let endingStart = "",
+      endingStop = "";
     for (const bar of list(measure.barline)) {
-      if (bar.ending)
-        throw Error(
-          "Repetisjonar med ulike avslutningar må skrivast ut før opplasting.",
-        );
+      for (const ending of list(bar.ending)) {
+        const numbers = text(ending["@number"]).split(",").map(Number);
+        const type = text(ending["@type"]);
+        if (
+          !numbers.length ||
+          numbers.some((n) => !Number.isInteger(n) || n < 1 || n > 8) ||
+          !["start", "stop", "discontinue"].includes(type)
+        )
+          throw Error("Ugyldig repetisjonsavslutning.");
+        if (type === "start") {
+          currentEnding = numbers;
+          endingStart = numbers.join(",");
+        } else endingStop = numbers.join(",");
+      }
       for (const repeat of list(bar.repeat)) {
         if (repeat["@direction"] === "forward") repeatStart = true;
         if (repeat["@direction"] === "backward") {
@@ -187,32 +203,47 @@ export function readMusicXml(
       implicit: measure["@implicit"] === "yes",
       repeatStart,
       repeatEnd,
+      ending: [...currentEnding],
+      endingStart,
+      endingStop,
       systemStart: list(measure.print).some(
         (p) => p["@new-system"] === "yes" || p["@new-page"] === "yes",
       ),
     });
+    if (endingStop) currentEnding = [];
   }
   // Expand simple repeat sections for playback. Nested/ambiguous repeats are refused.
   const order: number[] = [];
   let repeatStart = 0,
-    inRepeat = false;
+    inRepeat = false,
+    repeatPass = 1;
   prepared.forEach((m, index) => {
     if (m.repeatStart) {
       if (inRepeat)
         throw Error("Nøsta repetisjonar må skrivast ut før opplasting.");
       repeatStart = index;
+      repeatPass = 1;
       inRepeat = true;
     }
-    order.push(index);
+    if (!m.ending.length || m.ending.includes(repeatPass)) order.push(index);
     if (m.repeatEnd) {
       // Make implicit starts explicit so the renderer follows the same sections.
       prepared[repeatStart].repeatStart = true;
       for (let pass = 1; pass < m.repeatEnd; pass++)
-        for (let i = repeatStart; i <= index; i++) order.push(i);
+        for (let i = repeatStart; i <= index; i++)
+          if (
+            !prepared[i].ending.length ||
+            prepared[i].ending.includes(pass + 1)
+          )
+            order.push(i);
       repeatStart = index + 1;
+      repeatPass = m.repeatEnd;
       inRepeat = false;
-    }
+    } else if (m.ending.length && !inRepeat) repeatStart = index + 1;
+    else if (!m.ending.length && !inRepeat) repeatPass = 1;
   });
+  if(prepared.some((_m,i)=>!order.includes(i))) throw Error("Ei repetisjonsavslutning blir aldri spelt. Kontroller repetisjonane.");
+  if (currentEnding.length) throw Error("Uafslutta repetisjonsavslutning.");
   if (inRepeat || order.length > 1000)
     throw Error("Ufullstendig eller for lang repetisjon.");
   let body = "",
@@ -281,12 +312,20 @@ export function readMusicXml(
         pitchXml = `<pitch><step>${step}</step><alter>${alter}</alter><octave>${octave}</octave></pitch>`;
       }
       // Slurs are engraving only. They must never merge played notes as ties do.
-      const slurs = list(n.notations).flatMap((notation) => list(notation.slur)).map((slur) => {
-        const type = text(slur["@type"]), number = Number(text(slur["@number"]) || 1);
-        if (!["start", "stop"].includes(type) || !Number.isInteger(number) || number < 1 || number > 16)
-          throw Error("Ugyldig fraseringsboge.");
-        return `<slur type="${type}" number="${number}"/>`;
-      });
+      const slurs = list(n.notations)
+        .flatMap((notation) => list(notation.slur))
+        .map((slur) => {
+          const type = text(slur["@type"]),
+            number = Number(text(slur["@number"]) || 1);
+          if (
+            !["start", "stop"].includes(type) ||
+            !Number.isInteger(number) ||
+            number < 1 ||
+            number > 16
+          )
+            throw Error("Ugyldig fraseringsboge.");
+          return `<slur type="${type}" number="${number}"/>`;
+        });
       const ties = list(n.tie).map((t) => text(t["@type"]));
       if (ties.some((t) => !["start", "stop"].includes(t)))
         throw Error("Ugyldig bindeboge.");
@@ -355,9 +394,9 @@ export function readMusicXml(
         (4 / 2 ** types.indexOf(type)) *
         (2 - 1 / 2 ** dots) *
         (actual ? normal / actual : 1);
-      if (Math.abs(typeLength - duration) > 1e-6)
+      if (n.grace == null && Math.abs(typeLength - duration) > 1e-6)
         throw Error("Notetypen og notelengda stemmer ikkje overeins.");
-      body += `<note>${pitchXml}<duration>${Math.round(duration * 192)}</duration>${ties.map((t) => `<tie type="${t}"/>`).join("")}<type>${type}</type>${"<dot/>".repeat(dots)}`;
+      body += `<note>${n.grace != null ? '<grace slash="yes"/>' : ""}${pitchXml}${n.grace != null ? "" : `<duration>${Math.round(duration * 192)}</duration>`}${ties.map((t) => `<tie type="${t}"/>`).join("")}<type>${type}</type>${"<dot/>".repeat(dots)}`;
       if (actual)
         body += `<time-modification><actual-notes>${actual}</actual-notes><normal-notes>${normal}</normal-notes></time-modification>`;
       if (ties.length || slurs.length)
@@ -378,10 +417,12 @@ export function readMusicXml(
     });
     body += "</measure>";
     if (!writtenMeasures.has(sourceIndex)) {
-      let written = body.slice(bodyStart).replace(
-        /<measure number="\d+"/,
-        `<measure number="${hasPickup ? sourceIndex : sourceIndex + 1}"`,
-      );
+      let written = body
+        .slice(bodyStart)
+        .replace(
+          /<measure number="\d+"/,
+          `<measure number="${hasPickup ? sourceIndex : sourceIndex + 1}"`,
+        );
       if (m.repeatStart)
         written = written.replace(
           "</measure>",
@@ -392,11 +433,40 @@ export function readMusicXml(
           "</measure>",
           `<barline location="right"><repeat direction="backward" times="${m.repeatEnd}"/></barline></measure>`,
         );
+      if (m.endingStart)
+        written = written.replace(
+          "</measure>",
+          `<barline location="left"><ending number="${m.endingStart}" type="start"/></barline></measure>`,
+        );
+      if (m.endingStop)
+        written = written.replace(
+          "</measure>",
+          `<barline location="right"><ending number="${m.endingStop}" type="stop"/></barline></measure>`,
+        );
       writtenMeasures.set(sourceIndex, written);
     }
   }
   if (openTie) throw Error("Siste bindeboge manglar avslutning.");
   if (offset > 4096) throw Error("Melodien er for lang.");
+  // Grace notation consumes no metrical time. Playback borrows at most an
+  // eighth of a quarter beat (or 1/4 of the main note), without changing the bar.
+  for (let i = 0; i < song.events.length; i++)
+    if (song.events[i].duration === 0) {
+      let end = i;
+      while (end < song.events.length && song.events[end].duration === 0) end++;
+      const next = song.events[end];
+      if (!next || next.midi === null)
+        throw Error("Forsiring må stå før ein hovudtone.");
+      const borrowed = Math.min(0.125, next.duration / 4);
+      const start = next.start;
+      for (let j = i; j < end; j++) {
+        song.events[j].start = start + ((j - i) * borrowed) / (end - i);
+        song.events[j].duration = borrowed / (end - i);
+      }
+      next.start += borrowed;
+      next.duration -= borrowed;
+      i = end;
+    }
   song.duration = offset;
   return {
     song,

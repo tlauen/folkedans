@@ -1,4 +1,5 @@
 "use server";
+import { createMelody, saveInstrument } from "@/lib/melody-create";
 import { requireEditor } from "@/lib/auth";
 import {
   uploadMelody,
@@ -114,4 +115,72 @@ export async function decideMelodyFeedback(data: FormData) {
     );
   }
   await refresh(id, error);
+}
+
+export async function createMelodyAction(data: FormData) {
+  const user = await requireEditor("folkedans");
+  let fail = "",
+    created: { id: string; revision: string } | undefined;
+  try {
+    const file = data.get("file");
+    if (
+      !(file instanceof File) ||
+      file.size === 0 ||
+      file.size > 500000 ||
+      !/^.*\.(xml|musicxml)$/i.test(file.name)
+    )
+      throw new AppError("Vel ei ukomprimert MusicXML-fil på høgst 500 kB.");
+    created = await createMelody(
+      user.email,
+      {
+        ...Object.fromEntries(
+          [
+            "row_id",
+            "title",
+            "variant",
+            "source_label",
+            "source_url",
+            "contributor",
+            "instrument",
+            "reason",
+            "group_id",
+          ].map((k) => [k, field(data, k)]),
+        ),
+        tempo: Number(data.get("tempo")),
+        beat_unit: Number(data.get("beat_unit")),
+        generation:
+          field(data, "generation_type") === "ai"
+            ? {
+                date: field(data, "generation_date"),
+                agent: field(data, "generation_agent"),
+              }
+            : null,
+      },
+      await file.text(),
+    );
+  } catch (e) {
+    fail = message(e);
+  }
+  if (created) {
+    revalidatePath("/melodiar");
+    redirect("/melodiar/" + created.id + "?preview=" + created.revision);
+  }
+  redirect(
+    "/melodiar/ny?" +
+      new URLSearchParams({ feil: fail, rad: field(data, "row_id") }),
+  );
+}
+export async function saveInstrumentAction(data: FormData) {
+  const user = await requireEditor("folkedans");
+  let error: unknown;
+  try {
+    await saveInstrument(
+      user.email,
+      field(data, "id"),
+      field(data, "instrument"),
+    );
+  } catch (e) {
+    error = e;
+  }
+  await refresh(field(data, "id"), error);
 }

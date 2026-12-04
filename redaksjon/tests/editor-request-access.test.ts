@@ -144,6 +144,10 @@ test("Direkte sider og serverhandlingar les eller endrar aldri den andre redaksj
         "folkedans/framlegg/page",
         "folkedans/historikk/page",
         "folkedans/standardprompt/page",
+        "folkedans/lister/page",
+        "folkedans/lister/[id]/page",
+        "folkedans/lister/ny/page",
+        "melodiar/ny/page",
       ],
     ],
   ] as const) {
@@ -170,7 +174,13 @@ test("Direkte sider og serverhandlingar les eller endrar aldri den andre redaksj
       "@/app/actions": {},
       "@/app/melody-actions": {},
       "@/lib/musicxml-prompt": {},
+      "@/lib/dances": {},
+      "@/lib/dance-input": {},
+      "@/lib/db": {},
+      "@/app/dance-actions": {},
+      "../dance-form": {},
       "./prompt": {},
+      "./list-proposals": {},
     };
     for (const lib of ["store", "publication", "audio", "melodies"])
       deps["@/lib/" + lib] = privateData;
@@ -241,6 +251,7 @@ test("Direkte sider og serverhandlingar les eller endrar aldri den andre redaksj
       "@/lib/auth": f.auth,
       "@/lib/store": data,
       "@/lib/melodies": data,
+      "@/lib/melody-create": data,
       "@/lib/domain": domain,
       "next/navigation": navigation,
       "next/cache": {},

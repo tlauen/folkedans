@@ -1,0 +1,6 @@
+Solo Violin Arco Vib (p), VS Chamber Orchestra: Community Edition.
+Opptak: Sam Gossner og Simon Dalzell. Sample Cutting: Elan Hickler/Soundemote.
+Kjelde: https://github.com/sgossner/VSCO-2-CE/tree/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Solo%20Violin/Arco%20Vib
+Lisens: CC0 1.0 Universal, sjå LICENSE-CC0.txt.
+Tilpassingar: stereo til mono, avkorta til 3 sekund, 60 ms kryssfade ved looppunkt 2,5 s til 1 s. Originaltonehøgdene er bevarte.
+Dette er syntetisk noteavspeling med solo-fiolinprøver, ikkje opptak av tradisjonelt felespel.

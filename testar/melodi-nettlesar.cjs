@@ -8,7 +8,7 @@ const root=path.resolve(__dirname,'..');
 const box={window:{}};
 vm.runInNewContext(fs.readFileSync(path.join(root,'skript/kjelder/melodiar.js'),'utf8'),box);
 const groups=JSON.parse(JSON.stringify(box.window.DANSEMELODIAR));
-const sourceTracks=JSON.parse(fs.readFileSync(path.join(root,'notar/songdansar.json'),'utf8')).tracks;
+const sourceTracks=JSON.parse(fs.readFileSync(path.join(root,'notar/songdansar.json'),'utf8')).tracks.concat(JSON.parse(fs.readFileSync(path.join(root,'redaksjon/data/turdans-pilot.json'),'utf8')).map(t=>({...t,key_fifths:-1,lyrics:[]})));
 const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kjelde:g.source_code,Sidetal:g.table_page,Vers:'1'})).concat([
   {Namn:'Feil bok – Falkvord Lommannsson',Kjelde:'ND',Sidetal:120},
   {Namn:'Falkvord Lommannsson',Kjelde:'NF:S',Sidetal:121}
@@ -37,6 +37,7 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
         return route.fulfill({status:activeOverride?200:503,contentType:'application/json',headers:{'access-control-allow-origin':'*'},body:JSON.stringify(activeOverride?{revision:'test-approved',content_hash:'a'.repeat(64),tempo:95,xml_url:'https://local.test/test-approved.musicxml'}:{})});
       }
       if(u.pathname==='/test-approved.musicxml')return route.fulfill({contentType:'application/xml',body:fs.readFileSync(path.join(root,'melodi/data/falkvord-lommannsson.musicxml'),'utf8').replace('<step>A</step>','<step>G</step>')});
+      if(u.pathname.includes('/skript/kjelder/lister/'))return route.fulfill({body:u.pathname.endsWith('/songdans.csv')?csv:'Namn,Kjelde,Sidetal\nTestdans,NF:T,20',contentType:'text/csv'});
       if(u.hostname==='local.test'){
         if(unavailable&&u.pathname.endsWith(unavailable)){unavailable='';return route.fulfill({status:503});}
         let file=path.resolve(root,'.'+decodeURIComponent(u.pathname));
@@ -87,6 +88,7 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
       for(const track of group.tracks){
         if(group.tracks.length>1)await dialog.locator('[data-note=variant]').selectOption(track.id);
         await dialog.locator('[data-note=status]').filter({hasText:'Klar til avspeling.'}).waitFor();
+        await dialog.locator('[data-note=instrument]').selectOption('piano');
         assert.equal(await dialog.locator('[data-note=pickup-label]').isVisible(),track.optional_pickup_duration>0,track.id);
         const renderedText=await dialog.locator('[data-note=notation] svg text').allTextContents();
         const keyGlyphs=await dialog.locator('[data-note=notation] .vf-keysignature').evaluateAll(groups=>groups[0]?.querySelectorAll('path').length||0);
@@ -101,7 +103,7 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
             number:Number(m.getAttribute('number')),start:parsed.song.measures.find(played=>played.source_measure===i+1).start,
           }));
         },track);
-        for(const number of track.book_system_starts){
+        for(const number of track.book_system_starts || []){
           const index=layout.findIndex(m=>m.number===number);
           assert.ok(index>0,`${track.id}: book break ${number} exists`);
           const tops=[];
@@ -125,10 +127,12 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
           assert.equal(notes[2],notes[5],'Seeking forward crosses the repeat correctly.');
           assert.notEqual(notes[0],notes[2]);
         }
+        if ((track.score_images || []).length) {
         await dialog.locator('.note-original summary').click();
         await dialog.locator('[data-note=scores] img').evaluateAll(images=>Promise.all(images.map(async image=>{image.loading='eager';try{await image.decode();}catch(error){throw Error(image.src+': '+error.message);}})));
         assert.equal(await dialog.locator('[data-note=scores] img').count(),track.score_images.length,track.id);
         await dialog.locator('.note-original summary').click();
+        } else assert.equal(await dialog.locator('.note-original').isVisible(),false,track.id+': no empty image disclosure');
         await dialog.locator('[data-note=seek]').evaluate(n=>{n.value=0;n.dispatchEvent(new Event('input'));});
         const before=await page.evaluate(()=>window.noteSources.length);
         await dialog.getByRole('button',{name:'Spel melodi',exact:true}).click();
@@ -353,7 +357,7 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
       window.noteSources=[];window.danseMelodiPlayer.mount(host,group);
     },previewXml);
     await page.locator('[data-note=status]').filter({hasText:'Klar til avspeling.'}).waitFor();
-    assert.equal(await page.locator('[data-note=tempo]').inputValue(),'80','Draft retains its own preview settings.');
+    assert.equal(await page.locator('[data-note=tempo]').inputValue(),String(groups[0].tracks[0].tempo),'Draft retains its own preview settings.');
     assert.equal(await page.locator('.note-feedback').isHidden(),true);
     assert.equal(await page.locator('.note-feedback-summary').isHidden(),true);
     await page.evaluate(()=>{

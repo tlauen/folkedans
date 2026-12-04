@@ -19,6 +19,7 @@ export async function GET(
         revision: track.revision,
         content_hash: track.content_hash,
         tempo: track.tempo,
+        instrument: "instrument" in track ? track.instrument : "piano",
         beat_unit: track.beat_unit,
         score_update: track.score_update,
         xml_url: `/api/melodies/${id}/versions/${track.revision}`,

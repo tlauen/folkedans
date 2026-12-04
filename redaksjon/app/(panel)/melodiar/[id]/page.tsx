@@ -12,6 +12,7 @@ import {
 import { PageTitle, Messages } from "@/app/components";
 import {
   approveMusicXml,
+  saveInstrumentAction,
   uploadMusicXml,
   saveMelodyTempo,
   decideMelodyFeedback,
@@ -35,11 +36,11 @@ export default async function MelodyPage({
     scansionFeedback(track.group_id),
   ]);
   const selected = versions.find(
-    (v) => v.id === (q.preview || track.active_revision),
+    (v) => v.id === (q.preview || track.active_revision || versions[0]?.id),
   );
   if (!selected) notFound();
   const canEdit = mayPublishMelodies(user),
-    base = baseTracks.find((t) => t.id === id)!;
+    base = baseTracks.find((t) => t.id === id);
   const current = feedback.filter((f) => f.revision === selected.id),
     right = current.filter((f) => f.rating === "right").length,
     wrong = current.filter((f) => f.rating === "wrong").length;
@@ -68,6 +69,25 @@ export default async function MelodyPage({
         </p>
       </PageTitle>
       <Messages error={q.feil} saved={q.lagra} />
+      {canEdit && (
+        <section className="card narrow">
+          <h2>Standardinstrument</h2>
+          <form action={saveInstrumentAction} className="editor-form">
+            <input type="hidden" name="id" value={id} />
+            <label>
+              Instrument
+              <select
+                name="instrument"
+                defaultValue={track.instrument || "piano"}
+              >
+                <option value="piano">Piano</option>
+                <option value="violin">Fele</option>
+              </select>
+            </label>
+            <button>Lagre instrument</button>
+          </form>
+        </section>
+      )}
       <section className="card">
         <h2>Prøvelytt og sjå notane</h2>
         <p>
@@ -103,13 +123,15 @@ export default async function MelodyPage({
           xml={selected.xml}
           title={track.title}
           tempo={track.tempo}
+          instrument={track.instrument}
+          contributor={track.contributor}
           beatUnit={track.beat_unit}
-          sourceUrl={base.source_url}
-          generation={base.generation}
-          optionalPickupDuration={base.optional_pickup_duration}
+          sourceUrl={track.source_url || base?.source_url || ""}
+          generation={track.generation || base?.generation || undefined}
+          optionalPickupDuration={base?.optional_pickup_duration || 0}
           bookSystemStarts={
-            selected.content_hash === base.content_hash
-              ? base.book_system_starts
+            selected.content_hash === base?.content_hash
+              ? base?.book_system_starts || []
               : []
           }
         />

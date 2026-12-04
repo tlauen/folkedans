@@ -208,3 +208,52 @@ Profil- og felles tilgangsendringar blir ikkje viste på desse historikksidene.
 Begge redaksjonane har eigne menylenkjer og tilgangssjekkar før data blir lesne.
 `tests/melody-queue-browser.cjs` prøver handsaming, historikk, mobil og
 redaksjonsskiljet mot ein lokal app med isolert database og fiktive brukarar.
+
+## Lister, Google-overgang og nye melodiar
+
+«Lister» under folkedans.net er den nye redigeringsflata. Kvar rad har ein fast
+ID, slik at namn og sidetal kan rettast utan å miste melodikoplingar. Redaktørar
+sender framlegg; godkjennarar vurderer dei under «Framlegg». «Historikk» viser
+avgjerdene og endra felt. Ei ny rad må godkjennast før ei notefil kan knytast til henne.
+
+Google blir lesen éin veg, periodisk og med «Hent frå Google». Ingen rettingar frå
+panelet blir skrivne tilbake til reknearket. Uendra og handsama Google-bidrag blir
+ikkje nye framlegg ved kvar innlesing. Feltkonfliktar stoppar godkjenning. Når Google
+manglar faste rad-ID-ar, kan endring av namn/bok/sidetal krevje manuell kopling:
+vel den eksisterande rada i Google-framlegget og grunngi samanslåinga. Eit framlegg
+om at den gamle rada er sletta kan då avvisast. Kopier/duplikat blir ikkje slått
+saman automatisk. Innlesing kan slåast av per liste utan å fjerne publiserte data.
+
+«Legg til melodi» tek imot MusicXML til ei godkjend rad, eller som ein ny variant
+av ei eksisterande melodigruppe. Registrer bidragsytar, kjelde, notesidetal,
+bruksløyve, tempo og slageining. Vel menneskeleg eller KI-generert opphav;
+KI-opphav får eiga dato og agent. Utkast kan prøvelyttast av folkedans-redaktørar,
+men blir ikkje offentlege før godkjenning. Standardinstrument kan vere piano
+eller fele, og lyttaren kan byte instrument i spelaren.
+
+`publiser-folkedans.yml` les Google kvart kvarter, hentar berre godkjende data frå
+`/api/folkedans/snapshot`, lagrar eit versjonert uttrekk og byggjer lister/notefiler
+på GitHub Pages. Den nye jobben har eigne OIDC-fullmakter, skilde frå arkivjobben.
+Han deler Pages-lås med dei andre publiseringsjobbane. «Lister» viser om noko ventar
+på publisering og når siste utgåve vart stadfesta. Ved feil held siste publiserte
+utgåve fram med å fungere. Jobben kan køyrast manuelt i GitHub Actions.
+
+`data/lister.json` er det bevarte grunnuttrekket (850 rader, seks lister).
+Migreringa og `seedDances` legg til manglande data utan å endre redaksjonelle val.
+`data/publisert-folkedans.json` er siste offentlege uttrekk. `bygg_folkedans.py`
+byggjer CSV under `skript/kjelder/lister/`, melodikoplingar og nye notesider.
+`bygg.py` tek med dette steget og kontrollerer utdata isolert.
+
+Fandango frå Austlandet, *Norske folkedansar: turdansar* (1991), trykt side 205,
+er pilot med separate 2/4- og valsavsnitt. Valsen brukar punktert halvnote = 56,
+til svarande firedel = 168, innanfor boka sitt område 162–180. Første avsnitt
+brukar firedel = 100 (boka 92–108). Forsiringane blir viste som forsiringar og får
+kort avspelingslengd frå hovudtonen. Første-/andreendingar blir bevarte i notane
+og utvida i lydtidslinja. Det er ei visuell KI-avskrift, ikkje ei musikalsk
+brukargodkjenning ved gjennomlytting. `verktoy/lag_fandango.py` lagar pilotkjelda.
+Feleprøvene er VSCO 2 CE Solo Violin (CC0); kjelde, versjon og tilpassingar ligg i
+`melodi/fele/OPPHAV.txt` og full lisens er vedlagd.
+
+Prøver: `npm test` i redaksjon dekkjer faktisk SQL og roller i PGlite.
+`tests/dance-browser.cjs` prøver heile flyten mot lokal app med fiktive brukarar
+og isolert database. Offentleg notespelar blir prøvd med `npm run test:melodi`.

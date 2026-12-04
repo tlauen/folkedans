@@ -16,9 +16,12 @@ export default async function Panel({
             <section aria-labelledby="folkedans-nav">
               <h2 id="folkedans-nav">folkedans.net</h2>
               <a href="/folkedans/framlegg">Framlegg</a>
+              <a href="/folkedans/lister">Lister</a>
               <a href="/melodiar">Melodiar og skandering</a>
               <a href="/folkedans/historikk">Historikk</a>
-              <a href="/folkedans/standardprompt">Standardprompt for MusicXML</a>
+              <a href="/folkedans/standardprompt">
+                Standardprompt for MusicXML
+              </a>
             </section>
           )}
           {mayAccessSite(user, "balladearkivet") && (

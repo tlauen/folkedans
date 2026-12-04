@@ -25,3 +25,18 @@ test("berre den avtalte publiseringsjobben på main får tilgang", () => {
   ])
     assert.equal(allowedWorkflow({ ...valid, ...change }), false);
 });
+
+test("folkedans-jobben og arkivjobben har skilde fullmakter", () => {
+  const dance = {
+    ...valid,
+    workflow_ref:
+      "tlauen/folkedans/.github/workflows/publiser-folkedans.yml@refs/heads/main",
+  };
+  assert.equal(allowedWorkflow(dance, "folkedans"), true);
+  assert.equal(allowedWorkflow(dance), false);
+  assert.equal(allowedWorkflow(valid, "folkedans"), false);
+  assert.equal(
+    allowedWorkflow({ ...dance, event_name: "pull_request" }, "folkedans"),
+    false,
+  );
+});
