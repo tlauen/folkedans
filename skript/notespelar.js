@@ -87,7 +87,7 @@
             <button type="button" data-note="stop" disabled>Stopp</button>
           </div>
           <label>Tempo <output data-note="tempo-value">80</output> slag/min
-            <input type="range" data-note="tempo" min="40" max="160" step="5" value="80">
+            <input type="range" data-note="tempo" min="40" max="160" step="1" value="80">
             <small data-note="tempo-unit"></small>
           </label>
           <label class="note-pickup" data-note="pickup-label" hidden>Valfri opptakt
