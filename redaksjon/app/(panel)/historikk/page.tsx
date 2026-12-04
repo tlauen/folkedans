@@ -11,9 +11,9 @@ export default async function History() {
   const log = await historyLog(user.domains, user.role === "admin");
   return (
     <>
-      <PageTitle title="Historikk">
+      <PageTitle title="Historikk for Balladearkivet">
         <p>
-          Avgjerder og tilgangsendringar som kan etterprøvast. Dei siste 100
+          Avgjerder, publisering og lydendringar som kan etterprøvast. Dei siste 100
           hendingane.
         </p>
       </PageTitle>

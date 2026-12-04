@@ -12,7 +12,7 @@ export default async function Overview() {
         <section className="card">
           <h2>folkedans.net</h2>
           <p>Melodiar, noteavspeling og skandering.</p>
-          <a className="button" href="/melodiar">
+          <a className="button" href="/folkedans/framlegg">
             Opne redaksjonen for folkedans.net
           </a>
         </section>

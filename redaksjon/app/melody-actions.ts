@@ -18,6 +18,8 @@ function message(error: unknown) {
 async function refresh(id: string, error?: unknown, preview?: string) {
   revalidateTag("melodies", { expire: 0 });
   revalidatePath("/melodiar");
+  revalidatePath("/folkedans/framlegg");
+  revalidatePath("/folkedans/historikk");
   revalidatePath("/melodiar/" + id);
   const query = new URLSearchParams(
     error
@@ -101,6 +103,15 @@ export async function decideMelodyFeedback(data: FormData) {
     revalidateTag("melody-feedback", { expire: 0 });
   } catch (e) {
     error = e;
+  }
+  if (field(data, "return_to") === "/folkedans/framlegg") {
+    revalidatePath("/folkedans/framlegg");
+    revalidatePath("/folkedans/historikk");
+    revalidatePath("/melodiar/" + id);
+    redirect(
+      "/folkedans/framlegg?" +
+        new URLSearchParams(error ? { feil: message(error) } : { lagra: "1" }),
+    );
   }
   await refresh(id, error);
 }

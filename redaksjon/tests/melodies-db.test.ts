@@ -320,6 +320,83 @@ test("Migrering, tilbakemelding, opplasting, godkjenning og tilbakeføring i iso
         .active_revision,
       falk.revision,
     );
+    // The common queue includes old score revisions and scansion, excludes
+    // handled responses, and paginates without dropping equal timestamps.
+    await engine.exec("UPDATE redaksjon.melody_feedback SET status='resolved'");
+    for (let i = 0; i < 52; i++)
+      await engine.query(
+        `INSERT INTO redaksjon.melody_feedback(track_id,revision,content_hash,rating,beat,comment,submission_id,scansion)
+       VALUES($1,$2,$3,'wrong',1,$4,$5,$6)`,
+        [
+          falk.id,
+          falk.revision,
+          falk.content_hash,
+          `Køtest ${i}`,
+          randomUUID(),
+          i === 0
+            ? JSON.stringify({
+                verse: 2,
+                revision: "eldre-skandering",
+                beat: 12,
+              })
+            : null,
+        ],
+      );
+    const first = await melodies.pendingMelodyFeedback(1),
+      second = await melodies.pendingMelodyFeedback(2);
+    assert.equal(first.items.length, 50);
+    assert.equal(first.hasNext, true);
+    assert.equal(second.items.length, 2);
+    assert.equal(second.hasNext, false);
+    assert.equal(
+      new Set([...first.items, ...second.items].map((f) => f.id)).size,
+      52,
+    );
+    assert.ok(first.items.some((f) => f.scansion?.verse === 2));
+    await melodies.reviewMelodyFeedback(
+      "admin@test.invalid",
+      first.items[0].id,
+      "resolved",
+      "Køen er handsama",
+    );
+    assert.equal(
+      (await melodies.pendingMelodyFeedback()).items.some(
+        (f) => f.id === first.items[0].id,
+      ),
+      false,
+    );
+    await engine.query(
+      "INSERT INTO redaksjon.audit(actor_id,event,note) VALUES($1,'Lydtillegg slått på','Arkivtest'),($1,'Eige namn endra','Privat profil')",
+      [admin],
+    );
+    const history = await melodies.melodyHistory();
+    assert.ok(
+      history.some(
+        (e) => e.event === "MusicXML lasta opp" && e.track_id === falk.id,
+      ),
+    );
+    assert.ok(
+      history.some(
+        (e) => e.event === "Standardtempo endra" && e.after_state?.tempo === 90,
+      ),
+    );
+    assert.ok(
+      history.some(
+        (e) =>
+          e.event === "Meloditilbakemelding vurdert" &&
+          e.after_state?.decision === "Køen er handsama",
+      ),
+    );
+    assert.ok(
+      history.every(
+        (e) => !["Lydtillegg slått på", "Eige namn endra"].includes(e.event),
+      ),
+    );
+    const { historyLog } = await import("../lib/store.ts");
+    const archiveHistory = await historyLog(["source"], true);
+    assert.ok(archiveHistory.some((e) => e.event === "Lydtillegg slått på"));
+    assert.ok(archiveHistory.every((e) => !history.some((m) => m.id === e.id)));
+    assert.ok(archiveHistory.every((e) => e.event !== "Eige namn endra"));
     await engine.query(
       "UPDATE redaksjon.editors SET active=false WHERE id=$1",
       [admin],

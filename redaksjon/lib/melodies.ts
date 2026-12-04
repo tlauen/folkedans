@@ -425,3 +425,61 @@ export async function reviewMelodyFeedback(
     );
   });
 }
+
+export async function pendingMelodyFeedback(page = 1) {
+  const offset =
+    (Math.max(1, Math.min(1000000, Math.floor(page) || 1)) - 1) * 50;
+  const found = await rows<{
+    id: string;
+    track_id: string;
+    revision: string;
+    title: string;
+    variant: string;
+    rating: string | null;
+    tempo: number | null;
+    beat: number;
+    comment: string;
+    created_at: string;
+    scansion: { verse: number; revision: string; beat: number } | null;
+  }>(
+    `SELECT f.id,f.track_id,f.revision,t.title,t.variant,f.rating,f.tempo,f.beat,
+      f.comment,f.created_at,f.scansion
+    FROM melody_feedback f JOIN melody_tracks t ON t.id=f.track_id
+    WHERE f.status='new' ORDER BY f.created_at,f.id LIMIT 51 OFFSET $1`,
+    [offset],
+  );
+  return { items: found.slice(0, 50), hasNext: found.length > 50 };
+}
+
+export async function melodyHistory() {
+  // Existing events predate the split into editorial sites. Their event names and
+  // saved track references identify them without rewriting the audit trail.
+  return rows<{
+    id: string;
+    event: string;
+    note: string;
+    created_at: string;
+    name: string | null;
+    track_id: string | null;
+    title: string | null;
+    variant: string | null;
+    before_state: {
+      status?: string;
+      tempo?: number;
+      scansion?: { verse: number };
+    } | null;
+    after_state: {
+      status?: string;
+      decision?: string;
+      tempo?: number;
+      revision?: string;
+    } | null;
+  }>(`SELECT a.id,a.event,a.note,a.created_at,e.name,t.id AS track_id,t.title,t.variant,
+       a.before_state,a.after_state
+    FROM audit a LEFT JOIN editors e ON e.id=a.actor_id
+    LEFT JOIN melody_tracks t ON t.id=COALESCE(a.after_state->>'track_id',
+       a.before_state->>'track_id',a.before_state->>'id')
+    WHERE a.event IN ('MusicXML lasta opp','Melodiversjon godkjend',
+       'Standardtempo endra','Meloditilbakemelding vurdert')
+    ORDER BY a.id DESC LIMIT 100`);
+}

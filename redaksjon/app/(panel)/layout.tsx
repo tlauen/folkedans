@@ -15,7 +15,9 @@ export default async function Panel({
           {mayAccessSite(user, "folkedans") && (
             <section aria-labelledby="folkedans-nav">
               <h2 id="folkedans-nav">folkedans.net</h2>
+              <a href="/folkedans/framlegg">Framlegg</a>
               <a href="/melodiar">Melodiar og skandering</a>
+              <a href="/folkedans/historikk">Historikk</a>
             </section>
           )}
           {mayAccessSite(user, "balladearkivet") && (

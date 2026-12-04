@@ -229,7 +229,9 @@ export async function historyLog(domains: Kind[], admin: boolean) {
              c.entity_id, c.target_id, c.action, c.selected_links
       FROM audit a LEFT JOIN editors e ON e.id=a.actor_id
       LEFT JOIN changes c ON c.id=a.change_id
-      WHERE $2::boolean OR c.kind=ANY($1::text[]) OR ('source'=ANY($1::text[]) AND a.event='Lydkopling endra')
+      WHERE (a.change_id IS NOT NULL AND ($2::boolean OR c.kind=ANY($1::text[])))
+         OR (a.event IN ('Lydkopling endra','Lydtillegg slått på','Lydtillegg slått av')
+             AND ($2::boolean OR 'source'=ANY($1::text[])))
       ORDER BY a.id DESC LIMIT 100
     )
     SELECT a.id,a.change_id,a.event,a.note,a.created_at,a.name,a.label,

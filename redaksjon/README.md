@@ -198,3 +198,13 @@ ein administrator har endra si eiga adresse.
 syntetiske data. `tests/profile-browser.cjs` køyrer heile nettlesarflyten mot
 ein lokal app med testkontoar og simulert OTP-teneste; ho kan aldri peike
 direkte på ein offentleg app. Ingen av desse testane sender ekte e-post.
+
+Framlegg for folkedans.net ligg på `/folkedans/framlegg`: alle nye
+melodi-, tempo- og skanderingstilbakemeldingar, også til eldre versjonar.
+Lista viser 50 om gongen, med dei eldste først, og støttar handsaming direkte.
+`/folkedans/historikk` viser note-, tempo- og vurderingshendingar.
+`/historikk` er avgrensa til Balladearkivet sine saker og lydendringar.
+Profil- og felles tilgangsendringar blir ikkje viste på desse historikksidene.
+Begge redaksjonane har eigne menylenkjer og tilgangssjekkar før data blir lesne.
+`tests/melody-queue-browser.cjs` prøver handsaming, historikk, mobil og
+redaksjonsskiljet mot ein lokal app med isolert database og fiktive brukarar.

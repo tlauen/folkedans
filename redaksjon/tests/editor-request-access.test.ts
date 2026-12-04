@@ -136,7 +136,15 @@ test("Direkte sider og serverhandlingar les eller endrar aldri den andre redaksj
   ];
   for (const [site, files] of [
     ["balladearkivet", archives],
-    ["folkedans", ["melodiar/page", "melodiar/[id]/page"]],
+    [
+      "folkedans",
+      [
+        "melodiar/page",
+        "melodiar/[id]/page",
+        "folkedans/framlegg/page",
+        "folkedans/historikk/page",
+      ],
+    ],
   ] as const) {
     const other = site === "folkedans" ? "balladearkivet" : "folkedans",
       f = fixture(person([other]));
