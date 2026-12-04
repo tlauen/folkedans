@@ -59,6 +59,19 @@ class Scansion(unittest.TestCase):
         self.assertTrue(third['ties'])
         self.assertTrue(any(n['duration']==2.5 for n in timeline(third)['events']))
 
+    def test_falkvord_book_corrections_in_verses_two_and_three(self):
+        karaoke = builder.karaoke_verses(self.base, self.source)
+        words = [t['text'] for t in karaoke['verses'][1]['lines'][3]['tokens'] if t['kind'] == 'syllable']
+        self.assertIn('gyll-', words)
+        third, _ = builder.verse_track(self.base, self.source['verses'][2], self.source)
+        self.assertEqual(third['lyrics'][1][-2:], ['mo’-', 'er,'])
+        self.assertEqual([n[1] for n in third['measures'][1][-2:]], [1, .5])
+        self.assertTrue(all(n[0] is not None for n in third['measures'][1][-2:]))
+        tokens = [t for t in karaoke['verses'][2]['lines'][0]['tokens'] if t['kind'] != 'bar']
+        self.assertEqual([t['text'] for t in tokens[-2:]], ['mo’-', 'er,'])
+        self.assertEqual(tokens[-1]['signs'], ['|'])
+        self.assertEqual(tokens[-1]['end'] - tokens[-1]['start'], .5)
+
     def test_ambiguous_pitch_merges_and_invalid_lengths_are_rejected(self):
         with self.assertRaisesRegex(ValueError, 'Uavklart toneval'):
             builder.scan_measure([['C4',.5],['D4',.5]], [['hei',['-']]], self.source['symbol_values'])

@@ -309,7 +309,7 @@ def public_document(source):
   <script>window.danseMelodiar={root:new URL('/',location.href),groups:[]};</script>
   <script src="/skript/notar.js?v=20261202-14" defer></script>
   <script src="/skript/notespelar.js?v=20261204-3" defer></script>
-  <script src="/skript/skandering.js?v=20261204-3" defer></script>''' + html[stop:]
+  <script src="/skript/skandering.js?v=20261204-4" defer></script>''' + html[stop:]
     return '\n'.join(line.rstrip() for line in html.replace('<body>', '<body class="scan-song-page">').split('\n'))
 
 
