@@ -48,7 +48,7 @@ module.exports = async ({ base, fixtures }) => {
     );
     assert.equal(
       await p
-        .locator(".case-row")
+        .locator("[data-dance-row]")
         .filter({ hasText: "Fandango frå Austlandet" })
         .count(),
       0,
@@ -74,9 +74,20 @@ module.exports = async ({ base, fixtures }) => {
         .click();
       await p.getByRole("heading", { name, exact: true, level: 2 }).waitFor();
       assert(
-        (await p.locator(".case-row small").allTextContents()).every((text) =>
-          text.trim().startsWith(name + " ·"),
-        ),
+        await p
+          .locator("[data-dance-row]")
+          .evaluateAll(
+            (rows, category) =>
+              rows.every((row) => row.dataset.category === category),
+            {
+              Songdans: "songdans",
+              Turdans: "turdans",
+              Songleik: "songleik",
+              Runddans: "runddans",
+              Bygdedans: "bygdedans",
+              "1900-talsdans": "dans1900",
+            }[name],
+          ),
       );
     }
     await p.goto(base + "/folkedans/lister?kategori=turdans&q=Fandango");
@@ -84,8 +95,10 @@ module.exports = async ({ base, fixtures }) => {
       .getByRole("heading", { name: "Lister for folkedans.net" })
       .waitFor();
     await p
-      .locator(".case-row")
-      .filter({ hasText: "Fandango frå Austlandet" })
+      .getByRole("link", {
+        name: "Opne rad: Fandango frå Austlandet",
+        exact: true,
+      })
       .click();
     await p
       .getByRole("heading", { name: "Fandango frå Austlandet", exact: true })

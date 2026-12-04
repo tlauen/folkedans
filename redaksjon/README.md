@@ -257,3 +257,11 @@ Feleprøvene er VSCO 2 CE Solo Violin (CC0); kjelde, versjon og tilpassingar lig
 Prøver: `npm test` i redaksjon dekkjer faktisk SQL og roller i PGlite.
 `tests/dance-browser.cjs` prøver heile flyten mot lokal app med fiktive brukarar
 og isolert database. Offentleg notespelar blir prøvd med `npm run test:melodi`.
+
+Listevisinga har direkte celleredigering, Tab/Shift+Tab og Enter/Shift+Enter,
+innliming av celleområde frå Excel/Sheets, og nye rader i tabellen. Endringar blir
+samla i nettlesaren til «Send endringar til vurdering» blir brukt. Feil blir viste
+per rad, og vellukka innsendingar blir ikkje dupliserte ved nytt forsøk med same
+innsendingsnøkkel. Ufullførte rettingar blir bevarte mellom tabellsider, og
+nettlesaren varslar før ein forlèt sida med usende rettingar. Dette er ikkje
+autolagring: eit krasj eller stadfesta navigering kan miste usende endringar.

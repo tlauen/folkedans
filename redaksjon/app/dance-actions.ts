@@ -1,4 +1,5 @@
 "use server";
+import { z } from "zod";
 import { requireEditor } from "@/lib/auth";
 import {
   proposeDance,
@@ -131,4 +132,49 @@ export async function toggleGoogleAction(data: FormData) {
         kategori: field(data, "category"),
       }),
   );
+}
+
+// Return per-row results: one invalid row must not discard the other edits.
+export async function saveDanceGridAction(payload: unknown) {
+  const user = await requireEditor("folkedans");
+  const parsed = z
+    .object({
+      reason: z.string().trim().min(3).max(2000),
+      rows: z
+        .array(
+          z.object({
+            id: z.uuid(),
+            version: z.number().int().min(0),
+            category: categoryInput,
+            request_key: z.uuid(),
+            data: z.record(z.string(), z.string().max(8000)),
+          }),
+        )
+        .min(1)
+        .max(50),
+    })
+    .safeParse(payload);
+  if (!parsed.success || JSON.stringify(payload).length > 500000)
+    return {
+      results: [],
+      error: "Kontroller grunngjevinga, eller send færre endringar om gongen.",
+    };
+  const results: { id: string; ok: boolean; error?: string }[] = [];
+  for (const row of parsed.data.rows) {
+    try {
+      await proposeDance(user.email, {
+        row_id: row.version ? row.id : undefined,
+        base_version: row.version,
+        category: row.category,
+        data: row.data,
+        request_key: row.request_key,
+        reason: parsed.data.reason,
+      });
+      results.push({ id: row.id, ok: true });
+    } catch (e) {
+      results.push({ id: row.id, ok: false, error: error(e) });
+    }
+  }
+  revalidatePath("/folkedans/framlegg");
+  return { results, error: "" };
 }

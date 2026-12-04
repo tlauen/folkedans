@@ -8,6 +8,7 @@ import {
 } from "@/lib/dance-input";
 import { importGoogleAction, toggleGoogleAction } from "@/app/dance-actions";
 import { PageTitle, Messages } from "@/app/components";
+import DanceSheet from "./dance-sheet";
 export default async function Lists({
   searchParams,
 }: {
@@ -86,20 +87,11 @@ export default async function Lists({
         <button>Søk</button>
       </form>
       <p>{found.length} oppføringar.</p>
-      <div className="case-list">
-        {found.map((r) => (
-          <a className="case-row" key={r.id} href={"/folkedans/lister/" + r.id}>
-            <span>
-              <strong>{r.data.Namn}</strong>
-              <small>
-                {categoryNames[r.category]} · {r.data.Kjelde} · side{" "}
-                {r.data.Sidetal}
-              </small>
-            </span>
-            <span>Opne →</span>
-          </a>
-        ))}
-      </div>
+      <DanceSheet
+        key={selected + ":" + (q.q || "")}
+        rows={found}
+        category={selected}
+      />
       <section className="card">
         <h2>Google i overgangsperioden</h2>
         <p>

@@ -52,6 +52,26 @@ test("Lister: import, konfliktar, rettar, ny melodi og repeterbar migrering", as
       (r) =>
         r.category === "turdans" && r.data.Namn === "Fandango frå Austlandet",
     )!;
+    const retryKey = randomUUID();
+    const retryInput = {
+      row_id: row.id,
+      category: "turdans",
+      data: { ...row.data, Vers: "1" },
+      reason: "Syntetisk idempotensprøve",
+      base_version: 1,
+      request_key: retryKey,
+    };
+    const once = await dances.proposeDance("reader@test.invalid", retryInput);
+    assert.equal(
+      await dances.proposeDance("reader@test.invalid", retryInput),
+      once,
+    );
+    await dances.decideDance(
+      "publish@test.invalid",
+      once,
+      "rejected",
+      "Berre ei innlesingsprøve",
+    );
     const beforeLinks = (
       await query("SELECT * FROM dance_melody_links WHERE row_id=$1", [row.id])
     ).rows;

@@ -181,6 +181,7 @@ test("Direkte sider og serverhandlingar les eller endrar aldri den andre redaksj
       "../dance-form": {},
       "./prompt": {},
       "./list-proposals": {},
+      "./dance-sheet": {},
     };
     for (const lib of ["store", "publication", "audio", "melodies"])
       deps["@/lib/" + lib] = privateData;

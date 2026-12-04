@@ -82,6 +82,7 @@ export async function proposeDance(
     reason: string;
     base_version?: number;
     action?: string;
+    request_key?: string;
   },
 ) {
   const category = categoryInput.parse(input.category);
@@ -89,6 +90,21 @@ export async function proposeDance(
     throw new AppError("Skriv ei kort grunngjeving.");
   return transaction(async (db) => {
     const user = await actor(db, email);
+    if (input.request_key && !/^[a-f0-9-]{36}$/i.test(input.request_key))
+      throw new AppError("Ugyldig innsendingsnøkkel.");
+    const dedupe = input.request_key
+      ? `editor:${user.id}:${input.request_key}`
+      : null;
+    if (dedupe) {
+      const previous = (
+        await db.query(
+          "SELECT id FROM dance_proposals WHERE dedupe=$1 AND author_id=$2",
+          [dedupe, user.id],
+        )
+      ).rows[0];
+      if (previous) return previous.id;
+    }
+
     const before = input.row_id
       ? (
           await db.query<DanceRow>(
@@ -106,8 +122,8 @@ export async function proposeDance(
       throw new AppError(e instanceof Error ? e.message : "Ugyldige felt.");
     }
     const id = randomUUID();
-    await db.query(
-      `INSERT INTO dance_proposals(id,row_id,category,action,data,base,base_version,source,reason,author_id) VALUES($1,$2,$3,$4,$5,$6,$7,'editor',$8,$9)`,
+    const submitted = await db.query(
+      `INSERT INTO dance_proposals(id,row_id,category,action,data,base,base_version,source,reason,author_id,dedupe) VALUES($1,$2,$3,$4,$5,$6,$7,'editor',$8,$9,$10) ON CONFLICT(dedupe) DO NOTHING RETURNING id`,
       [
         id,
         before?.id || null,
@@ -118,9 +134,17 @@ export async function proposeDance(
         before?.version || 0,
         input.reason.trim(),
         user.id,
+        dedupe,
       ],
     );
-    return id;
+    return (
+      submitted.rows[0]?.id ||
+      (
+        await db.query("SELECT id FROM dance_proposals WHERE dedupe=$1", [
+          dedupe,
+        ])
+      ).rows[0].id
+    );
   });
 }
 export async function decideDance(
