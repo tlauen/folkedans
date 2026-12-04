@@ -106,7 +106,7 @@ publikumstilbakemeldingar, ikkje ei autentisert avstemming med éi røyst per pe
 Kontaktopplysningar blir ikkje etterspurde. Avsendaradressa blir berre brukt som
 ein salta hash for den kortvarige innsendingsteljaren, og blir ikkje lagra i saka.
 
-Redaktørar med publiseringsrett for kjelder kan velje standardtempo, laste opp ei
+Redaktørar med godkjenningsrett på folkedans.net kan velje standardtempo, laste opp ei
 retta fil, prøvelytte og godkjenne. Ei opplasting blir lagra som utkast og endrar
 ikkje gjeldande melodi. Lyd, notar, markør og nedlasting brukar den godkjende
 MusicXML-fila. Kvar versjon og kvar avgjerd blir bevart; redaktøren kan gå tilbake
@@ -166,3 +166,35 @@ Før denne apputgåva blir teken i bruk, køyr den additive migreringa
 `data/migrations/20261204-skandering.sql` på den eksisterande databasen. Ho legg
 til eitt valfritt JSON-felt på `melody_feedback`. Full `npm run migrate` tek
 òg med utvidinga. Ingen eksisterande meldingar, notar eller tempo blir endra.
+
+### To redaksjonar og eigen profil
+
+`editors.sites` gir eksplisitt tilgang til `folkedans` og/eller `balladearkivet`.
+Fagområda person/kjelde/stad gjeld berre Balladearkivet. `can_publish` gjeld
+arkivet; `can_publish_folkedans` gjeld notar, tempo og oppfølging av
+melodi-/skanderingsmeldingar. Sidevising og lagringshandlingar kontrollerer
+tilgangen uavhengig av menyen. Ein administrator må ha begge tilgangane for
+å administrere redaktørar.
+
+Migreringa `data/migrations/20261204-redaksjon-tilgang-profil.sql` bevarer
+tilgangen til begge redaksjonane for eksisterande kontoar. Nye kontoar får
+tilgangane som administrator vel. Ho endrar ingen eksisterande namn eller
+e-postadresser. Køyr migreringa før denne apputgåva blir publisert.
+
+Min profil endrar berre den innlogga redaktøren sitt namn. Ved e-postbyte
+blir ein tilfeldig, tidsavgrensa token lagra som hash og sett i ei HttpOnly-
+kake. Berre ein innlogga eigar kan starte bytet. Neons eksisterande OTP-flyt
+stadfestar den nye adressa; ein fersk, stadfesta innloggingssesjon og tokenet
+må stemme før `editors.email` blir endra. Redaktør-ID, roller, rettar og
+historikk blir bevarte. Den gamle adressa gir straks ikkje lenger tilgang.
+Dette flyttar appens redaktørtilgang, og skriv ikkje direkte i Neon Auth-
+tabellane. Gamle Auth-kontoar får ingen redaktørtilgang berre ved å eksistere.
+
+Administratoradressa i `ADMIN_EMAIL` blir berre brukt til oppstart dersom
+det ikkje finst ein administrator. Ho blir ikkje oppretta på nytt etter at
+ein administrator har endra si eiga adresse.
+
+`npm test` prøver tilgangar, direkte side-/handlingskall og profilbyte med
+syntetiske data. `tests/profile-browser.cjs` køyrer heile nettlesarflyten mot
+ein lokal app med testkontoar og simulert OTP-teneste; ho kan aldri peike
+direkte på ein offentleg app. Ingen av desse testane sender ekte e-post.

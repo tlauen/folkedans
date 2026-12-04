@@ -30,8 +30,9 @@ test("Migrering, tilbakemelding, opplasting, godkjenning og tilbakeføring i iso
   const active = async (id: string) => {
     const previous = process.env.DATABASE_URL;
     process.env.DATABASE_URL = "synthetic-local";
-    try { return await melodies.activeMelody(id); }
-    finally {
+    try {
+      return await melodies.activeMelody(id);
+    } finally {
       if (previous === undefined) delete process.env.DATABASE_URL;
       else process.env.DATABASE_URL = previous;
     }
@@ -47,7 +48,7 @@ test("Migrering, tilbakemelding, opplasting, godkjenning og tilbakeføring i iso
     const admin = randomUUID(),
       editor = randomUUID();
     await engine.query(
-      "INSERT INTO redaksjon.editors(id,email,name,role,can_publish) VALUES($1,'admin@test.invalid','Testadmin','admin',true),($2,'reader@test.invalid','Testlesar','editor',false)",
+      "INSERT INTO redaksjon.editors(id,email,name,role,can_publish,sites) VALUES($1,'admin@test.invalid','Testadmin','admin',true,ARRAY['folkedans','balladearkivet']),($2,'reader@test.invalid','Testlesar','editor',false,ARRAY['folkedans'])",
       [admin, editor],
     );
     const falk = tracks[0],
@@ -72,27 +73,77 @@ test("Migrering, tilbakemelding, opplasting, godkjenning og tilbakeføring i iso
         tempo_count: 0,
       },
     );
-    const scan = scansions.find(s => s.song_id === 'falkvord-lommannsson')!;
-    const scansionInput = {...input, ...scan.tracks[0], beat: 0, submission_id: randomUUID(),
-      scansion: {song_id: scan.song_id, revision: scan.revision, verse: 3, beat: scan.verses[2].start + 1}};
-    const scanId = await melodies.createMelodyFeedback(scansionInput, 'synthetic-scan');
-    assert.equal(await melodies.createMelodyFeedback(scansionInput, 'synthetic-scan'), scanId);
-    const scanFeedback = await melodies.scansionFeedback('falkvord-lommannsson');
+    const scan = scansions.find((s) => s.song_id === "falkvord-lommannsson")!;
+    const scansionInput = {
+      ...input,
+      ...scan.tracks[0],
+      beat: 0,
+      submission_id: randomUUID(),
+      scansion: {
+        song_id: scan.song_id,
+        revision: scan.revision,
+        verse: 3,
+        beat: scan.verses[2].start + 1,
+      },
+    };
+    const scanId = await melodies.createMelodyFeedback(
+      scansionInput,
+      "synthetic-scan",
+    );
+    assert.equal(
+      await melodies.createMelodyFeedback(scansionInput, "synthetic-scan"),
+      scanId,
+    );
+    const scanFeedback = await melodies.scansionFeedback(
+      "falkvord-lommannsson",
+    );
     assert.equal(scanFeedback.length, 1);
     assert.deepEqual(scanFeedback[0].scansion, scansionInput.scansion);
     assert.equal((await melodies.melodyFeedback(falk.id)).length, 0);
-    assert.equal((await melodies.publicMelodyFeedback(falk.id, falk.revision)).down, 0, 'Scansion reports never change melody votes');
+    assert.equal(
+      (await melodies.publicMelodyFeedback(falk.id, falk.revision)).down,
+      0,
+      "Scansion reports never change melody votes",
+    );
     for (const context of [
-      {...scansionInput.scansion, verse: 999},
-      {...scansionInput.scansion, beat: 1},
-      {...scansionInput.scansion, revision: 'scansion-'+'f'.repeat(64)},
-      {...scansionInput.scansion, song_id: 'horpa'},
+      { ...scansionInput.scansion, verse: 999 },
+      { ...scansionInput.scansion, beat: 1 },
+      { ...scansionInput.scansion, revision: "scansion-" + "f".repeat(64) },
+      { ...scansionInput.scansion, song_id: "horpa" },
     ]) {
-      await assert.rejects(()=>melodies.createMelodyFeedback({...scansionInput, submission_id: randomUUID(), scansion: context}, 'synthetic-scan'), /kjend skandering/);
+      await assert.rejects(
+        () =>
+          melodies.createMelodyFeedback(
+            {
+              ...scansionInput,
+              submission_id: randomUUID(),
+              scansion: context,
+            },
+            "synthetic-scan",
+          ),
+        /kjend skandering/,
+      );
     }
-    await assert.rejects(()=>melodies.reviewMelodyFeedback('reader@test.invalid', scanId, 'resolved', ''), /publiseringsrett/);
-    await melodies.reviewMelodyFeedback('admin@test.invalid', scanId, 'resolved', 'Rytmen er retta.');
-    assert.equal((await melodies.scansionFeedback('falkvord-lommannsson'))[0].status, 'resolved');
+    await assert.rejects(
+      () =>
+        melodies.reviewMelodyFeedback(
+          "reader@test.invalid",
+          scanId,
+          "resolved",
+          "",
+        ),
+      /godkjenningsrett/,
+    );
+    await melodies.reviewMelodyFeedback(
+      "admin@test.invalid",
+      scanId,
+      "resolved",
+      "Rytmen er retta.",
+    );
+    assert.equal(
+      (await melodies.scansionFeedback("falkvord-lommannsson"))[0].status,
+      "resolved",
+    );
     const id = await melodies.createMelodyFeedback(input, "synthetic-local");
     assert.equal(
       await melodies.createMelodyFeedback(input, "synthetic-local"),
@@ -178,7 +229,7 @@ test("Migrering, tilbakemelding, opplasting, godkjenning og tilbakeføring i iso
           "Testretting",
           1,
         ),
-      /publiseringsrett/,
+      /godkjenningsrett/,
     );
     const corrected = falk.xml.replace("<step>A</step>", "<step>G</step>");
     const revision = await melodies.uploadMelody(
@@ -204,9 +255,13 @@ test("Migrering, tilbakemelding, opplasting, godkjenning og tilbakeføring i iso
     );
     await assert.rejects(
       () => melodies.approveMelody("reader@test.invalid", falk.id, revision, 1),
-      /publiseringsrett/,
+      /godkjenningsrett/,
     );
-    assert.equal((await active(falk.id)).score_update, null, "Draft uploads must not receive public credit");
+    assert.equal(
+      (await active(falk.id)).score_update,
+      null,
+      "Draft uploads must not receive public credit",
+    );
     await melodies.approveMelody("admin@test.invalid", falk.id, revision, 1);
     const update = (await active(falk.id)).score_update!;
     assert.equal(update.person, "Testadmin");
@@ -271,7 +326,7 @@ test("Migrering, tilbakemelding, opplasting, godkjenning og tilbakeføring i iso
     );
     await assert.rejects(
       () => melodies.setMelodyTempo("admin@test.invalid", falk.id, 80, 4),
-      /publiseringsrett/,
+      /godkjenningsrett/,
     );
   } finally {
     mock.restoreAll();
@@ -279,32 +334,88 @@ test("Migrering, tilbakemelding, opplasting, godkjenning og tilbakeføring i iso
   }
 });
 
-test('Eksplisitt grunnoppdatering bevarer redaksjonsval, tempo og gamle tilbakemeldingar', async () => {
+test("Eksplisitt grunnoppdatering bevarer redaksjonsval, tempo og gamle tilbakemeldingar", async () => {
   const engine = new PGlite();
-  const transaction = (work: any) => engine.transaction(async db => {
-    await db.exec('SET LOCAL search_path TO redaksjon,public');
-    return work({query: (sql: string, values?: any[])=>db.query(sql,values)});
-  });
-  try {
-    await engine.exec(await readFile(new URL('../data/schema.sql', import.meta.url),'utf8'));
-    await transaction(seedMelodies);
-    const {upgradeMelodyBases}=await import('../lib/melody-seed.ts');
-    const dverg=tracks.find(t=>t.id==='dvergemoy')!;
-    const oldRevision='base-'+'1'.repeat(64), oldHash='1'.repeat(64);
-    const other=tracks.find(t=>t.id==='horpa-tone-1')!;
-    const previous=tracks.map(t=>({...t,...(t.id===dverg.id?{revision:oldRevision,beat_unit:1}:t.id===other.id?{revision:'base-'+'2'.repeat(64)}:{})}));
-    await transaction(async (db: any)=>{
-      await db.query("INSERT INTO melody_versions(id,track_id,xml,content_hash,data,status,base_version,reason) SELECT $1,track_id,xml,$2,data,'approved',1,'Syntetisk førversjon' FROM melody_versions WHERE id=$3",[oldRevision,oldHash,dverg.revision]);
-      await db.query('UPDATE melody_tracks SET active_revision=$1,beat_unit=1,tempo=115 WHERE id=$2',[oldRevision,dverg.id]);
-      await db.query("INSERT INTO melody_feedback(track_id,revision,content_hash,rating,beat,submission_id) VALUES($1,$2,$3,'right',0,$4)",[dverg.id,oldRevision,oldHash,randomUUID()]);
+  const transaction = (work: any) =>
+    engine.transaction(async (db) => {
+      await db.exec("SET LOCAL search_path TO redaksjon,public");
+      return work({
+        query: (sql: string, values?: any[]) => db.query(sql, values),
+      });
     });
-    const result=await transaction((db: any)=>upgradeMelodyBases(db,previous));
-    assert.deepEqual(result,{updated:[dverg.id],skipped:[other.id]});
-    const state=await engine.query('SELECT active_revision,beat_unit,tempo,version FROM redaksjon.melody_tracks WHERE id=$1',[dverg.id]);
-    assert.deepEqual(state.rows[0],{active_revision:dverg.revision,beat_unit:3,tempo:115,version:2});
-    assert.equal((await engine.query<{n:number}>('SELECT count(*)::int AS n FROM redaksjon.melody_feedback WHERE revision=$1',[oldRevision])).rows[0].n,1);
-    assert.equal((await engine.query<{n:number}>('SELECT count(*)::int AS n FROM redaksjon.melody_versions WHERE id=$1',[oldRevision])).rows[0].n,1);
-    const repeat=await transaction((db: any)=>upgradeMelodyBases(db,previous));
-    assert.deepEqual(repeat.updated,[],'running twice never replaces a newer choice');
-  } finally {await engine.close();}
+  try {
+    await engine.exec(
+      await readFile(new URL("../data/schema.sql", import.meta.url), "utf8"),
+    );
+    await transaction(seedMelodies);
+    const { upgradeMelodyBases } = await import("../lib/melody-seed.ts");
+    const dverg = tracks.find((t) => t.id === "dvergemoy")!;
+    const oldRevision = "base-" + "1".repeat(64),
+      oldHash = "1".repeat(64);
+    const other = tracks.find((t) => t.id === "horpa-tone-1")!;
+    const previous = tracks.map((t) => ({
+      ...t,
+      ...(t.id === dverg.id
+        ? { revision: oldRevision, beat_unit: 1 }
+        : t.id === other.id
+          ? { revision: "base-" + "2".repeat(64) }
+          : {}),
+    }));
+    await transaction(async (db: any) => {
+      await db.query(
+        "INSERT INTO melody_versions(id,track_id,xml,content_hash,data,status,base_version,reason) SELECT $1,track_id,xml,$2,data,'approved',1,'Syntetisk førversjon' FROM melody_versions WHERE id=$3",
+        [oldRevision, oldHash, dverg.revision],
+      );
+      await db.query(
+        "UPDATE melody_tracks SET active_revision=$1,beat_unit=1,tempo=115 WHERE id=$2",
+        [oldRevision, dverg.id],
+      );
+      await db.query(
+        "INSERT INTO melody_feedback(track_id,revision,content_hash,rating,beat,submission_id) VALUES($1,$2,$3,'right',0,$4)",
+        [dverg.id, oldRevision, oldHash, randomUUID()],
+      );
+    });
+    const result = await transaction((db: any) =>
+      upgradeMelodyBases(db, previous),
+    );
+    assert.deepEqual(result, { updated: [dverg.id], skipped: [other.id] });
+    const state = await engine.query(
+      "SELECT active_revision,beat_unit,tempo,version FROM redaksjon.melody_tracks WHERE id=$1",
+      [dverg.id],
+    );
+    assert.deepEqual(state.rows[0], {
+      active_revision: dverg.revision,
+      beat_unit: 3,
+      tempo: 115,
+      version: 2,
+    });
+    assert.equal(
+      (
+        await engine.query<{ n: number }>(
+          "SELECT count(*)::int AS n FROM redaksjon.melody_feedback WHERE revision=$1",
+          [oldRevision],
+        )
+      ).rows[0].n,
+      1,
+    );
+    assert.equal(
+      (
+        await engine.query<{ n: number }>(
+          "SELECT count(*)::int AS n FROM redaksjon.melody_versions WHERE id=$1",
+          [oldRevision],
+        )
+      ).rows[0].n,
+      1,
+    );
+    const repeat = await transaction((db: any) =>
+      upgradeMelodyBases(db, previous),
+    );
+    assert.deepEqual(
+      repeat.updated,
+      [],
+      "running twice never replaces a newer choice",
+    );
+  } finally {
+    await engine.close();
+  }
 });

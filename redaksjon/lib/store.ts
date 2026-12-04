@@ -9,6 +9,9 @@ import {
   recordFeedbackInput,
   recordFeedbackStatuses,
   mayEdit,
+  mayManageEditors,
+  editorialSites,
+  type EditorialSite,
   mayPublish,
   publicCredit,
   type Entity,
@@ -705,34 +708,53 @@ export async function saveEditor(
     email: string;
     name: string;
     domains: Kind[];
+    sites: EditorialSite[];
+    can_publish_folkedans: boolean;
     can_publish: boolean;
     active: boolean;
   },
 ) {
   await transaction(async (db) => {
     const user = await actor(db, email);
-    if (user.role !== "admin")
-      throw new AppError("Berre administrator kan endre tilgang.", 403);
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.email) || !input.name.trim())
+    if (!mayManageEditors(user))
+      throw new AppError(
+        "Berre administrator for begge redaksjonane kan endre tilgang.",
+        403,
+      );
+    if (
+      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.email) ||
+      !input.name.trim() ||
+      input.name.trim().length > 150 ||
+      input.email.trim().length > 254
+    )
       throw new AppError("Oppgi namn og gyldig e-post.");
     if (
-      !input.domains.length ||
+      (input.sites.includes("balladearkivet") && !input.domains.length) ||
       input.domains.some((k) => !["person", "source", "place"].includes(k))
     )
       throw new AppError("Vel minst eitt fagområde.");
+    if (
+      !input.sites.length ||
+      input.sites.length > 2 ||
+      new Set(input.sites).size !== input.sites.length ||
+      input.sites.some((site) => !editorialSites.includes(site))
+    )
+      throw new AppError("Vel folkedans.net, Balladearkivet eller begge.");
     if (input.email.trim().toLowerCase() === user.email)
       throw new AppError(
         "Du kan ikkje endre din eigen administratortilgang her.",
       );
     await db.query(
-      `INSERT INTO editors(email,name,domains,can_publish,active) VALUES($1,$2,$3,$4,$5)
- ON CONFLICT(email) DO UPDATE SET name=excluded.name,domains=excluded.domains,can_publish=excluded.can_publish,active=excluded.active`,
+      `INSERT INTO editors(email,name,domains,can_publish,active,sites,can_publish_folkedans) VALUES($1,$2,$3,$4,$5,$6,$7)
+ ON CONFLICT(email) DO UPDATE SET name=excluded.name,domains=excluded.domains,can_publish=excluded.can_publish,active=excluded.active,sites=excluded.sites,can_publish_folkedans=excluded.can_publish_folkedans`,
       [
         input.email.trim().toLowerCase(),
         input.name.trim(),
-        input.domains,
-        input.can_publish,
+        input.sites.includes("balladearkivet") ? input.domains : [],
+        input.sites.includes("balladearkivet") && input.can_publish,
         input.active,
+        input.sites,
+        input.sites.includes("folkedans") && input.can_publish_folkedans,
       ],
     );
     await db.query("INSERT INTO audit(actor_id,event,note) VALUES($1,$2,$3)", [

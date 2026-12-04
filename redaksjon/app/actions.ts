@@ -13,7 +13,7 @@ import {
   saveEditor,
   AppError,
 } from "@/lib/store";
-import { mayEdit, type Kind } from "@/lib/domain";
+import { mayEdit, type Kind, type EditorialSite } from "@/lib/domain";
 async function safe<T>(work: () => Promise<T>) {
   try {
     return { ok: true as const, value: await work() };
@@ -29,7 +29,7 @@ async function safe<T>(work: () => Promise<T>) {
 }
 export async function sendProposal(input: unknown, direct = false) {
   return safe(async () => {
-    const user = direct ? await requireEditor() : null;
+    const user = direct ? await requireEditor("balladearkivet") : null;
     const h = await headers();
     const key =
       h.get("x-vercel-forwarded-for") || h.get("x-forwarded-for") || "local";
@@ -56,7 +56,7 @@ export async function sendRecordFeedback(input: unknown) {
   });
 }
 export async function reviewRecordFeedback(data: FormData) {
-  await requireEditor();
+  await requireEditor("balladearkivet");
   const id = String(data.get("id") || "");
   const result = await safe(() =>
     updateRecordFeedback(
@@ -72,7 +72,7 @@ export async function reviewRecordFeedback(data: FormData) {
   );
 }
 export async function decide(data: FormData) {
-  const user = await requireEditor();
+  const user = await requireEditor("balladearkivet");
   const id = String(data.get("id"));
   const result = await safe(() =>
     review(
@@ -91,7 +91,7 @@ export async function decide(data: FormData) {
   );
 }
 export async function takeIntoRegister(data: FormData) {
-  const user = await requireEditor();
+  const user = await requireEditor("balladearkivet");
   const id = String(data.get("id"));
   const result = await safe(() => incorporate(id, user.email));
   revalidateTag("archive-publication-pending", { expire: 0 });
@@ -108,7 +108,7 @@ export async function takeIntoRegister(data: FormData) {
   );
 }
 export async function undoDecision(data: FormData) {
-  const user = await requireEditor();
+  const user = await requireEditor("balladearkivet");
   const id = String(data.get("id"));
   const result = await safe(() =>
     undo(id, user.email, String(data.get("reason") || "")),
@@ -131,6 +131,8 @@ export async function changeEditor(data: FormData) {
       name: String(data.get("name") || ""),
       domains: data.getAll("domains") as Kind[],
       can_publish: data.get("can_publish") === "on",
+      sites: data.getAll("sites") as EditorialSite[],
+      can_publish_folkedans: data.get("can_publish_folkedans") === "on",
       active: data.get("active") === "on",
     }),
   );
@@ -142,7 +144,7 @@ export async function changeEditor(data: FormData) {
 }
 
 export async function toggleAudio(data: FormData) {
-  const user = await requireEditor();
+  const user = await requireEditor("balladearkivet");
   const { saveAudioSettings } = await import("@/lib/audio");
   const result = await safe(() =>
     saveAudioSettings(
@@ -159,7 +161,7 @@ export async function toggleAudio(data: FormData) {
   );
 }
 export async function updateRecording(data: FormData) {
-  const user = await requireEditor();
+  const user = await requireEditor("balladearkivet");
   const { saveRecording } = await import("@/lib/audio");
   const result = await safe(() =>
     saveRecording(user.email, {

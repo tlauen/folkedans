@@ -9,7 +9,7 @@ export default async function Page({
 }: {
   params: Promise<{ id: string }>;
 }) {
-  const user = await requireEditor();
+  const user = await requireEditor("balladearkivet");
   const { id } = await params;
   const entity = await getEntity(id);
   if (!entity || !mayEdit(user, entity.kind)) notFound();

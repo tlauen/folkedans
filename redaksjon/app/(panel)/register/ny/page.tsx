@@ -8,7 +8,7 @@ export default async function Page({
 }: {
   searchParams: Promise<{ kind?: string }>;
 }) {
-  const user = await requireEditor();
+  const user = await requireEditor("balladearkivet");
   const { kind = "person" } = await searchParams;
   if (!kinds.includes(kind as Kind) || !mayEdit(user, kind as Kind)) notFound();
   return (

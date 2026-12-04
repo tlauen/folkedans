@@ -25,7 +25,7 @@ export default async function Case({
     publisering?: string;
   }>;
 }) {
-  const user = await requireEditor();
+  const user = await requireEditor("balladearkivet");
   await reconcilePublication();
   const { id } = await params,
     q = await searchParams,

@@ -10,7 +10,7 @@ export default async function Audio({
 }: {
   searchParams: Promise<{ q?: string; feil?: string; lagra?: string }>;
 }) {
-  const user = await requireEditor(),
+  const user = await requireEditor("balladearkivet"),
     p = await searchParams,
     settings = await audioSettings(),
     all = await audioRecordings();
@@ -101,8 +101,18 @@ export default async function Audio({
             />
             <p>
               Kjelde: {r.source_name}
-              {r.source_url && <> · <a href={r.source_url}>Originalopptaket</a></>}
-              {r.source_page && <> · <a href={r.source_page}>Kjeldeopplysningar</a></>}
+              {r.source_url && (
+                <>
+                  {" "}
+                  · <a href={r.source_url}>Originalopptaket</a>
+                </>
+              )}
+              {r.source_page && (
+                <>
+                  {" "}
+                  · <a href={r.source_page}>Kjeldeopplysningar</a>
+                </>
+              )}
             </p>
             <RecordingForm record={r} canEdit={edit} />
           </details>

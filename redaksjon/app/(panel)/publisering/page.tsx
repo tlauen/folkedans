@@ -9,7 +9,7 @@ import { PageTitle, ChangeList } from "@/app/components";
 import PublicationRefresh from "@/app/publication-refresh";
 export const dynamic = "force-dynamic";
 export default async function Publish() {
-  const user = await requireEditor();
+  const user = await requireEditor("balladearkivet");
   await reconcilePublication();
   const allowed = (await listChanges("open")).filter(
     (p) => user.role === "admin" || user.domains.includes(p.kind),

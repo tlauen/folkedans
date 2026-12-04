@@ -40,6 +40,12 @@ export type Entity = {
   merged_into: string | null;
   count?: number;
 };
+export const editorialSites = ["folkedans", "balladearkivet"] as const;
+export type EditorialSite = (typeof editorialSites)[number];
+export const editorialSiteNames: Record<EditorialSite, string> = {
+  folkedans: "folkedans.net",
+  balladearkivet: "Balladearkivet",
+};
 export type Editor = {
   id: string;
   email: string;
@@ -47,6 +53,8 @@ export type Editor = {
   role: "admin" | "editor";
   domains: Kind[];
   can_publish: boolean;
+  sites: EditorialSite[];
+  can_publish_folkedans: boolean;
   active: boolean;
 };
 export type Proposal = {
@@ -172,8 +180,32 @@ export function editableDetails(kind: Kind, details: Record<string, string>) {
       .map(([key]) => [key, details[key]]),
   );
 }
+export function mayAccessSite(user: Editor, site: EditorialSite) {
+  return user.active && user.sites.includes(site);
+}
+export function mayManageEditors(user: Editor) {
+  return (
+    user.role === "admin" &&
+    mayAccessSite(user, "folkedans") &&
+    mayAccessSite(user, "balladearkivet")
+  );
+}
+export function mayPublishMelodies(user: Editor) {
+  return (
+    mayAccessSite(user, "folkedans") &&
+    (user.role === "admin" || user.can_publish_folkedans)
+  );
+}
+export function editorStartPage(user: Editor) {
+  if (user.sites.length === 1)
+    return user.sites[0] === "folkedans" ? "/melodiar" : "/framlegg";
+  return "/oversikt";
+}
 export function mayEdit(user: Editor, kind: Kind) {
-  return user.active && (user.role === "admin" || user.domains.includes(kind));
+  return (
+    mayAccessSite(user, "balladearkivet") &&
+    (user.role === "admin" || user.domains.includes(kind))
+  );
 }
 export function mayPublish(user: Editor, kind: Kind) {
   return mayEdit(user, kind) && (user.role === "admin" || user.can_publish);

@@ -7,7 +7,7 @@ function recipeTitle(record: { title: string; url: string }) {
 }
 export const dynamic = "force-dynamic";
 export default async function History() {
-  const user = await requireEditor();
+  const user = await requireEditor("balladearkivet");
   const log = await historyLog(user.domains, user.role === "admin");
   return (
     <>

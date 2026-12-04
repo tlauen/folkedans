@@ -1,4 +1,7 @@
 import { redirect } from "next/navigation";
-export default function Home() {
-  redirect("/framlegg");
+import { requireEditor } from "@/lib/auth";
+import { editorStartPage } from "@/lib/domain";
+export const dynamic = "force-dynamic";
+export default async function Home() {
+  redirect(editorStartPage(await requireEditor()));
 }

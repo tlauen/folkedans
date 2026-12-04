@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 export const metadata: Metadata = {
   title: {
-    default: "Redaksjon - Balladearkivet",
-    template: "%s · Balladearkivet",
+    default: "Redaksjon – folkedans.net og Balladearkivet",
+    template: "%s · Redaksjon",
   },
   robots: { index: false, follow: false },
 };
@@ -29,10 +29,10 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         <header className="site-header">
           <div className="omslag top-line">
             <a className="brand" href="/">
-              Balladearkivet
+              Redaksjon
             </a>
-            <p className="tagline">Redaksjon</p>
-            <a className="button" href="https://folkedans.net/ballade/">
+            <p className="tagline">folkedans.net · Balladearkivet</p>
+            <a className="button" href="https://folkedans.net/">
               ← Tilbake til nettsida
             </a>
           </div>

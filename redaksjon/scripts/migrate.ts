@@ -1,6 +1,7 @@
 import { readFile } from "node:fs/promises";
 import pg from "pg";
 import { seedMelodies } from "../lib/melody-seed.ts";
+import { seedAdministrator } from "../lib/editor-seed.ts";
 import { publicPath, type Kind } from "../lib/domain.ts";
 if (!process.env.DATABASE_URL || !process.env.ADMIN_EMAIL)
   throw Error("DATABASE_URL og ADMIN_EMAIL må vere sette.");
@@ -32,10 +33,7 @@ try {
     `INSERT INTO record_links(record_id,role,entity_id,original_entity_id,raw) SELECT record_id,role,entity_id,entity_id,raw FROM jsonb_to_recordset($1::jsonb) AS x(record_id text,role text,entity_id text,raw text) ON CONFLICT DO NOTHING`,
     [JSON.stringify(seed.links)],
   );
-  await db.query(
-    `INSERT INTO editors(email,name,role,can_publish) VALUES($1,'Administrator','admin',true) ON CONFLICT(email) DO NOTHING`,
-    [email],
-  );
+  await seedAdministrator(db, email);
   for (const name of ["lydopptak.json", "nfm-lydopptak.json"]) {
     const audio = JSON.parse(
       await readFile(new URL("../data/" + name, import.meta.url), "utf8"),

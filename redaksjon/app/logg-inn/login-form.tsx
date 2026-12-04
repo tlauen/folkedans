@@ -24,7 +24,7 @@ export default function LoginForm() {
       } else {
         const r = await auth.signIn.emailOtp({ email, otp });
         if (r.error) throw Error("Koden er ugyldig eller har gått ut.");
-        window.location.assign("/framlegg");
+        window.location.assign("/");
       }
     } catch (e) {
       setError(e instanceof Error ? e.message : "Prøv igjen.");

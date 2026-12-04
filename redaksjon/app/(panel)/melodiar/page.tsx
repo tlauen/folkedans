@@ -1,7 +1,9 @@
 import Link from "next/link";
+import { requireEditor } from "@/lib/auth";
 import { melodyTracks } from "@/lib/melodies";
 import { PageTitle } from "@/app/components";
 export default async function Melodies() {
+  await requireEditor("folkedans");
   const tracks = await melodyTracks();
   return (
     <>

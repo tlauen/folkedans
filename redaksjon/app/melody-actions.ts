@@ -27,7 +27,7 @@ async function refresh(id: string, error?: unknown, preview?: string) {
   redirect("/melodiar/" + encodeURIComponent(id) + "?" + query);
 }
 export async function uploadMusicXml(data: FormData) {
-  const user = await requireEditor(),
+  const user = await requireEditor("folkedans"),
     id = field(data, "id");
   let error: unknown, revision: string | undefined;
   try {
@@ -54,7 +54,7 @@ export async function uploadMusicXml(data: FormData) {
   await refresh(id, error, revision);
 }
 export async function approveMusicXml(data: FormData) {
-  const user = await requireEditor(),
+  const user = await requireEditor("folkedans"),
     id = field(data, "id");
   let error: unknown;
   try {
@@ -72,7 +72,7 @@ export async function approveMusicXml(data: FormData) {
   await refresh(id, error);
 }
 export async function saveMelodyTempo(data: FormData) {
-  const user = await requireEditor(),
+  const user = await requireEditor("folkedans"),
     id = field(data, "id");
   let error: unknown;
   try {
@@ -88,7 +88,7 @@ export async function saveMelodyTempo(data: FormData) {
   await refresh(id, error);
 }
 export async function decideMelodyFeedback(data: FormData) {
-  const user = await requireEditor(),
+  const user = await requireEditor("folkedans"),
     id = field(data, "track_id");
   let error: unknown;
   try {

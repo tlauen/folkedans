@@ -20,7 +20,7 @@ export default async function Cases({
     lagra?: string;
   }>;
 }) {
-  const user = await requireEditor();
+  const user = await requireEditor("balladearkivet");
   const q = await searchParams;
   const kind = q.kind && q.kind in kindNames ? (q.kind as Kind) : undefined;
   const items = (await listChanges(q.status || "open", kind)).filter(
@@ -50,9 +50,7 @@ export default async function Cases({
   return (
     <>
       <PageTitle title="Framlegg til vurdering">
-        <p>
-          Bidrag, endringsframlegg, feilmeldingar og tilbakemeldingar.
-        </p>
+        <p>Bidrag, endringsframlegg, feilmeldingar og tilbakemeldingar.</p>
       </PageTitle>
       <Messages error={q.feil} />
       {q.lagra && (

@@ -16,6 +16,8 @@ const editor: Editor = {
   role: "editor",
   domains: ["source"],
   can_publish: false,
+  sites: ["balladearkivet"],
+  can_publish_folkedans: false,
   active: true,
 };
 const valid = {

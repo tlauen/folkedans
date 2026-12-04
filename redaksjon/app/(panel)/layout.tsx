@@ -1,4 +1,5 @@
 import { requireEditor } from "@/lib/auth";
+import { mayAccessSite, mayManageEditors } from "@/lib/domain";
 export const dynamic = "force-dynamic";
 export default async function Panel({
   children,
@@ -11,17 +12,33 @@ export default async function Panel({
       <aside className="sidebar">
         <p className="eyebrow">REDAKSJON</p>
         <nav aria-label="Redaksjonsmeny">
-          <a href="/framlegg">Framlegg</a>
-          <a href="/register">Register</a>
-          <a href="/publisering">Publisering</a>
-          <a href="/historikk">Historikk</a>
-          <a href="/lydopptak">Lydopptak</a>
-          <a href="/melodiar">Melodiar</a>
-          {user.role === "admin" && <a href="/redaktorar">Redaktørar</a>}
+          {mayAccessSite(user, "folkedans") && (
+            <section aria-labelledby="folkedans-nav">
+              <h2 id="folkedans-nav">folkedans.net</h2>
+              <a href="/melodiar">Melodiar og skandering</a>
+            </section>
+          )}
+          {mayAccessSite(user, "balladearkivet") && (
+            <section aria-labelledby="ballade-nav">
+              <h2 id="ballade-nav">Balladearkivet</h2>
+              <a href="/framlegg">Framlegg</a>
+              <a href="/register">Register</a>
+              <a href="/publisering">Publisering</a>
+              <a href="/historikk">Historikk</a>
+              <a href="/lydopptak">Lydopptak</a>
+            </section>
+          )}
+          <section aria-labelledby="konto-nav">
+            <h2 id="konto-nav">Konto</h2>
+            <a href="/profil">Min profil</a>
+            {mayManageEditors(user) && (
+              <a href="/redaktorar">Redaktørar og tilgangar</a>
+            )}
+          </section>
         </nav>
         <div className="profile">
           <strong>{user.name}</strong>
-          <p>{user.role === "admin" ? "Administrator" : "Fagredaktør"}</p>
+          <p>{user.role === "admin" ? "Administrator" : "Redaktør"}</p>
           <a href="/logg-ut">Logg ut</a>
         </div>
       </aside>

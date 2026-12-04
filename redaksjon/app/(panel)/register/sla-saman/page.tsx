@@ -12,7 +12,7 @@ export default async function Page({
 }: {
   searchParams: Promise<{ ids?: string }>;
 }) {
-  const user = await requireEditor();
+  const user = await requireEditor("balladearkivet");
   const p = await searchParams;
   const ids = [...new Set((p.ids || "").split(",").filter(Boolean))];
   if (

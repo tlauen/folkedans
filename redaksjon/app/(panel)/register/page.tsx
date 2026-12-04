@@ -9,7 +9,7 @@ export default async function Register({
 }: {
   searchParams: Promise<{ q?: string; kind?: string; side?: string }>;
 }) {
-  const user = await requireEditor(),
+  const user = await requireEditor("balladearkivet"),
     q = await searchParams,
     kind =
       q.kind && kinds.includes(q.kind as Kind) ? (q.kind as Kind) : undefined,

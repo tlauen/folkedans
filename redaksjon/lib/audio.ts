@@ -1,6 +1,6 @@
 import { rows, transaction } from "./db.ts";
 import { AppError } from "./store.ts";
-import { mayPublish, type Editor } from "./domain.ts";
+import { mayPublish, mayAccessSite, type Editor } from "./domain.ts";
 import ballads from "../data/lydballadar.json" with { type: "json" };
 export { ballads as audioBallads };
 export type Recording = {
@@ -81,7 +81,11 @@ export async function saveAudioSettings(
         [email],
       )
     ).rows[0];
-    if (!user || user.role !== "admin")
+    if (
+      !user ||
+      user.role !== "admin" ||
+      !mayAccessSite(user, "balladearkivet")
+    )
       throw new AppError(
         "Berre administrator kan slå lydtillegget av og på.",
         403,

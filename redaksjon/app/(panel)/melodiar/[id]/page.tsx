@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { requireEditor } from "@/lib/auth";
-import { mayPublish } from "@/lib/domain";
+import { mayPublishMelodies } from "@/lib/domain";
 import {
   melodyTracks,
   melodyVersions,
@@ -26,7 +26,7 @@ export default async function MelodyPage({
 }) {
   const { id } = await params,
     q = await searchParams,
-    user = await requireEditor();
+    user = await requireEditor("folkedans");
   const track = (await melodyTracks()).find((t) => t.id === id);
   if (!track) notFound();
   const [versions, feedback, scansion] = await Promise.all([
@@ -38,7 +38,7 @@ export default async function MelodyPage({
     (v) => v.id === (q.preview || track.active_revision),
   );
   if (!selected) notFound();
-  const canEdit = mayPublish(user, "source"),
+  const canEdit = mayPublishMelodies(user),
     base = baseTracks.find((t) => t.id === id)!;
   const current = feedback.filter((f) => f.revision === selected.id),
     right = current.filter((f) => f.rating === "right").length,

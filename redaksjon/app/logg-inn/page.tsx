@@ -4,9 +4,12 @@ export const dynamic = "force-dynamic";
 export default function Login() {
   return (
     <main className="public-main narrow">
-      <p className="eyebrow">BALLADEARKIVET · REDAKSJON</p>
+      <p className="eyebrow">FOLKEDANS.NET · BALLADEARKIVET</p>
       <h1>Logg inn i redaksjonen</h1>
-      <p>For inviterte fagredaktørar. Du treng ikkje passord.</p>
+      <p>
+        For inviterte redaktørar. Du får tilgang til redaksjonane du er invitert
+        til. Du treng ikkje passord.
+      </p>
       {configured() ? (
         <LoginForm />
       ) : (

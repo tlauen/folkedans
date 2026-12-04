@@ -1,6 +1,6 @@
 import { createHash, randomUUID } from "node:crypto";
 import { rows, transaction } from "./db.ts";
-import { mayPublish, type Editor } from "./domain.ts";
+import { mayPublishMelodies, type Editor } from "./domain.ts";
 import { AppError } from "./store.ts";
 import { readMusicXml, type MelodyData } from "./musicxml.ts";
 import { melodyFeedbackInput } from "./melody-input.ts";
@@ -90,9 +90,9 @@ async function publishingEditor(db: PoolClient, email: string) {
       [email],
     )
   ).rows[0];
-  if (!user || !mayPublish(user, "source"))
+  if (!user || !mayPublishMelodies(user))
     throw new AppError(
-      "Du treng publiseringsrett for kjelder for å endre melodiar.",
+      "Du treng godkjenningsrett i redaksjonen for folkedans.net for å endre melodiar.",
       403,
     );
   return user;
