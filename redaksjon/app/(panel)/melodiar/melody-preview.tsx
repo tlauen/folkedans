@@ -11,7 +11,7 @@ function loadPlayer() {
   return (playerScript ??= new Promise<void>((resolve, reject) => {
     window.danseMelodiar = { root: new URL("/", location.href), groups: [] };
     const script = document.createElement("script");
-    script.src = "/skript/notespelar.js?v=20261204-2";
+    script.src = "/skript/notespelar.js?v=20261204-3";
     script.onload = () => resolve();
     script.onerror = () => {
       playerScript = undefined;
@@ -28,6 +28,7 @@ export default function MelodyPreview({
   sourceUrl,
   optionalPickupDuration,
   bookSystemStarts,
+  generation,
 }: {
   xml: string;
   title: string;
@@ -36,6 +37,7 @@ export default function MelodyPreview({
   sourceUrl: string;
   optionalPickupDuration: number;
   bookSystemStarts: number[];
+  generation: { date: string; agent: string };
 }) {
   const host = useRef<HTMLDivElement>(null),
     [error, setError] = useState("");
@@ -52,6 +54,7 @@ export default function MelodyPreview({
           tracks: [
             {
               id: "preview",
+              generation,
               preview_xml: xml,
               tempo,
               beat_unit: beatUnit,
@@ -78,6 +81,7 @@ export default function MelodyPreview({
     sourceUrl,
     optionalPickupDuration,
     bookSystemStarts,
+    generation,
   ]);
   return (
     <>

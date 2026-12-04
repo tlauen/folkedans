@@ -145,3 +145,12 @@ Tempoa i denne utvidinga er forslag til avspeling, ikkje metronomtal frå
 boka. Visuell kontroll og tekniske testar er ikkje ei musikalsk godkjenning.
 Skandering for dei seinare versa er ikkje lagd inn i denne utvidinga.
 Påbyrja arbeid med dei neste songane ligg separat i `utkast/neste-songar/`.
+
+## KI-opphav
+
+`generation` på kvar grunnavskrift inneheld opphavleg genereringsdato og agent.
+Dei første 24 avskriftene blei lagde inn 1. desember 2026, og dei fem seinare
+songane 2. desember 2026. Skanderingsavskriftene blei laga 2. desember 2026.
+Øktene dokumenterer Codex med modellen `gpt-6.1-sol`. Datoane kjem frå
+arbeidsloggane, ikkje frå seinare innsjekking eller gjenbygging. Metadata blir
+bevarte ved gjenbygging. Opplasta rettingar har eiga kreditering med dato og namn.

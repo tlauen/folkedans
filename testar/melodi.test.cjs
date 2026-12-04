@@ -42,6 +42,7 @@ test('Falkvord koplar boknotar, MusicXML og markør til same avspelingsposisjon'
   assert.equal(control('scores').querySelector('a'),null);
   assert.equal(w.document.querySelectorAll('a[href*="nb.no/items/"]').length,1);
   assert.equal(control('page').hidden,true);
+  assert.equal(control('generation').textContent,'Notane er KI-genererte 1. desember 2026 av Codex (gpt-6.1-sol), basert på den oppgjevne bokkjelda.');
   assert.match(control('musicxml').href,/falkvord-lommannsson\.musicxml\?v=/);
   for(const [beat,phrase] of [[.5,'Det var Torstein'],[3.5,'Davidsson, han'],[30.5,'jomfru.']]){
     control('seek').value=beat;control('seek').dispatchEvent(new w.Event('input'));
@@ -96,7 +97,7 @@ test('Notekreditering følgjer spelt versjon og blir tømd ved fallback',async()
   const group=w.DANSEMELODIAR[0],player=w.danseMelodiPlayer.mount(w.document.querySelector('#player'),group);
   await player.load(group.tracks[0].id);
   const credit=w.document.querySelector('[data-note="score-update"]');
-  assert.match(w.document.querySelector('.note-credit').textContent,/KI-genererte basert på den oppgjevne bokkjelda/);
+  assert.match(w.document.querySelector('.note-credit').textContent,/KI-genererte .*basert på den oppgjevne bokkjelda/);
   assert.equal(credit.textContent,'Notane blei oppdaterte 4. desember 2026 av Test <redaktør>.');
   assert.equal(credit.children.length,0,'Names are text, never HTML');
   assert.equal(credit.hidden,false);

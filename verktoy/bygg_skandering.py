@@ -308,8 +308,8 @@ def public_document(source):
     html = html[:start] + '''  <link rel="stylesheet" href="/stilar/skandering.css?v=20261202-14">
   <script>window.danseMelodiar={root:new URL('/',location.href),groups:[]};</script>
   <script src="/skript/notar.js?v=20261202-14" defer></script>
-  <script src="/skript/notespelar.js?v=20261204-2" defer></script>
-  <script src="/skript/skandering.js?v=20261203-18" defer></script>''' + html[stop:]
+  <script src="/skript/notespelar.js?v=20261204-3" defer></script>
+  <script src="/skript/skandering.js?v=20261204-3" defer></script>''' + html[stop:]
     return '\n'.join(line.rstrip() for line in html.replace('<body>', '<body class="scan-song-page">').split('\n'))
 
 
@@ -350,7 +350,7 @@ def build_public(root=ROOT):
         for track_id, track, xml in tracks:
             digest = hashlib.sha256(xml.encode()).hexdigest()
             (target/f'{track_id}.musicxml').write_text(xml)
-            references.append(dict(id=track_id, variant=track.get('variant',''), tempo=track['tempo'], beat_unit=track['beat_unit'],
+            references.append(dict(generation=source['generation'], id=track_id, variant=track.get('variant',''), tempo=track['tempo'], beat_unit=track['beat_unit'],
                 preview_xml=xml,revision='scan-'+digest,content_hash=digest,
                 optional_pickup_duration=sum(n[1] for n in track.get('optional_pickup',[])),
                 musicxml=f'melodi/{slug}/heile-songen/{track_id}.musicxml', book_system_starts=book_breaks(track),

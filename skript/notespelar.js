@@ -129,7 +129,7 @@
             <p data-note="feedback-status" role="status"></p>
           </form>
         </details>
-        <p class="note-credit">Notane er KI-genererte basert på den oppgjevne bokkjelda. <span data-note="score-update" hidden></span></p>
+        <p class="note-credit"><span data-note="generation">Notane er KI-genererte basert på den oppgjevne bokkjelda.</span> <span data-note="score-update" hidden></span></p>
         <p class="note-credit">Piano: <a href="https://github.com/Tonejs/audio/tree/master/salamander" target="_blank" rel="noopener">Salamander Grand Piano</a> av Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>.</p>`;
       this.controls = Object.fromEntries(
         [...element.querySelectorAll("[data-note]")].map((node) => [
@@ -230,6 +230,15 @@
       c["feedback-position"].textContent = "";
       c["send-feedback"].disabled = true;
       const track = this.group.tracks.find((t) => t.id === id);
+      const generation = track.generation;
+      c.generation.textContent = "Notane er KI-genererte basert på den oppgjevne bokkjelda.";
+      if (generation?.agent && /^\d{4}-\d{2}-\d{2}$/.test(generation.date) &&
+          Number.isFinite(Date.parse(generation.date))) {
+        const date = new Intl.DateTimeFormat("nn-NO", {
+          day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Oslo",
+        }).format(new Date(`${generation.date}T12:00:00Z`));
+        c.generation.textContent = `Notane er KI-genererte ${date} av ${generation.agent}, basert på den oppgjevne bokkjelda.`;
+      }
       c.book.href = track.source_url;
       c.comment.textContent = track.comment || "";
       c.phrase.hidden = true;

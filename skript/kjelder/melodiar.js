@@ -11,6 +11,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "falkvord-lommannsson",
         "tempo": 80,
         "beat_unit": 1.5,
@@ -47,6 +51,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "villemann-og-magnill",
         "tempo": 100,
         "beat_unit": 1,
@@ -83,6 +91,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "horpa-tone-1",
         "tempo": 100,
         "beat_unit": 1,
@@ -105,6 +117,10 @@ window.DANSEMELODIAR = [
         "comment": ""
       },
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "horpa-tone-2",
         "tempo": 100,
         "beat_unit": 1,
@@ -141,6 +157,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "liti-kjersti",
         "tempo": 100,
         "beat_unit": 1,
@@ -176,6 +196,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "tre-sma-moyar",
         "tempo": 100,
         "beat_unit": 1,
@@ -210,6 +234,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "herre-per-i-rikje",
         "tempo": 80,
         "beat_unit": 1.5,
@@ -245,6 +273,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "inga-litimor",
         "tempo": 100,
         "beat_unit": 1,
@@ -280,6 +312,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "dvergemoy",
         "tempo": 100,
         "beat_unit": 3,
@@ -320,6 +356,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "nordlandsvise",
         "tempo": 100,
         "beat_unit": 1,
@@ -356,6 +396,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "krakevisa-i",
         "tempo": 80,
         "beat_unit": 1.5,
@@ -379,6 +423,10 @@ window.DANSEMELODIAR = [
         "comment": ""
       },
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "krakevisa-ii",
         "tempo": 80,
         "beat_unit": 1.5,
@@ -415,6 +463,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "per-spelmann-i",
         "tempo": 80,
         "beat_unit": 1.5,
@@ -439,6 +491,10 @@ window.DANSEMELODIAR = [
         "comment": ""
       },
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "per-spelmann-ii",
         "tempo": 80,
         "beat_unit": 1.5,
@@ -477,6 +533,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "lavgrisen",
         "tempo": 100,
         "beat_unit": 1,
@@ -511,6 +571,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "katta-rodd",
         "tempo": 100,
         "beat_unit": 1,
@@ -546,6 +610,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "bind-deg-ein-blomekrans",
         "tempo": 100,
         "beat_unit": 1,
@@ -582,6 +650,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "ormen-lange-i",
         "tempo": 80,
         "beat_unit": 1.5,
@@ -605,6 +677,10 @@ window.DANSEMELODIAR = [
         "comment": ""
       },
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "ormen-lange-ii",
         "tempo": 80,
         "beat_unit": 1.5,
@@ -641,6 +717,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "gamle-grendi",
         "tempo": 100,
         "beat_unit": 1,
@@ -677,6 +757,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "ung-aslaug",
         "tempo": 100,
         "beat_unit": 1,
@@ -712,6 +796,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "varde",
         "tempo": 100,
         "beat_unit": 1,
@@ -751,6 +839,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "lerka",
         "tempo": 100,
         "beat_unit": 1,
@@ -786,6 +878,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-01",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "forste-tur",
         "tempo": 100,
         "beat_unit": 1,
@@ -822,6 +918,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-02",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "jomfruva-ingebjor",
         "tempo": 80,
         "beat_unit": 3,
@@ -857,6 +957,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-02",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "heimo-og-nykkjen",
         "tempo": 80,
         "beat_unit": 1.5,
@@ -891,6 +995,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-02",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "gudmund-og-signeliti",
         "tempo": 100,
         "beat_unit": 1,
@@ -926,6 +1034,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-02",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "olav-liljekrans",
         "tempo": 100,
         "beat_unit": 1,
@@ -960,6 +1072,10 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
+        "generation": {
+          "date": "2026-12-02",
+          "agent": "Codex (gpt-6.1-sol)"
+        },
         "id": "margjit-hjukse",
         "tempo": 100,
         "beat_unit": 1,

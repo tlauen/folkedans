@@ -282,9 +282,9 @@ def document(title, content, depth):
   <title>{escape(title)} – folkedans.net</title>
   <link rel="stylesheet" href="{prefix}stilar/hovud.css?v=20261130-uu1">
   <link rel="stylesheet" href="{prefix}stilar/notespelar.css?v=20261204-1">
-  <script src="{prefix}skript/kjelder/melodiar.js?v=20261203-19" defer></script>
+  <script src="{prefix}skript/kjelder/melodiar.js?v=20261204-3" defer></script>
   <script src="{prefix}skript/melodi-register.js?v=1" defer></script>
-  <script src="{prefix}skript/notespelar.js?v=20261204-2" defer></script>
+  <script src="{prefix}skript/notespelar.js?v=20261204-3" defer></script>
 </head>
 <body>
   <!-- felles-topp:start -->
@@ -335,7 +335,7 @@ def build(root=ROOT):
             content_hash = hashlib.sha256(xml.encode()).hexdigest()
             revision = 'base-' + content_hash
             (data_dir / f"{track['id']}.musicxml").write_text(xml)
-            editorial_tracks.append(dict(id=track['id'], title=track['title'], variant=track.get('variant', ''),
+            editorial_tracks.append(dict(generation=track['generation'], id=track['id'], title=track['title'], variant=track.get('variant', ''),
                 group_id=group['id'], tempo=track['tempo'], beat_unit=track['beat_unit'],
                 optional_pickup_duration=pickup_duration, book_system_starts=book_system_starts,
                 revision=revision, content_hash=content_hash, xml=xml,
@@ -346,7 +346,7 @@ def build(root=ROOT):
             comment = ''
             if track.get('play_order'):
                 comment += (' ' if comment else '') + 'Repetisjonane i notane er med.'
-            item['tracks'].append(dict(id=track['id'], tempo=track['tempo'], beat_unit=track['beat_unit'], revision=revision, content_hash=content_hash, variant=track.get('variant', ''), file=filename,
+            item['tracks'].append(dict(generation=track['generation'], id=track['id'], tempo=track['tempo'], beat_unit=track['beat_unit'], revision=revision, content_hash=content_hash, variant=track.get('variant', ''), file=filename,
                 optional_pickup_duration=pickup_duration, book_system_starts=book_system_starts,
                 score_images=track.get('score_images', []), musicxml=f"melodi/data/{track['id']}.musicxml",
                 source_pages=pages, source_url=f"https://www.nb.no/items/{source['book']['nb_id']}?page={pages[0]}", comment=comment))

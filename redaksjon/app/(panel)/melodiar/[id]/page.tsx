@@ -103,6 +103,7 @@ export default async function MelodyPage({
           tempo={track.tempo}
           beatUnit={track.beat_unit}
           sourceUrl={base.source_url}
+          generation={base.generation}
           optionalPickupDuration={base.optional_pickup_duration}
           bookSystemStarts={
             selected.content_hash === base.content_hash

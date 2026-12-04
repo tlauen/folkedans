@@ -2,7 +2,7 @@
 (async () => {
   const status = document.getElementById('scan-status');
   try {
-    const response = await fetch(new URL('vers.json?v=20261203-18', location.href));
+    const response = await fetch(new URL('vers.json?v=20261204-3', location.href));
     if (!response.ok) throw Error('Songen kunne ikkje hentast.');
     const data = await response.json();
     // Rhythm and pitches come from the checked scansion; playback settings are editorial.

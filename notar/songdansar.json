@@ -555,7 +555,11 @@
       "book_system_starts": [
         4,
         8
-      ]
+      ],
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "villemann-og-magnill",
@@ -855,7 +859,11 @@
           "ne."
         ]
       ],
-      "key_fifths": 0
+      "key_fifths": 0,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "horpa-tone-1",
@@ -1177,7 +1185,11 @@
           null
         ]
       ],
-      "key_fifths": -2
+      "key_fifths": -2,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "horpa-tone-2",
@@ -1489,7 +1501,11 @@
           null
         ]
       ],
-      "key_fifths": -2
+      "key_fifths": -2,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "liti-kjersti",
@@ -1883,7 +1899,11 @@
           "det."
         ]
       ],
-      "key_fifths": 1
+      "key_fifths": 1,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "tre-sma-moyar",
@@ -2137,7 +2157,11 @@
           "å."
         ]
       ],
-      "key_fifths": -1
+      "key_fifths": -1,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "herre-per-i-rikje",
@@ -2538,7 +2562,11 @@
           "meg."
         ]
       ],
-      "key_fifths": 0
+      "key_fifths": 0,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "inga-litimor",
@@ -2897,7 +2925,11 @@
           "na."
         ]
       ],
-      "key_fifths": -1
+      "key_fifths": -1,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "dvergemoy",
@@ -3357,7 +3389,11 @@
           "e."
         ]
       ],
-      "key_fifths": -3
+      "key_fifths": -3,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "nordlandsvise",
@@ -3788,7 +3824,11 @@
           null
         ]
       ],
-      "key_fifths": 1
+      "key_fifths": 1,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "krakevisa-i",
@@ -4071,7 +4111,11 @@
           "ra."
         ]
       ],
-      "key_fifths": -1
+      "key_fifths": -1,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "krakevisa-ii",
@@ -4423,7 +4467,11 @@
           null
         ]
       ],
-      "key_fifths": -1
+      "key_fifths": -1,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "per-spelmann-i",
@@ -4808,7 +4856,11 @@
           "mi!"
         ]
       ],
-      "key_fifths": 0
+      "key_fifths": 0,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "per-spelmann-ii",
@@ -5341,7 +5393,11 @@
           "mi!"
         ]
       ],
-      "key_fifths": 0
+      "key_fifths": 0,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "lavgrisen",
@@ -5592,7 +5648,11 @@
           null
         ]
       ],
-      "key_fifths": 2
+      "key_fifths": 2,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "katta-rodd",
@@ -5897,7 +5957,11 @@
           "te."
         ]
       ],
-      "key_fifths": 1
+      "key_fifths": 1,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "bind-deg-ein-blomekrans",
@@ -6274,7 +6338,11 @@
           "times": 2
         }
       ],
-      "key_fifths": -1
+      "key_fifths": -1,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "ormen-lange-i",
@@ -6641,7 +6709,11 @@
           "ting."
         ]
       ],
-      "key_fifths": -1
+      "key_fifths": -1,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "gamle-grendi",
@@ -7122,7 +7194,11 @@
           null
         ]
       ],
-      "key_fifths": -1
+      "key_fifths": -1,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "ung-aslaug",
@@ -7556,7 +7632,11 @@
           "ord."
         ]
       ],
-      "key_fifths": 0
+      "key_fifths": 0,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "lerka",
@@ -7953,7 +8033,11 @@
           null
         ]
       ],
-      "key_fifths": 3
+      "key_fifths": 3,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "varde",
@@ -8837,7 +8921,11 @@
           null
         ]
       ],
-      "key_fifths": 3
+      "key_fifths": 3,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "ormen-lange-ii",
@@ -9285,7 +9373,11 @@
           null
         ]
       ],
-      "key_fifths": 2
+      "key_fifths": 2,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "forste-tur",
@@ -9850,7 +9942,11 @@
           "frå."
         ]
       ],
-      "key_fifths": 0
+      "key_fifths": 0,
+      "generation": {
+        "date": "2026-12-01",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "jomfruva-ingebjor",
@@ -10255,7 +10351,11 @@
             4
           ]
         }
-      ]
+      ],
+      "generation": {
+        "date": "2026-12-02",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "heimo-og-nykkjen",
@@ -10504,7 +10604,11 @@
           "E4",
           0.5
         ]
-      ]
+      ],
+      "generation": {
+        "date": "2026-12-02",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "gudmund-og-signeliti",
@@ -10807,7 +10911,11 @@
       ],
       "score_images": [
         "melodi/notar/gudmund-og-signeliti.jpg"
-      ]
+      ],
+      "generation": {
+        "date": "2026-12-02",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "olav-liljekrans",
@@ -11044,7 +11152,11 @@
           ],
           "text": "noko seinare"
         }
-      ]
+      ],
+      "generation": {
+        "date": "2026-12-02",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     },
     {
       "id": "margjit-hjukse",
@@ -11342,7 +11454,11 @@
           ],
           "text": "noko seinare"
         }
-      ]
+      ],
+      "generation": {
+        "date": "2026-12-02",
+        "agent": "Codex (gpt-6.1-sol)"
+      }
     }
   ]
 }

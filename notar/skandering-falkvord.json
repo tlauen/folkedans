@@ -2177,5 +2177,9 @@
   "source_image_size": [
     2560,
     3816
-  ]
+  ],
+  "generation": {
+    "date": "2026-12-02",
+    "agent": "Codex (gpt-6.1-sol)"
+  }
 }

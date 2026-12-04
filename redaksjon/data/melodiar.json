@@ -1,5 +1,9 @@
 [
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "falkvord-lommannsson",
     "title": "Falkvord Lommannsson",
     "variant": "",
@@ -17,6 +21,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=120"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "villemann-og-magnill",
     "title": "Villemann og Magnill",
     "variant": "",
@@ -34,6 +42,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=77"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "horpa-tone-1",
     "title": "Horpa",
     "variant": "Tone I",
@@ -50,6 +62,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=82"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "horpa-tone-2",
     "title": "Horpa",
     "variant": "Tone II",
@@ -67,6 +83,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=82"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "liti-kjersti",
     "title": "Liti Kjersti",
     "variant": "",
@@ -84,6 +104,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=104"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "tre-sma-moyar",
     "title": "Tre små møyar",
     "variant": "",
@@ -100,6 +124,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=116"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "herre-per-i-rikje",
     "title": "Herre Per i Rikje",
     "variant": "",
@@ -117,6 +145,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=131"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "inga-litimor",
     "title": "Inga Litimor",
     "variant": "",
@@ -134,6 +166,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=150"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "dvergemoy",
     "title": "Dvergemøy",
     "variant": "",
@@ -153,6 +189,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=168"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "nordlandsvise",
     "title": "Nordlandsvise",
     "variant": "",
@@ -171,6 +211,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=183"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "krakevisa-i",
     "title": "Kråkevisa",
     "variant": "Dansemåte I",
@@ -188,6 +232,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=196"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "krakevisa-ii",
     "title": "Kråkevisa",
     "variant": "Dansemåte II",
@@ -205,6 +253,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=196"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "per-spelmann-i",
     "title": "Per Spelmann",
     "variant": "Dansemåte I",
@@ -223,6 +275,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=200"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "per-spelmann-ii",
     "title": "Per Spelmann",
     "variant": "Dansemåte II",
@@ -242,6 +298,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=200"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "lavgrisen",
     "title": "Låvgrisen",
     "variant": "",
@@ -258,6 +318,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=206"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "katta-rodd",
     "title": "Katta Rodd",
     "variant": "",
@@ -275,6 +339,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=256"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "bind-deg-ein-blomekrans",
     "title": "Bind deg ein blomekrans",
     "variant": "",
@@ -293,6 +361,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=266"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "ormen-lange-i",
     "title": "Ormen Lange",
     "variant": "Tone I",
@@ -310,6 +382,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=282"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "ormen-lange-ii",
     "title": "Ormen Lange",
     "variant": "Tone II",
@@ -328,6 +404,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=282"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "gamle-grendi",
     "title": "Gamle grendi",
     "variant": "",
@@ -346,6 +426,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=292"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "ung-aslaug",
     "title": "Ung Åslaug",
     "variant": "",
@@ -363,6 +447,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=304"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "varde",
     "title": "Varde",
     "variant": "",
@@ -384,6 +472,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=320"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "lerka",
     "title": "Lerka",
     "variant": "",
@@ -401,6 +493,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=318"
   },
   {
+    "generation": {
+      "date": "2026-12-01",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "forste-tur",
     "title": "Første tur",
     "variant": "",
@@ -419,6 +515,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=347"
   },
   {
+    "generation": {
+      "date": "2026-12-02",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "jomfruva-ingebjor",
     "title": "Jomfruva Ingebjør",
     "variant": "",
@@ -436,6 +536,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=72"
   },
   {
+    "generation": {
+      "date": "2026-12-02",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "heimo-og-nykkjen",
     "title": "Heimo og nykkjen",
     "variant": "",
@@ -452,6 +556,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=88"
   },
   {
+    "generation": {
+      "date": "2026-12-02",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "gudmund-og-signeliti",
     "title": "Gudmund og Signeliti",
     "variant": "",
@@ -469,6 +577,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=92"
   },
   {
+    "generation": {
+      "date": "2026-12-02",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "olav-liljekrans",
     "title": "Olav Liljekrans",
     "variant": "",
@@ -485,6 +597,10 @@
     "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=96"
   },
   {
+    "generation": {
+      "date": "2026-12-02",
+      "agent": "Codex (gpt-6.1-sol)"
+    },
     "id": "margjit-hjukse",
     "title": "Margjit Hjukse",
     "variant": "",
