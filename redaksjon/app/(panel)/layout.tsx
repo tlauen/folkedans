@@ -18,6 +18,7 @@ export default async function Panel({
               <a href="/folkedans/framlegg">Framlegg</a>
               <a href="/melodiar">Melodiar og skandering</a>
               <a href="/folkedans/historikk">Historikk</a>
+              <a href="/folkedans/standardprompt">Standardprompt for MusicXML</a>
             </section>
           )}
           {mayAccessSite(user, "balladearkivet") && (

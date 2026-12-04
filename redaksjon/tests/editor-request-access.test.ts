@@ -143,6 +143,7 @@ test("Direkte sider og serverhandlingar les eller endrar aldri den andre redaksj
         "melodiar/[id]/page",
         "folkedans/framlegg/page",
         "folkedans/historikk/page",
+        "folkedans/standardprompt/page",
       ],
     ],
   ] as const) {
@@ -168,6 +169,8 @@ test("Direkte sider og serverhandlingar les eller endrar aldri den andre redaksj
       "@/app/components": {},
       "@/app/actions": {},
       "@/app/melody-actions": {},
+      "@/lib/musicxml-prompt": {},
+      "./prompt": {},
     };
     for (const lib of ["store", "publication", "audio", "melodies"])
       deps["@/lib/" + lib] = privateData;
