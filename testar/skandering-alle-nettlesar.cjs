@@ -56,6 +56,7 @@ const assert=require('node:assert/strict');
     await page.locator('[data-note=seek]').evaluate((e,b)=>{e.value=b;e.dispatchEvent(new Event('input'));},t.start+.1);
     const active=verse.track_id.endsWith('2')?'.scan-secondary-score':'.note-score';
     assert.ok(await page.locator(`${active} [data-current-note]`).count()>0,`marker tune ${verse.track_id}`);
+    assert.ok(await page.locator(`${active} .note-position-marker`).isVisible(), `tydeleg markør ${verse.track_id}`);
    }
   }
   assert.equal(await page.locator('[data-note=pickup]').inputValue(),'silence');

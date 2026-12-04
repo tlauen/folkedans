@@ -26,6 +26,8 @@ const timeout=setTimeout(()=>{console.error('Nettlesartesten tok for lang tid');
   for(const m of parsed.song.measures){
    score.paint(m.start+.2);
    const highlighted=host.querySelector('[data-current-note]');
+   const marker=host.querySelector('.note-position-marker'), box=marker.getBoundingClientRect(), note=highlighted.getBoundingClientRect();
+   if(marker.hidden || box.width<24 || box.height<48 || box.left>note.left || box.right<note.right)throw Error('Markøren omkransar ikkje gjeldande note');
    positions.push({source:m.source_measure,beat:Number(host.dataset.beat),expected:m.start,highlighted:!!highlighted,y:highlighted?.getBoundingClientRect().y});
   }
   return {positions,changes:parsed.song.tempo_changes,systems:host.querySelectorAll('svg').length};

@@ -85,6 +85,35 @@ async function createScore(
   osmd.EngravingRules.MinimumDistanceBetweenSystems = 2;
   osmd.EngravingRules.MinSkyBottomDistBetweenSystems = 1;
   let highlighted: any[] = [];
+  const marker = document.createElement("div");
+  marker.className = "note-position-marker";
+  marker.setAttribute("aria-hidden", "true");
+  marker.hidden = true;
+  // Inline styling also covers score views outside the main player stylesheet.
+  Object.assign(marker.style, {
+    position: "absolute", pointerEvents: "none", boxSizing: "border-box",
+    background: "rgb(0 95 204 / 12%)", border: "2px solid #005fcc",
+    borderLeftWidth: "4px", borderRadius: "4px", zIndex: "2",
+    boxShadow: "0 0 0 2px rgb(255 255 255 / 85%)",
+  });
+  element.style.position = "relative";
+  function placeMarker() {
+    const bounds = highlighted.map(note => note.getSVGGElement()?.getBoundingClientRect())
+      .filter(rect => rect && rect.width > 0 && rect.height > 0);
+    marker.hidden = !bounds.length;
+    if (!bounds.length) return;
+    const host = element.getBoundingClientRect();
+    const left = Math.min(...bounds.map(rect => rect.left));
+    const right = Math.max(...bounds.map(rect => rect.right));
+    const top = Math.min(...bounds.map(rect => rect.top));
+    const bottom = Math.max(...bounds.map(rect => rect.bottom));
+    Object.assign(marker.style, {
+      left: `${Math.max(0, left - host.left - 6)}px`,
+      top: `${Math.max(0, top - host.top - 8)}px`,
+      width: `${Math.max(24, right - left + 12)}px`,
+      height: `${Math.max(48, bottom - top + 16)}px`,
+    });
+  }
   const coloring = {
     applyToBeams: false,
     applyToFlag: true,
@@ -102,6 +131,7 @@ async function createScore(
       note.getSVGGElement()?.removeAttribute("data-current-note");
     }
     highlighted = [];
+    marker.hidden = true;
   }
   let destroyed = false,
     currentIndex = -1,
@@ -113,6 +143,7 @@ async function createScore(
     if (destroyed || element.clientWidth < 100) return;
     clearHighlight();
     osmd.render();
+    element.append(marker);
     // OSMD still skips alternate endings when CursorIgnoreRepetitions is set.
     // Temporarily remove iterator instructions after engraving, keeping the
     // printed repeat signs and brackets intact for the next render.
@@ -159,9 +190,10 @@ async function createScore(
     clearHighlight();
     highlighted = printedNotes[index];
     for (const note of highlighted) {
-      note.setColor("#a72717", coloring);
+      note.setColor("#005fcc", coloring);
       note.getSVGGElement()?.setAttribute("data-current-note", "true");
     }
+    placeMarker();
   }
 
   render();

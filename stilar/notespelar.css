@@ -185,7 +185,7 @@ table.dataTable .brigde-kolonne {
   position: relative;
 }
 .note-notation [data-current-note] .vf-notehead {
-  filter: drop-shadow(0 0 2px rgb(167 39 23 / 45%));
+  filter: drop-shadow(0 0 2px rgb(0 95 204 / 45%));
 }
 .note-score-status {
   font-size: 0.875rem;
