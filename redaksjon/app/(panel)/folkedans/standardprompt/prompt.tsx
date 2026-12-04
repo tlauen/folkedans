@@ -1,6 +1,16 @@
 "use client";
 import { useRef, useState } from "react";
-export default function Prompt({ text }: { text: string }) {
+export default function Prompt({
+  text,
+  id,
+  label,
+  buttonLabel,
+}: {
+  text: string;
+  id: string;
+  label: string;
+  buttonLabel: string;
+}) {
   const input = useRef<HTMLTextAreaElement>(null);
   const [message, setMessage] = useState("");
   async function copy() {
@@ -17,13 +27,13 @@ export default function Prompt({ text }: { text: string }) {
     <div className="editor-form">
       <div>
         <button type="button" onClick={copy}>
-          Kopier standardprompten
+          {buttonLabel}
         </button>
       </div>
       <p role="status">{message}</p>
-      <label htmlFor="musicxml-standardprompt">Standardprompt</label>
+      <label htmlFor={id}>{label}</label>
       <textarea
-        id="musicxml-standardprompt"
+        id={id}
         ref={input}
         readOnly
         rows={32}
