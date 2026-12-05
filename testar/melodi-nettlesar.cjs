@@ -149,7 +149,7 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
           await dialog.locator('[data-note=status]').filter({hasText:'Spelar melodien.'}).waitFor();
           const fast=await page.evaluate(n=>window.noteSources.slice(n,n+2).map(s=>s.startDelay),beforeFast);
           assert.ok(Math.abs(fast[1]-fast[0]-.25)<.04,'At 160 song beats/min the first half note lasts 0.25 seconds.');
-          assert.equal(await dialog.locator('[data-note=tempo-value]').textContent(),'160');
+          assert.equal(await dialog.locator('[data-note=tempo-value]').inputValue(),'160');
         }
         await dialog.getByRole('button',{name:'Stopp',exact:true}).click();
         assert.equal(await dialog.locator('[data-note=seek]').inputValue(),'0');versions++;
@@ -236,7 +236,7 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
     const paused=await dialog.locator('[data-note=seek]').inputValue();await page.waitForTimeout(100);
     assert.equal(await dialog.locator('[data-note=seek]').inputValue(),paused);
     await dialog.locator('[data-note=tempo]').evaluate(n=>{n.value='100';n.dispatchEvent(new Event('input'));});
-    assert.equal(await dialog.locator('[data-note=tempo-value]').textContent(),'100');
+    assert.equal(await dialog.locator('[data-note=tempo-value]').inputValue(),'100');
     await dialog.locator('[data-note=seek]').evaluate(n=>{n.value=Number(n.max)-.125;n.dispatchEvent(new Event('input'));});
     await dialog.getByRole('button',{name:'Hald fram',exact:true}).click();
     await dialog.locator('[data-note=status]').filter({hasText:'Melodien er ferdig.'}).waitFor();

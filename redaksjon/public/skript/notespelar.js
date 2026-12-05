@@ -86,10 +86,11 @@
             <button type="button" class="note-play" data-note="play" disabled>Spel melodi</button>
             <button type="button" data-note="stop" disabled>Stopp</button>
           </div>
-          <label>Tempo <output data-note="tempo-value">80</output> slag/min
-            <input type="range" data-note="tempo" min="40" max="160" step="1" value="80">
+          <div class="note-tempo">
+            <label>Tempo <input type="number" data-note="tempo-value" min="40" max="160" step="1" value="80"> slag/min</label>
+            <input type="range" data-note="tempo" aria-label="Tempo i slag per minutt" min="40" max="160" step="1" value="80">
             <small data-note="tempo-unit"></small>
-          </label>
+          </div>
           <label class="note-pickup" data-note="pickup-label" hidden>Valfri opptakt
             <select data-note="pickup" disabled><option value="note">Spel note</option><option value="silence" selected>Stille opptakt</option></select>
           </label>
@@ -161,6 +162,14 @@
         c["tempo-value"].value = this.tempo;
         if (this.playing) this.schedule();
         this.paint();
+      });
+      c["tempo-value"].addEventListener("input", () => {
+        if (!c["tempo-value"].value || !c["tempo-value"].checkValidity()) return;
+        c.tempo.value = c["tempo-value"].value;
+        c.tempo.dispatchEvent(new Event("input"));
+      });
+      c["tempo-value"].addEventListener("change", () => {
+        c["tempo-value"].value = this.tempo;
       });
       c.seek.addEventListener("input", () => {
         this.position = Number(c.seek.value);

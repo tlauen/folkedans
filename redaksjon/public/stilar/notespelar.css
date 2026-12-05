@@ -81,6 +81,7 @@
   flex-wrap: wrap;
   margin: 1.5rem 0 1rem;
 }
+.note-controls > .note-tempo,
 .note-controls > label:not(.note-repeat) {
   flex: 1;
   min-width: 180px;
@@ -146,6 +147,7 @@
   .note-dialog-top {
     gap: 0.5rem;
   }
+  .note-controls > .note-tempo,
   .note-controls > label:not(.note-repeat) {
     flex-basis: 100%;
   }
@@ -346,3 +348,10 @@ table.dataTable .brigde-kolonne {
 }
 
 .note-player .note-instrument { width: 200px; max-width: 100%; }
+
+.note-player .note-tempo input[type="number"] {
+  width: 5rem;
+  min-height: 44px;
+  padding: 0.25rem;
+  font: inherit;
+}
