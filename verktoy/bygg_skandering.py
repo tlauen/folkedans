@@ -308,8 +308,8 @@ def public_document(source):
     html = html[:start] + '''  <link rel="stylesheet" href="/stilar/skandering.css?v=20261202-14">
   <script>window.danseMelodiar={root:new URL('/',location.href),groups:[]};</script>
   <script src="/skript/notar.js?v=20261204-22" defer></script>
-  <script src="/skript/notespelar.js?v=20261204-10" defer></script>
-  <script src="/skript/skandering.js?v=20261204-5" defer></script>''' + html[stop:]
+  <script src="/skript/notespelar.js?v=20261205-1" defer></script>
+  <script src="/skript/skandering.js?v=20261205-1" defer></script>''' + html[stop:]
     return '\n'.join(line.rstrip() for line in html.replace('<body>', '<body class="scan-song-page">').split('\n'))
 
 
@@ -383,6 +383,8 @@ def build_public(root=ROOT):
     registry_path.write_text(json.dumps(registry,ensure_ascii=False,indent=2)+'\n')
     shutil.copyfile(Path(__file__).with_name('skandering')/'karaoke.js',root/'skript/skandering.js')
     shutil.copyfile(Path(__file__).with_name('skandering')/'karaoke.css',root/'stilar/skandering.css')
+    from bygg_songdansskandering_offentleg import build
+    build(root)
     print('Bygde heile songen med skandering for Falkvord, Villemann og Horpa.')
 
 

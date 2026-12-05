@@ -1,0 +1,429 @@
+{
+  "track_ids": [
+    "liten-lavrans",
+    "haugebonden",
+    "haugebonden-stordans",
+    "agnusdei",
+    "knut-liten-og-sylvelin-i",
+    "knut-liten-og-sylvelin-ii",
+    "terningspelet",
+    "bendik-og-arolilja",
+    "stigelin",
+    "heming-og-harald-kongjen",
+    "roland-og-magnus-kongjen",
+    "iddane-hermund",
+    "alle-mann-hadde-fota",
+    "jenta-so-vildo-gifto-se",
+    "mass-og-lasse",
+    "fanteguten",
+    "mannen-og-konen",
+    "franarormen-og-islandsgalten",
+    "asmund-fraegdegjeva",
+    "aksel-tarn-visa",
+    "tostein-med-staven",
+    "e-gjekk-me-opp-te-saeterli",
+    "eg-gjaette-tulla",
+    "havard-hedde",
+    "siri-visa",
+    "friarvise-fra-aust-agder",
+    "kjaere-du-mi-randi",
+    "tauskjerringviso",
+    "pal-pa-haugje",
+    "a-kjore-vatn",
+    "ola-glomstulen",
+    "svarterabben",
+    "traktementet",
+    "brum-braskon-i-bomba",
+    "hanen-stend-pa-stabburshella",
+    "killa-bukk-killa-blakk",
+    "badnlatt",
+    "gubben-og-gamla",
+    "danse-danse-dokka-mi",
+    "rotneims-knut",
+    "pisi-og-fugeln",
+    "jaenta-o-gjekk-se-upp-pa-ei-ho",
+    "kryllingen",
+    "vesle-jenta-lag-og-venta",
+    "vesle-guten-oppi-bakken",
+    "a-vesle-kari-var",
+    "a-kjaere-ola",
+    "i-kveld-er-eg-glad",
+    "zinklars-vise",
+    "sveinung-og-astrid",
+    "du-sundagskveld",
+    "aka-pa-isen-hale",
+    "leitande-etter-blamann",
+    "elskhugstemna",
+    "pa-vossevangen",
+    "anne-knutsdotter",
+    "fjukande-skyer",
+    "fram-dansar-ein-haugkall",
+    "pa-fjellet",
+    "aslaug-moy",
+    "ein-omstoytar",
+    "sporven",
+    "dolavise",
+    "je-veit-ei-vakker-jente",
+    "strid-for-fred",
+    "varvon",
+    "maidans",
+    "trolldans",
+    "min-keisardom",
+    "no-er-dagen-full-av-song",
+    "ei-veikj-song",
+    "fjell-noreg",
+    "kulokk",
+    "dolamarsj",
+    "hans-og-hanan",
+    "jonsoktid",
+    "dansevise",
+    "vesle-jenta-mi",
+    "trollgubben-lurvelegg",
+    "skreddarsveinen-ii",
+    "skreddarsveinen-i",
+    "griskokk-trosta",
+    "husmannspolka",
+    "folkevise",
+    "ola-tveiten",
+    "strilevise",
+    "sporven-sat-paa-lyudoern"
+  ],
+  "links": [
+    {
+      "row_id": "19a2ad98-ddfa-54e6-88c7-23f3462005a4",
+      "group_id": "liten-lavrans"
+    },
+    {
+      "row_id": "2e2d87a4-cba5-5913-be99-2ebaf86c4e63",
+      "group_id": "haugebonden"
+    },
+    {
+      "row_id": "81ba46df-c175-556d-b866-1f6ba162b43a",
+      "group_id": "agnusdei"
+    },
+    {
+      "row_id": "609feba0-9148-5031-a83b-2b4b7a9a6f81",
+      "group_id": "knut-liten-og-sylvelin"
+    },
+    {
+      "row_id": "3972657e-6451-5c7e-9629-5a38e470e863",
+      "group_id": "terningspelet"
+    },
+    {
+      "row_id": "945ab07e-1fc4-5c2a-ac6d-66ae0a452a5a",
+      "group_id": "bendik-og-arolilja"
+    },
+    {
+      "row_id": "6216dcf4-50c8-5ac1-9b9d-8cc9238dd310",
+      "group_id": "stigelin"
+    },
+    {
+      "row_id": "d5a9109c-c721-5854-8d47-e82f6d0f7a96",
+      "group_id": "heming-og-harald-kongjen"
+    },
+    {
+      "row_id": "62043d9f-8eaf-50ca-af54-44d31d195e63",
+      "group_id": "roland-og-magnus-kongjen"
+    },
+    {
+      "row_id": "6cbbed78-a0dd-5b5c-a973-ff51c12a0897",
+      "group_id": "iddane-hermund"
+    },
+    {
+      "row_id": "86df876e-bccd-50b3-8aa3-6107e453095e",
+      "group_id": "alle-mann-hadde-fota"
+    },
+    {
+      "row_id": "37786d20-43da-54f8-90f1-5aedf868f8c1",
+      "group_id": "jenta-so-vildo-gifto-se"
+    },
+    {
+      "row_id": "1a5385c7-4563-5497-8c5d-f1683dd149f4",
+      "group_id": "mass-og-lasse"
+    },
+    {
+      "row_id": "e7e72ce4-cf85-5d86-a66b-0f0fa85bdfe8",
+      "group_id": "fanteguten"
+    },
+    {
+      "row_id": "3584b36d-7987-540c-b10a-574b77c8957a",
+      "group_id": "mannen-og-konen"
+    },
+    {
+      "row_id": "f8e76f84-b78b-5865-9146-33939b16e9dd",
+      "group_id": "franarormen-og-islandsgalten"
+    },
+    {
+      "row_id": "e6663b3c-fcc8-5251-be20-a9dcde0561b5",
+      "group_id": "asmund-fraegdegjeva"
+    },
+    {
+      "row_id": "9bd4fe2e-2356-5102-9f12-2000c0e9c11a",
+      "group_id": "aksel-tarn-visa"
+    },
+    {
+      "row_id": "b6720145-1e06-57a2-9737-7f388d97defc",
+      "group_id": "tostein-med-staven"
+    },
+    {
+      "row_id": "86dd1e80-417e-5a9a-b87a-0d1583587804",
+      "group_id": "e-gjekk-me-opp-te-saeterli"
+    },
+    {
+      "row_id": "cd6e7aa1-f367-5b0b-afb3-8f139daf5e25",
+      "group_id": "eg-gjaette-tulla"
+    },
+    {
+      "row_id": "32e9e6aa-ee4f-5a8a-9dcf-e972b18da392",
+      "group_id": "havard-hedde"
+    },
+    {
+      "row_id": "fa59092b-43b6-5605-9e55-285718e0ba07",
+      "group_id": "siri-visa"
+    },
+    {
+      "row_id": "ba22fbac-dd71-5e55-b2e8-436c1bd7751f",
+      "group_id": "friarvise-fra-aust-agder"
+    },
+    {
+      "row_id": "38ab368d-4b7a-5dd5-a1a5-b6d72ed7fa34",
+      "group_id": "kjaere-du-mi-randi"
+    },
+    {
+      "row_id": "2d1510c0-5daa-5b1a-954d-04828e53fe36",
+      "group_id": "tauskjerringviso"
+    },
+    {
+      "row_id": "d0165046-a047-547e-af27-fa426f95a1fe",
+      "group_id": "pal-pa-haugje"
+    },
+    {
+      "row_id": "dfd55248-d3d4-57a0-98bd-d93aa4b90d52",
+      "group_id": "a-kjore-vatn"
+    },
+    {
+      "row_id": "e4aa91d9-b564-5e69-b866-52b613ebb5ae",
+      "group_id": "ola-glomstulen"
+    },
+    {
+      "row_id": "688936c1-95f8-5383-8280-a7b840bd59b6",
+      "group_id": "svarterabben"
+    },
+    {
+      "row_id": "b37a8552-c5d8-5f33-a4c3-7bfa3a42c84b",
+      "group_id": "traktementet"
+    },
+    {
+      "row_id": "444a91b1-0a92-58d8-9d65-a7e98009b53a",
+      "group_id": "brum-braskon-i-bomba"
+    },
+    {
+      "row_id": "5d0036a3-35e4-56b0-832d-d3a1f4b72f52",
+      "group_id": "hanen-stend-pa-stabburshella"
+    },
+    {
+      "row_id": "19dbb5f4-b48d-5db3-adaf-0c7b38c3b160",
+      "group_id": "killa-bukk-killa-blakk"
+    },
+    {
+      "row_id": "d82a1612-7324-5f50-8e8e-94360d94ad90",
+      "group_id": "badnlatt"
+    },
+    {
+      "row_id": "62664b03-e6bf-5a8e-8eb6-8ffd99d69f56",
+      "group_id": "gubben-og-gamla"
+    },
+    {
+      "row_id": "e44fc721-3824-5082-86c6-cac1d9bc080d",
+      "group_id": "danse-danse-dokka-mi"
+    },
+    {
+      "row_id": "b61db967-3d3d-5ea8-8934-5696bdb0edec",
+      "group_id": "rotneims-knut"
+    },
+    {
+      "row_id": "2aaa23ad-c760-5dd7-a028-b6674cd5b973",
+      "group_id": "pisi-og-fugeln"
+    },
+    {
+      "row_id": "4421fe3d-a337-5a63-b381-5cf2b8353de9",
+      "group_id": "jaenta-o-gjekk-se-upp-pa-ei-ho"
+    },
+    {
+      "row_id": "27904ad8-4a30-57da-a515-8db9e91bf934",
+      "group_id": "kryllingen"
+    },
+    {
+      "row_id": "8d649fe7-0972-5c6e-8931-271b5a057528",
+      "group_id": "vesle-jenta-lag-og-venta"
+    },
+    {
+      "row_id": "308c46c2-01cb-51b0-a4bc-5f1cf2ce217e",
+      "group_id": "vesle-guten-oppi-bakken"
+    },
+    {
+      "row_id": "4d9fb543-428c-5821-b814-0b9140e7b7e1",
+      "group_id": "a-vesle-kari-var"
+    },
+    {
+      "row_id": "198f3e4c-e2a0-5091-bc2d-5010a5e384cc",
+      "group_id": "a-kjaere-ola"
+    },
+    {
+      "row_id": "6274ccdc-40bc-5c06-b03e-e5410aca50f9",
+      "group_id": "i-kveld-er-eg-glad"
+    },
+    {
+      "row_id": "7f03cf74-cee6-586f-9b42-763bbf6a2d0f",
+      "group_id": "zinklars-vise"
+    },
+    {
+      "row_id": "97c8d5e3-bfe9-5450-a9fc-d58ee6d89989",
+      "group_id": "sveinung-og-astrid"
+    },
+    {
+      "row_id": "399abc65-c64b-5e64-be0a-ec2767c5801c",
+      "group_id": "du-sundagskveld"
+    },
+    {
+      "row_id": "ab8232da-f60c-583d-a2ed-ca4b2857d603",
+      "group_id": "aka-pa-isen-hale"
+    },
+    {
+      "row_id": "34abf32e-2703-5c22-b498-74fb51c17e5f",
+      "group_id": "leitande-etter-blamann"
+    },
+    {
+      "row_id": "072023d1-e3d6-57d0-809d-aff183fc3f5b",
+      "group_id": "elskhugstemna"
+    },
+    {
+      "row_id": "b5712250-7d2b-51b4-8c11-a4a58efdb4fc",
+      "group_id": "pa-vossevangen"
+    },
+    {
+      "row_id": "a7d4dde6-cb82-59ff-bf4d-9a5a996d9822",
+      "group_id": "anne-knutsdotter"
+    },
+    {
+      "row_id": "cdd9be5e-340b-56b4-abf9-b2be0b352b05",
+      "group_id": "fjukande-skyer"
+    },
+    {
+      "row_id": "5615bd73-97ba-5ef1-a116-1bcc2e0a6f29",
+      "group_id": "fram-dansar-ein-haugkall"
+    },
+    {
+      "row_id": "e5f72655-55a4-5991-8d5c-746dc2eb1bfe",
+      "group_id": "pa-fjellet"
+    },
+    {
+      "row_id": "4a1dc1aa-d1ed-553e-ad19-618c8f55c746",
+      "group_id": "aslaug-moy"
+    },
+    {
+      "row_id": "a2de657f-ea0c-5e05-a9af-06e72fc455da",
+      "group_id": "ein-omstoytar"
+    },
+    {
+      "row_id": "783ef370-9bdb-57a7-8de3-a252d1d8d75a",
+      "group_id": "sporven"
+    },
+    {
+      "row_id": "b96722b4-147f-53b6-a35f-a873b0cf1e46",
+      "group_id": "dolavise"
+    },
+    {
+      "row_id": "ebf2ca53-470b-50c9-a9a8-4f5e128580b2",
+      "group_id": "je-veit-ei-vakker-jente"
+    },
+    {
+      "row_id": "634c10a2-b60b-5555-a15f-a9c770cb4b3e",
+      "group_id": "strid-for-fred"
+    },
+    {
+      "row_id": "8055da73-10b0-56b2-801a-02755799f862",
+      "group_id": "varvon"
+    },
+    {
+      "row_id": "97b5b012-8ef6-5f79-a79b-dc5686b78ae7",
+      "group_id": "maidans"
+    },
+    {
+      "row_id": "5041d907-4636-5727-8ff1-f645e3d7f5c2",
+      "group_id": "trolldans"
+    },
+    {
+      "row_id": "6a2e7426-c8cd-5d52-8ffc-bf109b94b23c",
+      "group_id": "min-keisardom"
+    },
+    {
+      "row_id": "5b7ef7d0-1fef-5a66-87a1-be33d76523c3",
+      "group_id": "no-er-dagen-full-av-song"
+    },
+    {
+      "row_id": "812c6b5f-d5ec-515c-a8da-9f8fad8f3bdc",
+      "group_id": "ei-veikj-song"
+    },
+    {
+      "row_id": "55249287-2bf3-5f9d-a31a-1ad7268c6d11",
+      "group_id": "fjell-noreg"
+    },
+    {
+      "row_id": "73746eda-7179-5eb8-b9ae-bccafe6064b2",
+      "group_id": "kulokk"
+    },
+    {
+      "row_id": "ad8d4b77-e3db-54d1-9a05-207bf6c7d2ae",
+      "group_id": "dolamarsj"
+    },
+    {
+      "row_id": "51b683f6-399f-55a8-bf38-4b20831f456f",
+      "group_id": "hans-og-hanan"
+    },
+    {
+      "row_id": "cfabb82c-1351-5fb4-999a-c440e8b93046",
+      "group_id": "jonsoktid"
+    },
+    {
+      "row_id": "ea0129a6-69a0-5e54-82a1-77ce43047934",
+      "group_id": "dansevise"
+    },
+    {
+      "row_id": "9016fe5e-e52c-5c3f-80e3-44f6964a8b91",
+      "group_id": "vesle-jenta-mi"
+    },
+    {
+      "row_id": "1d7114e4-c424-5211-88d4-5024a682b1a3",
+      "group_id": "trollgubben-lurvelegg"
+    },
+    {
+      "row_id": "88f7662d-6030-5a07-a01d-7eae423e8bd1",
+      "group_id": "skreddarsveinen"
+    },
+    {
+      "row_id": "4c7e1fab-8cb8-5eec-96c0-777d63fab899",
+      "group_id": "griskokk-trosta"
+    },
+    {
+      "row_id": "4b915ea9-b1ea-5003-95ac-bf1b936ff097",
+      "group_id": "husmannspolka"
+    },
+    {
+      "row_id": "686f03c5-2539-56c8-969a-e0bd1228dff8",
+      "group_id": "folkevise"
+    },
+    {
+      "row_id": "24bcad3c-33e5-5cc4-8712-30251fd590e5",
+      "group_id": "ola-tveiten"
+    },
+    {
+      "row_id": "2ea72ecc-efd5-5e3e-b23f-35b0e48a4702",
+      "group_id": "strilevise"
+    },
+    {
+      "row_id": "d2fa8df1-877f-5dab-96b8-7e328b1825ab",
+      "group_id": "sporven-sat-paa-lyudoern"
+    }
+  ]
+}

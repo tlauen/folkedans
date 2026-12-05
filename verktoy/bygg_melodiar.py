@@ -29,6 +29,9 @@ def midi(pitch):
 
 def timeline(track):
     """Utfør repetisjonar og bind saman bundne tonar utan å finne på taktfyll."""
+    if track.get('book_notation'):
+        from boknotasjon import grace_performance
+        return grace_performance(track,timeline({**track,'book_notation':False}),midi)
     measures = track['measures']
     if not measures or track.get('uncertainties'):
         raise ValueError(f"Avskrifta er ikkje klar: {track['id']}")
@@ -126,6 +129,11 @@ def musicxml(track):
     Opptakten står i takt 0, og bindebogar
     blir tekne vare på. Tekstfrasar er takttekst, ikkje gjetta noteplassering.
     """
+    if track.get('book_notation'):
+        from boknotasjon import format_book_score
+        written={**track,'book_notation':False}
+        if track.get('volta_repeat'):written['play_order']=list(range(len(track['measures'])))
+        return format_book_score(track,musicxml(written))
     import xml.etree.ElementTree as ET
     slur_marks = {}
     occupied = {}
@@ -282,9 +290,9 @@ def document(title, content, depth):
   <title>{escape(title)} – folkedans.net</title>
   <link rel="stylesheet" href="{prefix}stilar/hovud.css?v=20261130-uu1">
   <link rel="stylesheet" href="{prefix}stilar/notespelar.css?v=20261204-3">
-  <script src="{prefix}skript/kjelder/melodiar.js?v=20261204-6" defer></script>
+  <script src="{prefix}skript/kjelder/melodiar.js?v=20261205-1" defer></script>
   <script src="{prefix}skript/melodi-register.js?v=2" defer></script>
-  <script src="{prefix}skript/notespelar.js?v=20261204-10" defer></script>
+  <script src="{prefix}skript/notespelar.js?v=20261205-1" defer></script>
 </head>
 <body>
   <!-- felles-topp:start -->
@@ -324,13 +332,14 @@ def build(root=ROOT):
         if not selected:
             raise ValueError(f"Manglar avskrift: {group['title']}")
         item = dict(group, source_code='NF:S', source_title=source['book']['title'], tracks=[])
-        if group['id'] in ('falkvord-lommannsson','villemann-og-magnill','horpa'):
+        if group.get('scansion') or group['id'] in ('falkvord-lommannsson','villemann-og-magnill','horpa'):
             item['karaoke_url'] = f"melodi/{group['id']}/heile-songen/"
         for track in selected:
             claimed.add(track['id'])
             playback = timeline(track)
             pickup_duration = sum(float(note[1]) for note in track.get('optional_pickup', []))
             book_system_starts = book_breaks(track)
+            if track.get('book_notation'):book_system_starts=[]
             xml = musicxml(track)
             content_hash = hashlib.sha256(xml.encode()).hexdigest()
             revision = 'base-' + content_hash
@@ -349,6 +358,7 @@ def build(root=ROOT):
             item['tracks'].append(dict(generation=track['generation'], id=track['id'], tempo=track['tempo'], beat_unit=track['beat_unit'], revision=revision, content_hash=content_hash, variant=track.get('variant', ''), file=filename,
                 optional_pickup_duration=pickup_duration, book_system_starts=book_system_starts,
                 score_images=track.get('score_images', []), musicxml=f"melodi/data/{track['id']}.musicxml",
+                book_notation=track.get('book_notation',False),optional_inner_notes=track.get('optional_inner_notes',[]),
                 source_pages=pages, source_url=f"https://www.nb.no/items/{source['book']['nb_id']}?page={pages[0]}", comment=comment))
         catalog.append(item)
         directory = root / 'melodi' / group['id']
@@ -365,6 +375,14 @@ def build(root=ROOT):
     (root / 'skript/kjelder/melodiar.js').write_text('// Generert av verktoy/bygg_melodiar.py.\nwindow.DANSEMELODIAR = ' + json.dumps(catalog, ensure_ascii=False, indent=2) + ';\n')
     (root / 'redaksjon/data').mkdir(parents=True, exist_ok=True)
     (root / 'redaksjon/data/melodiar.json').write_text(json.dumps(editorial_tracks, ensure_ascii=False, indent=2) + '\n')
+    if (root/'notar/avklaringar.json').exists():
+        unresolved=json.loads((root/'notar/avklaringar.json').read_text())
+        blocks=[]
+        for row in unresolved:
+            issues=''.join('<li>'+escape(issue)+'</li>' for issue in row['issues'])
+            blocks.append(f'<section><h2>{escape(row["title"])}</h2><p>Side {", ".join(map(str,row["pages"]))}. Ikkje publisert som avspeling.</p><ul>{issues}</ul><p><a href="{escape(row["source_url"],quote=True)}">Sjå boka hos Nasjonalbiblioteket</a></p><details><summary>Vis originalnotane</summary><img src="/{row["image"]}" alt="Originalnotar til {escape(row["title"],quote=True)}" style="max-width:100%;height:auto"></details></section>')
+        target=root/'melodi/avklaringar';target.mkdir(exist_ok=True)
+        (target/'index.html').write_text(document('Songar som krev avklaring','<p><a href="/melodi/">Alle melodiane</a></p><h1>Songar som krev avklaring</h1><p>Desse avskriftene ventar på avklaring av kjelda før dei kan publiserast som avspeling.</p>'+''.join(blocks),2))
     listing = '\n'.join(f'      <li><a href="/melodi/{group["id"]}/">{escape(group["title"])}</a></li>' for group in groups)
     content = f'''    <p><a href="../#songdans">Til Dansane</a></p>
     <h1>Spel notar</h1>

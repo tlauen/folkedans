@@ -89,11 +89,12 @@ class Scansion(unittest.TestCase):
             (stage/'stilar').mkdir()
             for name in ['songdansar', 'skandering-falkvord', 'skandering-villemann-og-magnill', 'skandering-horpa']:
                 shutil.copyfile(ROOT/f'notar/{name}.json', stage/f'notar/{name}.json')
+            shutil.copyfile(ROOT/'notar/skandering-songdansar.py',stage/'notar/skandering-songdansar.py')
             copy_feedback_history(source, stage)
             builder.build_public(stage)
             registry = json.loads((stage/relative).read_text())
             self.assertEqual(registry[0], previous)
-            self.assertEqual(len(registry), 4)
+            self.assertEqual(len(registry), 18)
             first = (stage/relative).read_bytes()
             builder.build_public(stage)
             self.assertEqual((stage/relative).read_bytes(), first)

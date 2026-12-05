@@ -145,13 +145,21 @@
 
     const parsed = data.tracks.map(track => window.folkedansNotar.readMusicXml(track.preview_xml, track.tempo, track.beat_unit).song);
     function performance(firstVerse) {
-      const silentPickup = firstVerse.events[0].midi === null;
+      const silentPickup = host.querySelector('[data-note="pickup"]').value === "silence";
       const events = data.karaoke.events || parsed.flatMap((song, index) => song.events.map(event => ({
         ...event, start: verses[index].start + event.start,
         optional_pickup: verses[index].optional_pickup && event.start === 0,
       })));
       return {...firstVerse, duration: data.karaoke.duration,
         events: events.map(event => ({...event, midi: silentPickup && event.optional_pickup ? null : event.midi}))};
+    }
+    function scoreBeat(verse, beat) {
+      let mapped = beat;
+      for (const extension of verse.score_extensions || []) {
+        if (beat >= extension.end + extension.extra) mapped -= extension.extra;
+        else if (beat >= extension.end) mapped = extension.end - 1e-4;
+      }
+      return mapped;
     }
     function verseAt(beat) {
       let index = 0;
@@ -182,7 +190,7 @@
         sections[currentVerse]?.classList.remove('is-current-verse');
         currentVerse = verseIndex;
         sections[currentVerse].classList.add('is-current-verse');
-        progress.textContent = `Vers ${currentVerse + 1} av ${verses.length}`;
+        progress.textContent = `Vers ${verse.number} av ${verses.at(-1).number}`;
       }
       let low = 0, high = cues.length;
       while (low < high) {
@@ -226,7 +234,7 @@
       performance,
       scorePosition: beat => {
         const verse = verseAt(beat);
-        return verse.track_id && verse.track_id !== data.tracks[0].id ? parsed[0].duration : beat - verse.start;
+        return verse.track_id && verse.track_id !== data.tracks[0].id ? parsed[0].duration : scoreBeat(verse, beat - verse.start);
       },
       onPosition: position,
       onReady: async () => {

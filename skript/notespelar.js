@@ -298,6 +298,12 @@
           version?.tempo || track.tempo,
           version?.beat_unit || track.beat_unit,
         );
+        // These static book scores preserve printed directions, grace notes and
+        // line breaks. Uploaded revisions continue through normalisation.
+        this.bookNotation = !!track.book_notation && (!version || version.content_hash === track.content_hash);
+        this.optionalInnerNotes = this.bookNotation ? (track.optional_inner_notes || []) : [];
+        this.hasInitialPickup = !!track.optional_pickup_duration;
+        if (this.bookNotation) baseScore.xml = xml;
         if (token !== this.loadToken) return;
         const update = version?.score_update;
         if (update && typeof update.person === "string" && update.person.trim() &&
@@ -321,7 +327,7 @@
               n.start + n.duration > expectedPickup + 1e-6,
           )
             ? expectedPickup
-            : 0;
+            : (this.optionalInnerNotes.length ? firstMeasure.duration - 1e-8 : 0);
         c["pickup-label"].hidden = !this.pickupDuration;
         const parsed = this.performanceScore(lib);
         const song = parsed.song;
@@ -381,6 +387,22 @@
     }
 
     performanceScore(lib) {
+      if (this.bookNotation) {
+        let xml = this.baseScore.xml;
+        if (this.pickupDuration && this.controls.pickup.value === "silence") {
+          if (this.hasInitialPickup) xml = lib.withSilentPickup(xml);
+          const doc = new DOMParser().parseFromString(xml, "application/xml");
+          const measures = doc.getElementsByTagName("measure");
+          for (const [bar, index] of this.optionalInnerNotes) {
+            const note = measures[bar + (this.hasInitialPickup ? 1 : 0)].getElementsByTagName("note")[index];
+            const pitch = note.getElementsByTagName("pitch")[0];
+            if (pitch) note.replaceChild(doc.createElement("rest"), pitch);
+          }
+          xml = new XMLSerializer().serializeToString(doc);
+        }
+        const parsed = {...lib.readMusicXml(xml, this.baseScore.song.tempo, this.baseScore.song.beat_unit), xml};
+        return this.options.performance ? {...parsed, song:this.options.performance(parsed.song)} : parsed;
+      }
       const parsed = this.pickupDuration && this.controls.pickup.value === "silence"
         ? lib.readMusicXml(
             lib.withSilentPickup(this.baseScore.xml),

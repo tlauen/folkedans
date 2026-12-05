@@ -10,7 +10,8 @@
     "test:a11y": "node testar/tilgjenge-nettlesar.cjs",
     "test:lyd": "node testar/lyd-nettlesar.cjs",
     "test:tema": "node testar/tema-nettlesar.cjs",
-    "build:notes": "node verktoy/bygg_notebibliotek.mjs"
+    "build:notes": "node verktoy/bygg_notebibliotek.mjs",
+    "test:songdansar": "node testar/songdansar-nettlesar.cjs"
   },
   "devDependencies": {
     "axe-core": "4.14.1",

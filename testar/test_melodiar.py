@@ -123,7 +123,7 @@ class Melodies(unittest.TestCase):
             data = builder.timeline(track)
             score = ET.fromstring(builder.musicxml(track))
             duration = sum(int(n.text) for n in score.findall('.//note/duration'))/192
-            written_duration = sum(float(note[1]) for m in track['measures'] for note in m) if track.get('repeat_sections') else data['duration']
+            written_duration = sum(float(note[1]) for m in track['measures'] for note in m) if track.get('repeat_sections') or track.get('volta_repeat') else data['duration']
             self.assertAlmostEqual(duration, written_duration, places=7, msg=track['id'])
             if track.get('optional_pickup'):
                 self.assertEqual(data['events'][0]['measure'], 0)
@@ -136,7 +136,7 @@ class Melodies(unittest.TestCase):
 
     def test_all_requested_songs_have_valid_monophonic_playback(self):
         source = json.loads((ROOT/'notar/songdansar.json').read_text())
-        self.assertEqual(len(source['songs']), 25)
+        self.assertEqual(len(source['songs']), 109)
         self.assertEqual(len({track['id'] for track in source['tracks']}), len(source['tracks']))
         for group in source['songs']:
             tracks = [t for t in source['tracks'] if t['table_page']==group['table_page']]

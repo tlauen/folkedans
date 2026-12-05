@@ -477,5 +477,2187 @@
         "track_id": "horpa-tone-2"
       }
     ]
+  },
+  {
+    "song_id": "liten-lavrans",
+    "title": "Liten Lavrans",
+    "revision": "scansion-36002c88bff8a871642f86855e544bbd7de20b271fda1082bb2e4e466f617688",
+    "tracks": [
+      {
+        "track_id": "liten-lavrans",
+        "revision": "base-4c18a1c621bc1206d37e2831b4d67b2ec4542db913f1f23aa569a7c4bf2f278d",
+        "content_hash": "4c18a1c621bc1206d37e2831b4d67b2ec4542db913f1f23aa569a7c4bf2f278d"
+      }
+    ],
+    "verses": [
+      {
+        "number": 1,
+        "start": 0.0,
+        "end": 44.0,
+        "track_id": "liten-lavrans"
+      },
+      {
+        "number": 2,
+        "start": 44.0,
+        "end": 88.0,
+        "track_id": "liten-lavrans"
+      },
+      {
+        "number": 3,
+        "start": 88.0,
+        "end": 132.0,
+        "track_id": "liten-lavrans"
+      },
+      {
+        "number": 4,
+        "start": 132.0,
+        "end": 176.0,
+        "track_id": "liten-lavrans"
+      },
+      {
+        "number": 5,
+        "start": 176.0,
+        "end": 220.0,
+        "track_id": "liten-lavrans"
+      },
+      {
+        "number": 6,
+        "start": 220.0,
+        "end": 264.0,
+        "track_id": "liten-lavrans"
+      },
+      {
+        "number": 7,
+        "start": 264.0,
+        "end": 308.0,
+        "track_id": "liten-lavrans"
+      },
+      {
+        "number": 8,
+        "start": 308.0,
+        "end": 352.0,
+        "track_id": "liten-lavrans"
+      },
+      {
+        "number": 9,
+        "start": 352.0,
+        "end": 396.0,
+        "track_id": "liten-lavrans"
+      },
+      {
+        "number": 10,
+        "start": 396.0,
+        "end": 440.0,
+        "track_id": "liten-lavrans"
+      },
+      {
+        "number": 11,
+        "start": 440.0,
+        "end": 484.0,
+        "track_id": "liten-lavrans"
+      },
+      {
+        "number": 12,
+        "start": 484.0,
+        "end": 528.0,
+        "track_id": "liten-lavrans"
+      },
+      {
+        "number": 13,
+        "start": 528.0,
+        "end": 572.0,
+        "track_id": "liten-lavrans"
+      },
+      {
+        "number": 14,
+        "start": 572.0,
+        "end": 616.0,
+        "track_id": "liten-lavrans"
+      },
+      {
+        "number": 15,
+        "start": 616.0,
+        "end": 660.0,
+        "track_id": "liten-lavrans"
+      },
+      {
+        "number": 16,
+        "start": 660.0,
+        "end": 704.0,
+        "track_id": "liten-lavrans"
+      },
+      {
+        "number": 17,
+        "start": 704.0,
+        "end": 748.0,
+        "track_id": "liten-lavrans"
+      },
+      {
+        "number": 18,
+        "start": 748.0,
+        "end": 792.0,
+        "track_id": "liten-lavrans"
+      },
+      {
+        "number": 19,
+        "start": 792.0,
+        "end": 836.0,
+        "track_id": "liten-lavrans"
+      },
+      {
+        "number": 20,
+        "start": 836.0,
+        "end": 880.0,
+        "track_id": "liten-lavrans"
+      },
+      {
+        "number": 21,
+        "start": 880.0,
+        "end": 924.0,
+        "track_id": "liten-lavrans"
+      }
+    ]
+  },
+  {
+    "song_id": "mass-og-lasse",
+    "title": "Mass og Lasse",
+    "revision": "scansion-81391147c451dc169a4ddef64c34a3b097daa4ef2848f40b57dddc34146418cd",
+    "tracks": [
+      {
+        "track_id": "mass-og-lasse",
+        "revision": "base-d80dff3a184ed86ef1d7ab610ac2edecbb192d2b1a635f5843bc3cfa589e93ed",
+        "content_hash": "d80dff3a184ed86ef1d7ab610ac2edecbb192d2b1a635f5843bc3cfa589e93ed"
+      }
+    ],
+    "verses": [
+      {
+        "number": 1,
+        "start": 0.0,
+        "end": 20.0,
+        "track_id": "mass-og-lasse"
+      },
+      {
+        "number": 2,
+        "start": 20.0,
+        "end": 40.0,
+        "track_id": "mass-og-lasse"
+      },
+      {
+        "number": 3,
+        "start": 40.0,
+        "end": 60.0,
+        "track_id": "mass-og-lasse"
+      },
+      {
+        "number": 4,
+        "start": 60.0,
+        "end": 80.0,
+        "track_id": "mass-og-lasse"
+      },
+      {
+        "number": 5,
+        "start": 80.0,
+        "end": 100.0,
+        "track_id": "mass-og-lasse"
+      },
+      {
+        "number": 6,
+        "start": 100.0,
+        "end": 120.0,
+        "track_id": "mass-og-lasse"
+      },
+      {
+        "number": 7,
+        "start": 120.0,
+        "end": 140.0,
+        "track_id": "mass-og-lasse"
+      },
+      {
+        "number": 8,
+        "start": 140.0,
+        "end": 160.0,
+        "track_id": "mass-og-lasse"
+      },
+      {
+        "number": 9,
+        "start": 160.0,
+        "end": 180.0,
+        "track_id": "mass-og-lasse"
+      },
+      {
+        "number": 10,
+        "start": 180.0,
+        "end": 200.0,
+        "track_id": "mass-og-lasse"
+      }
+    ]
+  },
+  {
+    "song_id": "haugebonden",
+    "title": "Haugebonden",
+    "revision": "scansion-a04eec9524b06797a8e108cc78fd504c26d7280213f52d8ed64100aedd0ab1a0",
+    "tracks": [
+      {
+        "track_id": "haugebonden",
+        "revision": "base-7054b23bc258b953c8f0dabdc96655edb9d3fdec2877ef8440226138be28e82c",
+        "content_hash": "7054b23bc258b953c8f0dabdc96655edb9d3fdec2877ef8440226138be28e82c"
+      }
+    ],
+    "verses": [
+      {
+        "number": 1,
+        "start": 0.0,
+        "end": 54.0,
+        "track_id": "haugebonden"
+      },
+      {
+        "number": 2,
+        "start": 54.0,
+        "end": 108.0,
+        "track_id": "haugebonden"
+      },
+      {
+        "number": 3,
+        "start": 108.0,
+        "end": 162.0,
+        "track_id": "haugebonden"
+      },
+      {
+        "number": 4,
+        "start": 162.0,
+        "end": 216.0,
+        "track_id": "haugebonden"
+      },
+      {
+        "number": 5,
+        "start": 216.0,
+        "end": 270.0,
+        "track_id": "haugebonden"
+      },
+      {
+        "number": 6,
+        "start": 270.0,
+        "end": 324.0,
+        "track_id": "haugebonden"
+      },
+      {
+        "number": 7,
+        "start": 324.0,
+        "end": 378.0,
+        "track_id": "haugebonden"
+      },
+      {
+        "number": 8,
+        "start": 378.0,
+        "end": 432.0,
+        "track_id": "haugebonden"
+      },
+      {
+        "number": 9,
+        "start": 432.0,
+        "end": 486.0,
+        "track_id": "haugebonden"
+      },
+      {
+        "number": 10,
+        "start": 486.0,
+        "end": 540.0,
+        "track_id": "haugebonden"
+      },
+      {
+        "number": 11,
+        "start": 540.0,
+        "end": 594.0,
+        "track_id": "haugebonden"
+      },
+      {
+        "number": 12,
+        "start": 594.0,
+        "end": 648.0,
+        "track_id": "haugebonden"
+      },
+      {
+        "number": 13,
+        "start": 648.0,
+        "end": 702.0,
+        "track_id": "haugebonden"
+      },
+      {
+        "number": 14,
+        "start": 702.0,
+        "end": 756.0,
+        "track_id": "haugebonden"
+      },
+      {
+        "number": 15,
+        "start": 756.0,
+        "end": 810.0,
+        "track_id": "haugebonden"
+      },
+      {
+        "number": 16,
+        "start": 810.0,
+        "end": 864.0,
+        "track_id": "haugebonden"
+      },
+      {
+        "number": 17,
+        "start": 864.0,
+        "end": 918.0,
+        "track_id": "haugebonden"
+      },
+      {
+        "number": 18,
+        "start": 918.0,
+        "end": 972.0,
+        "track_id": "haugebonden"
+      },
+      {
+        "number": 19,
+        "start": 972.0,
+        "end": 1026.0,
+        "track_id": "haugebonden"
+      }
+    ]
+  },
+  {
+    "song_id": "agnusdei",
+    "title": "Agnusdei",
+    "revision": "scansion-f18c08e948a044e9e21feb0e85751bd2bc0ecb70c90b256b71c920879f9d5b02",
+    "tracks": [
+      {
+        "track_id": "agnusdei",
+        "revision": "base-237c012a3b6e069db315616a20b951b7b2bdc1443ea8f01b4c072e4a8ba99fcf",
+        "content_hash": "237c012a3b6e069db315616a20b951b7b2bdc1443ea8f01b4c072e4a8ba99fcf"
+      }
+    ],
+    "verses": [
+      {
+        "number": 1,
+        "start": 0.0,
+        "end": 56.0,
+        "track_id": "agnusdei"
+      },
+      {
+        "number": 2,
+        "start": 56.0,
+        "end": 112.0,
+        "track_id": "agnusdei"
+      },
+      {
+        "number": 3,
+        "start": 112.0,
+        "end": 168.0,
+        "track_id": "agnusdei"
+      },
+      {
+        "number": 4,
+        "start": 168.0,
+        "end": 224.0,
+        "track_id": "agnusdei"
+      },
+      {
+        "number": 5,
+        "start": 224.0,
+        "end": 280.0,
+        "track_id": "agnusdei"
+      },
+      {
+        "number": 6,
+        "start": 280.0,
+        "end": 336.0,
+        "track_id": "agnusdei"
+      },
+      {
+        "number": 7,
+        "start": 336.0,
+        "end": 392.0,
+        "track_id": "agnusdei"
+      },
+      {
+        "number": 8,
+        "start": 392.0,
+        "end": 448.0,
+        "track_id": "agnusdei"
+      },
+      {
+        "number": 9,
+        "start": 448.0,
+        "end": 504.0,
+        "track_id": "agnusdei"
+      }
+    ]
+  },
+  {
+    "song_id": "terningspelet",
+    "title": "Terningspelet",
+    "revision": "scansion-41b6627acb58a3c19c38bb06cbc5f7e59e236a6e69765e3d7f862ec3386971a9",
+    "tracks": [
+      {
+        "track_id": "terningspelet",
+        "revision": "base-c7e1e3c2cdbe5ab51161563e3100147177694e89c3f3e6e191f74111aef1abd1",
+        "content_hash": "c7e1e3c2cdbe5ab51161563e3100147177694e89c3f3e6e191f74111aef1abd1"
+      }
+    ],
+    "verses": [
+      {
+        "number": 1,
+        "start": 0.0,
+        "end": 32.0,
+        "track_id": "terningspelet"
+      },
+      {
+        "number": 2,
+        "start": 32.0,
+        "end": 64.0,
+        "track_id": "terningspelet"
+      },
+      {
+        "number": 3,
+        "start": 64.0,
+        "end": 96.0,
+        "track_id": "terningspelet"
+      },
+      {
+        "number": 4,
+        "start": 96.0,
+        "end": 128.0,
+        "track_id": "terningspelet"
+      },
+      {
+        "number": 5,
+        "start": 128.0,
+        "end": 160.0,
+        "track_id": "terningspelet"
+      },
+      {
+        "number": 6,
+        "start": 160.0,
+        "end": 192.0,
+        "track_id": "terningspelet"
+      },
+      {
+        "number": 7,
+        "start": 192.0,
+        "end": 224.0,
+        "track_id": "terningspelet"
+      },
+      {
+        "number": 8,
+        "start": 224.0,
+        "end": 256.0,
+        "track_id": "terningspelet"
+      },
+      {
+        "number": 9,
+        "start": 256.0,
+        "end": 288.0,
+        "track_id": "terningspelet"
+      },
+      {
+        "number": 10,
+        "start": 288.0,
+        "end": 320.0,
+        "track_id": "terningspelet"
+      },
+      {
+        "number": 11,
+        "start": 320.0,
+        "end": 352.0,
+        "track_id": "terningspelet"
+      },
+      {
+        "number": 12,
+        "start": 352.0,
+        "end": 384.0,
+        "track_id": "terningspelet"
+      },
+      {
+        "number": 13,
+        "start": 384.0,
+        "end": 416.0,
+        "track_id": "terningspelet"
+      },
+      {
+        "number": 14,
+        "start": 416.0,
+        "end": 448.0,
+        "track_id": "terningspelet"
+      },
+      {
+        "number": 15,
+        "start": 448.0,
+        "end": 480.0,
+        "track_id": "terningspelet"
+      },
+      {
+        "number": 16,
+        "start": 480.0,
+        "end": 512.0,
+        "track_id": "terningspelet"
+      },
+      {
+        "number": 17,
+        "start": 512.0,
+        "end": 544.0,
+        "track_id": "terningspelet"
+      },
+      {
+        "number": 18,
+        "start": 544.0,
+        "end": 576.0,
+        "track_id": "terningspelet"
+      },
+      {
+        "number": 19,
+        "start": 576.0,
+        "end": 608.0,
+        "track_id": "terningspelet"
+      },
+      {
+        "number": 20,
+        "start": 608.0,
+        "end": 640.0,
+        "track_id": "terningspelet"
+      },
+      {
+        "number": 21,
+        "start": 640.0,
+        "end": 672.0,
+        "track_id": "terningspelet"
+      },
+      {
+        "number": 22,
+        "start": 672.0,
+        "end": 704.0,
+        "track_id": "terningspelet"
+      }
+    ]
+  },
+  {
+    "song_id": "stigelin",
+    "title": "Stigelin",
+    "revision": "scansion-5792d74a145e0ae4ca4f1d71cdc612636106f4d37a59db5d7d011ea419cf1a2a",
+    "tracks": [
+      {
+        "track_id": "stigelin",
+        "revision": "base-0265b89c07b91a983dccc6441b1e23d0c716d36d1ed4288ab583a647ee127ec2",
+        "content_hash": "0265b89c07b91a983dccc6441b1e23d0c716d36d1ed4288ab583a647ee127ec2"
+      }
+    ],
+    "verses": [
+      {
+        "number": 1,
+        "start": 0.0,
+        "end": 48.0,
+        "track_id": "stigelin"
+      },
+      {
+        "number": 2,
+        "start": 48.0,
+        "end": 96.0,
+        "track_id": "stigelin"
+      },
+      {
+        "number": 3,
+        "start": 96.0,
+        "end": 144.0,
+        "track_id": "stigelin"
+      },
+      {
+        "number": 4,
+        "start": 144.0,
+        "end": 192.0,
+        "track_id": "stigelin"
+      },
+      {
+        "number": 5,
+        "start": 192.0,
+        "end": 240.0,
+        "track_id": "stigelin"
+      },
+      {
+        "number": 6,
+        "start": 240.0,
+        "end": 288.0,
+        "track_id": "stigelin"
+      },
+      {
+        "number": 7,
+        "start": 288.0,
+        "end": 336.0,
+        "track_id": "stigelin"
+      },
+      {
+        "number": 8,
+        "start": 336.0,
+        "end": 384.0,
+        "track_id": "stigelin"
+      }
+    ]
+  },
+  {
+    "song_id": "heming-og-harald-kongjen",
+    "title": "Heming og Harald kongjen",
+    "revision": "scansion-dbe3310c7808671802369a30607474d8bfd492f58623113eb405bb1500038ecb",
+    "tracks": [
+      {
+        "track_id": "heming-og-harald-kongjen",
+        "revision": "base-dcf69210a5c3751110eb7fe8c96194cefb9ad1151fb0a58d30ee2f6f3de10e52",
+        "content_hash": "dcf69210a5c3751110eb7fe8c96194cefb9ad1151fb0a58d30ee2f6f3de10e52"
+      }
+    ],
+    "verses": [
+      {
+        "number": 1,
+        "start": 0.0,
+        "end": 22.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 2,
+        "start": 22.0,
+        "end": 44.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 3,
+        "start": 44.0,
+        "end": 66.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 4,
+        "start": 66.0,
+        "end": 88.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 5,
+        "start": 88.0,
+        "end": 110.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 6,
+        "start": 110.0,
+        "end": 132.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 7,
+        "start": 132.0,
+        "end": 154.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 8,
+        "start": 154.0,
+        "end": 176.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 9,
+        "start": 176.0,
+        "end": 198.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 10,
+        "start": 198.0,
+        "end": 220.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 11,
+        "start": 220.0,
+        "end": 242.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 12,
+        "start": 242.0,
+        "end": 264.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 13,
+        "start": 264.0,
+        "end": 286.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 14,
+        "start": 286.0,
+        "end": 308.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 15,
+        "start": 308.0,
+        "end": 330.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 16,
+        "start": 330.0,
+        "end": 352.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 17,
+        "start": 352.0,
+        "end": 374.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 18,
+        "start": 374.0,
+        "end": 396.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 19,
+        "start": 396.0,
+        "end": 418.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 20,
+        "start": 418.0,
+        "end": 440.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 21,
+        "start": 440.0,
+        "end": 462.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 22,
+        "start": 462.0,
+        "end": 484.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 23,
+        "start": 484.0,
+        "end": 506.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 24,
+        "start": 506.0,
+        "end": 528.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 25,
+        "start": 528.0,
+        "end": 550.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 26,
+        "start": 550.0,
+        "end": 572.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 27,
+        "start": 572.0,
+        "end": 594.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 28,
+        "start": 594.0,
+        "end": 616.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 29,
+        "start": 616.0,
+        "end": 638.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 30,
+        "start": 638.0,
+        "end": 660.0,
+        "track_id": "heming-og-harald-kongjen"
+      },
+      {
+        "number": 31,
+        "start": 660.0,
+        "end": 682.0,
+        "track_id": "heming-og-harald-kongjen"
+      }
+    ]
+  },
+  {
+    "song_id": "bendik-og-arolilja",
+    "title": "Bendik og Årolilja",
+    "revision": "scansion-240c1f5c4c9c63db717b148a70c619b7b56dec6464c9c2f640894b7ab4a71fd6",
+    "tracks": [
+      {
+        "track_id": "bendik-og-arolilja",
+        "revision": "base-2f166ddcea0376ecd391fe7f9dfd43b9fce53200ceef67c18549d12382ab1685",
+        "content_hash": "2f166ddcea0376ecd391fe7f9dfd43b9fce53200ceef67c18549d12382ab1685"
+      }
+    ],
+    "verses": [
+      {
+        "number": 1,
+        "start": 0.0,
+        "end": 44.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 2,
+        "start": 44.0,
+        "end": 88.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 3,
+        "start": 88.0,
+        "end": 132.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 4,
+        "start": 132.0,
+        "end": 176.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 5,
+        "start": 176.0,
+        "end": 220.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 6,
+        "start": 220.0,
+        "end": 264.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 7,
+        "start": 264.0,
+        "end": 308.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 8,
+        "start": 308.0,
+        "end": 352.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 9,
+        "start": 352.0,
+        "end": 396.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 10,
+        "start": 396.0,
+        "end": 440.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 11,
+        "start": 440.0,
+        "end": 484.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 12,
+        "start": 484.0,
+        "end": 528.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 13,
+        "start": 528.0,
+        "end": 572.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 14,
+        "start": 572.0,
+        "end": 616.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 15,
+        "start": 616.0,
+        "end": 660.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 16,
+        "start": 660.0,
+        "end": 704.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 17,
+        "start": 704.0,
+        "end": 748.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 18,
+        "start": 748.0,
+        "end": 792.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 19,
+        "start": 792.0,
+        "end": 836.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 20,
+        "start": 836.0,
+        "end": 881.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 21,
+        "start": 881.0,
+        "end": 925.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 22,
+        "start": 925.0,
+        "end": 969.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 23,
+        "start": 969.0,
+        "end": 1013.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 24,
+        "start": 1013.0,
+        "end": 1057.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 25,
+        "start": 1057.0,
+        "end": 1101.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 26,
+        "start": 1101.0,
+        "end": 1145.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 27,
+        "start": 1145.0,
+        "end": 1189.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 28,
+        "start": 1189.0,
+        "end": 1233.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 29,
+        "start": 1233.0,
+        "end": 1277.0,
+        "track_id": "bendik-og-arolilja"
+      },
+      {
+        "number": 30,
+        "start": 1277.0,
+        "end": 1321.0,
+        "track_id": "bendik-og-arolilja"
+      }
+    ]
+  },
+  {
+    "song_id": "knut-liten-og-sylvelin",
+    "title": "Knut liten og Sylvelin",
+    "revision": "scansion-191eccad02dc3969e500c50f2eb0cbe30ba4b1de2e9d5e4afbb11eb304155f87",
+    "tracks": [
+      {
+        "track_id": "knut-liten-og-sylvelin-i",
+        "revision": "base-71786e8eff98eccb79709f468030a7b2af1d92514f26c3124fac4341112148e6",
+        "content_hash": "71786e8eff98eccb79709f468030a7b2af1d92514f26c3124fac4341112148e6"
+      }
+    ],
+    "verses": [
+      {
+        "number": 1,
+        "start": 0.0,
+        "end": 28.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 2,
+        "start": 28.0,
+        "end": 56.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 3,
+        "start": 56.0,
+        "end": 84.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 4,
+        "start": 84.0,
+        "end": 112.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 5,
+        "start": 112.0,
+        "end": 140.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 6,
+        "start": 140.0,
+        "end": 168.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 7,
+        "start": 168.0,
+        "end": 196.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 8,
+        "start": 196.0,
+        "end": 224.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 9,
+        "start": 224.0,
+        "end": 252.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 10,
+        "start": 252.0,
+        "end": 280.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 11,
+        "start": 280.0,
+        "end": 308.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 12,
+        "start": 308.0,
+        "end": 336.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 13,
+        "start": 336.0,
+        "end": 364.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 14,
+        "start": 364.0,
+        "end": 392.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 15,
+        "start": 392.0,
+        "end": 420.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 16,
+        "start": 420.0,
+        "end": 448.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 17,
+        "start": 448.0,
+        "end": 476.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 18,
+        "start": 476.0,
+        "end": 504.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 19,
+        "start": 504.0,
+        "end": 532.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 20,
+        "start": 532.0,
+        "end": 560.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 21,
+        "start": 560.0,
+        "end": 588.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 22,
+        "start": 588.0,
+        "end": 616.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 23,
+        "start": 616.0,
+        "end": 644.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 24,
+        "start": 644.0,
+        "end": 672.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 25,
+        "start": 672.0,
+        "end": 700.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 26,
+        "start": 700.0,
+        "end": 728.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 27,
+        "start": 728.0,
+        "end": 756.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 28,
+        "start": 756.0,
+        "end": 784.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 29,
+        "start": 784.0,
+        "end": 812.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 30,
+        "start": 812.0,
+        "end": 840.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 31,
+        "start": 840.0,
+        "end": 868.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 32,
+        "start": 868.0,
+        "end": 896.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 33,
+        "start": 896.0,
+        "end": 924.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 34,
+        "start": 924.0,
+        "end": 952.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      },
+      {
+        "number": 35,
+        "start": 952.0,
+        "end": 980.0,
+        "track_id": "knut-liten-og-sylvelin-i"
+      }
+    ]
+  },
+  {
+    "song_id": "roland-og-magnus-kongjen",
+    "title": "Roland og Magnus kongjen",
+    "revision": "scansion-245a89725978a986cfc1ca0fe4574c8540e85a2a89caf8f8c3c29b76e2ac1687",
+    "tracks": [
+      {
+        "track_id": "roland-og-magnus-kongjen",
+        "revision": "base-d20b639b13f0dfa2bcb7853b355c0dc3761c29cc2e35708788c7d160cac25ef8",
+        "content_hash": "d20b639b13f0dfa2bcb7853b355c0dc3761c29cc2e35708788c7d160cac25ef8"
+      }
+    ],
+    "verses": [
+      {
+        "number": 1,
+        "start": 0.0,
+        "end": 42.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 2,
+        "start": 42.0,
+        "end": 84.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 3,
+        "start": 84.0,
+        "end": 126.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 4,
+        "start": 126.0,
+        "end": 168.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 5,
+        "start": 168.0,
+        "end": 210.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 6,
+        "start": 210.0,
+        "end": 252.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 7,
+        "start": 252.0,
+        "end": 294.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 8,
+        "start": 294.0,
+        "end": 336.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 9,
+        "start": 336.0,
+        "end": 378.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 10,
+        "start": 378.0,
+        "end": 420.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 11,
+        "start": 420.0,
+        "end": 462.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 12,
+        "start": 462.0,
+        "end": 504.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 13,
+        "start": 504.0,
+        "end": 546.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 14,
+        "start": 546.0,
+        "end": 588.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 15,
+        "start": 588.0,
+        "end": 630.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 16,
+        "start": 630.0,
+        "end": 672.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 17,
+        "start": 672.0,
+        "end": 714.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 18,
+        "start": 714.0,
+        "end": 756.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 19,
+        "start": 756.0,
+        "end": 798.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 20,
+        "start": 798.0,
+        "end": 840.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 21,
+        "start": 840.0,
+        "end": 882.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 22,
+        "start": 882.0,
+        "end": 924.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 23,
+        "start": 924.0,
+        "end": 966.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 24,
+        "start": 966.0,
+        "end": 1008.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 25,
+        "start": 1008.0,
+        "end": 1050.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 26,
+        "start": 1050.0,
+        "end": 1092.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 27,
+        "start": 1092.0,
+        "end": 1134.0,
+        "track_id": "roland-og-magnus-kongjen"
+      },
+      {
+        "number": 28,
+        "start": 1134.0,
+        "end": 1176.0,
+        "track_id": "roland-og-magnus-kongjen"
+      }
+    ]
+  },
+  {
+    "song_id": "franarormen-og-islandsgalten",
+    "title": "Frånarormen og Islandsgalten",
+    "revision": "scansion-1050a10a991bf170f124f5890dc1ba1cd091ff9b90c5f14d080edc1ef6af4e0e",
+    "tracks": [
+      {
+        "track_id": "franarormen-og-islandsgalten",
+        "revision": "base-8f259a31655c4f08ab9df4db92f7e60796e25e7b4b427eba113f7b18421a631e",
+        "content_hash": "8f259a31655c4f08ab9df4db92f7e60796e25e7b4b427eba113f7b18421a631e"
+      }
+    ],
+    "verses": [
+      {
+        "number": 1,
+        "start": 0.0,
+        "end": 27.0,
+        "track_id": "franarormen-og-islandsgalten"
+      },
+      {
+        "number": 2,
+        "start": 27.0,
+        "end": 54.0,
+        "track_id": "franarormen-og-islandsgalten"
+      },
+      {
+        "number": 3,
+        "start": 54.0,
+        "end": 81.0,
+        "track_id": "franarormen-og-islandsgalten"
+      },
+      {
+        "number": 4,
+        "start": 81.0,
+        "end": 108.0,
+        "track_id": "franarormen-og-islandsgalten"
+      },
+      {
+        "number": 5,
+        "start": 108.0,
+        "end": 135.0,
+        "track_id": "franarormen-og-islandsgalten"
+      },
+      {
+        "number": 6,
+        "start": 135.0,
+        "end": 162.0,
+        "track_id": "franarormen-og-islandsgalten"
+      },
+      {
+        "number": 7,
+        "start": 162.0,
+        "end": 189.0,
+        "track_id": "franarormen-og-islandsgalten"
+      },
+      {
+        "number": 8,
+        "start": 189.0,
+        "end": 216.0,
+        "track_id": "franarormen-og-islandsgalten"
+      },
+      {
+        "number": 9,
+        "start": 216.0,
+        "end": 243.0,
+        "track_id": "franarormen-og-islandsgalten"
+      },
+      {
+        "number": 10,
+        "start": 243.0,
+        "end": 270.0,
+        "track_id": "franarormen-og-islandsgalten"
+      },
+      {
+        "number": 11,
+        "start": 270.0,
+        "end": 297.0,
+        "track_id": "franarormen-og-islandsgalten"
+      },
+      {
+        "number": 12,
+        "start": 297.0,
+        "end": 324.0,
+        "track_id": "franarormen-og-islandsgalten"
+      },
+      {
+        "number": 13,
+        "start": 324.0,
+        "end": 351.0,
+        "track_id": "franarormen-og-islandsgalten"
+      },
+      {
+        "number": 14,
+        "start": 351.0,
+        "end": 378.0,
+        "track_id": "franarormen-og-islandsgalten"
+      },
+      {
+        "number": 15,
+        "start": 378.0,
+        "end": 405.0,
+        "track_id": "franarormen-og-islandsgalten"
+      }
+    ]
+  },
+  {
+    "song_id": "iddane-hermund",
+    "title": "Iddane Hermund",
+    "revision": "scansion-85d0464bc2c8238fc508884280b9874a8183b3c418f6589e055f57c9762d01cb",
+    "tracks": [
+      {
+        "track_id": "iddane-hermund",
+        "revision": "base-f6b66ab57a5d1df0825031efaf3f25b5780c818e56307e26e5a25fd18670c36e",
+        "content_hash": "f6b66ab57a5d1df0825031efaf3f25b5780c818e56307e26e5a25fd18670c36e"
+      }
+    ],
+    "verses": [
+      {
+        "number": 1,
+        "start": 0.0,
+        "end": 20.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 2,
+        "start": 20.0,
+        "end": 40.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 3,
+        "start": 40.0,
+        "end": 60.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 4,
+        "start": 60.0,
+        "end": 80.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 5,
+        "start": 80.0,
+        "end": 100.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 6,
+        "start": 100.0,
+        "end": 120.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 7,
+        "start": 120.0,
+        "end": 140.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 8,
+        "start": 140.0,
+        "end": 160.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 9,
+        "start": 160.0,
+        "end": 180.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 10,
+        "start": 180.0,
+        "end": 200.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 11,
+        "start": 200.0,
+        "end": 220.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 12,
+        "start": 220.0,
+        "end": 240.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 13,
+        "start": 240.0,
+        "end": 260.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 14,
+        "start": 260.0,
+        "end": 280.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 15,
+        "start": 280.0,
+        "end": 300.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 16,
+        "start": 300.0,
+        "end": 320.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 17,
+        "start": 320.0,
+        "end": 340.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 18,
+        "start": 340.0,
+        "end": 360.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 19,
+        "start": 360.0,
+        "end": 380.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 20,
+        "start": 380.0,
+        "end": 400.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 21,
+        "start": 400.0,
+        "end": 420.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 22,
+        "start": 420.0,
+        "end": 440.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 23,
+        "start": 440.0,
+        "end": 460.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 24,
+        "start": 460.0,
+        "end": 480.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 25,
+        "start": 480.0,
+        "end": 500.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 26,
+        "start": 500.0,
+        "end": 520.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 27,
+        "start": 520.0,
+        "end": 540.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 28,
+        "start": 540.0,
+        "end": 560.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 29,
+        "start": 560.0,
+        "end": 580.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 30,
+        "start": 580.0,
+        "end": 600.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 31,
+        "start": 600.0,
+        "end": 620.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 32,
+        "start": 620.0,
+        "end": 640.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 33,
+        "start": 640.0,
+        "end": 660.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 34,
+        "start": 660.0,
+        "end": 680.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 35,
+        "start": 680.0,
+        "end": 700.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 36,
+        "start": 700.0,
+        "end": 720.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 37,
+        "start": 720.0,
+        "end": 740.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 38,
+        "start": 740.0,
+        "end": 760.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 39,
+        "start": 760.0,
+        "end": 780.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 40,
+        "start": 780.0,
+        "end": 800.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 41,
+        "start": 800.0,
+        "end": 820.0,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 42,
+        "start": 820.0,
+        "end": 840.5,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 43,
+        "start": 840.5,
+        "end": 860.5,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 44,
+        "start": 860.5,
+        "end": 880.5,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 45,
+        "start": 880.5,
+        "end": 900.5,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 46,
+        "start": 900.5,
+        "end": 920.5,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 47,
+        "start": 920.5,
+        "end": 940.5,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 48,
+        "start": 940.5,
+        "end": 960.5,
+        "track_id": "iddane-hermund"
+      },
+      {
+        "number": 49,
+        "start": 960.5,
+        "end": 980.5,
+        "track_id": "iddane-hermund"
+      }
+    ]
+  },
+  {
+    "song_id": "haugebonden",
+    "title": "Haugebonden",
+    "revision": "scansion-093a09c8ab79cbbe16e3e25fb94b8062fb7a5bdb1694ef1456971d4951a74016",
+    "tracks": [
+      {
+        "track_id": "haugebonden-stordans",
+        "revision": "base-9c43647068eccacca2ae0c4205e886f8286527f87e7e61361b843c6a580bf591",
+        "content_hash": "9c43647068eccacca2ae0c4205e886f8286527f87e7e61361b843c6a580bf591"
+      }
+    ],
+    "verses": [
+      {
+        "number": 1,
+        "start": 0.0,
+        "end": 48.0,
+        "track_id": "haugebonden-stordans"
+      },
+      {
+        "number": 2,
+        "start": 48.0,
+        "end": 96.0,
+        "track_id": "haugebonden-stordans"
+      },
+      {
+        "number": 3,
+        "start": 96.0,
+        "end": 144.0,
+        "track_id": "haugebonden-stordans"
+      },
+      {
+        "number": 4,
+        "start": 144.0,
+        "end": 192.0,
+        "track_id": "haugebonden-stordans"
+      },
+      {
+        "number": 5,
+        "start": 192.0,
+        "end": 240.0,
+        "track_id": "haugebonden-stordans"
+      },
+      {
+        "number": 6,
+        "start": 240.0,
+        "end": 288.0,
+        "track_id": "haugebonden-stordans"
+      },
+      {
+        "number": 7,
+        "start": 288.0,
+        "end": 336.0,
+        "track_id": "haugebonden-stordans"
+      },
+      {
+        "number": 8,
+        "start": 336.0,
+        "end": 384.0,
+        "track_id": "haugebonden-stordans"
+      },
+      {
+        "number": 9,
+        "start": 384.0,
+        "end": 432.0,
+        "track_id": "haugebonden-stordans"
+      },
+      {
+        "number": 10,
+        "start": 432.0,
+        "end": 480.0,
+        "track_id": "haugebonden-stordans"
+      },
+      {
+        "number": 11,
+        "start": 480.0,
+        "end": 528.0,
+        "track_id": "haugebonden-stordans"
+      },
+      {
+        "number": 12,
+        "start": 528.0,
+        "end": 576.0,
+        "track_id": "haugebonden-stordans"
+      },
+      {
+        "number": 13,
+        "start": 576.0,
+        "end": 624.0,
+        "track_id": "haugebonden-stordans"
+      },
+      {
+        "number": 14,
+        "start": 624.0,
+        "end": 672.0,
+        "track_id": "haugebonden-stordans"
+      },
+      {
+        "number": 15,
+        "start": 672.0,
+        "end": 720.0,
+        "track_id": "haugebonden-stordans"
+      },
+      {
+        "number": 16,
+        "start": 720.0,
+        "end": 768.0,
+        "track_id": "haugebonden-stordans"
+      },
+      {
+        "number": 17,
+        "start": 768.0,
+        "end": 816.0,
+        "track_id": "haugebonden-stordans"
+      },
+      {
+        "number": 18,
+        "start": 816.0,
+        "end": 864.0,
+        "track_id": "haugebonden-stordans"
+      },
+      {
+        "number": 19,
+        "start": 864.0,
+        "end": 912.0,
+        "track_id": "haugebonden-stordans"
+      }
+    ]
+  },
+  {
+    "song_id": "knut-liten-og-sylvelin",
+    "title": "Knut liten og Sylvelin",
+    "revision": "scansion-ea034d81f89b47c33df0f68e673149c94f78afb45bf322f4cb6152243bd1c556",
+    "tracks": [
+      {
+        "track_id": "knut-liten-og-sylvelin-ii",
+        "revision": "base-2d5c94fd1f9351ddee93398180a52892ae65b4dc6e5f5bda0c5f831515fa12da",
+        "content_hash": "2d5c94fd1f9351ddee93398180a52892ae65b4dc6e5f5bda0c5f831515fa12da"
+      }
+    ],
+    "verses": [
+      {
+        "number": 1,
+        "start": 0.0,
+        "end": 30.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 2,
+        "start": 30.0,
+        "end": 60.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 3,
+        "start": 60.0,
+        "end": 90.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 4,
+        "start": 90.0,
+        "end": 120.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 5,
+        "start": 120.0,
+        "end": 150.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 6,
+        "start": 150.0,
+        "end": 180.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 7,
+        "start": 180.0,
+        "end": 210.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 8,
+        "start": 210.0,
+        "end": 240.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 9,
+        "start": 240.0,
+        "end": 270.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 10,
+        "start": 270.0,
+        "end": 300.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 11,
+        "start": 300.0,
+        "end": 330.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 12,
+        "start": 330.0,
+        "end": 360.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 13,
+        "start": 360.0,
+        "end": 390.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 14,
+        "start": 390.0,
+        "end": 420.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 15,
+        "start": 420.0,
+        "end": 450.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 16,
+        "start": 450.0,
+        "end": 480.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 17,
+        "start": 480.0,
+        "end": 510.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 18,
+        "start": 510.0,
+        "end": 540.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 19,
+        "start": 540.0,
+        "end": 570.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 20,
+        "start": 570.0,
+        "end": 600.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 21,
+        "start": 600.0,
+        "end": 630.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 22,
+        "start": 630.0,
+        "end": 660.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 23,
+        "start": 660.0,
+        "end": 690.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 24,
+        "start": 690.0,
+        "end": 720.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 25,
+        "start": 720.0,
+        "end": 750.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 26,
+        "start": 750.0,
+        "end": 780.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 27,
+        "start": 780.0,
+        "end": 810.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 28,
+        "start": 810.0,
+        "end": 840.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 29,
+        "start": 840.0,
+        "end": 870.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 30,
+        "start": 870.0,
+        "end": 900.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 31,
+        "start": 900.0,
+        "end": 930.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 32,
+        "start": 930.0,
+        "end": 960.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 33,
+        "start": 960.0,
+        "end": 990.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 34,
+        "start": 990.0,
+        "end": 1020.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      },
+      {
+        "number": 35,
+        "start": 1020.0,
+        "end": 1050.0,
+        "track_id": "knut-liten-og-sylvelin-ii"
+      }
+    ]
   }
 ]

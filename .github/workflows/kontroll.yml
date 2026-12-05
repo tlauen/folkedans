@@ -24,6 +24,7 @@ jobs:
       - run: npm run test:browser
       - run: npm run test:melodi
       - run: npm run test:skandering
+      - run: npm run test:songdansar
       - run: npm run test:tema
       - run: npm run test:ballade
       - run: npm run test:lyd

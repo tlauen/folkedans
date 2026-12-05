@@ -89,7 +89,7 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
         if(group.tracks.length>1)await dialog.locator('[data-note=variant]').selectOption(track.id);
         await dialog.locator('[data-note=status]').filter({hasText:'Klar til avspeling.'}).waitFor();
         await dialog.locator('[data-note=instrument]').selectOption('piano');
-        assert.equal(await dialog.locator('[data-note=pickup-label]').isVisible(),track.optional_pickup_duration>0,track.id);
+        assert.equal(await dialog.locator('[data-note=pickup-label]').isVisible(),track.optional_pickup_duration>0 || !!track.optional_inner_notes?.length,track.id);
         const renderedText=await dialog.locator('[data-note=notation] svg text').allTextContents();
         const keyGlyphs=await dialog.locator('[data-note=notation] .vf-keysignature').evaluateAll(groups=>groups[0]?.querySelectorAll('path').length||0);
         assert.equal(keyGlyphs,Math.abs(sourceTracks.find(t=>t.id===track.id).key_fifths),track.id+': visible fixed key signature');

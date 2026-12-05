@@ -1,0 +1,39 @@
+[
+  {
+    "id": "herekall-lever-fredlaus",
+    "title": "Herekall lever fredlaus",
+    "pages": [
+      128
+    ],
+    "issues": [
+      "Trykt takt 9 før hovudnota F4 på «han»: eit lite svart teikn må avklarast som forsiring eller trykkteikn. Ikkje gjett tonehøgder for dette teiknet."
+    ],
+    "image": "melodi/avklaringar/bilete/herekall-lever-fredlaus.jpg",
+    "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=128"
+  },
+  {
+    "id": "bukkevisa",
+    "title": "Bukkevisa",
+    "pages": [
+      210
+    ],
+    "issues": [
+      "Taktartstalet manglar i dette trykket. 2/4 er arbeidsnotering ut frå dei synlege taktskilja og noteverdiane; ikkje eit avlese kjeldetal."
+    ],
+    "image": "melodi/avklaringar/bilete/bukkevisa.jpg",
+    "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=210"
+  },
+  {
+    "id": "aa-eg-ser-paa-deg",
+    "title": "Å eg ser på deg",
+    "pages": [
+      230
+    ],
+    "issues": [
+      "Boka viser berre eit 4-tal under notelina der taktarten står. Teljaren kan ikkje avlesast. 4/4 er berre teknisk arbeidsverdi, ikkje ei stadfesta kjeldeopplysning.",
+      "Takt 1 og 3 har 3 firedelar, takt 2 har 4 og takt 4 har 4,75 ved bokstavleg avlesing. Varigheitene må avklarast før prøvespelar kan godkjennast."
+    ],
+    "image": "melodi/avklaringar/bilete/aa-eg-ser-paa-deg.jpg",
+    "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=230"
+  }
+]
