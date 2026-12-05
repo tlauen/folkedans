@@ -53,3 +53,8 @@ html, body { overflow-x: clip; }
 
 /* The transport is the sticky navigation while following a long song. */
 .scan-song-page #topp-include { position: static; }
+
+button.scan-syllable { font: inherit !important; color: inherit; background: transparent; border: 0; padding: .1rem .05rem !important; cursor: pointer; text-transform: none; letter-spacing: normal; }
+button.scan-syllable:hover { background: #f4ead9; }
+button.scan-syllable:focus-visible { outline: 2px solid #90170b; outline-offset: 2px; }
+button.scan-syllable.is-singing { background: #ffe099; color: #4d1108; }

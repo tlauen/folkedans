@@ -29,6 +29,9 @@
     const host = document.getElementById('scan-player');
     const lyrics = document.getElementById('scan-lyrics');
     const list = document.getElementById('scan-verses');
+    const hint = document.createElement('p');
+    hint.textContent = 'Trykk på eit ord eller ei staving for å spele derfrå.';
+    list.before(hint);
     const cues = [], sections = [];
     let secondaryScore;
     let player, currentCue = null, currentVerse = -1, wasPlaying = false, followedLine = null;
@@ -114,7 +117,16 @@
             paragraph.append(bar);
             continue;
           }
-          const span = document.createElement('span');
+          const span = document.createElement(token.kind === 'syllable' ? 'button' : 'span');
+          if (token.kind === 'syllable') {
+            span.type = 'button';
+            span.disabled = true;
+            span.setAttribute('aria-label', `Spel frå «${token.text.replace(/-$/, '')}» i vers ${verse.number}`);
+            span.addEventListener('click', () => {
+              player.seekTo(token.start);
+              if (!player.playing) player.play();
+            });
+          }
           span.className = 'scan-syllable' + (token.kind === 'pause' ? ' scan-pause' : '');
           span.dataset.start = token.start;
           span.dataset.end = token.end;
@@ -232,6 +244,15 @@
       playLabel: 'Spel heile songen',
       finishedMessage: 'Songen er ferdig.',
       performance,
+      playbackPosition: beat => {
+        const current = verseAt(player.currentPosition());
+        const verse = !current.track_id || current.track_id === data.tracks[0].id ? current : verses[0];
+        let mapped = beat;
+        for (const extension of verse.score_extensions || []) {
+          if (beat >= extension.end) mapped += extension.extra;
+        }
+        return verse.start + mapped;
+      },
       scorePosition: beat => {
         const verse = verseAt(beat);
         return verse.track_id && verse.track_id !== data.tracks[0].id ? parsed[0].duration : scoreBeat(verse, beat - verse.start);
@@ -254,11 +275,15 @@
             for (const path of second.score_images || []) { const image = document.createElement('img'); image.src = new URL(path, window.danseMelodiar.root); image.alt = `Notar til ${data.title}, ${second.variant}, frå boka.`; original.append(image); }
             section.append(heading, notation, download, original);
             host.querySelector('.note-original').after(section);
-            secondaryScore = await window.folkedansNotar.createScore(notation, second.preview_xml, window.danseMelodiar.root, {bookSystemStarts: second.book_system_starts});
+            secondaryScore = await window.folkedansNotar.createScore(notation, second.preview_xml, window.danseMelodiar.root, {bookSystemStarts: second.book_system_starts, onSeek: beat => {
+              const current = verseAt(player.currentPosition());
+              const verse = current.track_id === second.id ? current : verses.find(v => v.track_id === second.id);
+              if (verse) { player.seekTo(verse.start + beat); player.element.focus({preventScroll: true}); if (!player.playing) player.play(); }
+            }});
             secondaryScore.paint(parsed[1].duration);
           } catch (error) { status.textContent = error.message; return; }
         }
-        for (const button of host.querySelectorAll('.scan-start, .scan-report')) button.disabled = false;
+        for (const button of host.querySelectorAll('.scan-start, .scan-report, button.scan-syllable')) button.disabled = false;
         status.textContent = ''; host.dataset.ready = 'true';
       },
     });
