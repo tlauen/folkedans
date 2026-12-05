@@ -1,0 +1,681 @@
+{
+  "total_songs": 112,
+  "previous_songs": 25,
+  "new_songs": 85,
+  "new_tracks": 88,
+  "unresolved_tracks": 2,
+  "songs": [
+    {
+      "title": "Jomfruva Ingebjør",
+      "page": 72,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Villemann og Magnill",
+      "page": 77,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Horpa",
+      "page": 82,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Heimo og nykkjen",
+      "page": 88,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Gudmund og Signeliti",
+      "page": 92,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Olav Liljekrans",
+      "page": 96,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Margjit Hjukse",
+      "page": 100,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Liti Kjersti",
+      "page": 104,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Liten Lavrans",
+      "page": 109,
+      "status": "avskrive lokalt",
+      "scanning": true
+    },
+    {
+      "title": "Haugebonden",
+      "page": 112,
+      "status": "avskrive lokalt",
+      "scanning": true
+    },
+    {
+      "title": "Tre små møyar",
+      "page": 116,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Agnusdei",
+      "page": 118,
+      "status": "avskrive lokalt",
+      "scanning": true
+    },
+    {
+      "title": "Falkvord Lommannsson",
+      "page": 120,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Herekall lever fredlaus",
+      "page": 128,
+      "status": "uavklart avskrift",
+      "scanning": true
+    },
+    {
+      "title": "Herre Per i Rikje",
+      "page": 131,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Knut liten og Sylvelin",
+      "page": 134,
+      "status": "avskrive lokalt",
+      "scanning": true
+    },
+    {
+      "title": "Terningspelet",
+      "page": 139,
+      "status": "avskrive lokalt",
+      "scanning": true
+    },
+    {
+      "title": "Bendik og Årolilja",
+      "page": 142,
+      "status": "avskrive lokalt",
+      "scanning": true
+    },
+    {
+      "title": "Stigelin",
+      "page": 147,
+      "status": "avskrive lokalt",
+      "scanning": true
+    },
+    {
+      "title": "Inga Litimor",
+      "page": 150,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Heming og Harald kongjen",
+      "page": 153,
+      "status": "avskrive lokalt",
+      "scanning": true
+    },
+    {
+      "title": "Roland og Magnus kongjen",
+      "page": 157,
+      "status": "avskrive lokalt",
+      "scanning": true
+    },
+    {
+      "title": "Iddane Hermund",
+      "page": 161,
+      "status": "avskrive lokalt",
+      "scanning": true
+    },
+    {
+      "title": "Frånarormen og Islandsgalten",
+      "page": 166,
+      "status": "avskrive lokalt",
+      "scanning": true
+    },
+    {
+      "title": "Dvergemøy",
+      "page": 168,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Åsmund Frædgjeva",
+      "page": 175,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Jenta so vildø giftø se",
+      "page": 180,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Nordlandsvisa",
+      "page": 183,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Mass og Lasse",
+      "page": 187,
+      "status": "avskrive lokalt",
+      "scanning": true
+    },
+    {
+      "title": "Fanteguten",
+      "page": 190,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Mannen og konen",
+      "page": 194,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Kråkevisa",
+      "page": 196,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Per Spelmann",
+      "page": 200,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Aksel Tårn-visa",
+      "page": 202,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Tostein med staven",
+      "page": 204,
+      "status": "avskrive lokalt",
+      "scanning": false
+    },
+    {
+      "title": "Låvgrisen",
+      "page": 206,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Alle mann hadde fota",
+      "page": 208,
+      "status": "avskrive lokalt",
+      "scanning": false
+    },
+    {
+      "title": "Bukkevisa",
+      "page": 210,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "E gjekk me opp te sæterli",
+      "page": 212,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Eg gjætte Tulla",
+      "page": 214,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Håvard Hedde",
+      "page": 216,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Siri-visa",
+      "page": 218,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Friarvise frå Aust-Agder",
+      "page": 220,
+      "status": "avskrive lokalt",
+      "scanning": false
+    },
+    {
+      "title": "Kjære du mi Randi",
+      "page": 222,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Tauskjerringsviso",
+      "page": 224,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Pål på haugje",
+      "page": 226,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Å kjøre vatn",
+      "page": 228,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Å eg ser på deg",
+      "page": 230,
+      "status": "uavklart avskrift",
+      "scanning": null
+    },
+    {
+      "title": "Ola Glomstulen",
+      "page": 232,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Strilevise",
+      "page": 234,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Svarterabben",
+      "page": 236,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Traktementet",
+      "page": 238,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Brum braskøn i bomba",
+      "page": 240,
+      "status": "avskrive lokalt",
+      "scanning": false
+    },
+    {
+      "title": "Hanen stend på stabburshella",
+      "page": 241,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Killa bukk, killa blakk",
+      "page": 242,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Bådnlått",
+      "page": 244,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Gubben og gamla",
+      "page": 246,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Danse, danse, dokka mi",
+      "page": 248,
+      "status": "avskrive lokalt",
+      "scanning": false
+    },
+    {
+      "title": "Rotneims-Knut",
+      "page": 249,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Pisi og fugeln",
+      "page": 250,
+      "status": "avskrive lokalt",
+      "scanning": false
+    },
+    {
+      "title": "Jænta'o gjekk sè upp på ei hø",
+      "page": 252,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Kryllingen",
+      "page": 254,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Katta rodd",
+      "page": 256,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Vesle jenta låg og venta",
+      "page": 257,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Vesle guten oppi bakken",
+      "page": 258,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Å vesle Kari vår",
+      "page": 260,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Sporven sat på lyudør'n",
+      "page": 262,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Å kjære Ola",
+      "page": 264,
+      "status": "avskrive lokalt",
+      "scanning": false
+    },
+    {
+      "title": "Bind deg ein blomekrans",
+      "page": 266,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "I kveld er eg glad",
+      "page": 268,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Zinklars Vise",
+      "page": 269,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Sveinung og Astrid",
+      "page": 274,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Du sundagskveld",
+      "page": 276,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Aka på isen håle",
+      "page": 277,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Leitande etter Blåmann",
+      "page": 280,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Ormen lange",
+      "page": 282,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Elskhugstemna",
+      "page": 290,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Gamle grendi",
+      "page": 292,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "På vossevangen",
+      "page": 294,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Anne Knutsdotter",
+      "page": 296,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Fjukande skyer",
+      "page": 298,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Fram dansar ein haugkall",
+      "page": 299,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "På fjellet",
+      "page": 302,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Ung Åslaug",
+      "page": 304,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Åslaug Møy",
+      "page": 306,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Ein omstøytar",
+      "page": 308,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Sporven",
+      "page": 310,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Je veit ei vakker jente",
+      "page": 313,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Dølavisa",
+      "page": 314,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Strid for fred",
+      "page": 316,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Lerka",
+      "page": 318,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Varde",
+      "page": 320,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Vårvon",
+      "page": 323,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Maidansen",
+      "page": 326,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Trolldans",
+      "page": 328,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Min keisardom",
+      "page": 330,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "No er dagen full av song",
+      "page": 332,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Ei veikj søng",
+      "page": 334,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Fjell-Noreg",
+      "page": 336,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Kulokk",
+      "page": 339,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Dølamarsj",
+      "page": 340,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Hans og hånån",
+      "page": 343,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Jonsoktid",
+      "page": 345,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Første tur",
+      "page": 347,
+      "status": "tidlegare publisert",
+      "scanning": null
+    },
+    {
+      "title": "Dansevise",
+      "page": 350,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Vesle jenta mi!",
+      "page": 352,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Trøllgubben Lurvelegg",
+      "page": 355,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Skreddarsveinen",
+      "page": 356,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Griskokk-trøsta",
+      "page": 358,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Husmannspolka",
+      "page": 360,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Folkevise",
+      "page": 363,
+      "status": "avskrive lokalt",
+      "scanning": null
+    },
+    {
+      "title": "Ola Tveiten",
+      "page": 364,
+      "status": "avskrive lokalt",
+      "scanning": null
+    }
+  ]
+}

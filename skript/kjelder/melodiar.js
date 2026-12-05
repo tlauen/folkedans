@@ -3022,8 +3022,8 @@ window.DANSEMELODIAR = [
         "id": "pisi-og-fugeln",
         "tempo": 100,
         "beat_unit": 1,
-        "revision": "base-2b66692897a68bdf4ebb32f7629333e76ab993f1174657daf99cd80ea1923557",
-        "content_hash": "2b66692897a68bdf4ebb32f7629333e76ab993f1174657daf99cd80ea1923557",
+        "revision": "base-82f4262c3f3cc7cd72b04ab165faee58e21e54962030619fb8d6875af318c1ef",
+        "content_hash": "82f4262c3f3cc7cd72b04ab165faee58e21e54962030619fb8d6875af318c1ef",
         "variant": "",
         "file": "melodi/data/pisi-og-fugeln.json",
         "optional_pickup_duration": 0,
@@ -5072,7 +5072,8 @@ window.DANSEMELODIAR = [
           128
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=128",
-        "comment": "Det vesle svarte teiknet før F4 på han i takt 9 er ignorert som feiltrykk etter avklaring frå brukaren. Den indre valfrie opptakta i takt 4 er avlesen som firedel. Sluttakta er bevart utan ekstra taktfylling."
+        "comment": "Det vesle svarte teiknet før F4 på han i takt 9 er ignorert som feiltrykk etter avklaring frå brukaren. Den indre valfrie opptakta i takt 4 er avlesen som firedel. Sluttakta er bevart utan ekstra taktfylling.",
+        "instrument": "piano"
       }
     ],
     "karaoke_url": "melodi/herekall-lever-fredlaus/heile-songen/",
@@ -5115,7 +5116,8 @@ window.DANSEMELODIAR = [
           210
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=210",
-        "comment": "Taktarten 4/8 er stadfesta av brukaren; taktartstalet manglar i trykket."
+        "comment": "Taktarten 4/8 er stadfesta av brukaren; taktartstalet manglar i trykket.",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -5157,7 +5159,8 @@ window.DANSEMELODIAR = [
           230
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=230",
-        "comment": "3/4 er grunntakten, stadfesta av brukaren. Tonane blir dregne ut under dansen, og dei avlesne taktane har derfor ulik lengd. Notelengdene er bevarte utan automatisk taktfylling."
+        "comment": "3/4 er grunntakten, stadfesta av brukaren. Tonane blir dregne ut under dansen, og dei avlesne taktane har derfor ulik lengd. Notelengdene er bevarte utan automatisk taktfylling.",
+        "instrument": "piano"
       }
     ],
     "row_ids": [

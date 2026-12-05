@@ -94,6 +94,7 @@
           <label class="note-pickup" data-note="pickup-label" hidden>Valfri opptakt
             <select data-note="pickup" disabled><option value="note">Spel note</option><option value="silence" selected>Stille opptakt</option></select>
           </label>
+          <label class="note-repeat" data-note="early-tempo-label" hidden><input type="checkbox" data-note="early-tempo"> Skift tempo éin takt før</label>
           <label class="note-repeat"><input type="checkbox" data-note="repeat"> Gjenta</label>
         </div>
         <section class="note-feedback-summary" data-note="summary" aria-label="Røyster og tempoforslag">
@@ -156,6 +157,12 @@
       c.instrument.addEventListener("change", () => { const resume = this.playing; this.pause("Instrumentet er endra."); this.instrument = c.instrument.value; if (resume) this.play(); });
       c.variant.addEventListener("change", () => this.load(c.variant.value));
       c.pickup.addEventListener("change", () => this.changePickup());
+      c["early-tempo"].addEventListener("change", () => {
+        this.position = this.currentPosition();
+        this.earlyTempo = c["early-tempo"].checked;
+        if (this.playing) this.schedule();
+        this.paint();
+      });
       c.tempo.addEventListener("input", () => {
         this.position = this.currentPosition();
         this.tempo = Number(c.tempo.value);
@@ -375,6 +382,7 @@
         this.score = score;
         c["score-status"].textContent = "";
         this.song = song;
+        c["early-tempo-label"].hidden = !(song.tempo_changes || []).some(change => change.start > 0);
         this.tempo = song.tempo;
         c.tempo.value = this.tempo;
         c["tempo-value"].value = this.tempo;
@@ -580,10 +588,18 @@
     secondsPerQuarter() {
       return 60 / (this.tempo * this.song.beat_unit);
     }
+    // Shift playback only; written notes and metre keep their original positions.
+    playbackTempoChanges() {
+      return (this.song.tempo_changes || []).map(change => {
+        if (!this.earlyTempo || change.start === 0) return change;
+        const index = this.song.measures.findIndex(m => Math.abs(m.start - change.start) < 1e-6);
+        return index > 0 ? {...change, start: this.song.measures[index - 1].start} : change;
+      });
+    }
     // Convert written quarter beats using the source's relative tempo changes.
     performanceTime(beat) {
       let previous = 0, factor = 1, total = 0;
-      for (const change of this.song.tempo_changes || []) {
+      for (const change of this.playbackTempoChanges()) {
         if (change.start > beat) break;
         total += (change.start - previous) * factor;
         previous = change.start;

@@ -1,0 +1,367 @@
+{
+  "id": "havard-hedde",
+  "tempo": 100,
+  "beat_unit": 1,
+  "duration": 28.0,
+  "events": [
+    {
+      "start": 0.0,
+      "duration": 0.5,
+      "midi": 60,
+      "measure": 1
+    },
+    {
+      "start": 0.5,
+      "duration": 0.75,
+      "midi": 67,
+      "measure": 2
+    },
+    {
+      "start": 1.25,
+      "duration": 0.25,
+      "midi": 67,
+      "measure": 2
+    },
+    {
+      "start": 1.5,
+      "duration": 0.75,
+      "midi": 68,
+      "measure": 2
+    },
+    {
+      "start": 2.25,
+      "duration": 0.25,
+      "midi": 67,
+      "measure": 2
+    },
+    {
+      "start": 2.5,
+      "duration": 1.0,
+      "midi": 67,
+      "measure": 3
+    },
+    {
+      "start": 3.5,
+      "duration": 0.75,
+      "midi": 60,
+      "measure": 3
+    },
+    {
+      "start": 4.25,
+      "duration": 0.25,
+      "midi": 62,
+      "measure": 3
+    },
+    {
+      "start": 4.5,
+      "duration": 0.75,
+      "midi": 63,
+      "measure": 4
+    },
+    {
+      "start": 5.25,
+      "duration": 0.25,
+      "midi": 62,
+      "measure": 4
+    },
+    {
+      "start": 5.5,
+      "duration": 0.75,
+      "midi": 60,
+      "measure": 4
+    },
+    {
+      "start": 6.25,
+      "duration": 0.25,
+      "midi": 59,
+      "measure": 4
+    },
+    {
+      "start": 6.5,
+      "duration": 1.5,
+      "midi": 60,
+      "measure": 5
+    },
+    {
+      "start": 8.0,
+      "duration": 0.5,
+      "midi": 67,
+      "measure": 5
+    },
+    {
+      "start": 8.5,
+      "duration": 0.75,
+      "midi": 67,
+      "measure": 6
+    },
+    {
+      "start": 9.25,
+      "duration": 0.25,
+      "midi": 65,
+      "measure": 6
+    },
+    {
+      "start": 9.5,
+      "duration": 0.75,
+      "midi": 67,
+      "measure": 6
+    },
+    {
+      "start": 10.25,
+      "duration": 0.25,
+      "midi": 71,
+      "measure": 6
+    },
+    {
+      "start": 10.5,
+      "duration": 0.75,
+      "midi": 74,
+      "measure": 7
+    },
+    {
+      "start": 11.25,
+      "duration": 0.25,
+      "midi": 72,
+      "measure": 7
+    },
+    {
+      "start": 11.5,
+      "duration": 0.75,
+      "midi": 72,
+      "measure": 7
+    },
+    {
+      "start": 12.25,
+      "duration": 0.25,
+      "midi": 71,
+      "measure": 7
+    },
+    {
+      "start": 12.5,
+      "duration": 0.75,
+      "midi": 67,
+      "measure": 8
+    },
+    {
+      "start": 13.25,
+      "duration": 0.25,
+      "midi": 67,
+      "measure": 8
+    },
+    {
+      "start": 13.5,
+      "duration": 0.75,
+      "midi": 65,
+      "measure": 8
+    },
+    {
+      "start": 14.25,
+      "duration": 0.25,
+      "midi": 65,
+      "measure": 8
+    },
+    {
+      "start": 14.5,
+      "duration": 1.5,
+      "midi": 67,
+      "measure": 9
+    },
+    {
+      "start": 16.0,
+      "duration": 0.5,
+      "midi": 65,
+      "measure": 9
+    },
+    {
+      "start": 16.5,
+      "duration": 0.75,
+      "midi": 63,
+      "measure": 10
+    },
+    {
+      "start": 17.25,
+      "duration": 0.25,
+      "midi": 63,
+      "measure": 10
+    },
+    {
+      "start": 17.5,
+      "duration": 0.75,
+      "midi": 65,
+      "measure": 10
+    },
+    {
+      "start": 18.25,
+      "duration": 0.25,
+      "midi": 63,
+      "measure": 10
+    },
+    {
+      "start": 18.5,
+      "duration": 1.5,
+      "midi": 62,
+      "measure": 11
+    },
+    {
+      "start": 20.0,
+      "duration": 0.5,
+      "midi": 60,
+      "measure": 11
+    },
+    {
+      "start": 20.5,
+      "duration": 0.75,
+      "midi": 67,
+      "measure": 12
+    },
+    {
+      "start": 21.25,
+      "duration": 0.25,
+      "midi": 67,
+      "measure": 12
+    },
+    {
+      "start": 21.5,
+      "duration": 0.75,
+      "midi": 68,
+      "measure": 12
+    },
+    {
+      "start": 22.25,
+      "duration": 0.25,
+      "midi": 67,
+      "measure": 12
+    },
+    {
+      "start": 22.5,
+      "duration": 1.0,
+      "midi": 67,
+      "measure": 13
+    },
+    {
+      "start": 23.5,
+      "duration": 0.75,
+      "midi": 60,
+      "measure": 13
+    },
+    {
+      "start": 24.25,
+      "duration": 0.25,
+      "midi": 62,
+      "measure": 13
+    },
+    {
+      "start": 24.5,
+      "duration": 0.75,
+      "midi": 63,
+      "measure": 14
+    },
+    {
+      "start": 25.25,
+      "duration": 0.25,
+      "midi": 62,
+      "measure": 14
+    },
+    {
+      "start": 25.5,
+      "duration": 0.75,
+      "midi": 60,
+      "measure": 14
+    },
+    {
+      "start": 26.25,
+      "duration": 0.25,
+      "midi": 59,
+      "measure": 14
+    },
+    {
+      "start": 26.5,
+      "duration": 1.0,
+      "midi": 60,
+      "measure": 15
+    },
+    {
+      "start": 27.5,
+      "duration": 0.5,
+      "midi": null,
+      "measure": 15
+    }
+  ],
+  "measures": [
+    {
+      "source_measure": 1,
+      "start": 0.0,
+      "duration": 0.5
+    },
+    {
+      "source_measure": 2,
+      "start": 0.5,
+      "duration": 2.0
+    },
+    {
+      "source_measure": 3,
+      "start": 2.5,
+      "duration": 2.0
+    },
+    {
+      "source_measure": 4,
+      "start": 4.5,
+      "duration": 2.0
+    },
+    {
+      "source_measure": 5,
+      "start": 6.5,
+      "duration": 2.0
+    },
+    {
+      "source_measure": 6,
+      "start": 8.5,
+      "duration": 2.0
+    },
+    {
+      "source_measure": 7,
+      "start": 10.5,
+      "duration": 2.0
+    },
+    {
+      "source_measure": 8,
+      "start": 12.5,
+      "duration": 2.0
+    },
+    {
+      "source_measure": 9,
+      "start": 14.5,
+      "duration": 2.0
+    },
+    {
+      "source_measure": 10,
+      "start": 16.5,
+      "duration": 2.0
+    },
+    {
+      "source_measure": 11,
+      "start": 18.5,
+      "duration": 2.0
+    },
+    {
+      "source_measure": 12,
+      "start": 20.5,
+      "duration": 2.0
+    },
+    {
+      "source_measure": 13,
+      "start": 22.5,
+      "duration": 2.0
+    },
+    {
+      "source_measure": 14,
+      "start": 24.5,
+      "duration": 2.0
+    },
+    {
+      "source_measure": 15,
+      "start": 26.5,
+      "duration": 1.5
+    }
+  ]
+}

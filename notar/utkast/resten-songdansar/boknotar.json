@@ -1,0 +1,1727 @@
+[
+  {
+    "id": "liten-lavrans",
+    "printed_page": 109,
+    "image_sequence": 109,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0109/full/2200,/0/native.jpg",
+    "source_sha256": "d5ade82378d8c873ac9310f5419de2268fa76e1fbaed1e49bd682d295fe52f45",
+    "size": [
+      2560,
+      3776
+    ],
+    "crop": [
+      190,
+      280,
+      2440,
+      1420
+    ]
+  },
+  {
+    "id": "haugebonden",
+    "printed_page": 112,
+    "image_sequence": 112,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0112/full/2200,/0/native.jpg",
+    "source_sha256": "9570c11019760cb8c0f51d3c93902d8f24c8e7c45cccf907831302436d2ade79",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      190,
+      300,
+      2440,
+      1690
+    ]
+  },
+  {
+    "id": "haugebonden-stordans",
+    "printed_page": 112,
+    "image_sequence": 112,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0112/full/2200,/0/native.jpg",
+    "source_sha256": "9570c11019760cb8c0f51d3c93902d8f24c8e7c45cccf907831302436d2ade79",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      190,
+      1710,
+      1580,
+      2190
+    ]
+  },
+  {
+    "id": "agnusdei",
+    "printed_page": 118,
+    "image_sequence": 118,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0118/full/2200,/0/native.jpg",
+    "source_sha256": "2232bbbede02579677b1e964963410115f804ee78d4a60de13f8431b38761777",
+    "size": [
+      2544,
+      3816
+    ],
+    "crop": [
+      180,
+      310,
+      2460,
+      1510
+    ]
+  },
+  {
+    "id": "herekall-lever-fredlaus",
+    "printed_page": 128,
+    "image_sequence": 128,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0128/full/2200,/0/native.jpg",
+    "source_sha256": "62003ecdc09e3688461a2c933b5c11582db4362f38f914763bcae09146705693",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      180,
+      180,
+      2450,
+      1440
+    ]
+  },
+  {
+    "id": "knut-liten-og-sylvelin-i",
+    "printed_page": 134,
+    "image_sequence": 134,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0134/full/2200,/0/native.jpg",
+    "source_sha256": "6fb02c0a01e8d547e9817022ac460f5b337cb2ff8bf8367fecfdaa1e3f764ab3",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      180,
+      180,
+      2460,
+      1690
+    ]
+  },
+  {
+    "id": "knut-liten-og-sylvelin-ii",
+    "printed_page": 134,
+    "image_sequence": 134,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0134/full/2200,/0/native.jpg",
+    "source_sha256": "6fb02c0a01e8d547e9817022ac460f5b337cb2ff8bf8367fecfdaa1e3f764ab3",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      180,
+      180,
+      2460,
+      1690
+    ]
+  },
+  {
+    "id": "terningspelet",
+    "printed_page": 139,
+    "image_sequence": 139,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0139/full/2200,/0/native.jpg",
+    "source_sha256": "eadf5de6949742bff7323a0f43e16894f2f1822fa9ace0468bc6dd151d23625e",
+    "size": [
+      2552,
+      3776
+    ],
+    "crop": [
+      20,
+      180,
+      2460,
+      1510
+    ]
+  },
+  {
+    "id": "bendik-og-arolilja",
+    "printed_page": 142,
+    "image_sequence": 142,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0142/full/2200,/0/native.jpg",
+    "source_sha256": "416301a4732ef0003f71a1c0a20b2266341d3311067d894593e94d1470e2fdf4",
+    "size": [
+      2544,
+      3816
+    ],
+    "crop": [
+      180,
+      180,
+      2460,
+      1430
+    ]
+  },
+  {
+    "id": "stigelin",
+    "printed_page": 147,
+    "image_sequence": 147,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0147/full/2200,/0/native.jpg",
+    "source_sha256": "867fdb59724267a8e37e8b48a3671af60bfc584a7eef5ccdb788f3737b987424",
+    "size": [
+      2552,
+      3776
+    ],
+    "crop": [
+      180,
+      1480,
+      2460,
+      2660
+    ]
+  },
+  {
+    "id": "heming-og-harald-kongjen",
+    "printed_page": 153,
+    "image_sequence": 153,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0153/full/2200,/0/native.jpg",
+    "source_sha256": "d75e7045ba24dc0c0bdb2ac4154bdaad9b81e21cb1e1e0434e40f01cf92670fa",
+    "size": [
+      2552,
+      3776
+    ],
+    "crop": [
+      180,
+      1200,
+      2460,
+      2250
+    ]
+  },
+  {
+    "id": "roland-og-magnus-kongjen",
+    "printed_page": 157,
+    "image_sequence": 157,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0157/full/2200,/0/native.jpg",
+    "source_sha256": "8c9904ca778eaa381a380e91b564e2122576ad273a1a8f85af79d97752ef378a",
+    "size": [
+      2544,
+      3776
+    ],
+    "crop": [
+      150,
+      180,
+      2460,
+      2300
+    ]
+  },
+  {
+    "id": "iddane-hermund",
+    "printed_page": 161,
+    "image_sequence": 161,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0161/full/2200,/0/native.jpg",
+    "source_sha256": "d61bb881b238e9518e9da3f4ca6484a327583b47ad9a53231a6edc56ffd87c03",
+    "size": [
+      2544,
+      3776
+    ],
+    "crop": [
+      50,
+      180,
+      2450,
+      1440
+    ]
+  },
+  {
+    "id": "alle-mann-hadde-fota",
+    "printed_page": 208,
+    "image_sequence": 208,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0208/full/2200,/0/native.jpg",
+    "source_sha256": "011b92f2ff3aece155458cec33fe3a68d672929ecc775353bda27a40e3f60532",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      160,
+      1000,
+      2460,
+      2470
+    ]
+  },
+  {
+    "id": "jenta-so-vildo-gifto-se",
+    "printed_page": 180,
+    "image_sequence": 180,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0180/full/2200,/0/native.jpg",
+    "source_sha256": "e1f44bf9317322035831928748c861523ae95d31347af4d94f5c63e1faa484f2",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      280,
+      180,
+      2400,
+      1760
+    ]
+  },
+  {
+    "id": "mass-og-lasse",
+    "printed_page": 187,
+    "image_sequence": 187,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0187/full/2200,/0/native.jpg",
+    "source_sha256": "9102bb50290456666138e1652595b47b9730e5ea36c6269b7820a36a14dffd43",
+    "size": [
+      2544,
+      3776
+    ],
+    "crop": [
+      120,
+      170,
+      2400,
+      1260
+    ]
+  },
+  {
+    "id": "fanteguten",
+    "printed_page": 190,
+    "image_sequence": 190,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0190/full/2200,/0/native.jpg",
+    "source_sha256": "e3eee14beffdd514d450f3998461c40d712af4124ab8e7df7c32583d292fb3f6",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      230,
+      190,
+      2400,
+      1400
+    ]
+  },
+  {
+    "id": "mannen-og-konen",
+    "printed_page": 194,
+    "image_sequence": 194,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0194/full/2200,/0/native.jpg",
+    "source_sha256": "7a669a419e7bb21db6d7b07a523f70970e87ff915921504b99923961fe3ddfab",
+    "size": [
+      2544,
+      3816
+    ],
+    "crop": [
+      300,
+      170,
+      2440,
+      1560
+    ]
+  },
+  {
+    "id": "franarormen-og-islandsgalten",
+    "printed_page": 166,
+    "image_sequence": 166,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0166/full/2200,/0/native.jpg",
+    "source_sha256": "1dad0d34c1aea0acb328b0943b1fc74235f9f39b2d082f75ea81b80b9fa221b0",
+    "size": [
+      2560,
+      3816
+    ],
+    "crop": [
+      280,
+      1010,
+      2420,
+      2190
+    ]
+  },
+  {
+    "id": "asmund-fraegdegjeva",
+    "printed_page": 175,
+    "image_sequence": 175,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0175/full/2200,/0/native.jpg",
+    "source_sha256": "9545db11c73b53158eb747e780f1e95b15329981ff6d0d9e8fca20d7b10e53ce",
+    "size": [
+      2560,
+      3776
+    ],
+    "crop": [
+      130,
+      170,
+      2400,
+      1320
+    ]
+  },
+  {
+    "id": "aksel-tarn-visa",
+    "printed_page": 202,
+    "image_sequence": 202,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0202/full/2200,/0/native.jpg",
+    "source_sha256": "59310a4cfc1ae9f5f5305e06893309a3eb928204d7916b77d758150e25e2c46a",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      220,
+      180,
+      2460,
+      1740
+    ]
+  },
+  {
+    "id": "tostein-med-staven",
+    "printed_page": 204,
+    "image_sequence": 204,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0204/full/2200,/0/native.jpg",
+    "source_sha256": "117abd848880d2ede7ed7eed62abd4fe050d3ab3c999181384f37e90d8eab00a",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      230,
+      180,
+      2450,
+      980
+    ]
+  },
+  {
+    "id": "bukkevisa",
+    "printed_page": 210,
+    "image_sequence": 210,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0210/full/2200,/0/native.jpg",
+    "source_sha256": "1b75069cccdbfa177d3b79dc93654902fb04c44b9fc9f297c64723ff34486326",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      230,
+      1560,
+      2460,
+      2460
+    ]
+  },
+  {
+    "id": "e-gjekk-me-opp-te-saeterli",
+    "printed_page": 212,
+    "image_sequence": 212,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0212/full/2200,/0/native.jpg",
+    "source_sha256": "0b9ae1f10ff8c4c6054bfc8139ae798ec30fef4251f5842beff24d8326fabcee",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      210,
+      1420,
+      2460,
+      2520
+    ]
+  },
+  {
+    "id": "eg-gjaette-tulla",
+    "printed_page": 214,
+    "image_sequence": 214,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0214/full/2200,/0/native.jpg",
+    "source_sha256": "456bb786e8bbf54904b6f7974d83d846905a7d0a1433243bf1d5f4aaed97b05f",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      250,
+      160,
+      2460,
+      1570
+    ]
+  },
+  {
+    "id": "havard-hedde",
+    "printed_page": 216,
+    "image_sequence": 216,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0216/full/2200,/0/native.jpg",
+    "source_sha256": "f1e5068484efe39171120fbf4bd98936f497f1d2c91749b429f31c1cb1581fff",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      240,
+      180,
+      2460,
+      1400
+    ]
+  },
+  {
+    "id": "siri-visa",
+    "printed_page": 218,
+    "image_sequence": 218,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0218/full/2200,/0/native.jpg",
+    "source_sha256": "6b3f54c24a3937dc11e1b697be71aacfe1c4051671812ffc4ec245f4f859fa62",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      280,
+      2300,
+      2460,
+      3350
+    ]
+  },
+  {
+    "id": "friarvise-fra-aust-agder",
+    "printed_page": 220,
+    "image_sequence": 220,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0220/full/2200,/0/native.jpg",
+    "source_sha256": "94af3007a203afa2adc50b523de8757112c54526c0c77e26c09c3b5860e78592",
+    "size": [
+      2544,
+      3816
+    ],
+    "crop": [
+      220,
+      900,
+      2460,
+      1540
+    ]
+  },
+  {
+    "id": "kjaere-du-mi-randi",
+    "printed_page": 222,
+    "image_sequence": 222,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0222/full/2200,/0/native.jpg",
+    "source_sha256": "47c2d25fe59fb4b795e72623a9704ce1f5c0a9107a41804b34790eb7d3d5858a",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      210,
+      180,
+      2460,
+      1660
+    ]
+  },
+  {
+    "id": "tauskjerringviso",
+    "printed_page": 224,
+    "image_sequence": 224,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0224/full/2200,/0/native.jpg",
+    "source_sha256": "a4af878f667aff4ac0c0a87718ae5eec581c954a5515a59618d6f6ebdfaca661",
+    "size": [
+      2560,
+      3816
+    ],
+    "crop": [
+      250,
+      1820,
+      2460,
+      3350
+    ]
+  },
+  {
+    "id": "pal-pa-haugje",
+    "printed_page": 226,
+    "image_sequence": 226,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0226/full/2200,/0/native.jpg",
+    "source_sha256": "e76f6f988fff058a4c4d5d43f56c27d4192613d819bb0d7805172fe35a170359",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      250,
+      180,
+      2460,
+      1900
+    ]
+  },
+  {
+    "id": "a-kjore-vatn",
+    "printed_page": 228,
+    "image_sequence": 228,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0228/full/2200,/0/native.jpg",
+    "source_sha256": "ffaa1bcd98f9896a8dc90ba34d9a80ebb6c2abe515da1b37798ecffaf0f2784d",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      280,
+      1840,
+      2460,
+      3400
+    ]
+  },
+  {
+    "id": "ola-glomstulen",
+    "printed_page": 232,
+    "image_sequence": 232,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0232/full/2200,/0/native.jpg",
+    "source_sha256": "a7ecf0bcfd92c90f647e5e64d693bd7a5e44b7205d5cbaada612ab314a62941c",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      220,
+      180,
+      2460,
+      1340
+    ]
+  },
+  {
+    "id": "svarterabben",
+    "printed_page": 236,
+    "image_sequence": 236,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0236/full/2200,/0/native.jpg",
+    "source_sha256": "16e9b77a4fea63b1005e0c2a0272b75a152e2a4f11b3fa811bc1109c64e4fbb7",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      230,
+      170,
+      2460,
+      1560
+    ]
+  },
+  {
+    "id": "traktementet",
+    "printed_page": 238,
+    "image_sequence": 238,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0238/full/2200,/0/native.jpg",
+    "source_sha256": "ddc2127318e9ff6b522af1259e92d9c1eb645a982f53b2f5c7ffdbb01a6b7ab2",
+    "size": [
+      2560,
+      3816
+    ],
+    "crop": [
+      260,
+      900,
+      2460,
+      2290
+    ]
+  },
+  {
+    "id": "brum-braskon-i-bomba",
+    "printed_page": 240,
+    "image_sequence": 240,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0240/full/2200,/0/native.jpg",
+    "source_sha256": "7ead90361116e1b0a22d24090f2504aa932ca083529bb594fc58a8e0ed8fd5a0",
+    "size": [
+      2560,
+      3816
+    ],
+    "crop": [
+      280,
+      580,
+      2460,
+      1300
+    ]
+  },
+  {
+    "id": "hanen-stend-pa-stabburshella",
+    "printed_page": 241,
+    "image_sequence": 241,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0241/full/2200,/0/native.jpg",
+    "source_sha256": "ab1528ce47aa735567ecfcccdbadf63c1788088399a4e7fdf98bf7ec55979bef",
+    "size": [
+      2552,
+      3784
+    ],
+    "crop": [
+      170,
+      1300,
+      2400,
+      2040
+    ]
+  },
+  {
+    "id": "killa-bukk-killa-blakk",
+    "printed_page": 242,
+    "image_sequence": 242,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0242/full/2200,/0/native.jpg",
+    "source_sha256": "b043eff07af83d6770f18c94c01899cc94b6f24a3c2e16d62daf7fbf9230fb6b",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      280,
+      1370,
+      2460,
+      2510
+    ]
+  },
+  {
+    "id": "badnlatt",
+    "printed_page": 244,
+    "image_sequence": 244,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0244/full/2200,/0/native.jpg",
+    "source_sha256": "25cd2c887aeefe227eacceefe5a2d2df86416f5c70251489c7eb60909cd96033",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      280,
+      180,
+      2460,
+      1530
+    ]
+  },
+  {
+    "id": "gubben-og-gamla",
+    "printed_page": 246,
+    "image_sequence": 246,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0246/full/2200,/0/native.jpg",
+    "source_sha256": "45c04ce20cd29daebca18a0ad7e1f6d7205e69cf8af3f743d9198ddcca549d84",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      250,
+      170,
+      2460,
+      1530
+    ]
+  },
+  {
+    "id": "danse-danse-dokka-mi",
+    "printed_page": 248,
+    "image_sequence": 248,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0248/full/2200,/0/native.jpg",
+    "source_sha256": "fad0fdd314ae1e278e13e133cf73841998ab3ac8c9ef370f139ee358465aa1c3",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      250,
+      170,
+      2460,
+      1350
+    ]
+  },
+  {
+    "id": "rotneims-knut",
+    "printed_page": 249,
+    "image_sequence": 249,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0249/full/2200,/0/native.jpg",
+    "source_sha256": "7cbd7ca972d3581af17fbca0d52062ab4a65e8f889178b59c65be1707814c1b8",
+    "size": [
+      2552,
+      3784
+    ],
+    "crop": [
+      210,
+      1270,
+      2410,
+      2310
+    ]
+  },
+  {
+    "id": "pisi-og-fugeln",
+    "printed_page": 250,
+    "image_sequence": 250,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0250/full/2200,/0/native.jpg",
+    "source_sha256": "670c6b60e3f89c6891ac586ecabe752ab71e8de4771fe1dc1795951dda42e23d",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      270,
+      2940,
+      2460,
+      3410
+    ],
+    "additional_pages": [
+      {
+        "printed_page": 251,
+        "image_sequence": 251,
+        "nb_viewer_page": null,
+        "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0251/full/2200,/0/native.jpg",
+        "crop": [
+          100,
+          150,
+          2410,
+          1080
+        ],
+        "source_sha256": "e3839d183ebc2c49983d9ffffa0b275401f70edb98c6546a4789fd710868b012"
+      }
+    ]
+  },
+  {
+    "id": "jaenta-o-gjekk-se-upp-pa-ei-ho",
+    "printed_page": 252,
+    "image_sequence": 252,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0252/full/2200,/0/native.jpg",
+    "source_sha256": "6eaa778b9b5d31a6e2168264e755e5061ae86cb398e34f82ec97c172bd3a2146",
+    "size": [
+      2544,
+      3824
+    ],
+    "crop": [
+      250,
+      590,
+      2460,
+      2140
+    ]
+  },
+  {
+    "id": "kryllingen",
+    "printed_page": 254,
+    "image_sequence": 254,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0254/full/2200,/0/native.jpg",
+    "source_sha256": "73cffb65bd6738769c69d5454879e00b7069fe727703de37fb900befa49cb7dc",
+    "size": [
+      2560,
+      3816
+    ],
+    "crop": [
+      260,
+      170,
+      2460,
+      1280
+    ]
+  },
+  {
+    "id": "vesle-jenta-lag-og-venta",
+    "printed_page": 257,
+    "image_sequence": 257,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0257/full/2200,/0/native.jpg",
+    "source_sha256": "89aba7308e78a53129fc0913176424a99a447eeaa5af27fe4cdf74aace966599",
+    "size": [
+      2560,
+      3784
+    ],
+    "crop": [
+      240,
+      980,
+      2410,
+      2350
+    ]
+  },
+  {
+    "id": "vesle-guten-oppi-bakken",
+    "printed_page": 258,
+    "image_sequence": 258,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0258/full/2200,/0/native.jpg",
+    "source_sha256": "810882222a0d21b277829413fdbee44773fd6c21011450a0d245e6f038b917d5",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      280,
+      2650,
+      2460,
+      3390
+    ],
+    "additional_pages": [
+      {
+        "printed_page": 259,
+        "image_sequence": 259,
+        "nb_viewer_page": null,
+        "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0259/full/2200,/0/native.jpg",
+        "crop": [
+          110,
+          170,
+          2390,
+          830
+        ],
+        "source_sha256": "6d3b57a3ca6b54103960f81cb1e58a00366447f1e71ce0f408bc034be753e599"
+      }
+    ]
+  },
+  {
+    "id": "a-vesle-kari-var",
+    "printed_page": 260,
+    "image_sequence": 260,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0260/full/2200,/0/native.jpg",
+    "source_sha256": "710b315a12d2ac00479a8eb90c13a9af102d9deb8784a177874cb96834f58594",
+    "size": [
+      2560,
+      3816
+    ],
+    "crop": [
+      270,
+      1200,
+      2460,
+      3330
+    ]
+  },
+  {
+    "id": "a-kjaere-ola",
+    "printed_page": 264,
+    "image_sequence": 264,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0264/full/2200,/0/native.jpg",
+    "source_sha256": "8d375aa71ecaa63feebf4fce98310df59a18d88068259c04a6a6c9090eefb98a",
+    "size": [
+      2560,
+      3816
+    ],
+    "crop": [
+      280,
+      1690,
+      2460,
+      3400
+    ],
+    "additional_pages": [
+      {
+        "printed_page": 265,
+        "image_sequence": 265,
+        "nb_viewer_page": null,
+        "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0265/full/2200,/0/native.jpg",
+        "crop": [
+          110,
+          160,
+          2400,
+          780
+        ],
+        "source_sha256": "bc3add2b2c4756441eaaabf3d2575911e62610055626c1977f533ae4f15f25c6"
+      }
+    ]
+  },
+  {
+    "id": "i-kveld-er-eg-glad",
+    "printed_page": 268,
+    "image_sequence": 268,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0268/full/2200,/0/native.jpg",
+    "source_sha256": "a29cd2e52d193f6fc174a96260cf88cefaaa16663da9d3e3ce2f40e4c2f551aa",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      250,
+      180,
+      2460,
+      1380
+    ]
+  },
+  {
+    "id": "zinklars-vise",
+    "printed_page": 269,
+    "image_sequence": 269,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0269/full/2200,/0/native.jpg",
+    "source_sha256": "2025a036b5bd6f58cbb5f80a719af814eb8102c72bd1a4130cb40a410d5e7674",
+    "size": [
+      2560,
+      3784
+    ],
+    "crop": [
+      230,
+      1960,
+      2430,
+      3140
+    ]
+  },
+  {
+    "id": "sveinung-og-astrid",
+    "printed_page": 274,
+    "image_sequence": 274,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0274/full/2200,/0/native.jpg",
+    "source_sha256": "b61777d5ef29fd15064f286f794723a6c02ca561576ed131998fbafd84db34cb",
+    "size": [
+      2560,
+      3816
+    ],
+    "crop": [
+      210,
+      170,
+      2440,
+      1600
+    ]
+  },
+  {
+    "id": "du-sundagskveld",
+    "printed_page": 276,
+    "image_sequence": 276,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0276/full/2200,/0/native.jpg",
+    "source_sha256": "c8d4e5b40d2886a8e4b41efe8a3bc265e013ec68dbe95f94ac058391e8c4a249",
+    "size": [
+      2560,
+      3816
+    ],
+    "crop": [
+      250,
+      180,
+      2460,
+      1880
+    ]
+  },
+  {
+    "id": "aka-pa-isen-hale",
+    "printed_page": 277,
+    "image_sequence": 277,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0277/full/2200,/0/native.jpg",
+    "source_sha256": "457c441caf71c706cb97a3e39c51b4ab31ee89e57c963c32e86a1fc135afb1b3",
+    "size": [
+      2560,
+      3784
+    ],
+    "crop": [
+      240,
+      1280,
+      2460,
+      2680
+    ]
+  },
+  {
+    "id": "leitande-etter-blamann",
+    "printed_page": 280,
+    "image_sequence": 280,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0280/full/2200,/0/native.jpg",
+    "source_sha256": "7b826d325c87292d329afc423ea464b334e58e810984fa70eb7aedd3034ce8b6",
+    "size": [
+      2560,
+      3824
+    ],
+    "crop": [
+      280,
+      2320,
+      2460,
+      3090
+    ]
+  },
+  {
+    "id": "elskhugstemna",
+    "printed_page": 290,
+    "image_sequence": 290,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0290/full/2200,/0/native.jpg",
+    "source_sha256": "c572f520591763a53b759e895f5bb3d3c25eed6bdc6db528e8e607551852a397",
+    "size": [
+      2560,
+      3816
+    ],
+    "crop": [
+      290,
+      2290,
+      2460,
+      3410
+    ]
+  },
+  {
+    "id": "pa-vossevangen",
+    "printed_page": 294,
+    "image_sequence": 294,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0294/full/2200,/0/native.jpg",
+    "source_sha256": "1574de8d389930ebfd763936ae1cad9cd8e125acf18647ddff80a56f17357335",
+    "size": [
+      2560,
+      3816
+    ],
+    "crop": [
+      260,
+      180,
+      2460,
+      1590
+    ]
+  },
+  {
+    "id": "anne-knutsdotter",
+    "printed_page": 296,
+    "image_sequence": 296,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0296/full/2200,/0/native.jpg",
+    "source_sha256": "1c1070124947ce88f70178bd1b740a4569691c180a74b0771cd1b4b82dc98035",
+    "size": [
+      2568,
+      3816
+    ],
+    "crop": [
+      280,
+      180,
+      2460,
+      1260
+    ]
+  },
+  {
+    "id": "fjukande-skyer",
+    "printed_page": 298,
+    "image_sequence": 298,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0298/full/2200,/0/native.jpg",
+    "source_sha256": "53111a01f416d9fd4fa733aed322db32b3ef66370123036a7c4732f2d156a427",
+    "size": [
+      2560,
+      3816
+    ],
+    "crop": [
+      240,
+      160,
+      2460,
+      1270
+    ]
+  },
+  {
+    "id": "fram-dansar-ein-haugkall",
+    "printed_page": 299,
+    "image_sequence": 299,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0299/full/2200,/0/native.jpg",
+    "source_sha256": "6940c20c8ae8dbfcc985ee984e461865fcc8459001f6c95ba52939da28318eb2",
+    "size": [
+      2568,
+      3784
+    ],
+    "crop": [
+      230,
+      1930,
+      2460,
+      3330
+    ]
+  },
+  {
+    "id": "pa-fjellet",
+    "printed_page": 302,
+    "image_sequence": 302,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0302/full/2200,/0/native.jpg",
+    "source_sha256": "6ad5695180e14536480f92b9d3c9a5a750164f23b1b5c92d727b7aea73497c05",
+    "size": [
+      2568,
+      3816
+    ],
+    "crop": [
+      280,
+      170,
+      2460,
+      1180
+    ]
+  },
+  {
+    "id": "aslaug-moy",
+    "printed_page": 306,
+    "image_sequence": 306,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0306/full/2200,/0/native.jpg",
+    "source_sha256": "c29892826ec49c50d1b9d62c8607cfd2ba12321cfd5e791b4a91e12e9cd2df4c",
+    "size": [
+      2568,
+      3816
+    ],
+    "crop": [
+      240,
+      180,
+      2460,
+      880
+    ]
+  },
+  {
+    "id": "ein-omstoytar",
+    "printed_page": 308,
+    "image_sequence": 308,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0308/full/2200,/0/native.jpg",
+    "source_sha256": "590c8cca2bba5d0d5f84c69f9142b5a182cd9b74f8e2de42b8d7c369515bbd54",
+    "size": [
+      2560,
+      3816
+    ],
+    "crop": [
+      260,
+      170,
+      2460,
+      880
+    ]
+  },
+  {
+    "id": "sporven",
+    "printed_page": 310,
+    "image_sequence": 310,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0310/full/2200,/0/native.jpg",
+    "source_sha256": "93a767991fae453e433bec9fcf5717d5fe245136959d99cce4597c701255eaeb",
+    "size": [
+      2568,
+      3816
+    ],
+    "crop": [
+      260,
+      160,
+      2460,
+      1250
+    ]
+  },
+  {
+    "id": "dolavise",
+    "printed_page": 314,
+    "image_sequence": 314,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0314/full/2200,/0/native.jpg",
+    "source_sha256": "23e6d42ba9ec829b7acc6530298fdb2d060cc929d27c312e333bb7a83091136d",
+    "size": [
+      2568,
+      3816
+    ],
+    "crop": [
+      260,
+      170,
+      2460,
+      1210
+    ]
+  },
+  {
+    "id": "je-veit-ei-vakker-jente",
+    "printed_page": 312,
+    "image_sequence": 312,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0312/full/2200,/0/native.jpg",
+    "source_sha256": "7268ef5dac93a5f922f8ebb49edaba94fab05d7542e4637e9db174ac517a6c2b",
+    "size": [
+      2560,
+      3816
+    ],
+    "crop": [
+      250,
+      1630,
+      2460,
+      2740
+    ]
+  },
+  {
+    "id": "strid-for-fred",
+    "printed_page": 316,
+    "image_sequence": 316,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0316/full/2200,/0/native.jpg",
+    "source_sha256": "c9fd40cb23a71d5b2f21b34699582a9b7a4deacc73110ef23f237fc8d07a8d65",
+    "size": [
+      2568,
+      3816
+    ],
+    "crop": [
+      280,
+      1450,
+      2460,
+      2270
+    ]
+  },
+  {
+    "id": "varvon",
+    "printed_page": 323,
+    "image_sequence": 323,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0323/full/2200,/0/native.jpg",
+    "source_sha256": "dff158168fe924b19ee0605856ef90f885d8e8f690a2d97149f6fd73a423e3a7",
+    "size": [
+      2568,
+      3784
+    ],
+    "crop": [
+      130,
+      1320,
+      2460,
+      3330
+    ]
+  },
+  {
+    "id": "maidans",
+    "printed_page": 326,
+    "image_sequence": 326,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0326/full/2200,/0/native.jpg",
+    "source_sha256": "2df4417c77780375a3033faa2dc814b221535fe18317564e0ab171831c3cc106",
+    "size": [
+      2576,
+      3816
+    ],
+    "crop": [
+      250,
+      170,
+      2460,
+      1580
+    ]
+  },
+  {
+    "id": "trolldans",
+    "printed_page": 328,
+    "image_sequence": 328,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0328/full/2200,/0/native.jpg",
+    "source_sha256": "453fe3d039921e76fc0874aa30c7e6bd85145de113058ecd9dfb5d78e8261c03",
+    "size": [
+      2568,
+      3816
+    ],
+    "crop": [
+      260,
+      180,
+      2460,
+      1530
+    ]
+  },
+  {
+    "id": "min-keisardom",
+    "printed_page": 330,
+    "image_sequence": 330,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0330/full/2200,/0/native.jpg",
+    "source_sha256": "50472a5e5807fc9f525f5d73492db5e6e0140ca09cb1f3a830f8fca152abe470",
+    "size": [
+      2576,
+      3816
+    ],
+    "crop": [
+      200,
+      160,
+      2460,
+      1810
+    ]
+  },
+  {
+    "id": "no-er-dagen-full-av-song",
+    "printed_page": 332,
+    "image_sequence": 332,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0332/full/2200,/0/native.jpg",
+    "source_sha256": "3203b7482972dc92addb508e1f5403a9ab94ad581cac4fd755f06e9fbd1d4040",
+    "size": [
+      2576,
+      3816
+    ],
+    "crop": [
+      250,
+      1360,
+      2460,
+      2420
+    ]
+  },
+  {
+    "id": "ei-veikj-song",
+    "printed_page": 334,
+    "image_sequence": 334,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0334/full/2200,/0/native.jpg",
+    "source_sha256": "f9b6e38aa62f03cc1cf407851042ae89bc311f7e398dd487465a8e350586519d",
+    "size": [
+      2568,
+      3816
+    ],
+    "crop": [
+      280,
+      160,
+      2460,
+      1180
+    ]
+  },
+  {
+    "id": "fjell-noreg",
+    "printed_page": 336,
+    "image_sequence": 336,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0336/full/2200,/0/native.jpg",
+    "source_sha256": "31d28258d67ac452202c519febbb80c7a53f4ace72232f08fd617fc0d1e98900",
+    "size": [
+      2584,
+      3816
+    ],
+    "crop": [
+      250,
+      170,
+      2460,
+      1840
+    ]
+  },
+  {
+    "id": "kulokk",
+    "printed_page": 339,
+    "image_sequence": 339,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0339/full/2200,/0/native.jpg",
+    "source_sha256": "78b16d8fa4e4586e56f33c93687d6bed48ab1a84920d33cd448cd5c3312adf60",
+    "size": [
+      2568,
+      3784
+    ],
+    "crop": [
+      240,
+      180,
+      2460,
+      1320
+    ]
+  },
+  {
+    "id": "dolamarsj",
+    "printed_page": 340,
+    "image_sequence": 340,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0340/full/2200,/0/native.jpg",
+    "source_sha256": "f8effcab1068728fd5162bb23dfb56ee89042ab713982eaf2e17d461e91589d3",
+    "size": [
+      2568,
+      3816
+    ],
+    "crop": [
+      280,
+      2890,
+      2460,
+      3350
+    ],
+    "additional_pages": [
+      {
+        "printed_page": 341,
+        "image_sequence": 341,
+        "nb_viewer_page": null,
+        "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0341/full/2200,/0/native.jpg",
+        "crop": [
+          100,
+          150,
+          2440,
+          1760
+        ],
+        "source_sha256": "8557748ea09deb5670c5b67bf4a4c9bcf1b799b09dbf4217283d86cec36ce0d8"
+      }
+    ]
+  },
+  {
+    "id": "hans-og-hanan",
+    "printed_page": 343,
+    "image_sequence": 343,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0343/full/2200,/0/native.jpg",
+    "source_sha256": "d2736e75db861e3caab86c65765da65a6f2bcaeb31472ee8d1c4e601cdbb6346",
+    "size": [
+      2576,
+      3784
+    ],
+    "crop": [
+      180,
+      180,
+      2460,
+      1530
+    ]
+  },
+  {
+    "id": "jonsoktid",
+    "printed_page": 345,
+    "image_sequence": 345,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0345/full/2200,/0/native.jpg",
+    "source_sha256": "87ddc88ee9ca8f31524fad0194c3ef98ecf0cb219112e3765b4df866eb4b36c8",
+    "size": [
+      2576,
+      3784
+    ],
+    "crop": [
+      250,
+      700,
+      2450,
+      1690
+    ]
+  },
+  {
+    "id": "dansevise",
+    "printed_page": 350,
+    "image_sequence": 350,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0350/full/2200,/0/native.jpg",
+    "source_sha256": "be857e80bdaf67700dfc5f44f7493640b1086cc8245c95b4c168e2ef28cc92ec",
+    "size": [
+      2576,
+      3816
+    ],
+    "crop": [
+      240,
+      180,
+      2460,
+      1950
+    ]
+  },
+  {
+    "id": "vesle-jenta-mi",
+    "printed_page": 352,
+    "image_sequence": 352,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0352/full/2200,/0/native.jpg",
+    "source_sha256": "720a50d66531a02071fecd3f462604a70dc5cd7d73b5885e0e7880a0aff72112",
+    "size": [
+      2584,
+      3816
+    ],
+    "crop": [
+      270,
+      2580,
+      2460,
+      3340
+    ]
+  },
+  {
+    "id": "trollgubben-lurvelegg",
+    "printed_page": 355,
+    "image_sequence": 355,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0355/full/2200,/0/native.jpg",
+    "source_sha256": "b09a0d7edf1d27b109aaa4d701ac1f6f2dabed44d8cf1aeb3c221258facb3d03",
+    "size": [
+      2592,
+      3784
+    ],
+    "crop": [
+      290,
+      170,
+      2460,
+      1210
+    ]
+  },
+  {
+    "id": "skreddarsveinen-ii",
+    "printed_page": 356,
+    "image_sequence": 356,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0356/full/2200,/0/native.jpg",
+    "source_sha256": "e031ecb58fd6caff85a214ce6b20c8f91c15a255cb2ee050665f4d3aed70b543",
+    "size": [
+      2592,
+      3816
+    ],
+    "crop": [
+      250,
+      1030,
+      2460,
+      2090
+    ]
+  },
+  {
+    "id": "skreddarsveinen-i",
+    "printed_page": 356,
+    "image_sequence": 356,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0356/full/2200,/0/native.jpg",
+    "source_sha256": "e031ecb58fd6caff85a214ce6b20c8f91c15a255cb2ee050665f4d3aed70b543",
+    "size": [
+      2592,
+      3816
+    ],
+    "crop": [
+      250,
+      1030,
+      2460,
+      2090
+    ]
+  },
+  {
+    "id": "griskokk-trosta",
+    "printed_page": 358,
+    "image_sequence": 358,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0358/full/2200,/0/native.jpg",
+    "source_sha256": "bc8f2e80a0b4ab589523ed0a04ad083c321be8468096d0dbfdd9b8bc97758b58",
+    "size": [
+      2584,
+      3816
+    ],
+    "crop": [
+      260,
+      1010,
+      2460,
+      2300
+    ]
+  },
+  {
+    "id": "husmannspolka",
+    "printed_page": 360,
+    "image_sequence": 360,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0360/full/2200,/0/native.jpg",
+    "source_sha256": "1ddb2c7bf8ba36ce3d1a855a3150f9ce20fed9744efef33937297c96392b1a65",
+    "size": [
+      2584,
+      3816
+    ],
+    "crop": [
+      280,
+      2280,
+      2460,
+      3390
+    ],
+    "additional_pages": [
+      {
+        "printed_page": 361,
+        "image_sequence": 361,
+        "nb_viewer_page": null,
+        "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0361/full/2200,/0/native.jpg",
+        "crop": [
+          130,
+          170,
+          2420,
+          1060
+        ],
+        "source_sha256": "79422633f2008e1e4bd25925e74b2e0dffb1d0f5ec35636540771abdee341c3d"
+      }
+    ]
+  },
+  {
+    "id": "folkevise",
+    "printed_page": 363,
+    "image_sequence": 363,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0363/full/2200,/0/native.jpg",
+    "source_sha256": "5fab448da8c7b2d3da1b8558ba4f8cf8c54197b7d3a95fb436c0fae196909fda",
+    "size": [
+      2584,
+      3784
+    ],
+    "crop": [
+      230,
+      1770,
+      2400,
+      2370
+    ]
+  },
+  {
+    "id": "ola-tveiten",
+    "printed_page": 364,
+    "image_sequence": 364,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0364/full/2200,/0/native.jpg",
+    "source_sha256": "d653b0cec80dac1d89998555f106528a12512c9f339d7f6e7c7be3fd99776383",
+    "size": [
+      2584,
+      3816
+    ],
+    "crop": [
+      240,
+      3070,
+      2420,
+      3370
+    ],
+    "additional_pages": [
+      {
+        "printed_page": 365,
+        "image_sequence": 365,
+        "nb_viewer_page": null,
+        "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0365/full/2200,/0/native.jpg",
+        "crop": [
+          160,
+          195,
+          2420,
+          2075
+        ],
+        "source_sha256": "f724688d4141c93c6406a5390b65d7553ac7d49ab92399a4a1397ccc4e665a58"
+      }
+    ]
+  },
+  {
+    "id": "aa-eg-ser-paa-deg",
+    "printed_page": 230,
+    "image_sequence": 230,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0230/full/2200,/0/native.jpg",
+    "source_sha256": "d311530c1a4fe8ad04f4c7b1cf31a073df49f79817bc45695beca6f0c7a859e9",
+    "size": [
+      2560,
+      3816
+    ],
+    "crop": [
+      250,
+      1700,
+      2450,
+      2290
+    ]
+  },
+  {
+    "id": "strilevise",
+    "printed_page": 234,
+    "image_sequence": 234,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0234/full/2200,/0/native.jpg",
+    "source_sha256": "24703f95bed37df298bc292ba81c6b5d476b637797b9fce979a0a51d02d70301",
+    "size": [
+      2560,
+      3816
+    ],
+    "crop": [
+      200,
+      300,
+      2450,
+      1920
+    ]
+  },
+  {
+    "id": "sporven-sat-paa-lyudoern",
+    "printed_page": 262,
+    "image_sequence": 262,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0262/full/2200,/0/native.jpg",
+    "source_sha256": "44385c7dee87b4cffd446094eff36f1777514a0555b06435e0846977daa5e9ab",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      250,
+      3130,
+      2450,
+      3400
+    ],
+    "additional_pages": [
+      {
+        "printed_page": 263,
+        "image_sequence": 263,
+        "nb_viewer_page": null,
+        "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0263/full/2200,/0/native.jpg",
+        "crop": [
+          150,
+          180,
+          2390,
+          1050
+        ],
+        "source_sha256": "e813467f0155fe0614621a90134a65504453dc9d8a2e652d225dc05c86c3f263"
+      }
+    ]
+  }
+]

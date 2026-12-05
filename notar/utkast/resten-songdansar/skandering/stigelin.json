@@ -1,0 +1,6707 @@
+{
+  "source": {
+    "id": "stigelin",
+    "track_id": "stigelin",
+    "boundaries": [
+      0,
+      12,
+      24,
+      36,
+      48
+    ],
+    "chorus_lines": [
+      2
+    ],
+    "verses": [
+      {
+        "number": 1,
+        "page": 148,
+        "lines": []
+      },
+      {
+        "number": 2,
+        "page": 148,
+        "lines": [
+          "Å:q da:dq vi:e nå:q kom:h te:q Sti-:dq ge-:e lins:q port,:h",
+          "der:q spæ-:q lla:q ei:q hind:q og:q der:q dain-:q sa:q æn:q hjort.:h",
+          "=",
+          "der:q spæ-:q lla:q ei:q hind:q og:q der:q dain-:q sa:q æn:q hjort.:h"
+        ],
+        "pitches": {
+          "4": "G4",
+          "7": "A4"
+        }
+      },
+      {
+        "number": 3,
+        "page": 148,
+        "lines": [
+          "Å:q da:dq vi:e nå:q kom:h te:q Sti-:dq ge-:e lin:q inn,:h",
+          "fer:q gylt:q va:q nå:q veg-:q gjin,:q ja:q roin-:q ten:q om:q kreng.:h",
+          "=",
+          "fer:q gylt:q va:q nå:q veg-:q gjin,:q ja:q roin-:q ten:q om:q kreng.:h"
+        ],
+        "pitches": {
+          "4": "G4",
+          "7": "A4"
+        }
+      },
+      {
+        "number": 4,
+        "page": 148,
+        "lines": [
+          "Å:q gol-:q vet:q det:q va:q nå:q tå:q mar-:q,q mor:q stæn,:h",
+          "og:q lof-:q tet:q det:q va:q nå:q tå:q kvi-:q te-:q kvals:q bæn.:h",
+          "=",
+          "og:q lof-:q tet:q det:q va:q nå:q tå:q kvi-:q te-:q kvals:q bæn.:h"
+        ]
+      },
+      {
+        "number": 5,
+        "page": 148,
+        "lines": [
+          "Å:q bor-:q det:q det:q va:q nå:q tå:q æk-:q,q je:q rot,:h",
+          "og:q bord-:q stoln:q hain:q va:q nå:q tå:q kver-:q vil-:q ved:q gjord.:h",
+          "=",
+          "og:q bord-:q stoln:q hain:q va:q nå:q tå:q kver-:q vil-:q ved:q gjord.:h"
+        ]
+      },
+      {
+        "number": 6,
+        "page": 148,
+        "lines": [
+          "Å:q duk-:q jen:q hain:q va:q nå:q tå:q selk-:q,q je:q oill,:h",
+          "og:q tal-:q li-:q kain:q va:q nå:q tå:q pu-:h re:q goill.:h",
+          "=",
+          "og:q tal-:q li-:q kain:q va:q nå:q tå:q pu-:h re:q goill.:h"
+        ],
+        "pitches": {
+          "19": "E4",
+          "43": "A4"
+        }
+      },
+      {
+        "number": 7,
+        "page": 149,
+        "lines": [
+          "Å:q Sti-:dq ge-:e lin:q inn:q,q på:q bor-:q,q det:q sprang,:h",
+          "og:q bå-:q e:q sølv:q kain-:q nåinn:q hain:q hilt:q i:q si:q hainn.:h",
+          "=",
+          "og:q bå-:q e:q sølv:q kain-:q nåinn:q hain:q hilt:q i:q si:q hainn.:h"
+        ]
+      },
+      {
+        "number": 8,
+        "page": 149,
+        "lines": [
+          "Å:q Sti-:dq ge-:e lin:q klap-:q pa:q på:q dy-:q,q nå:q blå::h",
+          "Litl:q dråk-:q ja,:q litl:q dråk-:q ja:q ska:q sit-:q ta:q der:q på.:h",
+          "=",
+          "litl:q dråk-:q ja,:q litl:q dråk-:q ja:q ska:q sit-:q ta:q der:q på.:h"
+        ]
+      }
+    ],
+    "pitch_review": "Side 149 forklarer at første tone somme stader blir halden i to slag i staden for sløyfa. Dei konkrete haldetonane er registrerte i pitches; andre tonar følgjer den trykte melodien. Uspesifisert G-alternativ i takt 15 er ikkje lagt inn."
+  },
+  "karaoke": {
+    "duration": 384.0,
+    "verses": [
+      {
+        "number": 1,
+        "start": 0.0,
+        "duration": 48.0,
+        "score_extensions": [],
+        "track_id": "stigelin",
+        "optional_pickup": false,
+        "lines": [
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "Å",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 0.0,
+                "end": 1.0
+              },
+              {
+                "kind": "syllable",
+                "text": "Sti-",
+                "signs": [
+                  "|-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 1.0,
+                "end": 2.5
+              },
+              {
+                "kind": "syllable",
+                "text": "ge-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 2.5,
+                "end": 3.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lin",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 3.0,
+                "end": 4.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ten-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 4.0,
+                "end": 5.0
+              },
+              {
+                "kind": "syllable",
+                "text": "te",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 5.0,
+                "end": 6.0
+              },
+              {
+                "kind": "syllable",
+                "text": "på",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 6.0,
+                "end": 7.0
+              },
+              {
+                "kind": "syllable",
+                "text": "kon-",
+                "signs": [
+                  "-",
+                  "-"
+                ],
+                "tuplets": [
+                  false,
+                  false
+                ],
+                "start": 7.0,
+                "end": 9.0
+              },
+              {
+                "kind": "syllable",
+                "text": "gens",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 9.0,
+                "end": 10.0
+              },
+              {
+                "kind": "syllable",
+                "text": "gård,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 10.0,
+                "end": 12.0
+              }
+            ]
+          },
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "og",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 12.0,
+                "end": 13.0
+              },
+              {
+                "kind": "syllable",
+                "text": "jom-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 13.0,
+                "end": 14.0
+              },
+              {
+                "kind": "syllable",
+                "text": "fru-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 14.0,
+                "end": 15.0
+              },
+              {
+                "kind": "syllable",
+                "text": "a",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 15.0,
+                "end": 16.0
+              },
+              {
+                "kind": "syllable",
+                "text": "kru-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 16.0,
+                "end": 17.0
+              },
+              {
+                "kind": "syllable",
+                "text": "sa",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 17.0,
+                "end": 18.0
+              },
+              {
+                "kind": "syllable",
+                "text": "og",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 18.0,
+                "end": 19.0
+              },
+              {
+                "kind": "syllable",
+                "text": "kjem-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 19.0,
+                "end": 20.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ma",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 20.0,
+                "end": 21.0
+              },
+              {
+                "kind": "syllable",
+                "text": "hass",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 21.0,
+                "end": 22.0
+              },
+              {
+                "kind": "syllable",
+                "text": "hår.",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 22.0,
+                "end": 24.0
+              }
+            ]
+          },
+          {
+            "chorus": true,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "Fad-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 24.0,
+                "end": 24.5
+              },
+              {
+                "kind": "syllable",
+                "text": "de-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 24.5,
+                "end": 25.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ral-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 25.0,
+                "end": 26.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 26.0,
+                "end": 27.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 27.0,
+                "end": 28.0
+              },
+              {
+                "kind": "syllable",
+                "text": "la,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 28.0,
+                "end": 30.0
+              },
+              {
+                "kind": "syllable",
+                "text": "fad-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 30.0,
+                "end": 30.5
+              },
+              {
+                "kind": "syllable",
+                "text": "de-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 30.5,
+                "end": 31.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ral-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 31.0,
+                "end": 32.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 32.0,
+                "end": 33.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 33.0,
+                "end": 34.0
+              },
+              {
+                "kind": "syllable",
+                "text": "la,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 34.0,
+                "end": 36.0
+              }
+            ]
+          },
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "og",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 36.0,
+                "end": 37.0
+              },
+              {
+                "kind": "syllable",
+                "text": "jom-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 37.0,
+                "end": 38.0
+              },
+              {
+                "kind": "syllable",
+                "text": "fru-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 38.0,
+                "end": 39.0
+              },
+              {
+                "kind": "syllable",
+                "text": "a",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 39.0,
+                "end": 40.0
+              },
+              {
+                "kind": "syllable",
+                "text": "kru-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 40.0,
+                "end": 41.0
+              },
+              {
+                "kind": "syllable",
+                "text": "sa",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 41.0,
+                "end": 42.0
+              },
+              {
+                "kind": "syllable",
+                "text": "og",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 42.0,
+                "end": 43.0
+              },
+              {
+                "kind": "syllable",
+                "text": "kjem-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 43.0,
+                "end": 44.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ma",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 44.0,
+                "end": 45.0
+              },
+              {
+                "kind": "syllable",
+                "text": "hass",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 45.0,
+                "end": 46.0
+              },
+              {
+                "kind": "syllable",
+                "text": "hår.",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 46.0,
+                "end": 48.0
+              }
+            ]
+          }
+        ],
+        "printed_page": 148,
+        "source_image": "/kjelder/148.jpg"
+      },
+      {
+        "number": 2,
+        "start": 48.0,
+        "duration": 48.0,
+        "score_extensions": [],
+        "track_id": "stigelin",
+        "optional_pickup": false,
+        "lines": [
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "Å",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 48.0,
+                "end": 49.0
+              },
+              {
+                "kind": "syllable",
+                "text": "da",
+                "signs": [
+                  "|-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 49.0,
+                "end": 50.5
+              },
+              {
+                "kind": "syllable",
+                "text": "vi",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 50.5,
+                "end": 51.0
+              },
+              {
+                "kind": "syllable",
+                "text": "nå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 51.0,
+                "end": 52.0
+              },
+              {
+                "kind": "syllable",
+                "text": "kom",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 52.0,
+                "end": 54.0
+              },
+              {
+                "kind": "syllable",
+                "text": "te",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 54.0,
+                "end": 55.0
+              },
+              {
+                "kind": "syllable",
+                "text": "Sti-",
+                "signs": [
+                  "|-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 55.0,
+                "end": 56.5
+              },
+              {
+                "kind": "syllable",
+                "text": "ge-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 56.5,
+                "end": 57.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lins",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 57.0,
+                "end": 58.0
+              },
+              {
+                "kind": "syllable",
+                "text": "port,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 58.0,
+                "end": 60.0
+              }
+            ]
+          },
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "der",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 60.0,
+                "end": 61.0
+              },
+              {
+                "kind": "syllable",
+                "text": "spæ-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 61.0,
+                "end": 62.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lla",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 62.0,
+                "end": 63.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ei",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 63.0,
+                "end": 64.0
+              },
+              {
+                "kind": "syllable",
+                "text": "hind",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 64.0,
+                "end": 65.0
+              },
+              {
+                "kind": "syllable",
+                "text": "og",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 65.0,
+                "end": 66.0
+              },
+              {
+                "kind": "syllable",
+                "text": "der",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 66.0,
+                "end": 67.0
+              },
+              {
+                "kind": "syllable",
+                "text": "dain-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 67.0,
+                "end": 68.0
+              },
+              {
+                "kind": "syllable",
+                "text": "sa",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 68.0,
+                "end": 69.0
+              },
+              {
+                "kind": "syllable",
+                "text": "æn",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 69.0,
+                "end": 70.0
+              },
+              {
+                "kind": "syllable",
+                "text": "hjort.",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 70.0,
+                "end": 72.0
+              }
+            ]
+          },
+          {
+            "chorus": true,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "Fad-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 72.0,
+                "end": 72.5
+              },
+              {
+                "kind": "syllable",
+                "text": "de-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 72.5,
+                "end": 73.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ral-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 73.0,
+                "end": 74.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 74.0,
+                "end": 75.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 75.0,
+                "end": 76.0
+              },
+              {
+                "kind": "syllable",
+                "text": "la,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 76.0,
+                "end": 78.0
+              },
+              {
+                "kind": "syllable",
+                "text": "fad-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 78.0,
+                "end": 78.5
+              },
+              {
+                "kind": "syllable",
+                "text": "de-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 78.5,
+                "end": 79.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ral-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 79.0,
+                "end": 80.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 80.0,
+                "end": 81.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 81.0,
+                "end": 82.0
+              },
+              {
+                "kind": "syllable",
+                "text": "la,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 82.0,
+                "end": 84.0
+              }
+            ]
+          },
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "der",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 84.0,
+                "end": 85.0
+              },
+              {
+                "kind": "syllable",
+                "text": "spæ-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 85.0,
+                "end": 86.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lla",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 86.0,
+                "end": 87.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ei",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 87.0,
+                "end": 88.0
+              },
+              {
+                "kind": "syllable",
+                "text": "hind",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 88.0,
+                "end": 89.0
+              },
+              {
+                "kind": "syllable",
+                "text": "og",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 89.0,
+                "end": 90.0
+              },
+              {
+                "kind": "syllable",
+                "text": "der",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 90.0,
+                "end": 91.0
+              },
+              {
+                "kind": "syllable",
+                "text": "dain-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 91.0,
+                "end": 92.0
+              },
+              {
+                "kind": "syllable",
+                "text": "sa",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 92.0,
+                "end": 93.0
+              },
+              {
+                "kind": "syllable",
+                "text": "æn",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 93.0,
+                "end": 94.0
+              },
+              {
+                "kind": "syllable",
+                "text": "hjort.",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 94.0,
+                "end": 96.0
+              }
+            ]
+          }
+        ],
+        "printed_page": 148,
+        "source_image": "/kjelder/148.jpg"
+      },
+      {
+        "number": 3,
+        "start": 96.0,
+        "duration": 48.0,
+        "score_extensions": [],
+        "track_id": "stigelin",
+        "optional_pickup": false,
+        "lines": [
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "Å",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 96.0,
+                "end": 97.0
+              },
+              {
+                "kind": "syllable",
+                "text": "da",
+                "signs": [
+                  "|-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 97.0,
+                "end": 98.5
+              },
+              {
+                "kind": "syllable",
+                "text": "vi",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 98.5,
+                "end": 99.0
+              },
+              {
+                "kind": "syllable",
+                "text": "nå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 99.0,
+                "end": 100.0
+              },
+              {
+                "kind": "syllable",
+                "text": "kom",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 100.0,
+                "end": 102.0
+              },
+              {
+                "kind": "syllable",
+                "text": "te",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 102.0,
+                "end": 103.0
+              },
+              {
+                "kind": "syllable",
+                "text": "Sti-",
+                "signs": [
+                  "|-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 103.0,
+                "end": 104.5
+              },
+              {
+                "kind": "syllable",
+                "text": "ge-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 104.5,
+                "end": 105.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lin",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 105.0,
+                "end": 106.0
+              },
+              {
+                "kind": "syllable",
+                "text": "inn,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 106.0,
+                "end": 108.0
+              }
+            ]
+          },
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "fer",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 108.0,
+                "end": 109.0
+              },
+              {
+                "kind": "syllable",
+                "text": "gylt",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 109.0,
+                "end": 110.0
+              },
+              {
+                "kind": "syllable",
+                "text": "va",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 110.0,
+                "end": 111.0
+              },
+              {
+                "kind": "syllable",
+                "text": "nå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 111.0,
+                "end": 112.0
+              },
+              {
+                "kind": "syllable",
+                "text": "veg-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 112.0,
+                "end": 113.0
+              },
+              {
+                "kind": "syllable",
+                "text": "gjin,",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 113.0,
+                "end": 114.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ja",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 114.0,
+                "end": 115.0
+              },
+              {
+                "kind": "syllable",
+                "text": "roin-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 115.0,
+                "end": 116.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ten",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 116.0,
+                "end": 117.0
+              },
+              {
+                "kind": "syllable",
+                "text": "om",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 117.0,
+                "end": 118.0
+              },
+              {
+                "kind": "syllable",
+                "text": "kreng.",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 118.0,
+                "end": 120.0
+              }
+            ]
+          },
+          {
+            "chorus": true,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "Fad-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 120.0,
+                "end": 120.5
+              },
+              {
+                "kind": "syllable",
+                "text": "de-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 120.5,
+                "end": 121.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ral-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 121.0,
+                "end": 122.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 122.0,
+                "end": 123.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 123.0,
+                "end": 124.0
+              },
+              {
+                "kind": "syllable",
+                "text": "la,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 124.0,
+                "end": 126.0
+              },
+              {
+                "kind": "syllable",
+                "text": "fad-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 126.0,
+                "end": 126.5
+              },
+              {
+                "kind": "syllable",
+                "text": "de-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 126.5,
+                "end": 127.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ral-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 127.0,
+                "end": 128.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 128.0,
+                "end": 129.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 129.0,
+                "end": 130.0
+              },
+              {
+                "kind": "syllable",
+                "text": "la,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 130.0,
+                "end": 132.0
+              }
+            ]
+          },
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "fer",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 132.0,
+                "end": 133.0
+              },
+              {
+                "kind": "syllable",
+                "text": "gylt",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 133.0,
+                "end": 134.0
+              },
+              {
+                "kind": "syllable",
+                "text": "va",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 134.0,
+                "end": 135.0
+              },
+              {
+                "kind": "syllable",
+                "text": "nå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 135.0,
+                "end": 136.0
+              },
+              {
+                "kind": "syllable",
+                "text": "veg-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 136.0,
+                "end": 137.0
+              },
+              {
+                "kind": "syllable",
+                "text": "gjin,",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 137.0,
+                "end": 138.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ja",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 138.0,
+                "end": 139.0
+              },
+              {
+                "kind": "syllable",
+                "text": "roin-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 139.0,
+                "end": 140.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ten",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 140.0,
+                "end": 141.0
+              },
+              {
+                "kind": "syllable",
+                "text": "om",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 141.0,
+                "end": 142.0
+              },
+              {
+                "kind": "syllable",
+                "text": "kreng.",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 142.0,
+                "end": 144.0
+              }
+            ]
+          }
+        ],
+        "printed_page": 148,
+        "source_image": "/kjelder/148.jpg"
+      },
+      {
+        "number": 4,
+        "start": 144.0,
+        "duration": 48.0,
+        "score_extensions": [],
+        "track_id": "stigelin",
+        "optional_pickup": false,
+        "lines": [
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "Å",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 144.0,
+                "end": 145.0
+              },
+              {
+                "kind": "syllable",
+                "text": "gol-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 145.0,
+                "end": 146.0
+              },
+              {
+                "kind": "syllable",
+                "text": "vet",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 146.0,
+                "end": 147.0
+              },
+              {
+                "kind": "syllable",
+                "text": "det",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 147.0,
+                "end": 148.0
+              },
+              {
+                "kind": "syllable",
+                "text": "va",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 148.0,
+                "end": 149.0
+              },
+              {
+                "kind": "syllable",
+                "text": "nå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 149.0,
+                "end": 150.0
+              },
+              {
+                "kind": "syllable",
+                "text": "tå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 150.0,
+                "end": 151.0
+              },
+              {
+                "kind": "syllable",
+                "text": "mar-",
+                "signs": [
+                  "-",
+                  "-"
+                ],
+                "tuplets": [
+                  false,
+                  false
+                ],
+                "start": 151.0,
+                "end": 153.0
+              },
+              {
+                "kind": "syllable",
+                "text": "mor",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 153.0,
+                "end": 154.0
+              },
+              {
+                "kind": "syllable",
+                "text": "stæn,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 154.0,
+                "end": 156.0
+              }
+            ]
+          },
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "og",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 156.0,
+                "end": 157.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lof-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 157.0,
+                "end": 158.0
+              },
+              {
+                "kind": "syllable",
+                "text": "tet",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 158.0,
+                "end": 159.0
+              },
+              {
+                "kind": "syllable",
+                "text": "det",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 159.0,
+                "end": 160.0
+              },
+              {
+                "kind": "syllable",
+                "text": "va",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 160.0,
+                "end": 161.0
+              },
+              {
+                "kind": "syllable",
+                "text": "nå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 161.0,
+                "end": 162.0
+              },
+              {
+                "kind": "syllable",
+                "text": "tå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 162.0,
+                "end": 163.0
+              },
+              {
+                "kind": "syllable",
+                "text": "kvi-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 163.0,
+                "end": 164.0
+              },
+              {
+                "kind": "syllable",
+                "text": "te-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 164.0,
+                "end": 165.0
+              },
+              {
+                "kind": "syllable",
+                "text": "kvals",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 165.0,
+                "end": 166.0
+              },
+              {
+                "kind": "syllable",
+                "text": "bæn.",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 166.0,
+                "end": 168.0
+              }
+            ]
+          },
+          {
+            "chorus": true,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "Fad-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 168.0,
+                "end": 168.5
+              },
+              {
+                "kind": "syllable",
+                "text": "de-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 168.5,
+                "end": 169.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ral-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 169.0,
+                "end": 170.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 170.0,
+                "end": 171.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 171.0,
+                "end": 172.0
+              },
+              {
+                "kind": "syllable",
+                "text": "la,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 172.0,
+                "end": 174.0
+              },
+              {
+                "kind": "syllable",
+                "text": "fad-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 174.0,
+                "end": 174.5
+              },
+              {
+                "kind": "syllable",
+                "text": "de-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 174.5,
+                "end": 175.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ral-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 175.0,
+                "end": 176.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 176.0,
+                "end": 177.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 177.0,
+                "end": 178.0
+              },
+              {
+                "kind": "syllable",
+                "text": "la,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 178.0,
+                "end": 180.0
+              }
+            ]
+          },
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "og",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 180.0,
+                "end": 181.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lof-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 181.0,
+                "end": 182.0
+              },
+              {
+                "kind": "syllable",
+                "text": "tet",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 182.0,
+                "end": 183.0
+              },
+              {
+                "kind": "syllable",
+                "text": "det",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 183.0,
+                "end": 184.0
+              },
+              {
+                "kind": "syllable",
+                "text": "va",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 184.0,
+                "end": 185.0
+              },
+              {
+                "kind": "syllable",
+                "text": "nå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 185.0,
+                "end": 186.0
+              },
+              {
+                "kind": "syllable",
+                "text": "tå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 186.0,
+                "end": 187.0
+              },
+              {
+                "kind": "syllable",
+                "text": "kvi-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 187.0,
+                "end": 188.0
+              },
+              {
+                "kind": "syllable",
+                "text": "te-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 188.0,
+                "end": 189.0
+              },
+              {
+                "kind": "syllable",
+                "text": "kvals",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 189.0,
+                "end": 190.0
+              },
+              {
+                "kind": "syllable",
+                "text": "bæn.",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 190.0,
+                "end": 192.0
+              }
+            ]
+          }
+        ],
+        "printed_page": 148,
+        "source_image": "/kjelder/148.jpg"
+      },
+      {
+        "number": 5,
+        "start": 192.0,
+        "duration": 48.0,
+        "score_extensions": [],
+        "track_id": "stigelin",
+        "optional_pickup": false,
+        "lines": [
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "Å",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 192.0,
+                "end": 193.0
+              },
+              {
+                "kind": "syllable",
+                "text": "bor-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 193.0,
+                "end": 194.0
+              },
+              {
+                "kind": "syllable",
+                "text": "det",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 194.0,
+                "end": 195.0
+              },
+              {
+                "kind": "syllable",
+                "text": "det",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 195.0,
+                "end": 196.0
+              },
+              {
+                "kind": "syllable",
+                "text": "va",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 196.0,
+                "end": 197.0
+              },
+              {
+                "kind": "syllable",
+                "text": "nå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 197.0,
+                "end": 198.0
+              },
+              {
+                "kind": "syllable",
+                "text": "tå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 198.0,
+                "end": 199.0
+              },
+              {
+                "kind": "syllable",
+                "text": "æk-",
+                "signs": [
+                  "-",
+                  "-"
+                ],
+                "tuplets": [
+                  false,
+                  false
+                ],
+                "start": 199.0,
+                "end": 201.0
+              },
+              {
+                "kind": "syllable",
+                "text": "je",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 201.0,
+                "end": 202.0
+              },
+              {
+                "kind": "syllable",
+                "text": "rot,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 202.0,
+                "end": 204.0
+              }
+            ]
+          },
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "og",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 204.0,
+                "end": 205.0
+              },
+              {
+                "kind": "syllable",
+                "text": "bord-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 205.0,
+                "end": 206.0
+              },
+              {
+                "kind": "syllable",
+                "text": "stoln",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 206.0,
+                "end": 207.0
+              },
+              {
+                "kind": "syllable",
+                "text": "hain",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 207.0,
+                "end": 208.0
+              },
+              {
+                "kind": "syllable",
+                "text": "va",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 208.0,
+                "end": 209.0
+              },
+              {
+                "kind": "syllable",
+                "text": "nå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 209.0,
+                "end": 210.0
+              },
+              {
+                "kind": "syllable",
+                "text": "tå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 210.0,
+                "end": 211.0
+              },
+              {
+                "kind": "syllable",
+                "text": "kver-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 211.0,
+                "end": 212.0
+              },
+              {
+                "kind": "syllable",
+                "text": "vil-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 212.0,
+                "end": 213.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ved",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 213.0,
+                "end": 214.0
+              },
+              {
+                "kind": "syllable",
+                "text": "gjord.",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 214.0,
+                "end": 216.0
+              }
+            ]
+          },
+          {
+            "chorus": true,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "Fad-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 216.0,
+                "end": 216.5
+              },
+              {
+                "kind": "syllable",
+                "text": "de-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 216.5,
+                "end": 217.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ral-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 217.0,
+                "end": 218.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 218.0,
+                "end": 219.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 219.0,
+                "end": 220.0
+              },
+              {
+                "kind": "syllable",
+                "text": "la,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 220.0,
+                "end": 222.0
+              },
+              {
+                "kind": "syllable",
+                "text": "fad-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 222.0,
+                "end": 222.5
+              },
+              {
+                "kind": "syllable",
+                "text": "de-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 222.5,
+                "end": 223.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ral-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 223.0,
+                "end": 224.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 224.0,
+                "end": 225.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 225.0,
+                "end": 226.0
+              },
+              {
+                "kind": "syllable",
+                "text": "la,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 226.0,
+                "end": 228.0
+              }
+            ]
+          },
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "og",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 228.0,
+                "end": 229.0
+              },
+              {
+                "kind": "syllable",
+                "text": "bord-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 229.0,
+                "end": 230.0
+              },
+              {
+                "kind": "syllable",
+                "text": "stoln",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 230.0,
+                "end": 231.0
+              },
+              {
+                "kind": "syllable",
+                "text": "hain",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 231.0,
+                "end": 232.0
+              },
+              {
+                "kind": "syllable",
+                "text": "va",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 232.0,
+                "end": 233.0
+              },
+              {
+                "kind": "syllable",
+                "text": "nå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 233.0,
+                "end": 234.0
+              },
+              {
+                "kind": "syllable",
+                "text": "tå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 234.0,
+                "end": 235.0
+              },
+              {
+                "kind": "syllable",
+                "text": "kver-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 235.0,
+                "end": 236.0
+              },
+              {
+                "kind": "syllable",
+                "text": "vil-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 236.0,
+                "end": 237.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ved",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 237.0,
+                "end": 238.0
+              },
+              {
+                "kind": "syllable",
+                "text": "gjord.",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 238.0,
+                "end": 240.0
+              }
+            ]
+          }
+        ],
+        "printed_page": 148,
+        "source_image": "/kjelder/148.jpg"
+      },
+      {
+        "number": 6,
+        "start": 240.0,
+        "duration": 48.0,
+        "score_extensions": [],
+        "track_id": "stigelin",
+        "optional_pickup": false,
+        "lines": [
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "Å",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 240.0,
+                "end": 241.0
+              },
+              {
+                "kind": "syllable",
+                "text": "duk-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 241.0,
+                "end": 242.0
+              },
+              {
+                "kind": "syllable",
+                "text": "jen",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 242.0,
+                "end": 243.0
+              },
+              {
+                "kind": "syllable",
+                "text": "hain",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 243.0,
+                "end": 244.0
+              },
+              {
+                "kind": "syllable",
+                "text": "va",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 244.0,
+                "end": 245.0
+              },
+              {
+                "kind": "syllable",
+                "text": "nå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 245.0,
+                "end": 246.0
+              },
+              {
+                "kind": "syllable",
+                "text": "tå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 246.0,
+                "end": 247.0
+              },
+              {
+                "kind": "syllable",
+                "text": "selk-",
+                "signs": [
+                  "-",
+                  "-"
+                ],
+                "tuplets": [
+                  false,
+                  false
+                ],
+                "start": 247.0,
+                "end": 249.0
+              },
+              {
+                "kind": "syllable",
+                "text": "je",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 249.0,
+                "end": 250.0
+              },
+              {
+                "kind": "syllable",
+                "text": "oill,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 250.0,
+                "end": 252.0
+              }
+            ]
+          },
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "og",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 252.0,
+                "end": 253.0
+              },
+              {
+                "kind": "syllable",
+                "text": "tal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 253.0,
+                "end": 254.0
+              },
+              {
+                "kind": "syllable",
+                "text": "li-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 254.0,
+                "end": 255.0
+              },
+              {
+                "kind": "syllable",
+                "text": "kain",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 255.0,
+                "end": 256.0
+              },
+              {
+                "kind": "syllable",
+                "text": "va",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 256.0,
+                "end": 257.0
+              },
+              {
+                "kind": "syllable",
+                "text": "nå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 257.0,
+                "end": 258.0
+              },
+              {
+                "kind": "syllable",
+                "text": "tå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 258.0,
+                "end": 259.0
+              },
+              {
+                "kind": "syllable",
+                "text": "pu-",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 259.0,
+                "end": 261.0
+              },
+              {
+                "kind": "syllable",
+                "text": "re",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 261.0,
+                "end": 262.0
+              },
+              {
+                "kind": "syllable",
+                "text": "goill.",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 262.0,
+                "end": 264.0
+              }
+            ]
+          },
+          {
+            "chorus": true,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "Fad-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 264.0,
+                "end": 264.5
+              },
+              {
+                "kind": "syllable",
+                "text": "de-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 264.5,
+                "end": 265.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ral-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 265.0,
+                "end": 266.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 266.0,
+                "end": 267.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 267.0,
+                "end": 268.0
+              },
+              {
+                "kind": "syllable",
+                "text": "la,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 268.0,
+                "end": 270.0
+              },
+              {
+                "kind": "syllable",
+                "text": "fad-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 270.0,
+                "end": 270.5
+              },
+              {
+                "kind": "syllable",
+                "text": "de-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 270.5,
+                "end": 271.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ral-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 271.0,
+                "end": 272.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 272.0,
+                "end": 273.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 273.0,
+                "end": 274.0
+              },
+              {
+                "kind": "syllable",
+                "text": "la,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 274.0,
+                "end": 276.0
+              }
+            ]
+          },
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "og",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 276.0,
+                "end": 277.0
+              },
+              {
+                "kind": "syllable",
+                "text": "tal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 277.0,
+                "end": 278.0
+              },
+              {
+                "kind": "syllable",
+                "text": "li-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 278.0,
+                "end": 279.0
+              },
+              {
+                "kind": "syllable",
+                "text": "kain",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 279.0,
+                "end": 280.0
+              },
+              {
+                "kind": "syllable",
+                "text": "va",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 280.0,
+                "end": 281.0
+              },
+              {
+                "kind": "syllable",
+                "text": "nå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 281.0,
+                "end": 282.0
+              },
+              {
+                "kind": "syllable",
+                "text": "tå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 282.0,
+                "end": 283.0
+              },
+              {
+                "kind": "syllable",
+                "text": "pu-",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 283.0,
+                "end": 285.0
+              },
+              {
+                "kind": "syllable",
+                "text": "re",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 285.0,
+                "end": 286.0
+              },
+              {
+                "kind": "syllable",
+                "text": "goill.",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 286.0,
+                "end": 288.0
+              }
+            ]
+          }
+        ],
+        "printed_page": 148,
+        "source_image": "/kjelder/148.jpg"
+      },
+      {
+        "number": 7,
+        "start": 288.0,
+        "duration": 48.0,
+        "score_extensions": [],
+        "track_id": "stigelin",
+        "optional_pickup": false,
+        "lines": [
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "Å",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 288.0,
+                "end": 289.0
+              },
+              {
+                "kind": "syllable",
+                "text": "Sti-",
+                "signs": [
+                  "|-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 289.0,
+                "end": 290.5
+              },
+              {
+                "kind": "syllable",
+                "text": "ge-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 290.5,
+                "end": 291.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lin",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 291.0,
+                "end": 292.0
+              },
+              {
+                "kind": "syllable",
+                "text": "inn",
+                "signs": [
+                  "-",
+                  "-"
+                ],
+                "tuplets": [
+                  false,
+                  false
+                ],
+                "start": 292.0,
+                "end": 294.0
+              },
+              {
+                "kind": "syllable",
+                "text": "på",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 294.0,
+                "end": 295.0
+              },
+              {
+                "kind": "syllable",
+                "text": "bor-",
+                "signs": [
+                  "-",
+                  "-"
+                ],
+                "tuplets": [
+                  false,
+                  false
+                ],
+                "start": 295.0,
+                "end": 297.0
+              },
+              {
+                "kind": "syllable",
+                "text": "det",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 297.0,
+                "end": 298.0
+              },
+              {
+                "kind": "syllable",
+                "text": "sprang,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 298.0,
+                "end": 300.0
+              }
+            ]
+          },
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "og",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 300.0,
+                "end": 301.0
+              },
+              {
+                "kind": "syllable",
+                "text": "bå-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 301.0,
+                "end": 302.0
+              },
+              {
+                "kind": "syllable",
+                "text": "e",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 302.0,
+                "end": 303.0
+              },
+              {
+                "kind": "syllable",
+                "text": "sølv",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 303.0,
+                "end": 304.0
+              },
+              {
+                "kind": "syllable",
+                "text": "kain-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 304.0,
+                "end": 305.0
+              },
+              {
+                "kind": "syllable",
+                "text": "nåinn",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 305.0,
+                "end": 306.0
+              },
+              {
+                "kind": "syllable",
+                "text": "hain",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 306.0,
+                "end": 307.0
+              },
+              {
+                "kind": "syllable",
+                "text": "hilt",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 307.0,
+                "end": 308.0
+              },
+              {
+                "kind": "syllable",
+                "text": "i",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 308.0,
+                "end": 309.0
+              },
+              {
+                "kind": "syllable",
+                "text": "si",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 309.0,
+                "end": 310.0
+              },
+              {
+                "kind": "syllable",
+                "text": "hainn.",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 310.0,
+                "end": 312.0
+              }
+            ]
+          },
+          {
+            "chorus": true,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "Fad-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 312.0,
+                "end": 312.5
+              },
+              {
+                "kind": "syllable",
+                "text": "de-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 312.5,
+                "end": 313.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ral-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 313.0,
+                "end": 314.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 314.0,
+                "end": 315.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 315.0,
+                "end": 316.0
+              },
+              {
+                "kind": "syllable",
+                "text": "la,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 316.0,
+                "end": 318.0
+              },
+              {
+                "kind": "syllable",
+                "text": "fad-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 318.0,
+                "end": 318.5
+              },
+              {
+                "kind": "syllable",
+                "text": "de-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 318.5,
+                "end": 319.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ral-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 319.0,
+                "end": 320.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 320.0,
+                "end": 321.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 321.0,
+                "end": 322.0
+              },
+              {
+                "kind": "syllable",
+                "text": "la,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 322.0,
+                "end": 324.0
+              }
+            ]
+          },
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "og",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 324.0,
+                "end": 325.0
+              },
+              {
+                "kind": "syllable",
+                "text": "bå-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 325.0,
+                "end": 326.0
+              },
+              {
+                "kind": "syllable",
+                "text": "e",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 326.0,
+                "end": 327.0
+              },
+              {
+                "kind": "syllable",
+                "text": "sølv",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 327.0,
+                "end": 328.0
+              },
+              {
+                "kind": "syllable",
+                "text": "kain-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 328.0,
+                "end": 329.0
+              },
+              {
+                "kind": "syllable",
+                "text": "nåinn",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 329.0,
+                "end": 330.0
+              },
+              {
+                "kind": "syllable",
+                "text": "hain",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 330.0,
+                "end": 331.0
+              },
+              {
+                "kind": "syllable",
+                "text": "hilt",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 331.0,
+                "end": 332.0
+              },
+              {
+                "kind": "syllable",
+                "text": "i",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 332.0,
+                "end": 333.0
+              },
+              {
+                "kind": "syllable",
+                "text": "si",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 333.0,
+                "end": 334.0
+              },
+              {
+                "kind": "syllable",
+                "text": "hainn.",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 334.0,
+                "end": 336.0
+              }
+            ]
+          }
+        ],
+        "printed_page": 149,
+        "source_image": "/kjelder/149.jpg"
+      },
+      {
+        "number": 8,
+        "start": 336.0,
+        "duration": 48.0,
+        "score_extensions": [],
+        "track_id": "stigelin",
+        "optional_pickup": false,
+        "lines": [
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "Å",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 336.0,
+                "end": 337.0
+              },
+              {
+                "kind": "syllable",
+                "text": "Sti-",
+                "signs": [
+                  "|-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 337.0,
+                "end": 338.5
+              },
+              {
+                "kind": "syllable",
+                "text": "ge-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 338.5,
+                "end": 339.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lin",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 339.0,
+                "end": 340.0
+              },
+              {
+                "kind": "syllable",
+                "text": "klap-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 340.0,
+                "end": 341.0
+              },
+              {
+                "kind": "syllable",
+                "text": "pa",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 341.0,
+                "end": 342.0
+              },
+              {
+                "kind": "syllable",
+                "text": "på",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 342.0,
+                "end": 343.0
+              },
+              {
+                "kind": "syllable",
+                "text": "dy-",
+                "signs": [
+                  "-",
+                  "-"
+                ],
+                "tuplets": [
+                  false,
+                  false
+                ],
+                "start": 343.0,
+                "end": 345.0
+              },
+              {
+                "kind": "syllable",
+                "text": "nå",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 345.0,
+                "end": 346.0
+              },
+              {
+                "kind": "syllable",
+                "text": "blå:",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 346.0,
+                "end": 348.0
+              }
+            ]
+          },
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "Litl",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 348.0,
+                "end": 349.0
+              },
+              {
+                "kind": "syllable",
+                "text": "dråk-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 349.0,
+                "end": 350.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ja,",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 350.0,
+                "end": 351.0
+              },
+              {
+                "kind": "syllable",
+                "text": "litl",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 351.0,
+                "end": 352.0
+              },
+              {
+                "kind": "syllable",
+                "text": "dråk-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 352.0,
+                "end": 353.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ja",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 353.0,
+                "end": 354.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ska",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 354.0,
+                "end": 355.0
+              },
+              {
+                "kind": "syllable",
+                "text": "sit-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 355.0,
+                "end": 356.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ta",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 356.0,
+                "end": 357.0
+              },
+              {
+                "kind": "syllable",
+                "text": "der",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 357.0,
+                "end": 358.0
+              },
+              {
+                "kind": "syllable",
+                "text": "på.",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 358.0,
+                "end": 360.0
+              }
+            ]
+          },
+          {
+            "chorus": true,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "Fad-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 360.0,
+                "end": 360.5
+              },
+              {
+                "kind": "syllable",
+                "text": "de-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 360.5,
+                "end": 361.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ral-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 361.0,
+                "end": 362.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 362.0,
+                "end": 363.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 363.0,
+                "end": 364.0
+              },
+              {
+                "kind": "syllable",
+                "text": "la,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 364.0,
+                "end": 366.0
+              },
+              {
+                "kind": "syllable",
+                "text": "fad-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 366.0,
+                "end": 366.5
+              },
+              {
+                "kind": "syllable",
+                "text": "de-",
+                "signs": [
+                  "|"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 366.5,
+                "end": 367.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ral-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 367.0,
+                "end": 368.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 368.0,
+                "end": 369.0
+              },
+              {
+                "kind": "syllable",
+                "text": "lal-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 369.0,
+                "end": 370.0
+              },
+              {
+                "kind": "syllable",
+                "text": "la,",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 370.0,
+                "end": 372.0
+              }
+            ]
+          },
+          {
+            "chorus": false,
+            "tokens": [
+              {
+                "kind": "syllable",
+                "text": "litl",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 372.0,
+                "end": 373.0
+              },
+              {
+                "kind": "syllable",
+                "text": "dråk-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 373.0,
+                "end": 374.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ja,",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 374.0,
+                "end": 375.0
+              },
+              {
+                "kind": "syllable",
+                "text": "litl",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 375.0,
+                "end": 376.0
+              },
+              {
+                "kind": "syllable",
+                "text": "dråk-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 376.0,
+                "end": 377.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ja",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 377.0,
+                "end": 378.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ska",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 378.0,
+                "end": 379.0
+              },
+              {
+                "kind": "syllable",
+                "text": "sit-",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 379.0,
+                "end": 380.0
+              },
+              {
+                "kind": "syllable",
+                "text": "ta",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 380.0,
+                "end": 381.0
+              },
+              {
+                "kind": "syllable",
+                "text": "der",
+                "signs": [
+                  "-"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 381.0,
+                "end": 382.0
+              },
+              {
+                "kind": "syllable",
+                "text": "på.",
+                "signs": [
+                  "--"
+                ],
+                "tuplets": [
+                  false
+                ],
+                "start": 382.0,
+                "end": 384.0
+              }
+            ]
+          }
+        ],
+        "printed_page": 149,
+        "source_image": "/kjelder/149.jpg"
+      }
+    ],
+    "events": [
+      {
+        "start": 0.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 1.0,
+        "duration": 1.5,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 2.5,
+        "duration": 0.5,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 3.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 4.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 5.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 6.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 7.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 8.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 9.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 10.0,
+        "duration": 2.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 12.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 13.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 14.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 15.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 16.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 17.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 18.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 19.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 20.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 21.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 22.0,
+        "duration": 2.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 24.0,
+        "duration": 0.5,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 24.5,
+        "duration": 0.5,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 25.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 26.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 27.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 28.0,
+        "duration": 2.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 30.0,
+        "duration": 0.5,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 30.5,
+        "duration": 0.5,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 31.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 32.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 33.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 34.0,
+        "duration": 2.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 36.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 37.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 38.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 39.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 40.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 41.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 42.0,
+        "duration": 1.0,
+        "midi": 66,
+        "optional_pickup": false
+      },
+      {
+        "start": 43.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 44.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 45.0,
+        "duration": 1.0,
+        "midi": 66,
+        "optional_pickup": false
+      },
+      {
+        "start": 46.0,
+        "duration": 2.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 48.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 49.0,
+        "duration": 1.5,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 50.5,
+        "duration": 0.5,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 51.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 52.0,
+        "duration": 2.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 54.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 55.0,
+        "duration": 1.5,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 56.5,
+        "duration": 0.5,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 57.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 58.0,
+        "duration": 2.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 60.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 61.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 62.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 63.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 64.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 65.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 66.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 67.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 68.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 69.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 70.0,
+        "duration": 2.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 72.0,
+        "duration": 0.5,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 72.5,
+        "duration": 0.5,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 73.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 74.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 75.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 76.0,
+        "duration": 2.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 78.0,
+        "duration": 0.5,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 78.5,
+        "duration": 0.5,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 79.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 80.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 81.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 82.0,
+        "duration": 2.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 84.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 85.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 86.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 87.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 88.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 89.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 90.0,
+        "duration": 1.0,
+        "midi": 66,
+        "optional_pickup": false
+      },
+      {
+        "start": 91.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 92.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 93.0,
+        "duration": 1.0,
+        "midi": 66,
+        "optional_pickup": false
+      },
+      {
+        "start": 94.0,
+        "duration": 2.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 96.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 97.0,
+        "duration": 1.5,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 98.5,
+        "duration": 0.5,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 99.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 100.0,
+        "duration": 2.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 102.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 103.0,
+        "duration": 1.5,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 104.5,
+        "duration": 0.5,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 105.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 106.0,
+        "duration": 2.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 108.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 109.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 110.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 111.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 112.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 113.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 114.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 115.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 116.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 117.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 118.0,
+        "duration": 2.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 120.0,
+        "duration": 0.5,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 120.5,
+        "duration": 0.5,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 121.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 122.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 123.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 124.0,
+        "duration": 2.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 126.0,
+        "duration": 0.5,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 126.5,
+        "duration": 0.5,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 127.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 128.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 129.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 130.0,
+        "duration": 2.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 132.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 133.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 134.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 135.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 136.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 137.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 138.0,
+        "duration": 1.0,
+        "midi": 66,
+        "optional_pickup": false
+      },
+      {
+        "start": 139.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 140.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 141.0,
+        "duration": 1.0,
+        "midi": 66,
+        "optional_pickup": false
+      },
+      {
+        "start": 142.0,
+        "duration": 2.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 144.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 145.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 146.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 147.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 148.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 149.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 150.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 151.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 152.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 153.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 154.0,
+        "duration": 2.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 156.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 157.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 158.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 159.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 160.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 161.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 162.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 163.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 164.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 165.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 166.0,
+        "duration": 2.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 168.0,
+        "duration": 0.5,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 168.5,
+        "duration": 0.5,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 169.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 170.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 171.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 172.0,
+        "duration": 2.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 174.0,
+        "duration": 0.5,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 174.5,
+        "duration": 0.5,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 175.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 176.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 177.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 178.0,
+        "duration": 2.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 180.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 181.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 182.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 183.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 184.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 185.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 186.0,
+        "duration": 1.0,
+        "midi": 66,
+        "optional_pickup": false
+      },
+      {
+        "start": 187.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 188.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 189.0,
+        "duration": 1.0,
+        "midi": 66,
+        "optional_pickup": false
+      },
+      {
+        "start": 190.0,
+        "duration": 2.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 192.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 193.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 194.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 195.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 196.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 197.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 198.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 199.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 200.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 201.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 202.0,
+        "duration": 2.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 204.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 205.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 206.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 207.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 208.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 209.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 210.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 211.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 212.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 213.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 214.0,
+        "duration": 2.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 216.0,
+        "duration": 0.5,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 216.5,
+        "duration": 0.5,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 217.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 218.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 219.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 220.0,
+        "duration": 2.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 222.0,
+        "duration": 0.5,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 222.5,
+        "duration": 0.5,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 223.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 224.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 225.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 226.0,
+        "duration": 2.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 228.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 229.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 230.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 231.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 232.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 233.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 234.0,
+        "duration": 1.0,
+        "midi": 66,
+        "optional_pickup": false
+      },
+      {
+        "start": 235.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 236.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 237.0,
+        "duration": 1.0,
+        "midi": 66,
+        "optional_pickup": false
+      },
+      {
+        "start": 238.0,
+        "duration": 2.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 240.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 241.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 242.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 243.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 244.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 245.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 246.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 247.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 248.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 249.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 250.0,
+        "duration": 2.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 252.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 253.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 254.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 255.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 256.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 257.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 258.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 259.0,
+        "duration": 2.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 261.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 262.0,
+        "duration": 2.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 264.0,
+        "duration": 0.5,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 264.5,
+        "duration": 0.5,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 265.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 266.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 267.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 268.0,
+        "duration": 2.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 270.0,
+        "duration": 0.5,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 270.5,
+        "duration": 0.5,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 271.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 272.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 273.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 274.0,
+        "duration": 2.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 276.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 277.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 278.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 279.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 280.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 281.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 282.0,
+        "duration": 1.0,
+        "midi": 66,
+        "optional_pickup": false
+      },
+      {
+        "start": 283.0,
+        "duration": 2.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 285.0,
+        "duration": 1.0,
+        "midi": 66,
+        "optional_pickup": false
+      },
+      {
+        "start": 286.0,
+        "duration": 2.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 288.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 289.0,
+        "duration": 1.5,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 290.5,
+        "duration": 0.5,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 291.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 292.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 293.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 294.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 295.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 296.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 297.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 298.0,
+        "duration": 2.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 300.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 301.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 302.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 303.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 304.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 305.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 306.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 307.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 308.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 309.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 310.0,
+        "duration": 2.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 312.0,
+        "duration": 0.5,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 312.5,
+        "duration": 0.5,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 313.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 314.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 315.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 316.0,
+        "duration": 2.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 318.0,
+        "duration": 0.5,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 318.5,
+        "duration": 0.5,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 319.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 320.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 321.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 322.0,
+        "duration": 2.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 324.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 325.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 326.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 327.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 328.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 329.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 330.0,
+        "duration": 1.0,
+        "midi": 66,
+        "optional_pickup": false
+      },
+      {
+        "start": 331.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 332.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 333.0,
+        "duration": 1.0,
+        "midi": 66,
+        "optional_pickup": false
+      },
+      {
+        "start": 334.0,
+        "duration": 2.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 336.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 337.0,
+        "duration": 1.5,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 338.5,
+        "duration": 0.5,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 339.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 340.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 341.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 342.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 343.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 344.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 345.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 346.0,
+        "duration": 2.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 348.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 349.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 350.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 351.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 352.0,
+        "duration": 1.0,
+        "midi": 60,
+        "optional_pickup": false
+      },
+      {
+        "start": 353.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 354.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 355.0,
+        "duration": 1.0,
+        "midi": 64,
+        "optional_pickup": false
+      },
+      {
+        "start": 356.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 357.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 358.0,
+        "duration": 2.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 360.0,
+        "duration": 0.5,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 360.5,
+        "duration": 0.5,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 361.0,
+        "duration": 1.0,
+        "midi": 62,
+        "optional_pickup": false
+      },
+      {
+        "start": 362.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 363.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 364.0,
+        "duration": 2.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 366.0,
+        "duration": 0.5,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 366.5,
+        "duration": 0.5,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 367.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 368.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 369.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 370.0,
+        "duration": 2.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 372.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 373.0,
+        "duration": 1.0,
+        "midi": 71,
+        "optional_pickup": false
+      },
+      {
+        "start": 374.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 375.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 376.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 377.0,
+        "duration": 1.0,
+        "midi": 72,
+        "optional_pickup": false
+      },
+      {
+        "start": 378.0,
+        "duration": 1.0,
+        "midi": 66,
+        "optional_pickup": false
+      },
+      {
+        "start": 379.0,
+        "duration": 1.0,
+        "midi": 69,
+        "optional_pickup": false
+      },
+      {
+        "start": 380.0,
+        "duration": 1.0,
+        "midi": 67,
+        "optional_pickup": false
+      },
+      {
+        "start": 381.0,
+        "duration": 1.0,
+        "midi": 66,
+        "optional_pickup": false
+      },
+      {
+        "start": 382.0,
+        "duration": 2.0,
+        "midi": 67,
+        "optional_pickup": false
+      }
+    ]
+  }
+}
