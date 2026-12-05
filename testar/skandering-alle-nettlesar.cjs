@@ -128,6 +128,17 @@ const assert=require('node:assert/strict');
     assert.equal(await page.evaluate(()=>window.scanPlayer.song.tempo),tempo,state);
    }
   }
+  // Click and keyboard activation must use the absolute cue time in later verses.
+  const cue=data.karaoke.verses[2].lines.flatMap(line=>line.tokens).find(token=>token.kind==='syllable');
+  const word=page.locator(`button.scan-syllable[data-start="${cue.start}"]`);
+  await word.click();
+  await page.waitForFunction(()=>window.scanPlayer.playing);
+  await page.evaluate(()=>window.scanPlayer.pause());
+  assert.ok(Math.abs(await page.evaluate(()=>window.scanPlayer.position)-cue.start)<1,'Word click starts at the selected verse and syllable');
+  await word.focus();await page.keyboard.press('Enter');
+  await page.waitForFunction(()=>window.scanPlayer.playing);
+  await page.evaluate(()=>window.scanPlayer.pause());
+  assert.ok(Math.abs(await page.evaluate(()=>window.scanPlayer.position)-cue.start)<1,'Keyboard activation starts at the selected syllable');
   console.log('OK',slug,count,'vers',duration,'firedelar, piano, markør, opptakter, versstart, kjeldebilete og mobil');await page.close();
  }
  }finally{await browser.close();if(server.listening)await new Promise(r=>server.close(r))}

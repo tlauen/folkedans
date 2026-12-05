@@ -121,7 +121,7 @@
           if (token.kind === 'syllable') {
             span.type = 'button';
             span.disabled = true;
-            span.setAttribute('aria-label', `Spel frå «${token.text.replace(/-$/, '')}» i vers ${verse.number}`);
+            span.setAttribute('title', `Spel frå «${token.text.replace(/-$/, '')}» i vers ${verse.number}`);
             span.addEventListener('click', () => {
               player.seekTo(token.start);
               if (!player.playing) player.play();

@@ -69,6 +69,6 @@ test('Skanderingsord startar på rett staving i rett vers', async () => {
     button.click();
     assert.equal(selected,token.start);
     assert.equal(plays,1);
-    assert.match(button.getAttribute('aria-label'),/vers 2/);
+    assert.match(button.getAttribute('title'),/vers 2/);
   } finally {dom.window.close();}
 });
