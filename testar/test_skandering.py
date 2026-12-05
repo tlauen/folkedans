@@ -94,7 +94,7 @@ class Scansion(unittest.TestCase):
             builder.build_public(stage)
             registry = json.loads((stage/relative).read_text())
             self.assertEqual(registry[0], previous)
-            self.assertEqual(len(registry), 18)
+            self.assertEqual(len(registry), 19)
             first = (stage/relative).read_bytes()
             builder.build_public(stage)
             self.assertEqual((stage/relative).read_bytes(), first)

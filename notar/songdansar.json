@@ -962,6 +962,33 @@
         "Sporven sat på lyudør’n"
       ],
       "scansion": false
+    },
+    {
+      "id": "herekall-lever-fredlaus",
+      "title": "Herekall lever fredlaus",
+      "table_page": 128,
+      "aliases": [
+        "Herekall lever fredlaus"
+      ],
+      "scansion": true
+    },
+    {
+      "id": "bukkevisa",
+      "title": "Bukkevisa",
+      "table_page": 210,
+      "aliases": [
+        "Bukkevisa"
+      ],
+      "scansion": false
+    },
+    {
+      "id": "aa-eg-ser-paa-deg",
+      "title": "Å eg ser på deg",
+      "table_page": 230,
+      "aliases": [
+        "Å eg ser på deg"
+      ],
+      "scansion": false
     }
   ],
   "tracks": [
@@ -50823,6 +50850,980 @@
       ],
       "notes": "Førsteverset følgjer notane med oppovervend stamme i dei delte rytmane i takt 7, 9 og 10. Nedovervend stamme er den alternative rytmen til den andre tekstforma; denne er ikkje gjord om til samklangar. Ingen numerisk tempoendring er funnen på for Syng noko langsammare. Opplysningane på side 264 forklarer at siste fire taktar er ei utviding for dansen.",
       "book_notation": true
+    },
+    {
+      "id": "herekall-lever-fredlaus",
+      "title": "Herekall lever fredlaus",
+      "variant": "",
+      "group_id": "herekall-lever-fredlaus",
+      "source_pages": [
+        128
+      ],
+      "source_code": "NF:S",
+      "table_page": 128,
+      "aliases": [
+        "Herekall lever fredlaus"
+      ],
+      "meter": [
+        4,
+        4
+      ],
+      "beat_unit": 1,
+      "tempo": 100,
+      "key_fifths": -1,
+      "measures": [
+        [
+          [
+            "F4",
+            1.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "A4",
+            1
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "A4",
+            1.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "F4",
+            1.5
+          ],
+          [
+            "A4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "C5",
+            1
+          ],
+          [
+            "C5",
+            0.5
+          ],
+          [
+            "Bb4",
+            0.5
+          ],
+          [
+            "C5",
+            1
+          ],
+          [
+            "C5",
+            0.5
+          ],
+          [
+            "Bb4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "A4",
+            1
+          ],
+          [
+            "A4",
+            1
+          ],
+          [
+            null,
+            1
+          ],
+          [
+            "F4",
+            1
+          ]
+        ],
+        [
+          [
+            "F4",
+            1
+          ],
+          [
+            "F4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "A4",
+            1
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "A4",
+            1
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "F4",
+            1
+          ],
+          [
+            "F4",
+            1
+          ]
+        ],
+        [
+          [
+            "C5",
+            1
+          ],
+          [
+            "C5",
+            0.5
+          ],
+          [
+            "Bb4",
+            0.5
+          ],
+          [
+            "C5",
+            1
+          ],
+          [
+            "C5",
+            0.5
+          ],
+          [
+            "Bb4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "A4",
+            1
+          ],
+          [
+            "A4",
+            1
+          ],
+          [
+            "F4",
+            2
+          ]
+        ],
+        [
+          [
+            "A4",
+            1
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "F4",
+            1
+          ],
+          [
+            "D4",
+            0.5
+          ],
+          [
+            "E4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "F4",
+            2
+          ],
+          [
+            "F4",
+            1
+          ],
+          [
+            null,
+            0.5
+          ]
+        ]
+      ],
+      "lyrics": [
+        [
+          "Kon-",
+          "gjen",
+          "sit",
+          "’e",
+          "i"
+        ],
+        [
+          "bu-",
+          null,
+          "ret,",
+          "han"
+        ],
+        [
+          "veit",
+          "seg",
+          null,
+          "in-",
+          "gjen",
+          null
+        ],
+        [
+          "van-",
+          "de;",
+          null,
+          null
+        ],
+        [
+          "He-",
+          "re-",
+          "kall",
+          "ri’-",
+          "e",
+          "på"
+        ],
+        [
+          "sko-",
+          null,
+          "gjen",
+          "ut,",
+          "han"
+        ],
+        [
+          "mun-",
+          "de",
+          "hass",
+          "li-",
+          "vet",
+          null
+        ],
+        [
+          "fan-",
+          "ge.",
+          "Men"
+        ],
+        [
+          "He-",
+          "re-",
+          "kall",
+          "han",
+          "le-",
+          "ver"
+        ],
+        [
+          "fred-",
+          "laus.",
+          null
+        ]
+      ],
+      "ties": [],
+      "slurs": [
+        {
+          "from": [
+            1,
+            0
+          ],
+          "to": [
+            1,
+            1
+          ]
+        }
+      ],
+      "book_system_starts": [
+        4,
+        8
+      ],
+      "score_images": [
+        "melodi/boknotar/songdansar-rest/herekall-lever-fredlaus.jpg"
+      ],
+      "source_crop": [
+        180,
+        180,
+        2450,
+        1440
+      ],
+      "uncertainties": [],
+      "review": "visuell-avlesing",
+      "tempo_basis": "Førebels avspelingsforslag; ikkje metronomtal frå boka.",
+      "scanning": true,
+      "scanning_pages": [
+        128,
+        129
+      ],
+      "generation": {
+        "date": "2026-12-04",
+        "agent": "Codex"
+      },
+      "optional_pickup": [
+        [
+          "F4",
+          0.5
+        ]
+      ],
+      "optional_inner_notes": [
+        [
+          3,
+          3
+        ]
+      ],
+      "notes": "Det vesle svarte teiknet før F4 på han i takt 9 er ignorert som feiltrykk etter avklaring frå brukaren. Den indre valfrie opptakta i takt 4 er avlesen som firedel. Sluttakta er bevart utan ekstra taktfylling.",
+      "directions": [
+        {
+          "at": [
+            3,
+            3
+          ],
+          "text": "Valfri opptakt"
+        }
+      ],
+      "book_notation": true,
+      "interpretation_note": "Det vesle svarte teiknet før F4 på han i takt 9 er ignorert som feiltrykk etter avklaring frå brukaren. Den indre valfrie opptakta i takt 4 er avlesen som firedel. Sluttakta er bevart utan ekstra taktfylling."
+    },
+    {
+      "id": "bukkevisa",
+      "title": "Bukkevisa",
+      "variant": "",
+      "group_id": "bukkevisa",
+      "source_pages": [
+        210
+      ],
+      "source_code": "NF:S",
+      "table_page": 210,
+      "aliases": [
+        "Bukkevisa"
+      ],
+      "meter": [
+        4,
+        8
+      ],
+      "beat_unit": 1,
+      "tempo": 100,
+      "key_fifths": 1,
+      "measures": [
+        [
+          [
+            "D4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "G4",
+            0.25
+          ],
+          [
+            "G4",
+            0.25
+          ],
+          [
+            "D4",
+            0.5
+          ],
+          [
+            "B3",
+            0.25
+          ],
+          [
+            "D4",
+            0.25
+          ]
+        ],
+        [
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "G4",
+            0.25
+          ],
+          [
+            "B4",
+            0.25
+          ],
+          [
+            "A4",
+            0.75
+          ],
+          [
+            "D4",
+            0.25
+          ]
+        ],
+        [
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "G4",
+            0.25
+          ],
+          [
+            "G4",
+            0.25
+          ],
+          [
+            "D4",
+            0.5
+          ],
+          [
+            "B3",
+            0.25
+          ],
+          [
+            "D4",
+            0.25
+          ]
+        ],
+        [
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "G4",
+            0.25
+          ],
+          [
+            "B4",
+            0.25
+          ],
+          [
+            "A4",
+            0.75
+          ],
+          [
+            "G4",
+            0.25
+          ]
+        ],
+        [
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "B4",
+            0.25
+          ],
+          [
+            "D5",
+            0.25
+          ],
+          [
+            "C5",
+            0.25
+          ],
+          [
+            "B4",
+            0.25
+          ],
+          [
+            "A4",
+            0.25
+          ],
+          [
+            "G4",
+            0.25
+          ]
+        ],
+        [
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            0.25
+          ],
+          [
+            "E4",
+            0.25
+          ]
+        ],
+        [
+          [
+            "D4",
+            0.5
+          ],
+          [
+            "D4",
+            0.5
+          ],
+          [
+            "F#4",
+            0.5
+          ],
+          [
+            "F#4",
+            0.25
+          ],
+          [
+            "F#4",
+            0.25
+          ]
+        ],
+        [
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            null,
+            0.5
+          ]
+        ]
+      ],
+      "lyrics": [
+        [
+          "Å"
+        ],
+        [
+          "buk-",
+          "ken",
+          "var",
+          "bro-",
+          "kut",
+          "og"
+        ],
+        [
+          "buk-",
+          "ken",
+          "var",
+          "svart,",
+          "å"
+        ],
+        [
+          "buk-",
+          "ken",
+          "var",
+          "bro-",
+          "kut",
+          "og"
+        ],
+        [
+          "buk-",
+          "ken",
+          "var",
+          "svart",
+          "og"
+        ],
+        [
+          "buk-",
+          "ken",
+          "vart",
+          "bur-",
+          "te",
+          "på",
+          "ei"
+        ],
+        [
+          "laur-",
+          "dags-",
+          "natt.",
+          "Kil-",
+          "la"
+        ],
+        [
+          "buk-",
+          "ken",
+          "min",
+          "ser",
+          "du"
+        ],
+        [
+          "gei-",
+          "ta!",
+          null
+        ]
+      ],
+      "ties": [],
+      "slurs": [],
+      "book_system_starts": [
+        6
+      ],
+      "score_images": [
+        "melodi/boknotar/songdansar-rest/bukkevisa.jpg"
+      ],
+      "source_crop": [
+        230,
+        1560,
+        2460,
+        2460
+      ],
+      "uncertainties": [],
+      "review": "visuell-avlesing",
+      "tempo_basis": "Førebels avspelingsforslag; ikkje metronomtal frå boka.",
+      "scanning": null,
+      "scanning_pages": [],
+      "generation": {
+        "date": "2026-12-04",
+        "agent": "Codex"
+      },
+      "meter_basis": "4/8, stadfesta av brukaren.",
+      "notes": "Taktarten 4/8 er stadfesta av brukaren; taktartstalet manglar i trykket.",
+      "book_notation": true,
+      "interpretation_note": "Taktarten 4/8 er stadfesta av brukaren; taktartstalet manglar i trykket."
+    },
+    {
+      "id": "aa-eg-ser-paa-deg",
+      "title": "Å eg ser på deg",
+      "variant": "",
+      "group_id": "aa-eg-ser-paa-deg",
+      "source_pages": [
+        230
+      ],
+      "source_code": "NF:S",
+      "table_page": 230,
+      "aliases": [
+        "Å eg ser på deg"
+      ],
+      "meter": [
+        3,
+        4
+      ],
+      "beat_unit": 1,
+      "tempo": 100,
+      "key_fifths": 2,
+      "measures": [
+        [
+          [
+            "F#4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "A4",
+            1
+          ],
+          [
+            "A4",
+            0.75
+          ],
+          [
+            "G4",
+            0.25
+          ],
+          [
+            "F#4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "A4",
+            1
+          ],
+          [
+            "D5",
+            0.75
+          ],
+          [
+            "B4",
+            0.25
+          ],
+          [
+            "A4",
+            1.5
+          ],
+          [
+            "F#4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "A4",
+            1
+          ],
+          [
+            "A4",
+            0.75
+          ],
+          [
+            "G4",
+            0.25
+          ],
+          [
+            "F#4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "A4",
+            1
+          ],
+          [
+            "D5",
+            0.75
+          ],
+          [
+            "B4",
+            0.25
+          ],
+          [
+            "A4",
+            1
+          ],
+          [
+            "A4",
+            1.5
+          ],
+          [
+            "F#4",
+            0.25
+          ]
+        ],
+        [
+          [
+            "A4",
+            1.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "F#4",
+            0.5
+          ],
+          [
+            "E4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "D4",
+            1
+          ],
+          [
+            "D4",
+            0.5
+          ],
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "F#4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "A4",
+            1
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "F#4",
+            0.5
+          ],
+          [
+            "E4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "D4",
+            1
+          ],
+          [
+            "D4",
+            1
+          ],
+          [
+            "D4",
+            1
+          ],
+          [
+            null,
+            1
+          ],
+          [
+            null,
+            0.5
+          ]
+        ]
+      ],
+      "lyrics": [
+        [
+          "Å"
+        ],
+        [
+          "eg",
+          "ser",
+          "på",
+          "deg,",
+          "og"
+        ],
+        [
+          "du",
+          "ser",
+          "på",
+          "meg,",
+          "å"
+        ],
+        [
+          "eg",
+          "ser",
+          "på",
+          "deg,",
+          "og"
+        ],
+        [
+          "du",
+          "ser",
+          "på",
+          "meg,",
+          null,
+          "å"
+        ],
+        [
+          "hei,",
+          "og",
+          "hei,",
+          "å"
+        ],
+        [
+          "hild-",
+          "ran-",
+          "de",
+          "deg,",
+          "ko"
+        ],
+        [
+          "il-",
+          "le",
+          "du",
+          "ha",
+          "no"
+        ],
+        [
+          "nar-",
+          "ra",
+          "meg!",
+          null,
+          null
+        ]
+      ],
+      "ties": [
+        {
+          "from": [
+            4,
+            3
+          ],
+          "to": [
+            4,
+            4
+          ]
+        }
+      ],
+      "slurs": [],
+      "book_system_starts": [
+        6
+      ],
+      "score_images": [
+        "melodi/boknotar/songdansar-rest/aa-eg-ser-paa-deg.jpg"
+      ],
+      "source_crop": [
+        250,
+        1700,
+        2450,
+        2290
+      ],
+      "uncertainties": [],
+      "review": "visuell-avlesing",
+      "tempo_basis": "Førebels avspelingsforslag; ikkje metronomtal frå boka.",
+      "scanning": null,
+      "scanning_pages": [],
+      "generation": {
+        "date": "2026-12-04",
+        "agent": "Codex"
+      },
+      "notes": "3/4 er grunntakten, stadfesta av brukaren. Tonane blir dregne ut under dansen, og dei avlesne taktane har derfor ulik lengd. Notelengdene er bevarte utan automatisk taktfylling.",
+      "book_notation": true,
+      "interpretation_note": "3/4 er grunntakten, stadfesta av brukaren. Tonane blir dregne ut under dansen, og dei avlesne taktane har derfor ulik lengd. Notelengdene er bevarte utan automatisk taktfylling.",
+      "meter_basis": "3/4 som grunntakt; ulik taktlengd ved utdraging under dans, stadfesta av brukaren."
     }
   ]
 }

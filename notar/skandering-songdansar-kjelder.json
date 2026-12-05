@@ -196,5 +196,23 @@
     "file": "melodi/skandering/kjelder/songdansar-rest/189.jpg",
     "sha256": "58572f8f27a248d9e1a99e17b225b91e44242275c51c53818f96444bcdb632eb",
     "url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0189/full/2200,/0/native.jpg"
+  },
+  {
+    "page": 128,
+    "file": "melodi/skandering/kjelder/songdansar-rest/128.jpg",
+    "sha256": "62003ecdc09e3688461a2c933b5c11582db4362f38f914763bcae09146705693",
+    "url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0128/full/2200,/0/native.jpg"
+  },
+  {
+    "page": 129,
+    "file": "melodi/skandering/kjelder/songdansar-rest/129.jpg",
+    "sha256": "976d7850e0b9859ac1c5e877d96e61c82ca21eecc187ea6b3802028ed0f930a3",
+    "url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0129/full/2200,/0/native.jpg"
+  },
+  {
+    "page": 130,
+    "file": "melodi/skandering/kjelder/songdansar-rest/130.jpg",
+    "sha256": "76ae66a8e4b8079d2b679516b46a68d41e48576488a654a50566f47a215d7217",
+    "url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0130/full/2200,/0/native.jpg"
   }
 ]

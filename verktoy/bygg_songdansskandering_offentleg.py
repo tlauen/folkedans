@@ -45,5 +45,5 @@ def build(root=ROOT):
         if item.get('route'):html=html.replace('../../../','../../../../')
         (target/'index.html').write_text(html)
     registry_path.write_text(json.dumps(registry,ensure_ascii=False,indent=2)+'\n')
-    print('Bygde 14 skanderingsspelarar for 12 nye songar.')
+    print('Bygde 15 skanderingsspelarar for 13 nye songar.')
 if __name__=='__main__':build()

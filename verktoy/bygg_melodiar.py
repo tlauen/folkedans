@@ -352,7 +352,7 @@ def build(root=ROOT):
             filename = f"melodi/data/{track['id']}.json"
             (root / filename).write_text(json.dumps(playback, ensure_ascii=False, separators=(',', ':')) + '\n')
             pages = track['source_pages']
-            comment = ''
+            comment = track.get('interpretation_note', '')
             if track.get('play_order'):
                 comment += (' ' if comment else '') + 'Repetisjonane i notane er med.'
             item['tracks'].append(dict(generation=track['generation'], id=track['id'], tempo=track['tempo'], beat_unit=track['beat_unit'], revision=revision, content_hash=content_hash, variant=track.get('variant', ''), file=filename,
@@ -378,11 +378,17 @@ def build(root=ROOT):
     if (root/'notar/avklaringar.json').exists():
         unresolved=json.loads((root/'notar/avklaringar.json').read_text())
         blocks=[]
+        pending=[row for row in unresolved if row.get('status')!='avklart']
         for row in unresolved:
-            issues=''.join('<li>'+escape(issue)+'</li>' for issue in row['issues'])
-            blocks.append(f'<section><h2>{escape(row["title"])}</h2><p>Side {", ".join(map(str,row["pages"]))}. Ikkje publisert som avspeling.</p><ul>{issues}</ul><p><a href="{escape(row["source_url"],quote=True)}">Sjå boka hos Nasjonalbiblioteket</a></p><details><summary>Vis originalnotane</summary><img src="/{row["image"]}" alt="Originalnotar til {escape(row["title"],quote=True)}" style="max-width:100%;height:auto"></details></section>')
+            if row.get('status')=='avklart':
+                detail=f'<p>{escape(row["decision"])}</p><p>{escape(row["decision_source"])}</p><p><a href="/melodi/{row["id"]}/">Opne avspelinga</a></p>'
+            else:
+                issues=''.join('<li>'+escape(issue)+'</li>' for issue in row['issues'])
+                detail=f'<p>Ikkje publisert som avspeling.</p><ul>{issues}</ul>'
+            blocks.append(f'<section><h2>{escape(row["title"])}</h2><p>Side {", ".join(map(str,row["pages"]))}.</p>{detail}<p><a href="{escape(row["source_url"],quote=True)}">Sjå boka hos Nasjonalbiblioteket</a></p><details><summary>Vis originalnotane</summary><img src="/{row["image"]}" alt="Originalnotar til {escape(row["title"],quote=True)}" style="max-width:100%;height:auto"></details></section>')
+        intro='Desse avskriftene ventar på avklaring av kjelda før dei kan publiserast som avspeling.' if pending else 'Alle dei tre tidlegare spørsmåla er avklarte. Songane har no avspeling. Avklaringane står nedanfor.'
         target=root/'melodi/avklaringar';target.mkdir(exist_ok=True)
-        (target/'index.html').write_text(document('Songar som krev avklaring','<p><a href="/melodi/">Alle melodiane</a></p><h1>Songar som krev avklaring</h1><p>Desse avskriftene ventar på avklaring av kjelda før dei kan publiserast som avspeling.</p>'+''.join(blocks),2))
+        (target/'index.html').write_text(document('Avklaringar av songdansnotar','<p><a href="/melodi/">Alle melodiane</a></p><h1>Avklaringar av songdansnotar</h1><p>'+intro+'</p>'+''.join(blocks),2))
     listing = '\n'.join(f'      <li><a href="/melodi/{group["id"]}/">{escape(group["title"])}</a></li>' for group in groups)
     content = f'''    <p><a href="../#songdans">Til Dansane</a></p>
     <h1>Spel notar</h1>

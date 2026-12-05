@@ -875,7 +875,7 @@ for original_id,new_id,boundaries,route in [
     variant.update(id=new_id,track_id=new_id,boundaries=boundaries,route=route)
     songs.append(variant)
 
-blocked_songs=[dict(id='herekall-lever-fredlaus',title='Herekall lever fredlaus',expected_verses=24,pages=[128,129,130],reason='Grunnmelodien har eit uavklart lite teikn før F4 på han i trykt takt 9. Fullsongavspeling er halden att til dette er avklart; det er ikkje lagt til ein gjetta forsiringstone.')]
+
 
 # Side 145 har to halvnotar på drøy-re i v20. Den andre er eitt
 # slag lengre enn den tilsvarande firedelen i førsteverset.
@@ -887,3 +887,36 @@ next(v for v in bendik['verses'] if v['number']==20)['extensions']=[dict(at=31,e
 hermund=next(item for item in songs if item['id']=='iddane-hermund')
 verse42=next(v for v in hermund['verses'] if v['number']==42)
 verse42['extensions']=[dict(at=4.5,extra=.5,reason='Trykt firedel på sat, side 164; førsteverset har åttandedel på same A4.')]
+
+# Herekall: det svarte teiknet i takt 9 er avklart som feiltrykk av brukaren.
+s=song('herekall-lever-fredlaus',[0,8,16.5,23.5,30.5,40],[4])
+verse(s,1,128)
+def he(n,p,*lines):verse(s,n,p,*lines,'=')
+he(2,128,'~:e Kong-:dq gjen:e sit’:q e:e i:e bu-:dq,e ret,:dq','han:e veit:q seg:e,e in-:q gjen:e,e vå-:q de::q ~:h','He-:q re:e kall:e ri’:q e:e på:e sko-:q gjen:e,e ut,:q','han:q mun-:q de:e hass:e liv:q for:e,e rå-:q de.:q')
+he(3,128,'~:e Det:dq var:e år-:q le:e om:e mor-:dq,e gon,:dq ~:e','kong-:q jen:e sto:e opp:q av:e,e seng-:q je,:q ~:q','den:q ei-:q ne:e,e sko-:q en:e,e fekk:q han:e på:e fot,:q','den:q a-:q re:e,e treiv:q han:e i:e hen-:q de.:q')
+he(4,128,'Den:e ei-:dq ne:e sko-:q en:e,e fekk:q han:e på:e fot,:dq','den:e a-:q re:e,e treiv:q han:e i:e hen-:q de;:q ~:q','så:q snar’:q e:e,e var:q han:e på:e sko-:q gjen:e,e ut,:q','fyr:q He-:q re:e kall:e måt-:q te:e han:e ren-:q ne.:q')
+he(5,128,'~:e Kong-:dq jen:e ta-:q lar:e til:e si-:q ne:e,e dreng-:q jir,:e','han:e ta-:q lar:e til:e svei-:q nar:e,e små::h ~:q','«De:q set’:q e:e han:e ung-:q e:e,e He-:q re:e,e kall:q','alt:q u-:q ti:e det:e tår-:q net:e,e blå!»:h')
+he(6,128,'~:e Det:dq var:e ung-:q e:e,e He-:q re:e,e kall,:dq','han:e skreiv:q dei:e,e løyn-:q de:e brev:e man-:q ge,:q ~:q','han:q sen-:q de:e dei:e til:q sin:e,e yng-:q ste:e,e bro’:q er::e','«De:e bed:q at:e han:e løy-:q ser:e meg:e fang-:q je».:q')
+he(7,128,'~:e Det:dq var:e He-:q re:e kalls:e bro’:dq,e er,:dq','han:e sam-:q lar:e sitt:e gull:q i:e,e skrin,:h ~:q','så:q gjekk:q han:e,e seg:q den:e,e lang-:q e:e,e veg,:q','han:q by’:q e:e fyr:e bro’:q e-:e ren:e sin.:h')
+he(8,128,'~:e «Gakk:q heim:e att,:e He-:q re:e kalls:e bro’:dq,e er!:dq','Det:e mål:q skò:e du:e al-:q li:e,e nå::h ~:q','du:q le-:q ver:e,e al-:q li:e,e dag-:q jen:e så:e god:q','at:q He-:q re:e kall:e li-:q vet:e skò:e få.»:h')
+he(9,129,'~:e Det:dq var:e ung-:q e:e,e He-:q re:e,e kall,:dq','han:e skreiv:q dei:e,e løyn-:q de:e brev:e man-:q ge;:q ~:q','han:q sen-:q de:e dei:e til:q si:e,e kjæ-:q re:e,e mo’:q er::e','«De:e bed:q at:e ho:e løy-:q ser:e meg:e fang-:q je!»:q')
+he(10,129,'~:e Det:dq var:e He-:q re:e kalls:e mo’:dq,e er,:dq','ho:e sam-:q lar:e sitt:e gull:q i:e,e skrin,:h ~:q','så:q reis-:q te:e,e ho:q den:e,e lang-:q e:e,e veg,:q','ho:q by’:q e:e fyr:e son-:q en:e,e sin.:h')
+he(11,129,'~:e «Gakk:q heim:e att,:e He-:q re:e kalls:e mo’:dq,e er!:dq','Det:e mål:q skò:e du:e al-:q li:e,e nå::h ~:q','du:q le-:q ver:e,e al-:q li:e,e dag-:q jen:e så:e god:q','at:q He-:q re:e kall:e li-:q vet:e skò:e få.»:h')
+he(12,129,'~:e Det:dq var:e ung-:q e:e,e He-:q re:e,e kall,:dq','han:e skreiv:q dei:e,e løyn-:q de:e brev:e man-:q ge;:q ~:q','han:q sen-:q de:e dei:e til:q fru:e,e Ing-:q je:e,e bjørg::q','«De:q bed:q at:e ho:e løy-:q ser:e meg:e fang-:q je!»:q')
+he(13,129,'~:e Det:dq var:e fru-:q va:e,e Ing-:q je:e,e bjørg,:dq','ho:e sam-:q la:e sitt:e gull:q i:e,e skrin,:h ~:q','og:q så:q drog:e,e ho:q den:e,e lang-:q e:e,e veg,:q','ho:q by’:q e:e fyr:e fest-:q ar:e mann:e sin.:h')
+he(14,129,'~:e «Høyr:dq du:e dans-:q ke:e,e ko-:q nun:e,e gjen,:dq ~:e','hot:q eg:e,e sei-:q e:e,e de::h ~:q','eg:q by’:q e:e,e fyr:q min:e,e fest-:q ar:e,e mann:q','bå’:q gull:q og:e,e lig-:q gjan:e de:e fe.»:h')
+he(15,129,'~:e «Gakk:q heim:e att:e fru-:q va:e,e Ing-:q je:e,e bjørg!:dq','Den:e bøn:q kan:e du:e al-:q li:e,e få::h ~:q','du:q løy-:q ser:e,e al-:q li:e din:e fest-:q ar:e,e mann:q','her:q ut-:q or:e det:e tår-:q net:e,e blå.»:h')
+he(16,129,'Eg:e by’:q e:e fyr:e ho-:q nom:e så:e stort:q eit:e sylv:e staup,:dq','som:e stend’:q e:e på:e fem-:q ta:e gull:e fø-:q ter::q ~:q','det:q sviv’:q e:e,e in-:q ni:e ei:e li-:q ti:e sylv:e koks,:q','hev:q gjen-:q gji:e i:e ni-:q e:e manns:e bø-:q tar.:q')
+he(17,129,'Eg:e by’:q e:e fyr:e ho-:q nom:e,e fem-:q ta:e,e fø-:q lar,:e','og:e al-:q le:e er:e a-:q pal:e,e grå,:h ~:q','og:q al-:q le:e,e he-:q ve:e gull:e beis-:q let:e i:e munn:q','og:q al-:q le:e gull:e sa-:q de-:e len:e på.:h')
+he(18,129,'Eg:e by’:q e:e fyr:e ho-:q nom:e ein:e myl-:q la:e re:e dam,:dq','som:e sviv’:q e:e i:e fem-:q ta:e gull:e kven-:h nar::q ~:h','lå-:q sa:e ne:e dei:q er:e av:e rau-:q de:e,e gull,:q','og:q myl-:q lu:e ne:e løyp’:q e:e i:e jøn-:q no.»:q')
+he(19,129,'~:e «Gakk:q heim:e att,:e fru-:q va:e,e Ing-:q je:e,e bjørg!:dq','Den:e bøn:q kan:e du:e al-:q li:e,e få;:h ~:q','du:q løy-:q ser:e,e in-:q kje:e din:e fest-:q ar:e,e mann:q','her:q ut-:q or:e det:e tår-:q net:e,e blå.»:h')
+he(20,129,'~:e «Eg:dq hev:e bo’:e i:e fyr:e min:e fest-:q ar:e,e mann:dq','bå’:e gods:q og:e,e pe-:q nin:e gar:e man-:q ge,:q ~:q','du:q skò:q al-:e li:e le-:q va:e den:e æ-:q re:e,e dag:q','du:e blir:e bo’:q en:e,e meir:q fyr:e ein:e fang-:q je!»:q')
+he(21,130,'~:e «Le-:q ver:e eg:e al-:q li:e den:e æ-:q re:e,e dag,:q','eg:e bli:e bo’:q en:e,e meir:q fyr:e ein:e fang-:q je::h ~:h','He-:q re:e,e kall:q skò:e,e mis-:q se:e sitt:e liv,:q','og:q du:q skò:e bli:e lyst:q av:e,e lan-:q de.»:q')
+he(22,130,'~:e «Skò:dq no:e He-:q re:e kall:e mis-:q se:e sitt:e liv,:dq','og:e eg:q skò:e,e lys-:q ast:e av:e lan-:q de,:q ~:q','så:q let:q eg:e,e eld:q og:e,e rau-:q de:e,e log-:q jen:e','om:e kring:q alt:e,e Bei-:q ar:e land:e gang-:q e.:q')
+he(23,130,'Eg:e stend’:q e:e så:e smal:q som:e ei:e lil-:dq,e je,:dq ~:e','der-:q til:e eit:e li-:q te:e,e viv,:h ~:h','men:q det:e,e skò:q me:e på:e ok-:q kon:e tvo:e sjå:q','kven:q fyr-:q re:e skò:e lå-:q te:e,e liv.»:h')
+he(24,130,'~:e Det:dq var:e dans-:q ke:e,e ko-:q nun:e,e gjen,:dq','han:e ta-:q lar:e til:e svei-:q nar:e,e små::h ~:q','«De:q løy-:q ser:e han:e ung-:q e:e,e He-:q re:e,e kall:q','alt:q ut-:q or:e det:e tår-:q net:e,e blå.»:h')
+blocked_songs=[]
+
+# Trykte halvnotar i v18 (kven-) og v21 (je) lengjer den tilsvarande firedelen.
+for number,at,word in [(18,12.5,"kven-"),(21,13.5,"je")]:
+    next(v for v in s["verses"] if v["number"]==number)["extensions"]=[dict(at=at,extra=1,reason=f"Trykt halvnote på {word}, side {129 if number==18 else 130}.")]

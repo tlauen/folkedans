@@ -40,7 +40,7 @@ const fs=require('node:fs');const path=require('node:path');const assert=require
   if(fs.existsSync(folder))for(const relative of fs.readdirSync(folder,{recursive:true}).filter(p=>p.endsWith('vers.json'))){const data=JSON.parse(fs.readFileSync(path.join(folder,relative),'utf8'));status.push({id:data.tracks[0].id,url:'/melodi/'+group.id+'/heile-songen/'+relative.replace('vers.json',''),verses:data.karaoke.verses.length,verse_numbers:data.karaoke.verses.map(v=>v.number),duration:data.karaoke.duration});}
   console.log('OK førstevers',group.id);
  }
- assert.equal(groups.length,84);assert.equal(status.length,14);
+ assert.equal(groups.length,87);assert.equal(status.length,15);
  const snapshots=path.join(require('node:os').tmpdir(),'songdans-skandering','nettlesar');
  fs.mkdirSync(snapshots,{recursive:true});
  for(const song of status){

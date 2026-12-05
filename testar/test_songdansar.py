@@ -31,14 +31,21 @@ class Songdansar(unittest.TestCase):
                 end=event['start']+event['duration']
             self.assertAlmostEqual(end,result['duration'])
             count+=len(result['verses'])
-        self.assertEqual(count,331)
+        self.assertEqual(count,355)
 
-    def test_unclear_songs_have_originals_and_no_player(self):
-        pending=json.loads((ROOT/'notar/avklaringar.json').read_text())
-        self.assertEqual(len(pending),3)
-        bases=json.loads((ROOT/'notar/songdansar.json').read_text())['tracks']
-        for song in pending:
-            self.assertFalse(any(t['id']==song['id'] for t in bases))
+    def test_resolved_sources_and_variable_meter(self):
+        decisions=json.loads((ROOT/'notar/avklaringar.json').read_text())
+        self.assertEqual(len(decisions),3)
+        bases={t['id']:t for t in json.loads((ROOT/'notar/songdansar.json').read_text())['tracks']}
+        for song in decisions:
+            self.assertEqual(song['status'],'avklart')
             self.assertTrue((ROOT/song['image']).is_file())
-            self.assertTrue(song['issues'])
-            self.assertFalse((ROOT/f'melodi/data/{song["id"]}.musicxml').exists())
+            self.assertFalse(bases[song['id']]['uncertainties'])
+        self.assertEqual(bases['bukkevisa']['meter'],[4,8])
+        free=bases['aa-eg-ser-paa-deg']
+        self.assertEqual(free['meter'],[3,4])
+        self.assertEqual([sum(n[1] for n in m) for m in free['measures']],[.5,3,4,3,4.75,3,3,3,4.5])
+        here=next(s for s in source.songs if s['id']=='herekall-lever-fredlaus')
+        self.assertEqual([v['number'] for v in here['verses']],list(range(1,25)))
+        self.assertEqual(bases['herekall-lever-fredlaus']['measures'][3][3][1],1)
+        self.assertFalse(source.blocked_songs)

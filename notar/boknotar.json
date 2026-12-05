@@ -2135,5 +2135,41 @@
         "source_sha256": "e813467f0155fe0614621a90134a65504453dc9d8a2e652d225dc05c86c3f263"
       }
     ]
+  },
+  {
+    "id": "herekall-lever-fredlaus",
+    "printed_page": 128,
+    "image_sequence": 128,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0128/full/2200,/0/native.jpg",
+    "source_sha256": "62003ecdc09e3688461a2c933b5c11582db4362f38f914763bcae09146705693",
+    "size": [
+      2552,
+      3816
+    ],
+    "crop": [
+      180,
+      180,
+      2450,
+      1440
+    ]
+  },
+  {
+    "id": "aa-eg-ser-paa-deg",
+    "printed_page": 230,
+    "image_sequence": 230,
+    "nb_viewer_page": null,
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0230/full/2200,/0/native.jpg",
+    "source_sha256": "d311530c1a4fe8ad04f4c7b1cf31a073df49f79817bc45695beca6f0c7a859e9",
+    "size": [
+      2560,
+      3816
+    ],
+    "crop": [
+      250,
+      1700,
+      2450,
+      2290
+    ]
   }
 ]

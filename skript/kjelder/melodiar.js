@@ -5033,6 +5033,138 @@ window.DANSEMELODIAR = [
     ]
   },
   {
+    "id": "herekall-lever-fredlaus",
+    "title": "Herekall lever fredlaus",
+    "table_page": 128,
+    "aliases": [
+      "Herekall lever fredlaus"
+    ],
+    "scansion": true,
+    "source_code": "NF:S",
+    "source_title": "Norske folkedansar: songdansar (1985)",
+    "tracks": [
+      {
+        "generation": {
+          "date": "2026-12-04",
+          "agent": "Codex"
+        },
+        "id": "herekall-lever-fredlaus",
+        "tempo": 100,
+        "beat_unit": 1,
+        "revision": "base-66483279a977ff89f7e576ac62ad47e04fd994c2820b402182d4a0348df9f6af",
+        "content_hash": "66483279a977ff89f7e576ac62ad47e04fd994c2820b402182d4a0348df9f6af",
+        "variant": "",
+        "file": "melodi/data/herekall-lever-fredlaus.json",
+        "optional_pickup_duration": 0.5,
+        "book_system_starts": [],
+        "score_images": [
+          "melodi/boknotar/songdansar-rest/herekall-lever-fredlaus.jpg"
+        ],
+        "musicxml": "melodi/data/herekall-lever-fredlaus.musicxml",
+        "book_notation": true,
+        "optional_inner_notes": [
+          [
+            3,
+            3
+          ]
+        ],
+        "source_pages": [
+          128
+        ],
+        "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=128",
+        "comment": "Det vesle svarte teiknet før F4 på han i takt 9 er ignorert som feiltrykk etter avklaring frå brukaren. Den indre valfrie opptakta i takt 4 er avlesen som firedel. Sluttakta er bevart utan ekstra taktfylling."
+      }
+    ],
+    "karaoke_url": "melodi/herekall-lever-fredlaus/heile-songen/",
+    "row_ids": [
+      "2095c975-f234-5046-b8d9-5b675c641dce"
+    ]
+  },
+  {
+    "id": "bukkevisa",
+    "title": "Bukkevisa",
+    "table_page": 210,
+    "aliases": [
+      "Bukkevisa"
+    ],
+    "scansion": false,
+    "source_code": "NF:S",
+    "source_title": "Norske folkedansar: songdansar (1985)",
+    "tracks": [
+      {
+        "generation": {
+          "date": "2026-12-04",
+          "agent": "Codex"
+        },
+        "id": "bukkevisa",
+        "tempo": 100,
+        "beat_unit": 1,
+        "revision": "base-12ec2ff61c7a31c0535db02cd4f0bb5d37a7c94ada24c402f4f6a6065b5dc79d",
+        "content_hash": "12ec2ff61c7a31c0535db02cd4f0bb5d37a7c94ada24c402f4f6a6065b5dc79d",
+        "variant": "",
+        "file": "melodi/data/bukkevisa.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [],
+        "score_images": [
+          "melodi/boknotar/songdansar-rest/bukkevisa.jpg"
+        ],
+        "musicxml": "melodi/data/bukkevisa.musicxml",
+        "book_notation": true,
+        "optional_inner_notes": [],
+        "source_pages": [
+          210
+        ],
+        "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=210",
+        "comment": "Taktarten 4/8 er stadfesta av brukaren; taktartstalet manglar i trykket."
+      }
+    ],
+    "row_ids": [
+      "160eb8c4-4582-5a55-8bf5-e4eba22ad9a3"
+    ]
+  },
+  {
+    "id": "aa-eg-ser-paa-deg",
+    "title": "Å eg ser på deg",
+    "table_page": 230,
+    "aliases": [
+      "Å eg ser på deg"
+    ],
+    "scansion": false,
+    "source_code": "NF:S",
+    "source_title": "Norske folkedansar: songdansar (1985)",
+    "tracks": [
+      {
+        "generation": {
+          "date": "2026-12-04",
+          "agent": "Codex"
+        },
+        "id": "aa-eg-ser-paa-deg",
+        "tempo": 100,
+        "beat_unit": 1,
+        "revision": "base-1b449ccfe6fba3f65bcbbb2365c4a71a5be201116fe1d0f04b181d5a7c7d498f",
+        "content_hash": "1b449ccfe6fba3f65bcbbb2365c4a71a5be201116fe1d0f04b181d5a7c7d498f",
+        "variant": "",
+        "file": "melodi/data/aa-eg-ser-paa-deg.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [],
+        "score_images": [
+          "melodi/boknotar/songdansar-rest/aa-eg-ser-paa-deg.jpg"
+        ],
+        "musicxml": "melodi/data/aa-eg-ser-paa-deg.musicxml",
+        "book_notation": true,
+        "optional_inner_notes": [],
+        "source_pages": [
+          230
+        ],
+        "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=230",
+        "comment": "3/4 er grunntakten, stadfesta av brukaren. Tonane blir dregne ut under dansen, og dei avlesne taktane har derfor ulik lengd. Notelengdene er bevarte utan automatisk taktfylling."
+      }
+    ],
+    "row_ids": [
+      "585cfb5c-e2a1-5e06-a183-bcb606aace44"
+    ]
+  },
+  {
     "id": "fandango-fra-austlandet",
     "custom": true,
     "title": "Fandango frå Austlandet",

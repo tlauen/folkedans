@@ -136,7 +136,7 @@ class Melodies(unittest.TestCase):
 
     def test_all_requested_songs_have_valid_monophonic_playback(self):
         source = json.loads((ROOT/'notar/songdansar.json').read_text())
-        self.assertEqual(len(source['songs']), 109)
+        self.assertEqual(len(source['songs']), 112)
         self.assertEqual(len({track['id'] for track in source['tracks']}), len(source['tracks']))
         for group in source['songs']:
             tracks = [t for t in source['tracks'] if t['table_page']==group['table_page']]

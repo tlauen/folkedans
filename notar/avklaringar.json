@@ -9,7 +9,10 @@
       "Trykt takt 9 før hovudnota F4 på «han»: eit lite svart teikn må avklarast som forsiring eller trykkteikn. Ikkje gjett tonehøgder for dette teiknet."
     ],
     "image": "melodi/avklaringar/bilete/herekall-lever-fredlaus.jpg",
-    "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=128"
+    "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=128",
+    "status": "avklart",
+    "decision": "Det vesle svarte teiknet før F4 på han i takt 9 er ignorert som feiltrykk etter avklaring frå brukaren. Den indre valfrie opptakta i takt 4 er avlesen som firedel. Sluttakta er bevart utan ekstra taktfylling.",
+    "decision_source": "Avklart av brukaren 5. desember 2026."
   },
   {
     "id": "bukkevisa",
@@ -21,7 +24,10 @@
       "Taktartstalet manglar i dette trykket. 2/4 er arbeidsnotering ut frå dei synlege taktskilja og noteverdiane; ikkje eit avlese kjeldetal."
     ],
     "image": "melodi/avklaringar/bilete/bukkevisa.jpg",
-    "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=210"
+    "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=210",
+    "status": "avklart",
+    "decision": "Taktarten 4/8 er stadfesta av brukaren; taktartstalet manglar i trykket.",
+    "decision_source": "Avklart av brukaren 5. desember 2026."
   },
   {
     "id": "aa-eg-ser-paa-deg",
@@ -34,6 +40,9 @@
       "Takt 1 og 3 har 3 firedelar, takt 2 har 4 og takt 4 har 4,75 ved bokstavleg avlesing. Varigheitene må avklarast før prøvespelar kan godkjennast."
     ],
     "image": "melodi/avklaringar/bilete/aa-eg-ser-paa-deg.jpg",
-    "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=230"
+    "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=230",
+    "status": "avklart",
+    "decision": "3/4 er grunntakten, stadfesta av brukaren. Tonane blir dregne ut under dansen, og dei avlesne taktane har derfor ulik lengd. Notelengdene er bevarte utan automatisk taktfylling.",
+    "decision_source": "Avklart av brukaren 5. desember 2026."
   }
 ]

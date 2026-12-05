@@ -2659,5 +2659,163 @@
         "track_id": "knut-liten-og-sylvelin-ii"
       }
     ]
+  },
+  {
+    "song_id": "herekall-lever-fredlaus",
+    "title": "Herekall lever fredlaus",
+    "revision": "scansion-46bf651be1833ac39e3923fafc5a8c5f872e1b9cb5b42be10ff4fbf2085e8e8f",
+    "tracks": [
+      {
+        "track_id": "herekall-lever-fredlaus",
+        "revision": "base-66483279a977ff89f7e576ac62ad47e04fd994c2820b402182d4a0348df9f6af",
+        "content_hash": "66483279a977ff89f7e576ac62ad47e04fd994c2820b402182d4a0348df9f6af"
+      }
+    ],
+    "verses": [
+      {
+        "number": 1,
+        "start": 0.0,
+        "end": 40.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 2,
+        "start": 40.0,
+        "end": 80.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 3,
+        "start": 80.0,
+        "end": 120.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 4,
+        "start": 120.0,
+        "end": 160.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 5,
+        "start": 160.0,
+        "end": 200.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 6,
+        "start": 200.0,
+        "end": 240.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 7,
+        "start": 240.0,
+        "end": 280.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 8,
+        "start": 280.0,
+        "end": 320.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 9,
+        "start": 320.0,
+        "end": 360.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 10,
+        "start": 360.0,
+        "end": 400.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 11,
+        "start": 400.0,
+        "end": 440.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 12,
+        "start": 440.0,
+        "end": 480.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 13,
+        "start": 480.0,
+        "end": 520.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 14,
+        "start": 520.0,
+        "end": 560.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 15,
+        "start": 560.0,
+        "end": 600.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 16,
+        "start": 600.0,
+        "end": 640.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 17,
+        "start": 640.0,
+        "end": 680.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 18,
+        "start": 680.0,
+        "end": 721.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 19,
+        "start": 721.0,
+        "end": 761.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 20,
+        "start": 761.0,
+        "end": 801.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 21,
+        "start": 801.0,
+        "end": 842.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 22,
+        "start": 842.0,
+        "end": 882.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 23,
+        "start": 882.0,
+        "end": 922.0,
+        "track_id": "herekall-lever-fredlaus"
+      },
+      {
+        "number": 24,
+        "start": 922.0,
+        "end": 962.0,
+        "track_id": "herekall-lever-fredlaus"
+      }
+    ]
   }
 ]
