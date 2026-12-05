@@ -66,7 +66,8 @@ def build(root=ROOT):
     known={r['id'] for r in snapshot['rows']};
     for g in catalog:g['row_ids']=sorted(set(g.get('row_ids',[]))&known)
     path.write_text('// Generert av verktoy/bygg_melodiar.py og verktoy/bygg_folkedans.py.\nwindow.DANSEMELODIAR = '+json.dumps(catalog,ensure_ascii=False,indent=2)+';\n')
-    listing='<p><a href="/">Til danselistene</a></p><h1>Melodiar og slåttar</h1><p>Notevising og avspeling med piano eller fele.</p><p><a href="/melodi/avklaringar/">Songar som krev avklaring</a></p><ul class="note-song-list">'+''.join(f'<li><a href="/melodi/{escape(g["id"],quote=True)}/">{escape(g["title"])}</a></li>' for g in catalog if not g.get('aggregate'))+'</ul>'
+    from melodiliste import melody_listing
+    listing = melody_listing(catalog)
     (root/'melodi/index.html').write_text(document('Melodiar og slåttar',listing,1))
     print('Bygde offentlege lister:',len(snapshot['rows']),'rader.')
 if __name__=='__main__':build()

@@ -389,13 +389,8 @@ def build(root=ROOT):
         intro='Desse avskriftene ventar på avklaring av kjelda før dei kan publiserast som avspeling.' if pending else 'Alle dei tre tidlegare spørsmåla er avklarte. Songane har no avspeling. Avklaringane står nedanfor.'
         target=root/'melodi/avklaringar';target.mkdir(exist_ok=True)
         (target/'index.html').write_text(document('Avklaringar av songdansnotar','<p><a href="/melodi/">Alle melodiane</a></p><h1>Avklaringar av songdansnotar</h1><p>'+intro+'</p>'+''.join(blocks),2))
-    listing = '\n'.join(f'      <li><a href="/melodi/{group["id"]}/">{escape(group["title"])}</a></li>' for group in groups)
-    content = f'''    <p><a href="../#songdans">Til Dansane</a></p>
-    <h1>Spel notar</h1>
-    <p>Melodiar frå Norske folkedansar: songdansar, spelte med pianolyd. Du finn òg avspelinga i kolonnen «Melodi» under Dansane.</p>
-    <ul class="note-song-list">
-{listing}
-    </ul>'''
+    from melodiliste import melody_listing
+    content = melody_listing(catalog)
     (root / 'melodi/index.html').write_text(document('Spel notar', content, 1))
     print(f'Bygde {len(tracks)} avspelingar for {len(groups)} songar.')
 

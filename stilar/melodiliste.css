@@ -1,0 +1,14 @@
+.melodi-controls { display: flex; flex-wrap: wrap; gap: 1rem; margin-block: 1.75rem 1rem; }
+.melodi-controls[hidden] { display: none; }
+.melodi-controls label { display: grid; gap: .4rem; font-weight: 600; flex: 1 1 14rem; }
+#melodi-count { color: var(--farge-mjuk-tekst); font-size: .9rem; }
+.melodi-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--farge-kant); }
+.melodi-list li { margin: 0; border-bottom: 1px solid var(--farge-kant); }
+.melodi-list a { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: .3rem 1rem; padding: 1rem .75rem; text-decoration: none; border-radius: var(--radius-md); }
+.melodi-title { font-weight: 600; }
+.melodi-source { grid-column: 1; font-size: .875rem; color: var(--farge-mjuk-tekst); }
+.melodi-list a > :last-child { grid-column: 2; grid-row: 1 / 3; }
+.melodi-list a:hover { background: var(--farge-input); }
+.melodi-list a:hover .melodi-title { text-decoration: underline; }
+.melodi-list a:focus-visible { outline: 3px solid var(--farge-accent); outline-offset: 2px; }
+.melodi-list a.melodi-scansion { display: inline-flex; gap: .5rem; padding: .4rem .75rem; margin: 0 .75rem .8rem; font-size: .85rem; background: var(--farge-input); border: 1px solid var(--farge-kant); border-radius: var(--radius-md); }
