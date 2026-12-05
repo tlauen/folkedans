@@ -34,7 +34,7 @@ async function createScore(
   element: HTMLElement,
   xml: string,
   root: URL,
-  options: { bookSystemStarts?: number[] } = {},
+  options: { bookSystemStarts?: number[]; onSeek?: (beat: number) => void } = {},
 ) {
   await loadLibrary(root);
   // Use our validated repeat order, including repeat counts from uploaded files.
@@ -168,6 +168,24 @@ async function createScore(
       osmd.cursor.next();
     }
     for (const { target, saved } of instructions) target.push(...saved);
+    if (options.onSeek) times.forEach((time, index) => {
+      for (const note of printedNotes[index]) {
+        const group = note.getSVGGElement();
+        if (!group) continue;
+        group.style.cursor = "pointer";
+        group.setAttribute("data-note-start", String(time));
+        group.onclick = () => {
+          // Choose the repeat occurrence nearest the current playback position.
+          const candidates = playback.measures.flatMap(measure => {
+            const start = writtenStarts.get(measure.source_measure)!;
+            return time >= start - 1e-6 && time < start + measure.duration - 1e-6
+              ? [measure.start + time - start] : [];
+          });
+          const beat = candidates.sort((a, b) => Math.abs(a - position) - Math.abs(b - position))[0];
+          if (beat !== undefined) options.onSeek!(beat);
+        };
+      }
+    });
     osmd.cursor.hide();
     currentIndex = -1;
     paint(position);

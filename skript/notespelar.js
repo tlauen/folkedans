@@ -29,7 +29,7 @@
     if (window.folkedansNotar) return Promise.resolve(window.folkedansNotar);
     return (notationLibrary ??= new Promise((resolve, reject) => {
       const script = document.createElement("script");
-      script.src = new URL("skript/notar.js?v=20261204-22", register.root);
+      script.src = new URL("skript/notar.js?v=20261206-1", register.root);
       script.onload = () => resolve(window.folkedansNotar);
       script.onerror = () => {
         notationLibrary = null;
@@ -113,6 +113,7 @@
           <input type="range" data-note="volume" min="0" max="100" value="65" step="5">
         </label>
         </div>
+        <p class="note-keyboard-help">Trykk på ei note for å spele derfrå. Tastatur i spelaren: mellomrom = spel/pause, ←/→ = førre/neste note, Home/End = start/slutt.</p>
         <p class="note-phrase" data-note="phrase" hidden></p>
         <p class="note-status" role="status" data-note="status">Vel ein melodi.</p>
         <p class="note-score-status" data-note="score-status" role="status"></p>
@@ -143,6 +144,25 @@
         ]),
       );
       const c = this.controls;
+      element.tabIndex = 0;
+      element.addEventListener("keydown", event => {
+        if (!this.song || event.altKey || event.ctrlKey || event.metaKey ||
+            event.target.closest('input, select, textarea, [contenteditable="true"]')) return;
+        const space = event.key === " ";
+        if (space && event.target.closest("button, a, summary")) return;
+        if (![" ", "ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return;
+        event.preventDefault();
+        if (space) {
+          if (!event.repeat && !c.play.disabled) this.playing ? this.pause() : this.play();
+          return;
+        }
+        const beat = this.currentPosition();
+        const starts = [...new Set([0, ...this.song.events.map(note => note.start), this.song.duration])].sort((a, b) => a - b);
+        const target = event.key === "Home" ? 0 : event.key === "End" ? this.song.duration
+          : event.key === "ArrowLeft" ? (starts.filter(start => start < beat - 0.05).at(-1) ?? 0)
+          : (starts.find(start => start > beat + 0.05) ?? this.song.duration);
+        this.seekTo(target);
+      });
       c.play.textContent = this.options.playLabel || "Spel melodi";
       if (this.options.feedbackContext) {
         c["feedback-title"].textContent = "Gi tilbakemelding om skanderinga";
@@ -179,10 +199,7 @@
         c["tempo-value"].value = this.tempo;
       });
       c.seek.addEventListener("input", () => {
-        this.position = Number(c.seek.value);
-        if (this.playing) this.schedule();
-        else c.play.textContent = this.position ? "Hald fram" : (this.options.playLabel || "Spel melodi");
-        this.paint();
+        this.seekTo(Number(c.seek.value));
       });
       c.right.addEventListener("click", () => this.vote("right"));
       c.wrong.addEventListener("click", () => this.vote("wrong"));
@@ -198,6 +215,21 @@
             0.01,
           );
       });
+    }
+
+    seekTo(beat) {
+      if (!this.song) return;
+      this.position = Math.max(0, Math.min(this.song.duration, beat));
+      if (this.playing) this.schedule();
+      else this.controls.play.textContent = this.position ? "Hald fram" : (this.options.playLabel || "Spel melodi");
+      this.controls.stop.disabled = false;
+      this.paint();
+    }
+
+    playFromScore(beat) {
+      this.seekTo(this.options.playbackPosition ? this.options.playbackPosition(beat) : beat);
+      this.element.focus({ preventScroll: true });
+      if (!this.playing) this.play();
     }
 
     setGroup(group, preferred) {
@@ -373,7 +405,7 @@
           scoreHost,
           parsed.xml,
           register.root,
-          { bookSystemStarts: this.bookSystemStarts },
+          { bookSystemStarts: this.bookSystemStarts, onSeek: beat => this.playFromScore(beat) },
         );
         if (token !== this.loadToken) {
           score.destroy();
@@ -450,7 +482,7 @@
         const host = document.createElement("div");
         c.notation.replaceChildren(host);
         const score = await lib.createScore(host, parsed.xml, register.root, {
-          bookSystemStarts: this.bookSystemStarts,
+          bookSystemStarts: this.bookSystemStarts, onSeek: beat => this.playFromScore(beat),
         });
         if (token !== this.loadToken) {
           score.destroy();
