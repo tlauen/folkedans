@@ -1292,7 +1292,8 @@ window.DANSEMELODIAR = [
           109
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=109",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "karaoke_url": "melodi/liten-lavrans/heile-songen/",
@@ -1335,7 +1336,8 @@ window.DANSEMELODIAR = [
           112
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=112",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       },
       {
         "generation": {
@@ -1362,7 +1364,8 @@ window.DANSEMELODIAR = [
           112
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=112",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "karaoke_url": "melodi/haugebonden/heile-songen/",
@@ -1405,7 +1408,8 @@ window.DANSEMELODIAR = [
           118
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=118",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "karaoke_url": "melodi/agnusdei/heile-songen/",
@@ -1448,7 +1452,8 @@ window.DANSEMELODIAR = [
           134
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=134",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       },
       {
         "generation": {
@@ -1474,7 +1479,8 @@ window.DANSEMELODIAR = [
           134
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=134",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "karaoke_url": "melodi/knut-liten-og-sylvelin/heile-songen/",
@@ -1517,7 +1523,8 @@ window.DANSEMELODIAR = [
           139
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=139",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "karaoke_url": "melodi/terningspelet/heile-songen/",
@@ -1573,7 +1580,8 @@ window.DANSEMELODIAR = [
           142
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=142",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "karaoke_url": "melodi/bendik-og-arolilja/heile-songen/",
@@ -1616,7 +1624,8 @@ window.DANSEMELODIAR = [
           147
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=147",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "karaoke_url": "melodi/stigelin/heile-songen/",
@@ -1664,7 +1673,8 @@ window.DANSEMELODIAR = [
           153
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=153",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "karaoke_url": "melodi/heming-og-harald-kongjen/heile-songen/",
@@ -1707,7 +1717,8 @@ window.DANSEMELODIAR = [
           157
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=157",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "karaoke_url": "melodi/roland-og-magnus-kongjen/heile-songen/",
@@ -1750,7 +1761,8 @@ window.DANSEMELODIAR = [
           161
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=161",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "karaoke_url": "melodi/iddane-hermund/heile-songen/",
@@ -1793,7 +1805,8 @@ window.DANSEMELODIAR = [
           208
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=208",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -1835,7 +1848,8 @@ window.DANSEMELODIAR = [
           180
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=180",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -1877,7 +1891,8 @@ window.DANSEMELODIAR = [
           187
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=187",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "karaoke_url": "melodi/mass-og-lasse/heile-songen/",
@@ -1920,7 +1935,8 @@ window.DANSEMELODIAR = [
           190
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=190",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -1975,7 +1991,8 @@ window.DANSEMELODIAR = [
           194
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=194",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -2026,7 +2043,8 @@ window.DANSEMELODIAR = [
           166
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=166",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "karaoke_url": "melodi/franarormen-og-islandsgalten/heile-songen/",
@@ -2074,7 +2092,8 @@ window.DANSEMELODIAR = [
           175
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=175",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -2116,7 +2135,8 @@ window.DANSEMELODIAR = [
           202
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=202",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -2158,7 +2178,8 @@ window.DANSEMELODIAR = [
           204
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=204",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -2200,7 +2221,8 @@ window.DANSEMELODIAR = [
           212
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=212",
-        "comment": "Repetisjonane i notane er med."
+        "comment": "Repetisjonane i notane er med.",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -2242,7 +2264,8 @@ window.DANSEMELODIAR = [
           214
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=214",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -2284,7 +2307,8 @@ window.DANSEMELODIAR = [
           216
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=216",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -2326,7 +2350,8 @@ window.DANSEMELODIAR = [
           218
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=218",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -2368,7 +2393,8 @@ window.DANSEMELODIAR = [
           220
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=220",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -2410,7 +2436,8 @@ window.DANSEMELODIAR = [
           222
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=222",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -2452,7 +2479,8 @@ window.DANSEMELODIAR = [
           224
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=224",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -2494,7 +2522,8 @@ window.DANSEMELODIAR = [
           226
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=226",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -2536,7 +2565,8 @@ window.DANSEMELODIAR = [
           228
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=228",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -2578,7 +2608,8 @@ window.DANSEMELODIAR = [
           232
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=232",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -2620,7 +2651,8 @@ window.DANSEMELODIAR = [
           236
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=236",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -2662,7 +2694,8 @@ window.DANSEMELODIAR = [
           238
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=238",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -2704,7 +2737,8 @@ window.DANSEMELODIAR = [
           240
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=240",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -2746,7 +2780,8 @@ window.DANSEMELODIAR = [
           241
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=241",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -2788,7 +2823,8 @@ window.DANSEMELODIAR = [
           242
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=242",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -2830,7 +2866,8 @@ window.DANSEMELODIAR = [
           244
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=244",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -2872,7 +2909,8 @@ window.DANSEMELODIAR = [
           246
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=246",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -2914,7 +2952,8 @@ window.DANSEMELODIAR = [
           248
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=248",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -2956,7 +2995,8 @@ window.DANSEMELODIAR = [
           249
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=249",
-        "comment": "Repetisjonane i notane er med."
+        "comment": "Repetisjonane i notane er med.",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3000,7 +3040,8 @@ window.DANSEMELODIAR = [
           251
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=250",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3042,7 +3083,8 @@ window.DANSEMELODIAR = [
           252
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=252",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3084,7 +3126,8 @@ window.DANSEMELODIAR = [
           254
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=254",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3126,7 +3169,8 @@ window.DANSEMELODIAR = [
           257
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=257",
-        "comment": "Repetisjonane i notane er med."
+        "comment": "Repetisjonane i notane er med.",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3170,7 +3214,8 @@ window.DANSEMELODIAR = [
           259
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=258",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3212,7 +3257,8 @@ window.DANSEMELODIAR = [
           260
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=260",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3256,7 +3302,8 @@ window.DANSEMELODIAR = [
           265
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=264",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3298,7 +3345,8 @@ window.DANSEMELODIAR = [
           268
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=268",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3340,7 +3388,8 @@ window.DANSEMELODIAR = [
           269
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=269",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3382,7 +3431,8 @@ window.DANSEMELODIAR = [
           274
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=274",
-        "comment": "Repetisjonane i notane er med."
+        "comment": "Repetisjonane i notane er med.",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3424,7 +3474,8 @@ window.DANSEMELODIAR = [
           276
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=276",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3471,7 +3522,8 @@ window.DANSEMELODIAR = [
           277
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=277",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3513,7 +3565,8 @@ window.DANSEMELODIAR = [
           280
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=280",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3555,7 +3608,8 @@ window.DANSEMELODIAR = [
           290
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=290",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3597,7 +3651,8 @@ window.DANSEMELODIAR = [
           294
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=294",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3639,7 +3694,8 @@ window.DANSEMELODIAR = [
           296
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=296",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3681,7 +3737,8 @@ window.DANSEMELODIAR = [
           298
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=298",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3723,7 +3780,8 @@ window.DANSEMELODIAR = [
           299
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=299",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3765,7 +3823,8 @@ window.DANSEMELODIAR = [
           302
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=302",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3807,7 +3866,8 @@ window.DANSEMELODIAR = [
           306
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=306",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3849,7 +3909,8 @@ window.DANSEMELODIAR = [
           308
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=308",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3891,7 +3952,8 @@ window.DANSEMELODIAR = [
           310
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=310",
-        "comment": "Repetisjonane i notane er med."
+        "comment": "Repetisjonane i notane er med.",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3933,7 +3995,8 @@ window.DANSEMELODIAR = [
           314
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=314",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -3980,7 +4043,8 @@ window.DANSEMELODIAR = [
           312
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=312",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -4022,7 +4086,8 @@ window.DANSEMELODIAR = [
           316
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=316",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -4064,7 +4129,8 @@ window.DANSEMELODIAR = [
           323
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=323",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -4106,7 +4172,8 @@ window.DANSEMELODIAR = [
           326
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=326",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -4148,7 +4215,8 @@ window.DANSEMELODIAR = [
           328
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=328",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -4190,7 +4258,8 @@ window.DANSEMELODIAR = [
           330
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=330",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -4232,7 +4301,8 @@ window.DANSEMELODIAR = [
           332
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=332",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -4274,7 +4344,8 @@ window.DANSEMELODIAR = [
           334
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=334",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -4316,7 +4387,8 @@ window.DANSEMELODIAR = [
           336
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=336",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -4358,7 +4430,8 @@ window.DANSEMELODIAR = [
           339
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=339",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -4402,7 +4475,8 @@ window.DANSEMELODIAR = [
           341
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=340",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -4444,7 +4518,8 @@ window.DANSEMELODIAR = [
           343
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=343",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -4486,7 +4561,8 @@ window.DANSEMELODIAR = [
           345
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=345",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -4528,7 +4604,8 @@ window.DANSEMELODIAR = [
           350
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=350",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -4570,7 +4647,8 @@ window.DANSEMELODIAR = [
           352
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=352",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -4612,7 +4690,8 @@ window.DANSEMELODIAR = [
           355
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=355",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -4654,7 +4733,8 @@ window.DANSEMELODIAR = [
           356
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=356",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       },
       {
         "generation": {
@@ -4680,7 +4760,8 @@ window.DANSEMELODIAR = [
           356
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=356",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -4722,7 +4803,8 @@ window.DANSEMELODIAR = [
           358
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=358",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -4766,7 +4848,8 @@ window.DANSEMELODIAR = [
           361
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=360",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -4808,7 +4891,8 @@ window.DANSEMELODIAR = [
           363
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=363",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -4852,7 +4936,8 @@ window.DANSEMELODIAR = [
           365
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=364",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -4894,7 +4979,8 @@ window.DANSEMELODIAR = [
           234
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=234",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
@@ -4938,7 +5024,8 @@ window.DANSEMELODIAR = [
           263
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=262",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "row_ids": [
