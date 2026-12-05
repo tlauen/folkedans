@@ -41,7 +41,8 @@ const fs=require('node:fs');const path=require('node:path');const assert=require
   console.log('OK førstevers',group.id);
  }
  assert.equal(groups.length,84);assert.equal(status.length,14);
- fs.mkdirSync('/private/tmp/songdans-skandering/nettlesar',{recursive:true});
+ const snapshots=path.join(require('node:os').tmpdir(),'songdans-skandering','nettlesar');
+ fs.mkdirSync(snapshots,{recursive:true});
  for(const song of status){
   await page.goto(base+song.url);
   await page.waitForFunction(()=>document.querySelector('#scan-player')?.dataset.ready==='true');
@@ -75,7 +76,7 @@ const fs=require('node:fs');const path=require('node:path');const assert=require
   }
   await page.locator('.scan-verse').last().locator('.scan-source summary').click();
   await page.waitForFunction(()=>{const i=document.querySelector('.scan-verse:last-child .scan-source img');return i.complete&&i.naturalWidth>0;});
-  await page.screenshot({path:'/private/tmp/songdans-skandering/nettlesar/'+song.id+'.png',fullPage:false});
+  await page.screenshot({path:path.join(snapshots,song.id+'.png'),fullPage:false});
   await page.setViewportSize({width:390,height:844});await page.waitForTimeout(150);
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false,song.id+' mobilbreidde');
   await page.setViewportSize({width:1400,height:1000});
