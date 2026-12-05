@@ -151,7 +151,7 @@ module.exports = async ({ base, fixtures }) => {
       .waitFor();
     assert.equal(
       await p.locator("[data-note=instrument]").inputValue(),
-      "violin",
+      "piano",
     );
     const id = new URL(p.url()).pathname.split("/").pop();
     let publicData = await (

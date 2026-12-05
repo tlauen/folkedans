@@ -249,7 +249,7 @@
       c["feedback-position"].textContent = "";
       c["send-feedback"].disabled = true;
       const track = this.group.tracks.find((t) => t.id === id);
-      this.instrument = track.instrument === "violin" ? "violin" : "piano";
+      this.instrument = "piano";
       c.instrument.value = this.instrument;
       const generation = track.generation;
       c.generation.textContent = track.contributor ? `Notefil frå ${track.contributor}, basert på den oppgjevne kjelda.` : "Notane er avskrivne frå den oppgjevne kjelda.";
@@ -293,7 +293,6 @@
           });
           if (meta.ok) version = await meta.json();
         } catch {} // The checked-in score remains usable while the editorial service is unavailable.
-        if (version?.instrument && ["piano", "violin"].includes(version.instrument)) { this.instrument = version.instrument; c.instrument.value = this.instrument; }
         const xmlUrl = version?.xml_url
           ? new URL(version.xml_url, apiRoot)
           : new URL(track.musicxml, register.root);
