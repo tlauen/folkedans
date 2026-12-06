@@ -31,8 +31,22 @@ const http=require('node:http'),fs=require('node:fs/promises'),path=require('nod
   assert.equal(await page.locator('a[href="syng-med/"]:visible').count(),0);
   assert.match(await page.locator('#ord').innerText(),/Dvergefienden/i);
   assert.doesNotMatch(await page.locator('#ord').innerText(),/jallar/);
+  assert.equal(await page.locator('#balladearkivet').isVisible(),true);
   await page.locator('#source').selectOption('nfs');
   assert.equal(await page.locator('#melodi').isVisible(),true);
+  const archive=page.locator('#balladearkivet');
+  const tsb=await archive.getAttribute('data-ballad-tsb');
+  const index=JSON.parse(await fs.readFile(path.join(root,'ballade/sok-oppskrifter.json'),'utf8'));
+  const versions=index.filter(row=>row.tsb===tsb);
+  assert.equal(versions.length,50);
+  assert.equal(await archive.isVisible(),true);
+  for(const href of await archive.locator('a').evaluateAll(links=>links.map(link=>link.getAttribute('href')))){
+   assert.ok(href==='/ballade/roland_og_magnus_kongjen/'||versions.some(row=>row.url===href),href);
+   const response=await page.request.get(base+href);
+   assert.equal(response.status(),200,href);
+   assert.match(await response.text(),/Roland og Magnus kongjen/);
+  }
+  await archive.screenshot({path:path.join(tmpdir(),'folkedanspedia-balladearkivet.png')});
   const glossary=page.locator('#ord [data-source="nfs"]');
   assert.equal(await glossary.locator('dl').count(),1);
   await glossary.locator('summary').click();

@@ -17,3 +17,10 @@ HID er registrert, men ikkje gjennomgått. Kjeldelenkjer står på dansesida.
 Fordi det er ein prototype, er fleire opplysningar lagra direkte i HTML.
 Dette er ikkje ei ny permanent datamodell eller redaksjonell samanslåing av
 registeroppføringane. ND-melodien er ikkje transkribert eller erstatta med NF:S.
+
+Roland er manuelt kopla til Balladearkivet gjennom balladetype TSB E029.
+Arkivdelen høyrer til dansen, på tvers av bokvalet. Talet på oppskrifter og
+utvalde døme er kontrollerte mot `ballade/sok-titlar.json` og
+`ballade/sok-oppskrifter.json`. Nye dansesider bør få ei kontrollert kopling
+til balladetype, ikkje automatisk samankopling berre etter liknande titlar.
+Arkivoppskriftene held på sine eigne tekstar og kjeldeopplysningar.
