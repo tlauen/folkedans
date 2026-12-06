@@ -307,11 +307,11 @@ def public_document(source):
     html = document(f"{source['title']} – heile songen", content, 3)
     start = html.index('  <script src=')
     stop = html.index('\n</head>', start)
-    html = html[:start] + '''  <link rel="stylesheet" href="/stilar/skandering.css?v=20261206-2">
+    html = html[:start] + '''  <link rel="stylesheet" href="/stilar/skandering.css?v=20261206-utsnitt">
   <script>window.danseMelodiar={root:new URL('/',location.href),groups:[]};</script>
   <script src="/skript/notar.js?v=20261206-1" defer></script>
   <script src="/skript/notespelar.js?v=20261206-2" defer></script>
-  <script src="/skript/skandering.js?v=20261206-5" defer></script>''' + html[stop:]
+  <script src="/skript/skandering.js?v=20261206-utsnitt" defer></script>''' + html[stop:]
     return '\n'.join(line.rstrip() for line in html.replace('<body>', '<body class="scan-song-page">').split('\n'))
 
 
@@ -379,6 +379,8 @@ def build_public(root=ROOT):
             registry.append(entry)
         group=dict(id=slug,title=source['title'],preview=True,feedback=feedback,tracks=references,karaoke=karaoke,
                    source_description='Norske folkedansar: songdansar (1985), side '+', '.join(map(str,source['pages']))+'.')
+        from skanderingsutsnitt import attach_source_crops
+        attach_source_crops(root, group)
         (target/'vers.json').write_text(json.dumps(group,ensure_ascii=False,separators=(',',':'))+'\n')
         (target/'index.html').write_text(public_document(source))
     registry_path.parent.mkdir(parents=True, exist_ok=True)

@@ -87,8 +87,9 @@ class Scansion(unittest.TestCase):
             (stage/'notar').mkdir(parents=True)
             (stage/'skript').mkdir()
             (stage/'stilar').mkdir()
-            for name in ['songdansar', 'skandering-falkvord', 'skandering-villemann-og-magnill', 'skandering-horpa']:
+            for name in ['songdansar', 'skandering-falkvord', 'skandering-villemann-og-magnill', 'skandering-horpa', 'skandering-utsnitt']:
                 shutil.copyfile(ROOT/f'notar/{name}.json', stage/f'notar/{name}.json')
+            shutil.copytree(ROOT/'melodi/skandering/kjelder', stage/'melodi/skandering/kjelder')
             shutil.copyfile(ROOT/'notar/skandering-songdansar.py',stage/'notar/skandering-songdansar.py')
             for name in ['skandering-nye-songdansar.json','skandering-meloditilpassingar.json']:
                 shutil.copyfile(ROOT/'notar'/name,stage/'notar'/name)

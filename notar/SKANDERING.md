@@ -138,3 +138,37 @@ Køyr `python3 -m unittest testar.test_songdansar testar.test_skandering
 testar.test_skandering_lange_tonar` og `node --test
 testar/skandering-tidskart.test.cjs`. Nettlesarkontrollen er
 `npm run test:songdansar`.
+
+## Versvise kjeldeutsnitt
+
+«Jamfør med skanderinga i boka» viser som standard berre det aktuelle verset.
+`notar/skandering-utsnitt.json` er den redigerbare oversikta, med song-ID,
+versnummer og eitt eller fleire utsnitt i leserekkjefølgje. Kvart utsnitt fører
+originalfil, trykt sidetal, originalstorleik og pikselkoordinatane
+`[venstre, topp, høgre, botn]`. Koordinatane gjeld det uendra originalbiletet.
+`images` fører storleik og SHA-256 for alle brukte kjeldebilete.
+
+Spelaren viser utsnittet som eit responsivt vindauge over originalbiletet.
+Det gir same kjeldeutsnitt på mobil og stor skjerm utan å laste ned separate
+kopiar av ei side for kvart vers. Ei eiga lenkje opnar heile kjeldesida.
+Falkvord sine eksisterande versbilete er bevarte; der fører `full_source` tilbake
+til originalen. Skanderingsteikn, versnummer, siste linje og luft rundt teksten
+skal vere med. Utsnitta er visuelt gjennomgått i sideoversyn; kantane er òg
+kontrollerte mot trykksverta i bileta.
+
+Når eit vers held fram i neste spalte eller på neste side, skal alle delane
+registrerast. Terningspelet vers 18 er eit døme. Boka skriv ikkje ut vers 7–11
+av Tre små møyar; desse viser eit utsnitt av bokmerknaden med ei tydeleg
+forklaring, ikkje eit oppdikta trykt vers. Felles omkvede som ikkje er trykt ved
+kvart mellomvers, blir ikkje limt inn som om det stod der.
+
+`verktoy/skanderingsutsnitt.py` koplar utsnitta til alle offentlege
+skanderingsvariantar og stoppar bygginga ved manglande eller ugyldige utsnitt.
+Koplinga skjer etter utrekninga av avspelingsrevisjonen: reine endringar av
+utsnitt skal ikkje endre lyd, rytme, tekstmarkør, røyster eller historikk.
+Nye songar må ha eigne kontrollerte utsnitt før dei kan publiserast med
+skandering. Songprompten i redaksjonspanelet inneheld same krav.
+
+Kontroll: `python3 -m unittest testar.test_skanderingsutsnitt` og
+`node testar/skanderingsutsnitt-nettlesar.cjs`. Nettlesarkontrollen går gjennom
+alle skanderingssidene, også melodivariantane, og opnar kvart versutsnitt.

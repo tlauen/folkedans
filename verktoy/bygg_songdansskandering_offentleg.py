@@ -29,6 +29,8 @@ def build(root=ROOT):
         entry=dict(song_id=base['group_id'],title=base['title'],revision=revision,tracks=[track['feedback_base']],verses=[dict(number=v['number'],start=v['start'],end=v['start']+v['duration'],track_id=base['id']) for v in karaoke['verses']])
         if not any(row['revision']==revision for row in registry):registry.append(entry)
         group=dict(id=base['group_id'],title=base['title'],preview=True,feedback=dict(song_id=base['group_id'],revision=revision),tracks=[track],karaoke=karaoke,source_description='Norske folkedansar: songdansar (1985). Manuelt avlesen skandering.')
+        from skanderingsutsnitt import attach_source_crops
+        attach_source_crops(root, group)
         (target/'vers.json').write_text(json.dumps(group,ensure_ascii=False,separators=(',',':'))+'\n')
         notes=([item['pitch_review']] if item.get('pitch_review') else [])
         for verse in item['verses']:

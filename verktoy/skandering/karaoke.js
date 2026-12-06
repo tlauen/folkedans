@@ -1,6 +1,6 @@
 /* Heile avspelinga brukar same pianospelar og klokke som notemarkøren. */
 (async () => {
-  const dataSource = document.currentScript?.dataset.source || 'vers.json?v=20261204-5';
+  const dataSource = document.currentScript?.dataset.source || 'vers.json?v=20261206-utsnitt';
   const status = document.getElementById('scan-status');
   try {
     const response = await fetch(new URL(dataSource, location.href));
@@ -146,11 +146,51 @@
       source.className = 'scan-source';
       const summary = document.createElement('summary');
       summary.textContent = 'Jamfør med skanderinga i boka';
-      const image = document.createElement('img');
-      image.src = verse.source_image || new URL(`vers-${verse.number}-kjelde.jpg`, location.href).href;
-      image.alt = `Skandering av vers ${verse.number}, frå songdansboka side ${verse.printed_page || 126}.`;
-      image.loading = 'lazy';
-      source.append(summary, image);
+      source.append(summary);
+      if (verse.source_crops?.length) {
+        for (const part of verse.source_crops) {
+          const [width, height] = part.size;
+          const [left, top, right, bottom] = part.crop;
+          const cropWidth = right - left, cropHeight = bottom - top;
+          if (![width, height, left, top, right, bottom].every(Number.isFinite)
+              || left < 0 || top < 0 || right > width || bottom > height
+              || cropWidth <= 0 || cropHeight <= 0) throw Error('Ugyldig kjeldeutsnitt.');
+          if (part.note || part.part) {
+            const note = document.createElement('p');
+            note.className = 'scan-source-note';
+            note.textContent = part.note || part.part;
+            source.append(note);
+          }
+          const frame = document.createElement('div');
+          frame.className = 'scan-source-crop';
+          frame.style.aspectRatio = `${cropWidth} / ${cropHeight}`;
+          const image = document.createElement('img');
+          image.src = part.source;
+          image.alt = `Kjeldeutsnitt til vers ${verse.number}, frå songdansboka side ${part.page}.`;
+          image.loading = 'lazy';
+          image.width = width;
+          image.height = height;
+          // Display the original pixels through a responsive window. The source
+          // stays intact and shared page images are downloaded only once.
+          image.style.width = `${width / cropWidth * 100}%`;
+          image.style.height = `${height / cropHeight * 100}%`;
+          image.style.left = `${-left / cropWidth * 100}%`;
+          image.style.top = `${-top / cropHeight * 100}%`;
+          frame.append(image);
+          source.append(frame);
+          const original = document.createElement('a');
+          original.href = part.full_source || part.source;
+          original.textContent = `Opne heile kjeldesida (s. ${part.page})`;
+          source.append(original);
+        }
+      } else {
+        // Compatibility with old data cached before per-verse crops were added.
+        const image = document.createElement('img');
+        image.src = verse.source_image || new URL(`vers-${verse.number}-kjelde.jpg`, location.href).href;
+        image.alt = `Skandering av vers ${verse.number}, frå songdansboka side ${verse.printed_page || 126}.`;
+        image.loading = 'lazy';
+        source.append(image);
+      }
       section.append(source);
       list.append(section);
       sections.push(section);
