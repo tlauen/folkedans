@@ -67,10 +67,12 @@ const fs=require('node:fs');const path=require('node:path');const assert=require
   const optional=await page.evaluate(()=>window.scanKaraoke.verses.length && window.scanPlayer.song.events.filter(e=>e.optional_pickup));
   assert.ok(optional.every(e=>e.midi===null),song.id+' stille valfrie opptakter');
   if(optional.length){
+   await page.locator(".note-settings > summary").click();
    await page.locator('[data-note="pickup"]').selectOption('note');
    await page.waitForFunction(()=>window.scanPlayer.song.events.filter(e=>e.optional_pickup).every(e=>e.midi!==null));
    await page.locator('[data-note="pickup"]').selectOption('silence');
    await page.waitForFunction(()=>window.scanPlayer.song.events.filter(e=>e.optional_pickup).every(e=>e.midi===null));
+   await page.locator(".note-settings > summary").click();
   }
   await page.locator('.scan-verse').last().locator('.scan-source summary').click();
   await page.waitForFunction(()=>{const i=document.querySelector('.scan-verse:last-child .scan-source img');return i.complete&&i.naturalWidth>0;});
