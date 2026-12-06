@@ -33,6 +33,17 @@ const http=require('node:http'),fs=require('node:fs/promises'),path=require('nod
   assert.doesNotMatch(await page.locator('#ord').innerText(),/jallar/);
   await page.locator('#source').selectOption('nfs');
   assert.equal(await page.locator('#melodi').isVisible(),true);
+  const glossary=page.locator('#ord [data-source="nfs"]');
+  assert.equal(await glossary.locator('dl').count(),1);
+  await glossary.locator('summary').click();
+  const words=await glossary.locator('dt').allTextContents();
+  assert.equal(words.length,46);
+  assert.equal(new Set(words.map(word=>word.trim())).size,46);
+  assert.equal(await page.locator('.media-youtube img').count(),1);
+  assert.equal(await page.locator('.media-soundcloud img').count(),1);
+  await page.locator('.media-link img').evaluateAll(images=>Promise.all(images.map(image=>image.decode())));
+  await page.locator('#ord').screenshot({path:path.join(tmpdir(),'folkedanspedia-ord-kompakt.png')});
+  await page.locator('#film').screenshot({path:path.join(tmpdir(),'folkedanspedia-media.png')});
   await page.screenshot({path:path.join(tmpdir(),'folkedanspedia-roland-desktop.png'),fullPage:true});
   await page.setViewportSize({width:390,height:844});
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
@@ -40,6 +51,8 @@ const http=require('node:http'),fs=require('node:fs/promises'),path=require('nod
   await page.goto(base+'/folkedanspedia/roland-og-magnus-kongjen/syng-med/');
   await page.waitForFunction(()=>document.querySelector('#scan-player')?.dataset.ready==='true');
   assert.equal(await page.locator('.scan-verse').count(),28);
+  await page.locator('#vers-1 .scan-source summary').click();
+  assert.ok(await page.locator('#vers-1 .scan-source-crop').evaluate(el=>el.getBoundingClientRect().width<=520));
   assert.doesNotMatch(await page.locator('#scan-verses').innerText(),/Røn/);
   assert.match(await page.locator('#scan-verses').innerText(),/Ron/);
   assert.ok(await page.locator('.scan-signs').count()>500);
