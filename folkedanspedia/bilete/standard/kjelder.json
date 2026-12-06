@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "images": {
+    "songdans": {
+      "file": "songdans.jpg",
+      "original": "originalar/songdans.jpg",
+      "credit": "Anders Beer Wilse / Norsk folkemuseum / Nasjonalbiblioteket, 1921",
+      "downloaded": "2026-12-06",
+      "size": [
+        1906,
+        1224
+      ],
+      "sha256": "eeb7a253489333849a225b41a0b823902b25a3b8c6f19bd2bb28d157683492b5",
+      "source_url": "https://www.nb.no/items/dda619efedd190c78d0767903779b033",
+      "title": "[NF.W 22437 Dans Bondeungdomslaget]",
+      "urn": "URN:NBN:no-nb_digifoto_NF_W_22437",
+      "rights": "PUBLICDOMAIN (registrert av Nasjonalbiblioteket)",
+      "original_download_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digifoto_NF_W_22437/full/1600,/0/native.jpg",
+      "download_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digifoto_NF_W_22437/full/1600,/0/native.jpg"
+    },
+    "songleik": {
+      "file": "songleik.jpg",
+      "original": "originalar/songleik.jpg",
+      "credit": "Mittet & Co. AS / Nasjonalbiblioteket, 1948. Fotograf ikkje namngitt.",
+      "downloaded": "2026-12-06",
+      "size": [
+        1162,
+        668
+      ],
+      "sha256": "d16ff6d0579bd3284a7d3e0a039293cd9beb5909dee7340c0a1c8bd4455127bd",
+      "source_url": "https://www.nb.no/items/ab6769434a4dbaceaf56b7670ef346e3",
+      "title": "Nasjonaldans Bygdøy",
+      "urn": "URN:NBN:no-nb_digifoto_20160926_00130_NB_MIT_FNR_05843_A",
+      "rights": "PUBLICDOMAIN (registrert av Nasjonalbiblioteket)",
+      "original_download_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digifoto_20160926_00130_NB_MIT_FNR_05843_A/full/1600,/0/native.jpg",
+      "crop_region": "pct:4.2,28,92,52",
+      "download_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digifoto_20160926_00130_NB_MIT_FNR_05843_A/pct:4.2,28,92,52/pct:25/0/native.jpg"
+    },
+    "turdans": {
+      "file": "turdans.jpg",
+      "original": "originalar/turdans.jpg",
+      "credit": "Anders Beer Wilse / Norsk folkemuseum / Nasjonalbiblioteket, 1921",
+      "downloaded": "2026-12-06",
+      "size": [
+        1918,
+        1226
+      ],
+      "sha256": "d1c0d9eff2b57c0939707ef671473c294c9a86b5ce1734929701a27ee5879803",
+      "source_url": "https://www.nb.no/items/a50b86c1884a27bddac96c7046f57d9b",
+      "title": "[NF.W 22432 Dans Bondeungdomslaget]",
+      "urn": "URN:NBN:no-nb_digifoto_NF_W_22432",
+      "rights": "PUBLICDOMAIN (registrert av Nasjonalbiblioteket)",
+      "original_download_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digifoto_NF_W_22432/full/1600,/0/native.jpg",
+      "download_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digifoto_NF_W_22432/full/1600,/0/native.jpg"
+    },
+    "runddans": {
+      "file": "runddans.jpg",
+      "original": "originalar/runddans.jpg",
+      "credit": "Jac Brun / Mittet & Co. AS / Nasjonalbiblioteket, 1958",
+      "downloaded": "2026-12-06",
+      "size": [
+        1803,
+        1353
+      ],
+      "sha256": "f5ef4efae829871d26aad04d6966cf137e3a51477e618627a90a4121cc3d374d",
+      "source_url": "https://www.nb.no/items/5a19adf8a606dc2cafcb5b3592c69901",
+      "title": "Reinlender på Folkemuseet",
+      "urn": "URN:NBN:no-nb_digifoto_20160715_00108_NB_MIT_FNR_18585",
+      "rights": "PUBLICDOMAIN (registrert av Nasjonalbiblioteket)",
+      "original_download_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digifoto_20160715_00108_NB_MIT_FNR_18585/full/1600,/0/native.jpg",
+      "download_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digifoto_20160715_00108_NB_MIT_FNR_18585/full/1600,/0/native.jpg"
+    },
+    "bygdedans": {
+      "file": "bygdedans.jpg",
+      "original": "originalar/bygdedans.jpg",
+      "credit": "August Berg / Nasjonalbiblioteket, 1882",
+      "downloaded": "2026-12-06",
+      "size": [
+        883,
+        560
+      ],
+      "sha256": "e01ce8f0f484d424a4968a3a5364739ee5065127a1dd7025452f71415b5f5b2d",
+      "source_url": "https://www.nb.no/items/51dd6ecfb3907198d4dbc63c348ab021",
+      "title": "Norsk Bondedands. Tegnet af Aug. Berg",
+      "urn": "URN:NBN:no-nb_digifoto_20201005_00228_blds_11744",
+      "rights": "PUBLICDOMAIN (registrert av Nasjonalbiblioteket)",
+      "original_download_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digifoto_20201005_00228_blds_11744/full/1600,/0/native.jpg",
+      "crop_region": "pct:6.8,11,81,71",
+      "download_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digifoto_20201005_00228_blds_11744/pct:6.8,11,81,71/pct:12.5/0/native.jpg"
+    },
+    "1900-talsdans": {
+      "file": "1900-talsdans.jpg",
+      "original": "originalar/1900-talsdans.jpg",
+      "credit": "Biletkjelde oppgitt av brukaren: photos1.blogger.com. Fotograf og rettar ikkje oppgitt i biletfila.",
+      "downloaded": "2026-12-06",
+      "size": [
+        515,
+        400
+      ],
+      "sha256": "8a85e9c501e426e0462349bffaf7900c9ba89f7488b02fc012b15ecd9ae1d621",
+      "source_url": "https://photos1.blogger.com/blogger/281/578/1600/jitterbug1939.0.jpg",
+      "download_url": "https://photos1.blogger.com/blogger/281/578/1600/jitterbug1939.0.jpg"
+    }
+  }
+}
