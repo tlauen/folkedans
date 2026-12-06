@@ -113,7 +113,15 @@
           <input type="range" data-note="volume" min="0" max="100" value="65" step="5">
         </label>
         </div>
-        <p class="note-keyboard-help">Trykk på ei note for å spele derfrå. Tastatur i spelaren: mellomrom = spel/pause, ←/→ = førre/neste note, Home/End = start/slutt.</p>
+        <div class="note-keyboard-help">
+          <p>Trykk på ein note for å spele derfrå.</p>
+          <p class="note-keyboard-title">Med tastaturet i spelaren</p>
+          <ul class="note-shortcuts">
+            <li><kbd>Mellomrom</kbd><span>Spel eller ta pause</span></li>
+            <li><span><kbd aria-label="Pil venstre">←</kbd> <kbd aria-label="Pil høgre">→</kbd></span><span>Førre eller neste note</span></li>
+            <li><span><kbd>Home</kbd> <kbd>End</kbd></span><span>Starten eller slutten</span></li>
+          </ul>
+        </div>
         <p class="note-phrase" data-note="phrase" hidden></p>
         <p class="note-status" role="status" data-note="status">Vel ein melodi.</p>
         <p class="note-score-status" data-note="score-status" role="status"></p>

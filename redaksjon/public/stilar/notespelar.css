@@ -355,3 +355,46 @@ table.dataTable .brigde-kolonne {
   padding: 0.25rem;
   font: inherit;
 }
+
+/* Kort bruksrettleiing med dei same varme flatene som resten av nettsida. */
+.note-keyboard-help {
+  margin: 1rem 0;
+  padding: 0.875rem 1rem;
+  border: 1px solid var(--farge-border);
+  border-radius: var(--radius-lg);
+  background: var(--farge-plate);
+  color: var(--farge-mjuk-tekst);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+.note-keyboard-help p { margin: 0; }
+.note-keyboard-help .note-keyboard-title {
+  margin-top: 0.75rem;
+  font-weight: 600;
+}
+.note-shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem 1.5rem;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.note-shortcuts li {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+}
+.note-shortcuts kbd {
+  display: inline-block;
+  padding: 0.0625rem 0.375rem;
+  border: 1px solid var(--farge-border-sterk);
+  border-bottom-width: 2px;
+  border-radius: var(--radius-sm);
+  background: var(--farge-bakgrunn);
+  color: var(--farge-tekst);
+  font: inherit;
+  font-size: 0.8125rem;
+  white-space: nowrap;
+}
