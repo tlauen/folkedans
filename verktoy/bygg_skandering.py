@@ -310,7 +310,7 @@ def public_document(source):
     html = html[:start] + '''  <link rel="stylesheet" href="/stilar/skandering.css?v=20261206-2">
   <script>window.danseMelodiar={root:new URL('/',location.href),groups:[]};</script>
   <script src="/skript/notar.js?v=20261206-1" defer></script>
-  <script src="/skript/notespelar.js?v=20261206-1" defer></script>
+  <script src="/skript/notespelar.js?v=20261206-2" defer></script>
   <script src="/skript/skandering.js?v=20261206-5" defer></script>''' + html[stop:]
     return '\n'.join(line.rstrip() for line in html.replace('<body>', '<body class="scan-song-page">').split('\n'))
 
