@@ -1,6 +1,7 @@
 /* Prototype navigation, source separation and real scansion timing. No writes. */
 const {chromium}=require('playwright');
 const assert=require('node:assert/strict');
+const {tmpdir}=require('node:os');
 const http=require('node:http'),fs=require('node:fs/promises'),path=require('node:path');
 (async()=>{
  const browser=await chromium.launch({headless:true,...(process.env.FOLKEDANS_BROWSER?{executablePath:process.env.FOLKEDANS_BROWSER}:{})});
@@ -32,10 +33,10 @@ const http=require('node:http'),fs=require('node:fs/promises'),path=require('nod
   assert.doesNotMatch(await page.locator('#ord').innerText(),/jallar/);
   await page.locator('#source').selectOption('nfs');
   assert.equal(await page.locator('#melodi').isVisible(),true);
-  await page.screenshot({path:'/private/tmp/folkedanspedia-roland-desktop.png',fullPage:true});
+  await page.screenshot({path:path.join(tmpdir(),'folkedanspedia-roland-desktop.png'),fullPage:true});
   await page.setViewportSize({width:390,height:844});
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
-  await page.screenshot({path:'/private/tmp/folkedanspedia-roland-mobile.png',fullPage:true});
+  await page.screenshot({path:path.join(tmpdir(),'folkedanspedia-roland-mobile.png'),fullPage:true});
   await page.goto(base+'/folkedanspedia/roland-og-magnus-kongjen/syng-med/');
   await page.waitForFunction(()=>document.querySelector('#scan-player')?.dataset.ready==='true');
   assert.equal(await page.locator('.scan-verse').count(),28);
@@ -50,7 +51,7 @@ const http=require('node:http'),fs=require('node:fs/promises'),path=require('nod
   await page.getByRole('button',{name:'Pause',exact:true}).click();
   assert.equal(await page.evaluate(()=>window.scanPlayer.playing),false);
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
-  await page.screenshot({path:'/private/tmp/folkedanspedia-syng-mobile.png',fullPage:true});
+  await page.screenshot({path:path.join(tmpdir(),'folkedanspedia-syng-mobile.png'),fullPage:true});
   await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
   const violations=await page.evaluate(async()=> (await axe.run()).violations.filter(v=>['serious','critical'].includes(v.impact)).map(v=>v.id));
   assert.deepEqual(violations,[]);assert.deepEqual(errors,[]);
