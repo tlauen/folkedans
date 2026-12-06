@@ -840,7 +840,8 @@ window.DANSEMELODIAR = [
           283
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=283",
-        "comment": ""
+        "comment": "",
+        "instrument": "piano"
       }
     ],
     "karaoke_url": "melodi/ormen-lange/heile-songen/",
