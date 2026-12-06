@@ -43,3 +43,32 @@ test('Tastatur flyttar mellom notar og vernar skjemafelt; noteklikk startar på 
     player.destroy();
   } finally { dom.window.close(); }
 });
+
+test('Skanderingsord startar på rett staving i rett vers', async () => {
+  const dom = new JSDOM('<p id="scan-status"></p><div id="scan-player"></div><section id="scan-lyrics"><ol id="scan-verses"></ol></section>', {url:'https://example.org/melodi/test/heile-songen/',runScripts:'outside-only'});
+  const w=dom.window;
+  try {
+    const data=JSON.parse(fs.readFileSync(path.join(root,'melodi/falkvord-lommannsson/heile-songen/vers.json'),'utf8'));
+    w.fetch=async url=>({ok:!String(url).includes('/api/'),json:async()=>data});
+    w.folkedansNotar={readMusicXml:()=>({song:{duration:33}})};
+    let options,selected,plays=0;
+    w.danseMelodiar={root:new URL('https://example.org/')};
+    w.danseMelodiPlayer={mount(host,group,preferred,opts){
+      options=opts;
+      host.innerHTML='<div class="note-controls"></div><span data-note="source"></span><div class="note-score"></div><details class="note-original"><summary></summary></details><a data-note="musicxml"><span></span></a>';
+      return {seekTo:beat=>{selected=beat;},play:()=>{plays++;},playing:false};
+    }};
+    w.eval(fs.readFileSync(path.join(root,'skript/skandering.js'),'utf8'));
+    await new Promise(resolve=>setImmediate(resolve));
+    assert.equal(w.document.querySelector('#scan-status').textContent,'');
+    await options.onReady();
+    const token=data.karaoke.verses[1].lines.flatMap(line=>line.tokens).find(token=>token.kind==='syllable');
+    const button=w.document.querySelector(`#vers-2 button.scan-syllable[data-start="${token.start}"]`);
+    assert(button);
+    assert.equal(button.disabled,false);
+    button.click();
+    assert.equal(selected,token.start);
+    assert.equal(plays,1);
+    assert.match(button.getAttribute('title'),/vers 2/);
+  } finally {dom.window.close();}
+});

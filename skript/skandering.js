@@ -29,6 +29,9 @@
     const host = document.getElementById('scan-player');
     const lyrics = document.getElementById('scan-lyrics');
     const list = document.getElementById('scan-verses');
+    const hint = document.createElement('p');
+    hint.textContent = 'Trykk på eit ord eller ei staving for å spele derfrå.';
+    list.before(hint);
     const cues = [], sections = [];
     let secondaryScore;
     let player, currentCue = null, currentVerse = -1, wasPlaying = false, followedLine = null;
@@ -114,7 +117,16 @@
             paragraph.append(bar);
             continue;
           }
-          const span = document.createElement('span');
+          const span = document.createElement(token.kind === 'syllable' ? 'button' : 'span');
+          if (token.kind === 'syllable') {
+            span.type = 'button';
+            span.disabled = true;
+            span.setAttribute('title', `Spel frå «${token.text.replace(/-$/, '')}» i vers ${verse.number}`);
+            span.addEventListener('click', () => {
+              player.seekTo(token.start);
+              if (!player.playing) player.play();
+            });
+          }
           span.className = 'scan-syllable' + (token.kind === 'pause' ? ' scan-pause' : '');
           span.dataset.start = token.start;
           span.dataset.end = token.end;
@@ -287,7 +299,7 @@
             secondaryScore.paint(parsed[1].duration);
           } catch (error) { status.textContent = error.message; return; }
         }
-        for (const button of host.querySelectorAll('.scan-start, .scan-report')) button.disabled = false;
+        for (const button of host.querySelectorAll('.scan-start, .scan-report, button.scan-syllable')) button.disabled = false;
         status.textContent = ''; host.dataset.ready = 'true';
       },
     });
