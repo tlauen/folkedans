@@ -159,33 +159,30 @@ p {
 .dance-card {
   display:flex;
   flex-direction:column;
-  min-height:240px;
-  padding:24px;
-  background:var(--plate);
-  border-top:4px solid var(--line);
-  border-radius:0 0 8px 8px;
+  overflow:hidden;
+  background:#EEE4D9;
+  border-radius:8px;
   text-decoration:none;
-  color:var(--ink)
+  color:#3E3028
 }
-.dance-card:first-child {
-  border-color:var(--accent)
+.dance-card:hover { background:#E5D6C7 }
+.card-media { position:relative; display:block; aspect-ratio:16/9; overflow:hidden; isolation:isolate }
+.card-media img { display:block; width:100%; height:100%; object-fit:cover }
+.card-standard::after {
+  content:''; position:absolute; inset:0; z-index:1;
+  background:linear-gradient(to bottom,rgba(33,27,23,.1),rgba(33,27,23,.58) 35%,rgba(33,27,23,.66) 50%,rgba(33,27,23,.58) 65%,rgba(33,27,23,.1))
 }
-.dance-card:hover {
-  background:#EEE8E3
+.card-copy { display:flex; flex-direction:column; min-height:141px; padding:20px 24px }
+.dance-card h3 { font-size:1.5rem; line-height:1.35; margin:0; min-height:2.7em; overflow-wrap:anywhere }
+.card-type { display:block; font-size:.875rem; margin-top:12px }
+.card-type-overlay {
+  position:absolute; inset:0; z-index:2; margin:0;
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  gap:12px; color:#FFFFFF; font:500 30px/1.2 Fraunces,Georgia,serif
 }
-.dance-card h3 {
-  font-size:1.65rem;
-  margin:20px 0 24px
-}
-.dance-card .meta {
-  font-size:.85rem;
-  color:var(--muted)
-}
-.dance-card .open {
-  margin-top:auto;
-  padding-top:18px;
-  color:var(--accent)
-}
+.card-type-overlay::before,.card-type-overlay::after { content:''; width:40px; height:1px; background:rgba(255,248,239,.65) }
+.image-credits { font-size:.9rem; color:var(--muted) }
+.image-credits li { margin-bottom:.6em }
 .breadcrumbs {
   margin:26px 0
 }
@@ -262,7 +259,7 @@ p {
   font-size:1rem
 }
 .verse-text {
-  font-size:1.4rem;
+  font-size:20px;
   line-height:1.65;
   margin-bottom:24px
 }
@@ -272,7 +269,7 @@ p {
 .chorus {
   margin-top:16px!important;
   color:var(--muted);
-  font-size:1.15rem
+  font-size:18px
 }
 section.content-section {
   padding:44px 0;
@@ -402,7 +399,7 @@ body .note-player {
   gap:32px
 }
 .reading-grid aside {
-  grid-row:1
+  grid-row:auto
 }
 .columns {
   grid-template-columns:1fr;
@@ -435,9 +432,8 @@ body .note-player {
   .wrap {
   width:calc(100% - 40px)
 }
-.grid,.glossary {
-  grid-template-columns:1fr
-}
+.grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px }
+.glossary { grid-template-columns:1fr }
 .brand {
   font-size:1.8rem
 }
@@ -448,9 +444,11 @@ nav {
 .intro {
   padding-top:20px
 }
-.dance-card {
-  min-height:210px
-}
+.card-copy { min-height:128px; padding:20px 12px }
+.dance-card h3 { font-size:19px; min-height:4.05em }
+.card-type { font-size:12px }
+.card-type-overlay { font-size:18px; gap:8px }
+.card-type-overlay::before,.card-type-overlay::after { width:24px }
 .source-picker {
   padding:18px
 }
@@ -465,8 +463,9 @@ nav {
   font-size:1.25rem
 }
 .verse-text {
-  font-size:1.25rem
+  font-size:18px
 }
+.chorus { font-size:17px }
 .player-box {
   padding:18px
 }
@@ -555,3 +554,17 @@ h2 {
   border-top:1px solid var(--line)
 }
 .archive-examples span { color:var(--muted); font-size:.95rem }
+
+
+.visually-hidden { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap }
+.film-feature { margin:28px 0 0 }
+.film-player { aspect-ratio:16/9; background:#211B17; overflow:hidden; border-radius:4px }
+.film-start { display:block; position:relative; width:100%; height:100% }
+.film-start img { display:block; width:100%; height:100%; object-fit:cover }
+.film-play { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); display:grid; place-items:center; padding-left:4px; width:76px; height:76px; border-radius:50%; background:#FFFFFF; color:var(--accent); font-size:30px; box-shadow:0 2px 12px #0003 }
+.film-player iframe { display:block; width:100%; height:100%; border:0 }
+.film-caption { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin:12px 0 0; color:var(--muted); font-size:.9rem }
+.film-caption .button { border:0; padding:4px 0; background:transparent }
+.practice-recordings { margin-top:20px }
+.player-box .practice-recordings .media-link { display:flex; margin:0; width:100% }
+@media(max-width:480px) { .film-play { width:56px; height:56px; font-size:24px } }

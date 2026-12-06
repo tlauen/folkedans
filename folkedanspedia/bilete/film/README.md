@@ -1,0 +1,10 @@
+# Bilete frå registrerte filmar
+
+Miniatyrbilete frå Leikarringen BUL Oslo sine YouTube-filmar:
+
+- Roland og Magnus kongjen: https://youtu.be/P_bMhW-GQAs
+- Villemann og Magnill: https://youtu.be/83qw7ziAX9M
+
+Henta 6. desember 2026 frå `i.ytimg.com/vi/<video-id>/maxresdefault.jpg`.
+Filene er lagra uendra. Dei blir brukte på korta til dei respektive dansane
+og som startbilete før den innebygde filmspelaren blir opna.

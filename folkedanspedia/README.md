@@ -24,3 +24,14 @@ utvalde døme er kontrollerte mot `ballade/sok-titlar.json` og
 `ballade/sok-oppskrifter.json`. Nye dansesider bør få ei kontrollert kopling
 til balladetype, ikkje automatisk samankopling berre etter liknande titlar.
 Arkivoppskriftene held på sine eigne tekstar og kjeldeopplysningar.
+
+Den godkjende varme kortstilen er rulla ut: berre dansenamn og ein av dei
+seks hovudtypane er synleg på kortet. Standardillustrasjonar har dansetype
+midtstilt med eit mjukt skuggeslør; bilete frå registrert film har prioritet.
+Biletkreditering står utanfor korta. Framsida held på dei seks eksisterande
+songdøma. Alle seks standardbileta er lagra for vidare utviding av utvalet.
+
+Roland-sida følgjer namn → film → instruksjon → songtekst → resten.
+Innspelingar ligg ved «Lytt og øv». Filmspelaren blir lasta etter eit trykk;
+utan JavaScript opnar den same lenkja filmen på filmtenesta.
+`video-player.mjs` støttar registrerte YouTube- og Vimeo-lenkjer.

@@ -8,8 +8,8 @@
    Folkedanspedia
   </title>
   <meta content="Ein prototype på noko som kan bli ganske kult." name="description"/>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&amp;display=swap" rel="stylesheet"/>
-  <link href="prototype.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,500;9..144,650&amp;display=swap" rel="stylesheet"/>
+  <link href="prototype.css?v=20261206-papir" rel="stylesheet"/>
  </head>
  <body>
   <a class="skip" href="#hovudinnhald">
@@ -42,14 +42,11 @@
   </header>
   <main class="wrap" id="hovudinnhald">
    <div class="intro">
-    <span class="prototype">
-     Testside · Dansen i sentrum
-    </span>
     <h1>
-     Finn ein dans. Gjer han til din.
+     Finn ein dans.
     </h1>
     <p>
-     Tekst, melodi, dansesteg og kjelder — samla rundt dansen.
+     Film, instruksjon, songtekst og kjelder – samla rundt dansen.
     </p>
    </div>
    <label class="search-label" for="dance-search">
@@ -69,88 +66,82 @@
    </div>
    <div class="grid" id="dance-grid">
     <a class="dance-card" data-search="Roland og Magnus kongjen Roland og Magnus kongen Rolandskvadet" href="roland-og-magnus-kongjen/">
-     <span class="meta">
-      SONGDANS · BALLADE
+     <span class="card-media">
+      <img alt="" height="720" loading="eager" src="bilete/film/roland-og-magnus-kongjen.jpg" width="1280"/>
      </span>
-     <h3>
-      Roland og Magnus kongjen
-     </h3>
-     <span class="meta">
-      Tekst · Melodi · Syng med · Film
-     </span>
-     <span class="open">
-      3 bokkjelder · Utforsk dansen
-     </span>
+     <div class="card-copy">
+      <h3>
+       Roland og Magnus kongjen
+      </h3>
+      <span class="card-type">
+       Songdans
+      </span>
+     </div>
     </a>
     <a class="dance-card" data-search="Falkvord Lommannsson" href="/melodi/falkvord-lommannsson/">
-     <span class="meta">
-      SONGDANS
+     <span class="card-media card-standard">
+      <img alt="" height="1224" loading="lazy" src="bilete/standard/songdans.jpg" width="1906"/>
+      <span class="card-type card-type-overlay">
+       Songdans
+      </span>
      </span>
-     <h3>
-      Falkvord Lommannsson
-     </h3>
-     <span class="meta">
-      Tekst og melodi på folkedans.net
-     </span>
-     <span class="open">
-      Opne melodisida
-     </span>
+     <div class="card-copy">
+      <h3>
+       Falkvord Lommannsson
+      </h3>
+     </div>
     </a>
     <a class="dance-card" data-search="Villemann og Magnill" href="/melodi/villemann-og-magnill/">
-     <span class="meta">
-      SONGDANS
+     <span class="card-media">
+      <img alt="" height="720" loading="lazy" src="bilete/film/villemann-og-magnill.jpg" width="1280"/>
      </span>
-     <h3>
-      Villemann og Magnill
-     </h3>
-     <span class="meta">
-      Tekst og melodi på folkedans.net
-     </span>
-     <span class="open">
-      Opne melodisida
-     </span>
+     <div class="card-copy">
+      <h3>
+       Villemann og Magnill
+      </h3>
+      <span class="card-type">
+       Songdans
+      </span>
+     </div>
     </a>
     <a class="dance-card" data-search="Horpa" href="/melodi/horpa/">
-     <span class="meta">
-      SONGDANS
+     <span class="card-media card-standard">
+      <img alt="" height="1224" loading="lazy" src="bilete/standard/songdans.jpg" width="1906"/>
+      <span class="card-type card-type-overlay">
+       Songdans
+      </span>
      </span>
-     <h3>
-      Horpa
-     </h3>
-     <span class="meta">
-      Tekst og melodi på folkedans.net
-     </span>
-     <span class="open">
-      Opne melodisida
-     </span>
+     <div class="card-copy">
+      <h3>
+       Horpa
+      </h3>
+     </div>
     </a>
     <a class="dance-card" data-search="Liti Kjersti" href="/melodi/liti-kjersti/">
-     <span class="meta">
-      SONGDANS
+     <span class="card-media card-standard">
+      <img alt="" height="1224" loading="lazy" src="bilete/standard/songdans.jpg" width="1906"/>
+      <span class="card-type card-type-overlay">
+       Songdans
+      </span>
      </span>
-     <h3>
-      Liti Kjersti
-     </h3>
-     <span class="meta">
-      Tekst og melodi på folkedans.net
-     </span>
-     <span class="open">
-      Opne melodisida
-     </span>
+     <div class="card-copy">
+      <h3>
+       Liti Kjersti
+      </h3>
+     </div>
     </a>
     <a class="dance-card" data-search="Ormen lange" href="/melodi/ormen-lange/">
-     <span class="meta">
-      SONGDANS
+     <span class="card-media card-standard">
+      <img alt="" height="1224" loading="lazy" src="bilete/standard/songdans.jpg" width="1906"/>
+      <span class="card-type card-type-overlay">
+       Songdans
+      </span>
      </span>
-     <h3>
-      Ormen lange
-     </h3>
-     <span class="meta">
-      Tekst og melodi på folkedans.net
-     </span>
-     <span class="open">
-      Opne melodisida
-     </span>
+     <div class="card-copy">
+      <h3>
+       Ormen lange
+      </h3>
+     </div>
     </a>
    </div>
    <p class="empty" hidden="" id="no-results">
@@ -162,6 +153,58 @@
    <p class="muted" style="margin-top:32px">
     Roland er dømesida for den nye visinga. Dei andre korta opnar dagens melodisider.
    </p>
+   <details class="image-credits">
+    <summary>
+     Biletkjelder
+    </summary>
+    <ul>
+     <li>
+      <a href="https://www.nb.no/items/dda619efedd190c78d0767903779b033">
+       Songdans
+      </a>
+      – Anders Beer Wilse / Norsk folkemuseum / Nasjonalbiblioteket, 1921
+     </li>
+     <li>
+      <a href="https://www.nb.no/items/ab6769434a4dbaceaf56b7670ef346e3">
+       Songleik
+      </a>
+      – Mittet &amp; Co. AS / Nasjonalbiblioteket, 1948. Fotograf ikkje namngitt.
+     </li>
+     <li>
+      <a href="https://www.nb.no/items/a50b86c1884a27bddac96c7046f57d9b">
+       Turdans
+      </a>
+      – Anders Beer Wilse / Norsk folkemuseum / Nasjonalbiblioteket, 1921
+     </li>
+     <li>
+      <a href="https://www.nb.no/items/5a19adf8a606dc2cafcb5b3592c69901">
+       Runddans
+      </a>
+      – Jac Brun / Mittet &amp; Co. AS / Nasjonalbiblioteket, 1958
+     </li>
+     <li>
+      <a href="https://www.nb.no/items/51dd6ecfb3907198d4dbc63c348ab021">
+       Bygdedans
+      </a>
+      – August Berg / Nasjonalbiblioteket, 1882
+     </li>
+     <li>
+      <a href="https://photos1.blogger.com/blogger/281/578/1600/jitterbug1939.0.jpg">
+       1900-talsdans
+      </a>
+      – Biletkjelde oppgitt av brukaren: photos1.blogger.com. Fotograf og rettar ikkje oppgitt i biletfila.
+     </li>
+     <li>
+      Filmbilete: Leikarringen BUL Oslo –
+      <a href="https://youtu.be/P_bMhW-GQAs">
+       Roland og Magnus kongjen
+      </a>
+      <a href="https://youtu.be/83qw7ziAX9M">
+       Villemann og Magnill
+      </a>
+     </li>
+    </ul>
+   </details>
   </main>
   <footer class="site-footer">
    <div class="wrap">

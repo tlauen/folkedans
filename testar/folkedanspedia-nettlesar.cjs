@@ -11,7 +11,7 @@ const http=require('node:http'),fs=require('node:fs/promises'),path=require('nod
    let file=path.resolve(root,'.'+new URL(req.url,'http://localhost').pathname);
    if(!file.startsWith(root+path.sep)){res.writeHead(403).end();return;}
    if((await fs.stat(file)).isDirectory())file=path.join(file,'index.html');
-   const types={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.jpg':'image/jpeg','.mp3':'audio/mpeg','.musicxml':'application/xml'};
+   const types={'.html':'text/html; charset=utf-8','.js':'text/javascript','.mjs':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.jpg':'image/jpeg','.mp3':'audio/mpeg','.musicxml':'application/xml'};
    res.writeHead(200,{'content-type':types[path.extname(file)]||'application/octet-stream'}).end(await fs.readFile(file));
   }catch{res.writeHead(404).end();}
  });
@@ -22,10 +22,42 @@ const http=require('node:http'),fs=require('node:fs/promises'),path=require('nod
  await page.route('**/api/melodies/**',route=>route.fulfill({json:{tempo:80,beat_unit:1.5}}));
  try{
   await page.goto(base+'/folkedanspedia/');
+  await page.locator('.dance-card img').evaluateAll(images=>Promise.all(images.map(image=>image.decode())));
+  const categories=['Songdans','Songleik','Turdans','Runddans','Bygdedans','1900-talsdans'];
+  for(const card of await page.locator('.dance-card').all()){
+   const title=(await card.locator('h3').innerText()).trim();
+   const type=(await card.locator('.card-type').innerText()).trim();
+   assert.ok(categories.includes(type));
+   assert.equal((await card.innerText()).replace(/\s+/g,' ').trim().split(' ').length,(title+' '+type).split(' ').length);
+  }
+  for(const width of [1280,390,320]){
+   await page.setViewportSize({width,height:1000});
+   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+   const layout=await page.locator('.dance-card').evaluateAll(cards=>cards.map(card=>({top:card.getBoundingClientRect().top,height:card.getBoundingClientRect().height})));
+   for(const row of new Set(layout.map(card=>Math.round(card.top)))){
+    const heights=layout.filter(card=>Math.round(card.top)===row).map(card=>card.height);
+    assert.ok(Math.max(...heights)-Math.min(...heights)<1);
+   }
+   const centred=await page.locator('.card-type-overlay').evaluateAll(labels=>labels.every(label=>{
+    const a=label.getBoundingClientRect(),b=label.parentElement.getBoundingClientRect();return Math.abs(a.left+a.width/2-b.left-b.width/2)<1&&Math.abs(a.top+a.height/2-b.top-b.height/2)<1;
+   }));assert.ok(centred);
+   if(width!==320)await page.screenshot({path:path.join(tmpdir(),`folkedanspedia-kort-${width}.png`),fullPage:true});
+  }
+  await page.setViewportSize({width:1280,height:1000});
   await page.getByRole('searchbox').fill('Roland og Magnus kongen');
   assert.equal(await page.locator('.dance-card:visible').count(),1);
   await page.locator('.dance-card:visible').click();
   await page.waitForFunction(()=>document.querySelector('[data-note=play]')?.disabled===false);
+  const positions=await page.evaluate(()=>['#film','#dansen','#tekst'].map(id=>document.querySelector(id).getBoundingClientRect().top));
+  assert.ok(positions[0]<positions[1]&&positions[1]<positions[2]);
+  assert.equal(await page.locator('.player-box .media-soundcloud').count(),1);
+  await page.route('https://www.youtube-nocookie.com/embed/**',route=>route.fulfill({contentType:'text/html',body:'<!doctype html><title>Syntetisk filmspelar</title><p>Film</p>'}));
+  await page.locator('#film').screenshot({path:path.join(tmpdir(),'folkedanspedia-film-papir.png')});
+  await page.locator('.film-start').click();
+  const iframe=page.locator('.film-player iframe');
+  await iframe.waitFor();
+  assert.match(await iframe.getAttribute('src'),/youtube-nocookie\.com\/embed\/P_bMhW-GQAs/);
+  assert.equal(await iframe.getAttribute('referrerpolicy'),'strict-origin-when-cross-origin');
   await page.locator('#source').selectOption('nd');
   assert.equal(await page.locator('#melodi').isVisible(),false);
   assert.equal(await page.locator('a[href="syng-med/"]:visible').count(),0);
@@ -56,8 +88,9 @@ const http=require('node:http'),fs=require('node:fs/promises'),path=require('nod
   assert.equal(await page.locator('.media-youtube img').count(),1);
   assert.equal(await page.locator('.media-soundcloud img').count(),1);
   await page.locator('.media-link img').evaluateAll(images=>Promise.all(images.map(image=>image.decode())));
+  await page.locator('#tekst').screenshot({path:path.join(tmpdir(),'folkedanspedia-tekst-papir.png')});
   await page.locator('#ord').screenshot({path:path.join(tmpdir(),'folkedanspedia-ord-kompakt.png')});
-  await page.locator('#film').screenshot({path:path.join(tmpdir(),'folkedanspedia-media.png')});
+  await page.locator('.player-box').screenshot({path:path.join(tmpdir(),'folkedanspedia-media.png')});
   await page.screenshot({path:path.join(tmpdir(),'folkedanspedia-roland-desktop.png'),fullPage:true});
   await page.setViewportSize({width:390,height:844});
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);

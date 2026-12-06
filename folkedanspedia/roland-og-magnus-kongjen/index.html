@@ -7,9 +7,9 @@
   <title>
    Roland og Magnus kongjen – Folkedanspedia
   </title>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,500;9..144,650&amp;display=swap" rel="stylesheet"/>
   <link href="/stilar/notespelar.css?v=20261206-2" rel="stylesheet"/>
-  <link href="/folkedanspedia/prototype.css?v=20261206-arkiv" rel="stylesheet"/>
+  <link href="/folkedanspedia/prototype.css?v=20261206-papir" rel="stylesheet"/>
  </head>
  <body>
   <a class="skip" href="#hovudinnhald">
@@ -56,21 +56,42 @@
    <p class="lead">
     Også kalla «Roland og Magnus kongen» · Ballade · 3 bokkjelder
    </p>
+   <section class="film-feature" id="film">
+    <h2 class="visually-hidden">
+     Sjå dansen
+    </h2>
+    <div class="film-player" data-video-url="https://youtu.be/P_bMhW-GQAs">
+     <a aria-label="Spel filmen Roland og Magnus kongjen frå Leikarringen BUL Oslo" class="film-start" href="https://youtu.be/P_bMhW-GQAs">
+      <img alt="" fetchpriority="high" height="720" src="/folkedanspedia/bilete/film/roland-og-magnus-kongjen.jpg" width="1280"/>
+      <span aria-hidden="true" class="film-play">
+       ▶
+      </span>
+     </a>
+    </div>
+    <p class="film-caption media-links">
+     <span>
+      Film: Leikarringen BUL Oslo
+     </span>
+     <a class="button" href="https://youtu.be/P_bMhW-GQAs">
+      Sjå på YouTube
+     </a>
+    </p>
+   </section>
    <nav aria-label="På denne sida" class="section-nav">
-    <a href="#tekst">
-     Tekst og melodi
+    <a href="#film">
+     Film
     </a>
     <a href="#dansen">
-     Dansen
+     Instruksjon
+    </a>
+    <a href="#tekst">
+     Songtekst
     </a>
     <a href="#ord">
      Ordforklaringar
     </a>
     <a href="#bakgrunn">
      Bakgrunn
-    </a>
-    <a href="#film">
-     Film og lyd
     </a>
     <a href="#balladearkivet">
      Balladearkivet
@@ -100,6 +121,36 @@
    <p class="citation" id="source-status" role="status">
     NF:S · 28 vers · s. 157–160
    </p>
+   <section class="content-section" id="dansen">
+    <h2>
+     Instruksjon
+    </h2>
+    <div data-source="nfs">
+     <p class="prototype">
+      Stordans
+     </p>
+     <blockquote class="quote">
+      «Dansemåten har alltid vore stordans.»
+     </blockquote>
+     <p class="citation">
+      Norske folkedansar: Songdansar (1985), s. 160
+     </p>
+     <p>
+      Dette er danseopplysninga ved sjølve visa. Ho gir inga eiga steg-for-steg-rettleiing her.
+     </p>
+    </div>
+    <div data-source="nd" hidden="">
+     <p>
+      Ingen særskild danseinstruksjon funnen ved Roland-oppføringa på s. 127–130.
+     </p>
+     <p>
+      Songdansar (1985) opplyser at dansemåten har vore stordans.
+      <button data-select-source="nfs" type="button">
+       Sjå NF:S-versjonen
+      </button>
+     </p>
+    </div>
+   </section>
    <div class="reading-grid" id="tekst">
     <section>
      <h2>
@@ -790,6 +841,11 @@
        Denne melodivarianten har ikkje avspelar i prototypen.
       </p>
      </div>
+     <div class="media-links practice-recordings">
+      <a class="button" href="https://soundcloud.com/tlauen/sets/roland-og-magnus-kongjen">
+       Lytt på SoundCloud
+      </a>
+     </div>
     </aside>
    </div>
    <section class="content-section" data-source="nfs" id="melodi">
@@ -803,36 +859,6 @@
       Spel heile songen med skandering
      </a>
     </p>
-   </section>
-   <section class="content-section" id="dansen">
-    <h2>
-     Slik dansar du
-    </h2>
-    <div data-source="nfs">
-     <p class="prototype">
-      Stordans
-     </p>
-     <blockquote class="quote">
-      «Dansemåten har alltid vore stordans.»
-     </blockquote>
-     <p class="citation">
-      Norske folkedansar: Songdansar (1985), s. 160
-     </p>
-     <p>
-      Dette er danseopplysninga ved sjølve visa. Ho gir inga eiga steg-for-steg-rettleiing her.
-     </p>
-    </div>
-    <div data-source="nd" hidden="">
-     <p>
-      Ingen særskild danseinstruksjon funnen ved Roland-oppføringa på s. 127–130.
-     </p>
-     <p>
-      Songdansar (1985) opplyser at dansemåten har vore stordans.
-      <button data-select-source="nfs" type="button">
-       Sjå NF:S-versjonen
-      </button>
-     </p>
-    </div>
    </section>
    <section class="content-section" id="ord">
     <h2>
@@ -1314,33 +1340,50 @@
      </p>
     </div>
    </section>
-   <section class="content-section archive-connection" id="balladearkivet" data-ballad-tsb="E029">
-    <p class="prototype">TSB E029 · 50 oppskrifter</p>
-    <h2>Visa i Balladearkivet</h2>
-    <p class="archive-intro">Roland og Magnus kongjen finst i mange oppskrifter frå den munnlege tradisjonen. Utforsk ulike tekstar, omkvede og kjeldeopplysningar til same balladen.</p>
-    <a class="button primary" href="/ballade/roland_og_magnus_kongjen/">Sjå alle 50 oppskriftene i Balladearkivet →</a>
-    <h3>Nokre vegar inn i tradisjonen</h3>
-    <ul class="archive-examples">
-     <li><a href="/ballade/roland_og_magnus_kongjen/oppskrift1/">Etter Laurantz Groven · Seljord</a><span>Olea Crøger · 1840-åra</span></li>
-     <li><a href="/ballade/roland_og_magnus_kongjen/oppskrift8/">Etter Steinar Gibøen · Rauland</a><span>Sophus Bugge · 1867</span></li>
-     <li><a href="/ballade/roland_og_magnus_kongjen/oppskrift22/">Etter Hæge Bjønnemyr · Mo</a><span>Moltke Moe · 1891</span></li>
-    </ul>
-    <p class="citation">Oppskrifta etter Laurantz Groven er særleg interessant saman med bakgrunnsstoffet om Landstad og Groven sitt visehefte. Kvar oppskrift har sin eigen tekst og sine eigne kjeldeopplysningar.</p>
-   </section>
-   <section class="content-section" id="film">
+   <section class="content-section archive-connection" data-ballad-tsb="E029" id="balladearkivet">
+    <p class="prototype">
+     TSB E029 · 50 oppskrifter
+    </p>
     <h2>
-     Film og innspelingar
+     Visa i Balladearkivet
     </h2>
-    <div class="media-links">
-     <a class="button" href="https://youtu.be/P_bMhW-GQAs">
-      Sjå på YouTube
-     </a>
-     <a class="button" href="https://soundcloud.com/tlauen/sets/roland-og-magnus-kongjen">
-      Lytt på SoundCloud
-     </a>
-    </div>
-    <p class="citation" style="margin-top:16px">
-     Lenkene er henta frå dagens danseregister og gjeld dansen, på tvers av kjeldevalet.
+    <p class="archive-intro">
+     Roland og Magnus kongjen finst i mange oppskrifter frå den munnlege tradisjonen. Utforsk ulike tekstar, omkvede og kjeldeopplysningar til same balladen.
+    </p>
+    <a class="button primary" href="/ballade/roland_og_magnus_kongjen/">
+     Sjå alle 50 oppskriftene i Balladearkivet →
+    </a>
+    <h3>
+     Nokre vegar inn i tradisjonen
+    </h3>
+    <ul class="archive-examples">
+     <li>
+      <a href="/ballade/roland_og_magnus_kongjen/oppskrift1/">
+       Etter Laurantz Groven · Seljord
+      </a>
+      <span>
+       Olea Crøger · 1840-åra
+      </span>
+     </li>
+     <li>
+      <a href="/ballade/roland_og_magnus_kongjen/oppskrift8/">
+       Etter Steinar Gibøen · Rauland
+      </a>
+      <span>
+       Sophus Bugge · 1867
+      </span>
+     </li>
+     <li>
+      <a href="/ballade/roland_og_magnus_kongjen/oppskrift22/">
+       Etter Hæge Bjønnemyr · Mo
+      </a>
+      <span>
+       Moltke Moe · 1891
+      </span>
+     </li>
+    </ul>
+    <p class="citation">
+     Oppskrifta etter Laurantz Groven er særleg interessant saman med bakgrunnsstoffet om Landstad og Groven sitt visehefte. Kvar oppskrift har sin eigen tekst og sine eigne kjeldeopplysningar.
     </p>
    </section>
    <section class="content-section" id="kjelder">
@@ -1435,6 +1478,8 @@
   <script defer="" src="/folkedanspedia/source-picker.js">
   </script>
   <script defer="" src="/folkedanspedia/media-links.js">
+  </script>
+  <script src="/folkedanspedia/video-player.mjs?v=20261206" type="module">
   </script>
  </body>
 </html>
