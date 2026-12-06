@@ -142,7 +142,7 @@ class Melodies(unittest.TestCase):
             tracks = [t for t in source['tracks'] if t['table_page']==group['table_page']]
             self.assertTrue(tracks, group['title'])
             if group['id'] in ['horpa', 'ormen-lange', 'krakevisa', 'per-spelmann']:
-                self.assertEqual(len(tracks), 2, group['title'])
+                self.assertEqual(len(tracks), 3 if group['id']=='ormen-lange' else 2, group['title'])
             for track in tracks:
                 data = builder.timeline(track)
                 self.assertTrue(data['events'],track['id'])

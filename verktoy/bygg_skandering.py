@@ -287,6 +287,8 @@ def public_document(source):
     title, slug = escape(source['title']), source['id']
     explanation = escape(source.get('melody_explanation', ''))
     details = f'<p>{explanation}</p>' if explanation else ''
+    if details and source.get('collapse_melody_explanation'):
+        details = f'<details class="scan-source"><summary>Om meloditilpassinga</summary>{details}</details>'
     content = f'''<p><a href="/melodi/{slug}/">Melodien til første vers</a> · <a href="/melodi/">Alle melodiane</a></p>
     <h1>{title}</h1>
     <p class="scan-intro">Spel heile songen og følg teksten. Stavinga som blir sungen, blir markert.</p>
@@ -309,7 +311,7 @@ def public_document(source):
   <script>window.danseMelodiar={root:new URL('/',location.href),groups:[]};</script>
   <script src="/skript/notar.js?v=20261206-1" defer></script>
   <script src="/skript/notespelar.js?v=20261206-1" defer></script>
-  <script src="/skript/skandering.js?v=20261206-1" defer></script>''' + html[stop:]
+  <script src="/skript/skandering.js?v=20261206-2" defer></script>''' + html[stop:]
     return '\n'.join(line.rstrip() for line in html.replace('<body>', '<body class="scan-song-page">').split('\n'))
 
 

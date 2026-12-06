@@ -36,7 +36,8 @@
       "table_page": 104,
       "aliases": [
         "Liti Kjersti"
-      ]
+      ],
+      "scansion": true
     },
     {
       "id": "tre-sma-moyar",
@@ -44,7 +45,8 @@
       "table_page": 116,
       "aliases": [
         "Tre små møyar"
-      ]
+      ],
+      "scansion": true
     },
     {
       "id": "herre-per-i-rikje",
@@ -52,7 +54,8 @@
       "table_page": 131,
       "aliases": [
         "Herre Per i Rikje"
-      ]
+      ],
+      "scansion": true
     },
     {
       "id": "inga-litimor",
@@ -60,7 +63,8 @@
       "table_page": 150,
       "aliases": [
         "Inga Litimor"
-      ]
+      ],
+      "scansion": true
     },
     {
       "id": "dvergemoy",
@@ -68,7 +72,8 @@
       "table_page": 168,
       "aliases": [
         "Dvergemøy"
-      ]
+      ],
+      "scansion": true
     },
     {
       "id": "nordlandsvisa",
@@ -85,7 +90,8 @@
       "table_page": 196,
       "aliases": [
         "Kråkevisa"
-      ]
+      ],
+      "scansion": true
     },
     {
       "id": "per-spelmann",
@@ -101,7 +107,8 @@
       "table_page": 206,
       "aliases": [
         "Låvgrisen"
-      ]
+      ],
+      "scansion": true
     },
     {
       "id": "katta-rodd",
@@ -125,7 +132,8 @@
       "table_page": 282,
       "aliases": [
         "Ormen Lange"
-      ]
+      ],
+      "scansion": true
     },
     {
       "id": "gamle-grendi",
@@ -173,7 +181,8 @@
       "table_page": 72,
       "aliases": [
         "Jomfruva Ingebjør"
-      ]
+      ],
+      "scansion": true
     },
     {
       "id": "heimo-og-nykkjen",
@@ -181,7 +190,8 @@
       "table_page": 88,
       "aliases": [
         "Heimo og nykkjen"
-      ]
+      ],
+      "scansion": true
     },
     {
       "id": "gudmund-og-signeliti",
@@ -189,7 +199,8 @@
       "table_page": 92,
       "aliases": [
         "Gudmund og Signeliti"
-      ]
+      ],
+      "scansion": true
     },
     {
       "id": "olav-liljekrans",
@@ -197,7 +208,8 @@
       "table_page": 96,
       "aliases": [
         "Olav Liljekrans"
-      ]
+      ],
+      "scansion": true
     },
     {
       "id": "margjit-hjukse",
@@ -205,7 +217,8 @@
       "table_page": 100,
       "aliases": [
         "Margjit Hjukse"
-      ]
+      ],
+      "scansion": true
     },
     {
       "id": "liten-lavrans",
@@ -331,7 +344,7 @@
       "aliases": [
         "Fanteguten"
       ],
-      "scansion": false
+      "scansion": true
     },
     {
       "id": "mannen-og-konen",
@@ -340,7 +353,7 @@
       "aliases": [
         "Mannen og konen"
       ],
-      "scansion": false
+      "scansion": true
     },
     {
       "id": "franarormen-og-islandsgalten",
@@ -358,7 +371,7 @@
       "aliases": [
         "Åsmund Frægdegjeva"
       ],
-      "scansion": false
+      "scansion": true
     },
     {
       "id": "aksel-tarn-visa",
@@ -367,7 +380,7 @@
       "aliases": [
         "Aksel Tårn-visa"
       ],
-      "scansion": false
+      "scansion": true
     },
     {
       "id": "tostein-med-staven",
@@ -628,7 +641,7 @@
       "aliases": [
         "Zinklars vise"
       ],
-      "scansion": false
+      "scansion": true
     },
     {
       "id": "sveinung-og-astrid",
@@ -4176,7 +4189,33 @@
       "generation": {
         "date": "2026-12-01",
         "agent": "Codex (gpt-6.1-sol)"
-      }
+      },
+      "scansion_duplets": [
+        [
+          15,
+          0
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          15,
+          3
+        ],
+        [
+          16,
+          0
+        ],
+        [
+          16,
+          1
+        ]
+      ]
     },
     {
       "id": "nordlandsvise",
@@ -10160,6 +10199,377 @@
       "generation": {
         "date": "2026-12-01",
         "agent": "Codex (gpt-6.1-sol)"
+      }
+    },
+    {
+      "id": "ormen-lange-iii",
+      "title": "Ormen Lange",
+      "variant": "Tone III",
+      "source_pages": [
+        283
+      ],
+      "source_code": "NF:S",
+      "table_page": 282,
+      "aliases": [
+        "Ormen Lange"
+      ],
+      "meter": [
+        6,
+        8
+      ],
+      "beat_unit": 1.5,
+      "tempo": 80,
+      "repeats": "Ingen repetisjonsteikn.",
+      "uncertainties": [],
+      "key_fifths": -1,
+      "measures": [
+        [
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "A4",
+            1
+          ],
+          [
+            "G4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "A4",
+            1
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "F4",
+            1
+          ],
+          [
+            "F4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "F4",
+            0.5
+          ],
+          [
+            "F4",
+            0.5
+          ],
+          [
+            "F4",
+            0.5
+          ],
+          [
+            "F4",
+            1
+          ],
+          [
+            "G4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "A4",
+            1.5
+          ],
+          [
+            "A4",
+            1
+          ],
+          [
+            "A4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "A4",
+            1
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "A4",
+            1
+          ],
+          [
+            "G4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "A4",
+            1
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "C5",
+            1
+          ],
+          [
+            "C5",
+            0.5
+          ]
+        ],
+        [
+          [
+            "Bb4",
+            1
+          ],
+          [
+            "A4",
+            0.5
+          ],
+          [
+            "A4",
+            1.5
+          ]
+        ],
+        [
+          [
+            "F4",
+            1
+          ],
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "F4",
+            1.5
+          ]
+        ],
+        [
+          [
+            "F4",
+            1
+          ],
+          [
+            "F4",
+            0.5
+          ],
+          [
+            "G4",
+            1
+          ],
+          [
+            "F4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "F4",
+            1.5
+          ],
+          [
+            "G4",
+            1
+          ],
+          [
+            "G4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "G4",
+            1.5
+          ],
+          [
+            "G4",
+            1
+          ],
+          [
+            "G4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "A4",
+            1
+          ],
+          [
+            "G4",
+            0.5
+          ],
+          [
+            "F4",
+            1
+          ],
+          [
+            "E4",
+            0.5
+          ]
+        ],
+        [
+          [
+            "D4",
+            1
+          ],
+          [
+            "C4",
+            0.5
+          ],
+          [
+            "C4",
+            1.5
+          ]
+        ],
+        [
+          [
+            "D4",
+            1
+          ],
+          [
+            "E4",
+            0.5
+          ],
+          [
+            "F4",
+            1.5
+          ]
+        ],
+        [
+          [
+            "F4",
+            1.5
+          ]
+        ]
+      ],
+      "lyrics": [
+        [
+          "Vil-",
+          "ja",
+          "de",
+          "høy-",
+          "ra"
+        ],
+        [
+          "kve-",
+          "det",
+          "mitt,",
+          "og"
+        ],
+        [
+          "vil-",
+          "ja",
+          "de",
+          "ord-",
+          "i"
+        ],
+        [
+          "tru,",
+          "om",
+          "han"
+        ],
+        [
+          "O-",
+          "lav",
+          "Trygg-",
+          "va-"
+        ],
+        [
+          "son",
+          "skal",
+          "son-",
+          "gen"
+        ],
+        [
+          "her",
+          "seg",
+          "snu."
+        ],
+        [
+          "Dan-",
+          "sen",
+          "gly-"
+        ],
+        [
+          "mer",
+          "i",
+          "hal-",
+          "li"
+        ],
+        [
+          "dans",
+          "då",
+          "i"
+        ],
+        [
+          "ring!",
+          "Gla-",
+          "de"
+        ],
+        [
+          "ri-",
+          "da",
+          "No-",
+          "regs"
+        ],
+        [
+          "menn",
+          "til",
+          "hil-"
+        ],
+        [
+          "dar-",
+          null,
+          "ting."
+        ],
+        [
+          null
+        ]
+      ],
+      "ties": [
+        {
+          "from": [
+            13,
+            2
+          ],
+          "to": [
+            14,
+            0
+          ]
+        }
+      ],
+      "score_images": [
+        "melodi/notar/ormen-lange-iii.jpg"
+      ],
+      "book_system_starts": [
+        4,
+        9
+      ],
+      "notes": "Tone III frå trykt side 283, sida etter Tone I og II. Valfri punktert firedelsopptakt A4 i parentes er utelaten. Bogen D4–E4 på «dar» er ein fraseringsboge; F4 på «ting» er bunden over siste taktstrek. Omkvedet har «dans då i ring» utan «så», «a» og «me» frå Tone I og II.",
+      "review": "visual-source-transcription",
+      "generation": {
+        "date": "2026-12-06",
+        "agent": "Codex"
       }
     },
     {

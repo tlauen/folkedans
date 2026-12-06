@@ -174,6 +174,7 @@ window.DANSEMELODIAR = [
     "aliases": [
       "Liti Kjersti"
     ],
+    "scansion": true,
     "source_code": "NF:S",
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
@@ -208,6 +209,7 @@ window.DANSEMELODIAR = [
         "instrument": "piano"
       }
     ],
+    "karaoke_url": "melodi/liti-kjersti/heile-songen/",
     "row_ids": [
       "3532a282-122c-5076-9da4-f0fbcdeedcf4"
     ]
@@ -219,6 +221,7 @@ window.DANSEMELODIAR = [
     "aliases": [
       "Tre små møyar"
     ],
+    "scansion": true,
     "source_code": "NF:S",
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
@@ -252,6 +255,7 @@ window.DANSEMELODIAR = [
         "instrument": "piano"
       }
     ],
+    "karaoke_url": "melodi/tre-sma-moyar/heile-songen/",
     "row_ids": [
       "76582b1c-bab7-5c50-aadf-6e4c76d6d68d"
     ]
@@ -263,6 +267,7 @@ window.DANSEMELODIAR = [
     "aliases": [
       "Herre Per i Rikje"
     ],
+    "scansion": true,
     "source_code": "NF:S",
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
@@ -297,6 +302,7 @@ window.DANSEMELODIAR = [
         "instrument": "piano"
       }
     ],
+    "karaoke_url": "melodi/herre-per-i-rikje/heile-songen/",
     "row_ids": [
       "68278db0-4399-5af8-943b-fe08a0b4ee40"
     ]
@@ -308,6 +314,7 @@ window.DANSEMELODIAR = [
     "aliases": [
       "Inga Litimor"
     ],
+    "scansion": true,
     "source_code": "NF:S",
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
@@ -337,6 +344,7 @@ window.DANSEMELODIAR = [
         "instrument": "piano"
       }
     ],
+    "karaoke_url": "melodi/inga-litimor/heile-songen/",
     "row_ids": [
       "d7876839-bda0-59d4-9cbb-5634ed6bfafd"
     ]
@@ -348,6 +356,7 @@ window.DANSEMELODIAR = [
     "aliases": [
       "Dvergemøy"
     ],
+    "scansion": true,
     "source_code": "NF:S",
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
@@ -386,6 +395,7 @@ window.DANSEMELODIAR = [
         "instrument": "piano"
       }
     ],
+    "karaoke_url": "melodi/dvergemoy/heile-songen/",
     "row_ids": [
       "3ac0436d-af28-5505-936f-1f29b61c574f"
     ]
@@ -444,6 +454,7 @@ window.DANSEMELODIAR = [
     "aliases": [
       "Kråkevisa"
     ],
+    "scansion": true,
     "source_code": "NF:S",
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
@@ -509,6 +520,7 @@ window.DANSEMELODIAR = [
         "instrument": "piano"
       }
     ],
+    "karaoke_url": "melodi/krakevisa/heile-songen/",
     "row_ids": [
       "20122ba6-5141-52d6-b8b8-0c1c1b94b095"
     ]
@@ -599,6 +611,7 @@ window.DANSEMELODIAR = [
     "aliases": [
       "Låvgrisen"
     ],
+    "scansion": true,
     "source_code": "NF:S",
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
@@ -632,6 +645,7 @@ window.DANSEMELODIAR = [
         "instrument": "piano"
       }
     ],
+    "karaoke_url": "melodi/lavgrisen/heile-songen/",
     "row_ids": [
       "ae713e1c-3939-5058-bda2-218bb9e9f35b"
     ]
@@ -734,6 +748,7 @@ window.DANSEMELODIAR = [
     "aliases": [
       "Ormen Lange"
     ],
+    "scansion": true,
     "source_code": "NF:S",
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
@@ -797,8 +812,38 @@ window.DANSEMELODIAR = [
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=282",
         "comment": "",
         "instrument": "piano"
+      },
+      {
+        "generation": {
+          "date": "2026-12-06",
+          "agent": "Codex"
+        },
+        "id": "ormen-lange-iii",
+        "tempo": 80,
+        "beat_unit": 1.5,
+        "revision": "base-c29918c8ab063d943ad6ae3438a58875e4302259ab3b15a05076c4fb56020c71",
+        "content_hash": "c29918c8ab063d943ad6ae3438a58875e4302259ab3b15a05076c4fb56020c71",
+        "variant": "Tone III",
+        "file": "melodi/data/ormen-lange-iii.json",
+        "optional_pickup_duration": 0,
+        "book_system_starts": [
+          4,
+          9
+        ],
+        "score_images": [
+          "melodi/notar/ormen-lange-iii.jpg"
+        ],
+        "musicxml": "melodi/data/ormen-lange-iii.musicxml",
+        "book_notation": false,
+        "optional_inner_notes": [],
+        "source_pages": [
+          283
+        ],
+        "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=283",
+        "comment": ""
       }
     ],
+    "karaoke_url": "melodi/ormen-lange/heile-songen/",
     "row_ids": [
       "e3e10ecd-9ed6-5ef8-8be5-0254c64c56e1"
     ]
@@ -1041,6 +1086,7 @@ window.DANSEMELODIAR = [
     "aliases": [
       "Jomfruva Ingebjør"
     ],
+    "scansion": true,
     "source_code": "NF:S",
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
@@ -1075,6 +1121,7 @@ window.DANSEMELODIAR = [
         "instrument": "piano"
       }
     ],
+    "karaoke_url": "melodi/jomfruva-ingebjor/heile-songen/",
     "row_ids": [
       "82c15ec2-946c-533a-85cd-d54729419cd8"
     ]
@@ -1086,6 +1133,7 @@ window.DANSEMELODIAR = [
     "aliases": [
       "Heimo og nykkjen"
     ],
+    "scansion": true,
     "source_code": "NF:S",
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
@@ -1119,6 +1167,7 @@ window.DANSEMELODIAR = [
         "instrument": "piano"
       }
     ],
+    "karaoke_url": "melodi/heimo-og-nykkjen/heile-songen/",
     "row_ids": [
       "bf9220d0-7b62-5e27-9f93-daaf3c69452c"
     ]
@@ -1130,6 +1179,7 @@ window.DANSEMELODIAR = [
     "aliases": [
       "Gudmund og Signeliti"
     ],
+    "scansion": true,
     "source_code": "NF:S",
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
@@ -1164,6 +1214,7 @@ window.DANSEMELODIAR = [
         "instrument": "piano"
       }
     ],
+    "karaoke_url": "melodi/gudmund-og-signeliti/heile-songen/",
     "row_ids": [
       "91d3d857-b67a-5cb0-ab97-b52eab569ce3"
     ]
@@ -1175,6 +1226,7 @@ window.DANSEMELODIAR = [
     "aliases": [
       "Olav Liljekrans"
     ],
+    "scansion": true,
     "source_code": "NF:S",
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
@@ -1208,6 +1260,7 @@ window.DANSEMELODIAR = [
         "instrument": "piano"
       }
     ],
+    "karaoke_url": "melodi/olav-liljekrans/heile-songen/",
     "row_ids": [
       "c6f9daa5-8f32-5ac3-9d8a-25fb5241dae0"
     ]
@@ -1219,6 +1272,7 @@ window.DANSEMELODIAR = [
     "aliases": [
       "Margjit Hjukse"
     ],
+    "scansion": true,
     "source_code": "NF:S",
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
@@ -1253,6 +1307,7 @@ window.DANSEMELODIAR = [
         "instrument": "piano"
       }
     ],
+    "karaoke_url": "melodi/margjit-hjukse/heile-songen/",
     "row_ids": [
       "c2004f85-7bec-53da-893b-3a4ed20816a2"
     ]
@@ -1907,7 +1962,7 @@ window.DANSEMELODIAR = [
     "aliases": [
       "Fanteguten"
     ],
-    "scansion": false,
+    "scansion": true,
     "source_code": "NF:S",
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
@@ -1939,6 +1994,7 @@ window.DANSEMELODIAR = [
         "instrument": "piano"
       }
     ],
+    "karaoke_url": "melodi/fanteguten/heile-songen/",
     "row_ids": [
       "e7e72ce4-cf85-5d86-a66b-0f0fa85bdfe8"
     ]
@@ -1950,7 +2006,7 @@ window.DANSEMELODIAR = [
     "aliases": [
       "Mannen og konen"
     ],
-    "scansion": false,
+    "scansion": true,
     "source_code": "NF:S",
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
@@ -1995,6 +2051,7 @@ window.DANSEMELODIAR = [
         "instrument": "piano"
       }
     ],
+    "karaoke_url": "melodi/mannen-og-konen/heile-songen/",
     "row_ids": [
       "3584b36d-7987-540c-b10a-574b77c8957a"
     ]
@@ -2059,7 +2116,7 @@ window.DANSEMELODIAR = [
     "aliases": [
       "Åsmund Frægdegjeva"
     ],
-    "scansion": false,
+    "scansion": true,
     "source_code": "NF:S",
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
@@ -2096,6 +2153,7 @@ window.DANSEMELODIAR = [
         "instrument": "piano"
       }
     ],
+    "karaoke_url": "melodi/asmund-fraegdegjeva/heile-songen/",
     "row_ids": [
       "e6663b3c-fcc8-5251-be20-a9dcde0561b5"
     ]
@@ -2107,7 +2165,7 @@ window.DANSEMELODIAR = [
     "aliases": [
       "Aksel Tårn-visa"
     ],
-    "scansion": false,
+    "scansion": true,
     "source_code": "NF:S",
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
@@ -2139,6 +2197,7 @@ window.DANSEMELODIAR = [
         "instrument": "piano"
       }
     ],
+    "karaoke_url": "melodi/aksel-tarn-visa/heile-songen/",
     "row_ids": [
       "9bd4fe2e-2356-5102-9f12-2000c0e9c11a"
     ]
@@ -3360,7 +3419,7 @@ window.DANSEMELODIAR = [
     "aliases": [
       "Zinklars vise"
     ],
-    "scansion": false,
+    "scansion": true,
     "source_code": "NF:S",
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
@@ -3392,6 +3451,7 @@ window.DANSEMELODIAR = [
         "instrument": "piano"
       }
     ],
+    "karaoke_url": "melodi/zinklars-vise/heile-songen/",
     "row_ids": [
       "7f03cf74-cee6-586f-9b42-763bbf6a2d0f"
     ]

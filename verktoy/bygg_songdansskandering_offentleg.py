@@ -12,7 +12,9 @@ ROOT=Path(__file__).resolve().parents[1]
 def build(root=ROOT):
     spec=importlib.util.spec_from_file_location('songdansskandering',root/'notar/skandering-songdansar.py')
     source=importlib.util.module_from_spec(spec);spec.loader.exec_module(source)
-    bases={t['id']:t for t in json.loads((root/'notar/songdansar.json').read_text())['tracks']}
+    catalog=json.loads((root/'notar/songdansar.json').read_text())
+    song_ids={song['table_page']:song['id'] for song in catalog['songs']}
+    bases={t['id']:{**t,'group_id':song_ids[t['table_page']]} for t in catalog['tracks']}
     registry_path=root/'redaksjon/data/skandering.json'
     registry=json.loads(registry_path.read_text())
     for item in source.songs:
@@ -33,7 +35,7 @@ def build(root=ROOT):
             if verse.get('pitch_review'):notes.append(f'Vers {verse["number"]}: '+verse['pitch_review'])
             notes.extend(f'Vers {verse["number"]}: '+e['reason'] for e in verse.get('extensions',[]))
         explanation=' '.join(notes)
-        html=public_document(dict(id=base['group_id'],title=base['title'],melody_explanation=explanation))
+        html=public_document(dict(id=base['group_id'],title=base['title'],melody_explanation=explanation,collapse_melody_explanation=len(explanation)>900))
         variants=[v for v in source.songs if bases[v['track_id']]['group_id']==base['group_id']]
         if len(variants)>1:
             links=[]
@@ -41,9 +43,9 @@ def build(root=ROOT):
                 vbase=bases[variant['track_id']]
                 href=f'/melodi/{base["group_id"]}/heile-songen/'+(variant['route']+'/' if variant.get('route') else '')
                 links.append(f'<a href="{href}">{escape(vbase.get("variant",""))}</a>')
-            html=html.replace('<div id="scan-player"','<p>Dansemåte: '+' · '.join(links)+'</p><div id="scan-player"')
+            html=html.replace('<div id="scan-player"','<p>Melodi / dansemåte: '+' · '.join(links)+'</p><div id="scan-player"')
         if item.get('route'):html=html.replace('../../../','../../../../')
         (target/'index.html').write_text(html)
     registry_path.write_text(json.dumps(registry,ensure_ascii=False,indent=2)+'\n')
-    print('Bygde 15 skanderingsspelarar for 13 nye songar.')
+    print(f'Bygde {len(source.songs)} skanderingsspelarar for {len({bases[s["track_id"]]["group_id"] for s in source.songs})} songar.')
 if __name__=='__main__':build()

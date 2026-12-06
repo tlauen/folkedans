@@ -19,7 +19,7 @@ test('Notar blir knytte til rett bok, side og namneform',()=>{
   assert.equal(register.forRow({...row,sidetal:'121'}),undefined);
   assert.equal(register.forRow({...row,namn:'Ein annan song'}),undefined);
   assert.equal(register.forRow({namn:'Nordlandsvisa',kjelde:'NF:S',sidetal:'183'}).id,'nordlandsvisa');
-  assert.equal(register.forRow({namn:'Ormen lange',kjelde:'NF:S',sidetal:'282'}).tracks.length,2);
+  assert.equal(register.forRow({namn:'Ormen lange',kjelde:'NF:S',sidetal:'282'}).tracks.length,3);
   assert.equal(register.url(register.forRow(row)),'https://example.org/prosjekt/melodi/falkvord-lommannsson/');
   dom.window.close();
 });

@@ -2171,5 +2171,19 @@
       2450,
       2290
     ]
+  },
+  {
+    "file": "melodi/notar/ormen-lange-iii.jpg",
+    "source": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2007080604038_0283/full/1400,/0/native.jpg",
+    "size": [
+      1280,
+      1892
+    ],
+    "crop": [
+      44,
+      179,
+      1222,
+      734
+    ]
   }
 ]

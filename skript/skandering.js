@@ -40,7 +40,7 @@
       if (tuplets.some(Boolean)) {
         row.classList.add('scan-tuplet');
         const count = document.createElement('span');
-        count.className = 'scan-tuplet-count'; count.textContent = '3'; row.append(count);
+        count.className = 'scan-tuplet-count'; count.textContent = String(tuplets.find(Boolean) === 2 ? 2 : 3); row.append(count);
       }
       row.setAttribute('aria-hidden', 'true');
       for (const code of signs) {
@@ -154,12 +154,32 @@
         events: events.map(event => ({...event, midi: silentPickup && event.optional_pickup ? null : event.midi}))};
     }
     function scoreBeat(verse, beat) {
-      let mapped = beat;
-      for (const extension of verse.score_extensions || []) {
-        if (beat >= extension.end + extension.extra) mapped -= extension.extra;
-        else if (beat >= extension.end) mapped = extension.end - 1e-4;
+      let shift = 0;
+      const changes = [...(verse.score_extensions || [])].sort((a, b) => a.start - b.start);
+      for (const change of changes) {
+        const start = change.start + shift;
+        const end = change.end + shift + change.extra;
+        if (beat < start) return beat - shift;
+        if (beat < end) {
+          const fraction = (beat - start) / (end - start);
+          return change.start + fraction * (change.end - change.start);
+        }
+        shift += change.extra;
       }
-      return mapped;
+      return beat - shift;
+    }
+    function playbackBeat(verse, beat) {
+      let shift = 0;
+      const changes = [...(verse.score_extensions || [])].sort((a, b) => a.start - b.start);
+      for (const change of changes) {
+        if (beat < change.start) break;
+        if (beat < change.end) {
+          const fraction = (beat - change.start) / (change.end - change.start);
+          return change.start + shift + fraction * (change.end - change.start + change.extra);
+        }
+        shift += change.extra;
+      }
+      return beat + shift;
     }
     function verseAt(beat) {
       let index = 0;
@@ -235,11 +255,7 @@
       playbackPosition: beat => {
         const current = verseAt(player.currentPosition());
         const verse = !current.track_id || current.track_id === data.tracks[0].id ? current : verses[0];
-        let mapped = beat;
-        for (const extension of verse.score_extensions || []) {
-          if (beat >= extension.end) mapped += extension.extra;
-        }
-        return verse.start + mapped;
+        return verse.start + playbackBeat(verse, beat);
       },
       scorePosition: beat => {
         const verse = verseAt(beat);

@@ -1,8 +1,8 @@
 # Skandering og samanhengande avspeling
 
 Visinga ligg på `/melodi/<song-id>/heile-songen/`, òg lokalt på port 8765.
-Ho er slått på for Falkvord Lommannsson (9 vers), Villemann og Magnill (30)
-og Horpa (33). Han brukar den same notespelaren, notemarkøren
+Ho er slått på for 34 songar med til saman 39 melodivariantar.
+Ho brukar den same notespelaren, notemarkøren
 og pianolyden som nettsida. Notane til første vers står øvst, og alle
 versa med skandering står etter kvarandre. «Spel heile songen» spelar alle
 versa med omkvede og markerer gjeldande staving. MusicXML-nedlastinga gjeld
@@ -114,3 +114,27 @@ melodien i songen ved kvar opning, med same adresse og tidsgrense som den
 vanlege spelaren. Desse innstillingane styrer den felles avspelingsklokka
 også etter opptaktsendring. Dersom API-en er utilgjengeleg eller gir ugyldige
 innstillingar, brukar spelaren dei kontrollerte verdiane i avskrifta.
+
+## Songdansboka: fleire songar og melodivariantar
+
+`skandering-songdansar.py` lastar dei opphavlege avskriftene og dei nye datafilene
+`skandering-nye-songdansar.json` og `skandering-meloditilpassingar.json`.
+Felles versetekst kan delast mellom variantar, medan kvar variant får eiga
+tidfesting og meloditilpassing. Det er 36 spelarar her, i tillegg til dei tre
+opphavlege spesialspelarane.
+
+Koden `wq` held éin tone i fem slag. `du` gir duolhalvnotar (1,5 slag i
+den aktuelle 9/4-notasjonen), med to strekar og talet 2. Førslag kan delast
+med hovudtonen innanfor éi staving. `extensions` kan lengje, forkorte eller
+fjerne ein bestemt referansenote uttrykkeleg; kompilatoren avviser negativ
+notelengd. Notemarkør og noteklikk brukar den samla tidsforskyvinga.
+
+Dvergemøy og Ormen lange har uttrykkelege toneval for dei andre versa.
+Desse er musikalske tolkingar med bevarte tonekonturar og frasefeste frå
+førsteversmelodien; boka skriv berre skanderingsrytmen for desse versa.
+Dei er ikkje menneskeleg gjennomlytta eller godkjende som framføringsfasit.
+
+Køyr `python3 -m unittest testar.test_songdansar testar.test_skandering
+testar.test_skandering_lange_tonar` og `node --test
+testar/skandering-tidskart.test.cjs`. Nettlesarkontrollen er
+`npm run test:songdansar`.

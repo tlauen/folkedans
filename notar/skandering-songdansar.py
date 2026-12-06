@@ -920,3 +920,18 @@ blocked_songs=[]
 # Trykte halvnotar i v18 (kven-) og v21 (je) lengjer den tilsvarande firedelen.
 for number,at,word in [(18,12.5,"kven-"),(21,13.5,"je")]:
     next(v for v in s["verses"] if v["number"]==number)["extensions"]=[dict(at=at,extra=1,reason=f"Trykt halvnote på {word}, side {129 if number==18 else 130}.")]
+
+# Dei siste songane er lagra som redigerbare data. Tonevariantar kan dele
+# versetekst, men får kvar si avspelingsklokke og meloditilpassing.
+from copy import deepcopy
+import json
+from pathlib import Path
+_data_root=Path(__file__).parent
+for _song in json.loads((_data_root/'skandering-nye-songdansar.json').read_text()):
+    if _parent:=_song.pop('verses_from',None):
+        _song['verses']=deepcopy(next(s for s in songs if s['id']==_parent)['verses'])
+    songs.append(_song)
+for _id,_verses in json.loads((_data_root/'skandering-meloditilpassingar.json').read_text()).items():
+    _song=next(s for s in songs if s['id']==_id)
+    for _verse in _verses:
+        next(v for v in _song['verses'] if v['number']==_verse['number']).update(_verse)
