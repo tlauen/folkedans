@@ -124,6 +124,7 @@
             span.setAttribute('title', `Spel frå «${token.text.replace(/-$/, '')}» i vers ${verse.number}`);
             span.addEventListener('click', () => {
               player.seekTo(token.start);
+              player.element.focus({preventScroll: true});
               if (!player.playing) player.play();
             });
           }

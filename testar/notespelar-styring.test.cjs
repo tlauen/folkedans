@@ -56,7 +56,8 @@ test('Skanderingsord startar på rett staving i rett vers', async () => {
     w.danseMelodiPlayer={mount(host,group,preferred,opts){
       options=opts;
       host.innerHTML='<div class="note-controls"></div><span data-note="source"></span><div class="note-score"></div><details class="note-original"><summary></summary></details><a data-note="musicxml"><span></span></a>';
-      return {seekTo:beat=>{selected=beat;},play:()=>{plays++;},playing:false};
+      host.tabIndex=0;
+      return {element:host,seekTo:beat=>{selected=beat;},play:()=>{plays++;},playing:false};
     }};
     w.eval(fs.readFileSync(path.join(root,'skript/skandering.js'),'utf8'));
     await new Promise(resolve=>setImmediate(resolve));
@@ -69,6 +70,7 @@ test('Skanderingsord startar på rett staving i rett vers', async () => {
     button.click();
     assert.equal(selected,token.start);
     assert.equal(plays,1);
+    assert.equal(w.document.activeElement,w.document.querySelector('#scan-player'));
     assert.match(button.getAttribute('title'),/vers 2/);
   } finally {dom.window.close();}
 });
