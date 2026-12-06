@@ -77,7 +77,8 @@ const fs=require('node:fs');const path=require('node:path');const assert=require
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false,song.id+' mobilbreidde');
   await page.setViewportSize({width:1400,height:1000});
   await page.locator('.scan-start').last().click();
-  await page.waitForTimeout(300);
+  // Audio samples load asynchronously; wait for playback to reach the chosen verse.
+  await page.waitForFunction(number=>{const p=window.scanPlayer;const v=window.scanKaraoke.verses.at(-1);return p.playing && p.currentPosition()>v.start+.05 && document.querySelector('.is-current-verse')?.dataset.verse===String(number);},lastNumber);
   assert.equal(await page.locator('.is-current-verse').getAttribute('data-verse'),String(lastNumber));
   await page.evaluate(()=>window.scanPlayer.pause());
   if(extensions.length){
