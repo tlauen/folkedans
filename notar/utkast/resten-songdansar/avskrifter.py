@@ -219,12 +219,12 @@ roland=add('roland-og-magnus-kongjen','Roland og Magnus kongjen',157,[3,8],1.5,8
 'G4:q:hor- A4:e:net',
 'A4:q:O- G4:e:li-',
 'G4:q:vant E4:e:i',
-'G4:dq:Røn-',
+'G4:dq:Ron-',
 'B4:dq:se-',
 'E4:q:voll.',
 ],[6,12,18,24],[150,180,2460,2300],scanning=True,scanning_pages=[157,158,159],
  optional_pickup=[['B4',.5]],
- notes='Ingen faste forteikn. 3/8, eitt punktert firedelsslag per takt. Valfri B4-åttandedelsopptakt. Dei to punkterte firedelane i Røn-se er skrivne noteverdiar; ingen ekstra fermatetid er lagd til.')
+ notes='Ingen faste forteikn. 3/8, eitt punktert firedelsslag per takt. Valfri B4-åttandedelsopptakt. Dei to punkterte firedelane i Ron-se er skrivne noteverdiar; ingen ekstra fermatetid er lagd til.')
 
 iddane=add('iddane-hermund','Iddane Hermund',161,[4,8],1,100,2,[
 'D4:e:Å',

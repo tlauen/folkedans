@@ -39,6 +39,8 @@ const http=require('node:http'),fs=require('node:fs/promises'),path=require('nod
   await page.goto(base+'/folkedanspedia/roland-og-magnus-kongjen/syng-med/');
   await page.waitForFunction(()=>document.querySelector('#scan-player')?.dataset.ready==='true');
   assert.equal(await page.locator('.scan-verse').count(),28);
+  assert.doesNotMatch(await page.locator('#scan-verses').innerText(),/Røn/);
+  assert.match(await page.locator('#scan-verses').innerText(),/Ron/);
   assert.ok(await page.locator('.scan-signs').count()>500);
   const beat=await page.evaluate(()=>window.scanKaraoke.cues.find(c=>c.kind==='syllable'&&c.start>4).start+.1);
   await page.locator('[data-note=seek]').evaluate((el,b)=>{el.value=b;el.dispatchEvent(new Event('input'));},beat);

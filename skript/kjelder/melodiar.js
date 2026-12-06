@@ -1750,15 +1750,12 @@ window.DANSEMELODIAR = [
     "source_title": "Norske folkedansar: songdansar (1985)",
     "tracks": [
       {
-        "generation": {
-          "date": "2026-12-04",
-          "agent": "Codex"
-        },
+        "generation": null,
         "id": "roland-og-magnus-kongjen",
         "tempo": 80,
         "beat_unit": 1.5,
-        "revision": "base-d20b639b13f0dfa2bcb7853b355c0dc3761c29cc2e35708788c7d160cac25ef8",
-        "content_hash": "d20b639b13f0dfa2bcb7853b355c0dc3761c29cc2e35708788c7d160cac25ef8",
+        "revision": "base-8748b51428a4fbcd091b881e1533e517fc3e0478bb9e69e3fffa1b58052e96a6",
+        "content_hash": "8748b51428a4fbcd091b881e1533e517fc3e0478bb9e69e3fffa1b58052e96a6",
         "variant": "",
         "file": "melodi/data/roland-og-magnus-kongjen.json",
         "optional_pickup_duration": 0.5,
@@ -1774,6 +1771,7 @@ window.DANSEMELODIAR = [
         ],
         "source_url": "https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa?page=157",
         "comment": "",
+        "contributor": "",
         "instrument": "piano"
       }
     ],
