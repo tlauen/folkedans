@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="nn">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="noindex" name="robots"/>
+  <title>
+   Folkedanspedia
+  </title>
+  <meta content="Ein prototype på noko som kan bli ganske kult." name="description"/>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,650&amp;display=swap" rel="stylesheet"/>
+  <link href="prototype.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <a class="skip" href="#hovudinnhald">
+   Hopp til hovudinnhaldet
+  </a>
+  <header class="site-header">
+   <div class="wrap">
+    <div class="header-row">
+     <div>
+      <a class="brand" href="./">
+       Folkedanspedia
+      </a>
+      <p class="tagline">
+       Ein prototype på noko som kan bli ganske kult.
+      </p>
+     </div>
+     <nav aria-label="Hovudmeny">
+      <a aria-current="page" href="./">
+       Dansane
+      </a>
+      <a href="/">
+       Tabellane
+      </a>
+      <a href="/ballade/">
+       Balladearkivet
+      </a>
+     </nav>
+    </div>
+   </div>
+  </header>
+  <main class="wrap" id="hovudinnhald">
+   <div class="intro">
+    <span class="prototype">
+     Testside · Dansen i sentrum
+    </span>
+    <h1>
+     Finn ein dans. Gjer han til din.
+    </h1>
+    <p>
+     Tekst, melodi, dansesteg og kjelder — samla rundt dansen.
+    </p>
+   </div>
+   <label class="search-label" for="dance-search">
+    Finn ein dans
+   </label>
+   <input autocomplete="off" class="search" id="dance-search" placeholder="Søk etter dans eller eit anna namn …" type="search"/>
+   <div class="list-toolbar">
+    <h2>
+     Utforsk dansane
+    </h2>
+    <span id="result-count" role="status">
+     6 dansar i denne prototypen
+    </span>
+    <a href="/">
+     Opne tabellvisinga
+    </a>
+   </div>
+   <div class="grid" id="dance-grid">
+    <a class="dance-card" data-search="Roland og Magnus kongjen Roland og Magnus kongen Rolandskvadet" href="roland-og-magnus-kongjen/">
+     <span class="meta">
+      SONGDANS · BALLADE
+     </span>
+     <h3>
+      Roland og Magnus kongjen
+     </h3>
+     <span class="meta">
+      Tekst · Melodi · Syng med · Film
+     </span>
+     <span class="open">
+      3 bokkjelder · Utforsk dansen
+     </span>
+    </a>
+    <a class="dance-card" data-search="Falkvord Lommannsson" href="/melodi/falkvord-lommannsson/">
+     <span class="meta">
+      SONGDANS
+     </span>
+     <h3>
+      Falkvord Lommannsson
+     </h3>
+     <span class="meta">
+      Tekst og melodi på folkedans.net
+     </span>
+     <span class="open">
+      Opne melodisida
+     </span>
+    </a>
+    <a class="dance-card" data-search="Villemann og Magnill" href="/melodi/villemann-og-magnill/">
+     <span class="meta">
+      SONGDANS
+     </span>
+     <h3>
+      Villemann og Magnill
+     </h3>
+     <span class="meta">
+      Tekst og melodi på folkedans.net
+     </span>
+     <span class="open">
+      Opne melodisida
+     </span>
+    </a>
+    <a class="dance-card" data-search="Horpa" href="/melodi/horpa/">
+     <span class="meta">
+      SONGDANS
+     </span>
+     <h3>
+      Horpa
+     </h3>
+     <span class="meta">
+      Tekst og melodi på folkedans.net
+     </span>
+     <span class="open">
+      Opne melodisida
+     </span>
+    </a>
+    <a class="dance-card" data-search="Liti Kjersti" href="/melodi/liti-kjersti/">
+     <span class="meta">
+      SONGDANS
+     </span>
+     <h3>
+      Liti Kjersti
+     </h3>
+     <span class="meta">
+      Tekst og melodi på folkedans.net
+     </span>
+     <span class="open">
+      Opne melodisida
+     </span>
+    </a>
+    <a class="dance-card" data-search="Ormen lange" href="/melodi/ormen-lange/">
+     <span class="meta">
+      SONGDANS
+     </span>
+     <h3>
+      Ormen lange
+     </h3>
+     <span class="meta">
+      Tekst og melodi på folkedans.net
+     </span>
+     <span class="open">
+      Opne melodisida
+     </span>
+    </a>
+   </div>
+   <p class="empty" hidden="" id="no-results">
+    Ingen treff i dette vesle utvalet.
+    <a href="/">
+     Søk i alle tabellane.
+    </a>
+   </p>
+   <p class="muted" style="margin-top:32px">
+    Roland er dømesida for den nye visinga. Dei andre korta opnar dagens melodisider.
+   </p>
+  </main>
+  <footer class="site-footer">
+   <div class="wrap">
+    Folkedanspedia · Ein prototype frå
+    <a href="/">
+     folkedans.net
+    </a>
+   </div>
+  </footer>
+  <script defer="" src="catalogue.js">
+  </script>
+ </body>
+</html>

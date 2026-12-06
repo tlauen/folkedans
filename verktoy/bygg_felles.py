@@ -123,7 +123,7 @@ def main():
     count = 0
     for path in sorted(ROOT.rglob('*.html')):
         relative = path.relative_to(ROOT).as_posix()
-        if relative.startswith(('balladearkiv/', 'ballade/arkiv/', 'node_modules/', 'redaksjon/', 'delar/')):
+        if relative.startswith(('balladearkiv/', 'ballade/arkiv/', 'node_modules/', 'redaksjon/', 'delar/', 'folkedanspedia/')):
             continue
         html = path.read_text()
         if 'id="topp-include"' in html:

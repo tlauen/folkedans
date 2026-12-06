@@ -1,0 +1,57 @@
+/* Prototype navigation, source separation and real scansion timing. No writes. */
+const {chromium}=require('playwright');
+const assert=require('node:assert/strict');
+const http=require('node:http'),fs=require('node:fs/promises'),path=require('node:path');
+(async()=>{
+ const browser=await chromium.launch({headless:true,...(process.env.FOLKEDANS_BROWSER?{executablePath:process.env.FOLKEDANS_BROWSER}:{})});
+ const root=path.resolve(__dirname,'..');
+ const server=http.createServer(async(req,res)=>{
+  try{
+   let file=path.resolve(root,'.'+new URL(req.url,'http://localhost').pathname);
+   if(!file.startsWith(root+path.sep)){res.writeHead(403).end();return;}
+   if((await fs.stat(file)).isDirectory())file=path.join(file,'index.html');
+   const types={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.jpg':'image/jpeg','.mp3':'audio/mpeg','.musicxml':'application/xml'};
+   res.writeHead(200,{'content-type':types[path.extname(file)]||'application/octet-stream'}).end(await fs.readFile(file));
+  }catch{res.writeHead(404).end();}
+ });
+ if(!process.env.FOLKEDANS_BASE_URL)await new Promise(r=>server.listen(0,'127.0.0.1',r));
+ const base=process.env.FOLKEDANS_BASE_URL||`http://127.0.0.1:${server.address().port}`;
+ const page=await browser.newPage({viewport:{width:1280,height:1000}});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.route('**/api/melodies/**',route=>route.fulfill({json:{tempo:80,beat_unit:1.5}}));
+ try{
+  await page.goto(base+'/folkedanspedia/');
+  await page.getByRole('searchbox').fill('Roland og Magnus kongen');
+  assert.equal(await page.locator('.dance-card:visible').count(),1);
+  await page.locator('.dance-card:visible').click();
+  await page.waitForFunction(()=>document.querySelector('[data-note=play]')?.disabled===false);
+  await page.locator('#source').selectOption('nd');
+  assert.equal(await page.locator('#melodi').isVisible(),false);
+  assert.equal(await page.locator('a[href="syng-med/"]:visible').count(),0);
+  assert.match(await page.locator('#ord').innerText(),/Dvergefienden/i);
+  assert.doesNotMatch(await page.locator('#ord').innerText(),/jallar/);
+  await page.locator('#source').selectOption('nfs');
+  assert.equal(await page.locator('#melodi').isVisible(),true);
+  await page.screenshot({path:'/private/tmp/folkedanspedia-roland-desktop.png',fullPage:true});
+  await page.setViewportSize({width:390,height:844});
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+  await page.screenshot({path:'/private/tmp/folkedanspedia-roland-mobile.png',fullPage:true});
+  await page.goto(base+'/folkedanspedia/roland-og-magnus-kongjen/syng-med/');
+  await page.waitForFunction(()=>document.querySelector('#scan-player')?.dataset.ready==='true');
+  assert.equal(await page.locator('.scan-verse').count(),28);
+  assert.ok(await page.locator('.scan-signs').count()>500);
+  const beat=await page.evaluate(()=>window.scanKaraoke.cues.find(c=>c.kind==='syllable'&&c.start>4).start+.1);
+  await page.locator('[data-note=seek]').evaluate((el,b)=>{el.value=b;el.dispatchEvent(new Event('input'));},beat);
+  await page.waitForFunction(()=>document.querySelector('.is-singing .scan-signs'));
+  await page.getByRole('button',{name:'Spel frå vers 2',exact:true}).click();
+  await page.getByRole('button',{name:'Pause',exact:true}).waitFor();
+  await page.getByRole('button',{name:'Pause',exact:true}).click();
+  assert.equal(await page.evaluate(()=>window.scanPlayer.playing),false);
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+  await page.screenshot({path:'/private/tmp/folkedanspedia-syng-mobile.png',fullPage:true});
+  await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
+  const violations=await page.evaluate(async()=> (await axe.run()).violations.filter(v=>['serious','critical'].includes(v.impact)).map(v=>v.id));
+  assert.deepEqual(violations,[]);assert.deepEqual(errors,[]);
+  console.log('OK: søk, kjeldebyte, mobil, 28 vers, skandering, avspelingsstart/pause og tilgjenge.');
+ }finally{await browser.close();server.close();}
+})().catch(e=>{console.error(e);process.exit(1)});

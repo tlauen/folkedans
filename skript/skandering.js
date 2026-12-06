@@ -1,8 +1,9 @@
 /* Heile avspelinga brukar same pianospelar og klokke som notemarkøren. */
 (async () => {
+  const dataSource = document.currentScript?.dataset.source || 'vers.json?v=20261204-5';
   const status = document.getElementById('scan-status');
   try {
-    const response = await fetch(new URL('vers.json?v=20261204-5', location.href));
+    const response = await fetch(new URL(dataSource, location.href));
     if (!response.ok) throw Error('Songen kunne ikkje hentast.');
     const data = await response.json();
     // Rhythm and pitches come from the checked scansion; playback settings are editorial.
