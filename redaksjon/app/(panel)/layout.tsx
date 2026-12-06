@@ -17,6 +17,7 @@ export default async function Panel({
               <h2 id="folkedans-nav">folkedans.net</h2>
               <a href="/folkedans/framlegg">Framlegg</a>
               <a href="/folkedans/lister">Lister</a>
+              <a href="/sideinnhald?site=folkedans">Sideinnhald og tilbakemeldingar</a>
               <a href="/melodiar">Melodiar og skandering</a>
               <a href="/folkedans/historikk">Historikk</a>
               <a href="/folkedans/standardprompt">
@@ -29,6 +30,7 @@ export default async function Panel({
               <h2 id="ballade-nav">Balladearkivet</h2>
               <a href="/framlegg">Framlegg</a>
               <a href="/register">Register</a>
+              <a href="/sideinnhald?site=balladearkivet">Sideinnhald og tilbakemeldingar</a>
               <a href="/publisering">Publisering</a>
               <a href="/historikk">Historikk</a>
               <a href="/lydopptak">Lydopptak</a>

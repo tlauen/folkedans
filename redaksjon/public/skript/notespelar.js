@@ -68,6 +68,7 @@
   class Player {
     constructor(element, options = {}) {
       this.element = element;
+      element.notePlayer = this;
       this.options = options;
       this.number = ++playerNumber;
       this.nodes = new Set();
@@ -87,8 +88,8 @@
             <button type="button" data-note="stop" disabled>Stopp</button>
           </div>
           <div class="note-tempo">
-            <label>Tempo <input type="number" data-note="tempo-value" min="40" max="160" step="1" value="80"> slag/min</label>
-            <input type="range" data-note="tempo" aria-label="Tempo i slag per minutt" min="40" max="160" step="1" value="80">
+            <label>Tempo <input aria-label="Tempo i slag per minutt" type="number" data-note="tempo-value" min="40" max="160" step="1" value="80"> slag/min</label>
+            <input hidden type="range" data-note="tempo" aria-label="Tempo i slag per minutt" min="40" max="160" step="1" value="80">
             <small data-note="tempo-unit"></small>
           </div>
           <label class="note-pickup" data-note="pickup-label" hidden>Valfri opptakt
@@ -152,6 +153,37 @@
         ]),
       );
       const c = this.controls;
+      const toolbar = element.querySelector('.note-controls');
+      const settings = document.createElement('details');
+      settings.className = 'note-settings';
+      settings.innerHTML = '<summary>Innstillingar</summary><div class="note-settings-body"></div>';
+      const settingsBody = settings.lastElementChild;
+      for (const node of [element.querySelector('.note-instrument'), ...toolbar.querySelectorAll(':scope > label'), element.querySelector('.note-volume'), element.querySelector('.note-keyboard-help')]) settingsBody.append(node);
+      const seek = element.querySelector('.note-seek-label');
+      toolbar.querySelector('.note-transport').after(seek);
+      toolbar.append(settings);
+      const tempo = toolbar.querySelector('.note-tempo');
+      const label = tempo.querySelector('label');
+      const number = c['tempo-value'];
+      label.firstChild.textContent = 'Tempo ';
+      label.lastChild.textContent = '';
+      const steps = document.createElement('span');
+      steps.className = 'note-tempo-steps';
+      for (const step of [-5, -1, 0, 1, 5]) {
+        if (!step) { steps.append(number); continue; }
+        const button = document.createElement('button');
+        button.type = 'button'; button.className = 'note-tempo-step';
+        button.textContent = step === -1 ? '−' : step === 1 ? '+' : step < 0 ? '−5' : '+5';
+        button.setAttribute('aria-label', (step < 0 ? 'Senk' : 'Auk') + ' tempoet med ' + Math.abs(step));
+        button.addEventListener('click', () => {
+          c.tempo.value = Math.min(Number(number.max), Math.max(Number(number.min), this.tempo + step));
+          c.tempo.dispatchEvent(new Event('input'));
+        });
+        steps.append(button);
+      }
+      label.append(steps);
+      settingsBody.append(c['tempo-unit']);
+      element.querySelector('.note-adjustments').remove();
       element.tabIndex = 0;
       element.addEventListener("keydown", event => {
         if (!this.song || event.altKey || event.ctrlKey || event.metaKey ||
@@ -258,7 +290,7 @@
       c.feedback.closest("details").hidden = Boolean(group.preview) && !this.options.feedbackContext;
       c.summary.hidden = Boolean(group.preview);
       c.karaoke.hidden = !group.karaoke_url || !this.element.closest("dialog");
-      if (group.karaoke_url) c.karaoke.href = new URL(group.karaoke_url, register.root);
+      if (group.karaoke_url) c.karaoke.href = new URL(`melodi/${group.id}/#heile-songen`, register.root);
       c.page.hidden = Boolean(group.preview) || !this.element.closest("dialog");
       this.load(
         group.tracks.some((t) => t.id === preferred)

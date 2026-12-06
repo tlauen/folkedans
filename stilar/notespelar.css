@@ -398,3 +398,31 @@ table.dataTable .brigde-kolonne {
   font-size: 0.8125rem;
   white-space: nowrap;
 }
+
+/* Compact toolbar. Text input is rectangular; step buttons are filled circles. */
+.note-player .note-controls { gap:.65rem; padding:.7rem; background:var(--farge-plate,#F6F2ED); border:1px solid var(--farge-border,#D8CCC6); border-radius:5px; align-items:center; }
+.note-player .note-transport { display:flex; gap:.4rem; }
+.note-player .note-transport .note-play { min-width:90px; }
+.note-player .note-transport [data-note="stop"] { padding-inline:.65rem; }
+.note-player .note-controls > .note-seek-label { flex:1 1 150px; min-width:110px; font-size:0; }
+.note-player .note-seek-label span { float:none; display:block; font-size:.8rem; }
+.note-player .note-controls > .note-tempo { flex:0 0 auto; min-width:0; }
+.note-player .note-tempo > label { display:flex; align-items:center; gap:.5rem; font-size:.85rem; font-weight:400; }
+.note-player .note-tempo-steps { display:inline-flex; align-items:center; gap:4px; }
+.note-player .note-tempo-steps .note-tempo-step { border:0; border-radius:999px; background:#EBE4E0; color:#2B2B2B; min-width:36px; min-height:36px; padding:0; font-size:.85rem; }
+.note-player .note-tempo-steps input { width:3.5rem; min-height:44px; padding:.4rem; text-align:center; border:1px solid var(--farge-kontrollkant,#7A6960); border-radius:3px; background:#FFF; color:#2B2B2B; font:inherit; appearance:textfield; }
+.note-tempo-steps input::-webkit-inner-spin-button { appearance:none; }
+.note-player .note-settings { position:relative; margin:0; }
+.note-player .note-settings > summary { padding:.6rem .8rem; border:1px solid var(--farge-border,#D8CCC6); border-radius:5px; background:#FFF; color:var(--farge-accent,#8B0000); font-size:.9rem; }
+.note-player .note-settings[open] > summary { margin-bottom:0; }
+.note-settings-body { position:absolute; z-index:12; right:0; top:calc(100% + 8px); width:min(360px,80vw); padding:1rem; border:1px solid var(--farge-border,#D8CCC6); border-radius:5px; background:var(--farge-bakgrunn,#FBF9F3); box-shadow:0 5px 20px #0002; max-height:65vh; overflow:auto; }
+.note-settings-body > * { margin:0 0 1rem; }
+.note-settings-body .note-keyboard-help { font-size:.85rem; }
+@media(max-width:700px) {
+ .note-player .note-controls > .note-tempo { flex-basis:auto; }
+ .note-player .note-settings { margin-left:auto; }
+ .note-player .note-controls > .note-seek-label { flex-basis:120px; }
+}
+.melody-modes { display:flex; flex-wrap:wrap; gap:.75rem; margin:1.5rem 0; }
+.melody-modes button { min-height:44px; padding:.65rem 1rem; border:1px solid var(--farge-border,#D8CCC6); border-radius:5px; font:inherit; background:white; color:var(--farge-accent,#8B0000); cursor:pointer; }
+.melody-modes [aria-pressed="true"] { background:var(--farge-accent,#8B0000); border-color:var(--farge-accent,#8B0000); color:white; }

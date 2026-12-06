@@ -64,6 +64,9 @@ def stage(destination):
             if source.name in {'package.json', 'package-lock.json', 'requirements.txt'}:
                 continue
             shutil.copy2(source, destination / source.name)
+    from sideinnhald import pages, prepare
+    for page, url in pages(destination):
+        prepare(page, url)
     # App, innloggingsdata, byggjeverktøy og testar er ikkje del av nettsida.
     for path in destination.rglob('*'):
         if path.is_symlink():

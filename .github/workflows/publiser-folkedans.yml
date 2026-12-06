@@ -34,10 +34,11 @@ jobs:
           python verktoy/bygg_folkedans.py
           python -m pip install -r requirements.txt
           python verktoy/bygg_felles.py
+          python verktoy/sideinnhald.py
       - name: Publiser oppdatert uttrekk
         id: commit
         run: |
-          git add redaksjon/data/publisert-folkedans.json skript/kjelder/melodiar.js skript/kjelder/lister melodi
+          git add redaksjon/data/sideinnhald.json.gz redaksjon/data/publisert-folkedans.json skript/kjelder/melodiar.js skript/kjelder/lister melodi
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

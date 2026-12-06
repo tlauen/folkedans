@@ -5,12 +5,12 @@
   <meta content="width=device-width,initial-scale=1" name="viewport"/>
   <meta content="noindex" name="robots"/>
   <title>
-   Syng med · Roland og Magnus kongjen – Folkedanspedia
+   Spel melodien · Roland og Magnus kongjen – Folkedanspedia
   </title>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,500;9..144,650&amp;display=swap" rel="stylesheet"/>
-  <link href="/stilar/notespelar.css?v=20261206-2" rel="stylesheet"/>
+  <link href="/stilar/notespelar.css?v=20261207-menu" rel="stylesheet"/>
   <link href="/stilar/skandering.css?v=20261206-kompakt" rel="stylesheet"/>
-  <link href="/folkedanspedia/prototype.css?v=20261206-papir" rel="stylesheet"/>
+  <link href="/folkedanspedia/prototype.css?v=20261207-tekst" rel="stylesheet"/>
  </head>
  <body class="scan-song-page">
   <a class="skip" href="#hovudinnhald">
@@ -48,23 +48,33 @@
     </a>
    </p>
    <span class="prototype">
-    Syng med · Skandering
+    Spel melodien
    </span>
    <h1>
     Roland og Magnus kongjen
    </h1>
    <p class="scan-intro">
-    Spel heile songen og følg skanderinga over stavingane. Markøren følgjer teksten i takt med melodien. Du kan endre tempo og starte ved eit bestemt vers.
+    Lytt til første vers, eller vel heile songen med skandering. Trykk på tempotalet for å skrive inn tempoet sjølv.
    </p>
    <p class="citation">
     NF:S (1985), s. 157–159 · 28 vers med omkvede
    </p>
-   <div class="note-player" id="scan-player">
+   <div aria-label="Omfang av avspeling" class="melody-modes" role="group">
+    <button aria-pressed="true" data-melody-mode="first" type="button">
+     Første vers
+    </button>
+    <button aria-pressed="false" data-melody-mode="all" type="button">
+     Heile songen og skandering
+    </button>
+   </div>
+   <div class="note-player" data-note-song="roland-og-magnus-kongjen" id="first-verse-player">
+   </div>
+   <div class="note-player" hidden="" id="scan-player">
    </div>
    <p id="scan-status" role="status">
     Hentar songen …
    </p>
-   <section aria-labelledby="scan-lyrics-title" id="scan-lyrics">
+   <section aria-labelledby="scan-lyrics-title" hidden="" id="scan-lyrics">
     <h2 id="scan-lyrics-title">
      Alle versa med skandering
     </h2>
@@ -74,7 +84,7 @@
     <ol id="scan-verses">
     </ol>
    </section>
-   <details class="scan-about">
+   <details class="scan-about" hidden="">
     <summary>
      Om skanderinga
     </summary>
@@ -104,11 +114,15 @@
   <script>
    window.danseMelodiar={root:new URL('/',location.href),groups:[]};
   </script>
+  <script defer="" src="/skript/kjelder/melodiar.js?v=20261205-1">
+  </script>
+  <script defer="" src="/skript/melodi-register.js?v=2">
+  </script>
   <script defer="" src="/skript/notar.js?v=20261206-1">
   </script>
-  <script defer="" src="/skript/notespelar.js?v=20261206-2">
+  <script defer="" src="/skript/notespelar.js?v=20261206-menu">
   </script>
-  <script data-source="/melodi/roland-og-magnus-kongjen/heile-songen/vers.json?v=20261206-utsnitt" defer="" src="/skript/skandering.js?v=20261206-utsnitt">
+  <script defer="" src="/skript/melodi-side.js?v=20261207-1">
   </script>
  </body>
 </html>

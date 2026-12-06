@@ -270,3 +270,37 @@ per rad, og vellukka innsendingar blir ikkje dupliserte ved nytt forsøk med sam
 innsendingsnøkkel. Ufullførte rettingar blir bevarte mellom tabellsider, og
 nettlesaren varslar før ein forlèt sida med usende rettingar. Dette er ikkje
 autolagring: eit krasj eller stadfesta navigering kan miste usende endringar.
+
+### Sideinnhald og tilbakemeldingar
+
+Begge redaksjonane har **Sideinnhald og tilbakemeldingar**. Finn ei side, opne eit
+felt og rediger direkte. Kjeldelenkjer har eigne URL-felt. Songar frå `tekst.md`
+har eit tekstfelt med same vers- og omkvedsyntaks som kjeldefila. Skandering har
+felt for stavingar, rytmeteikn, tidsplassering og lydnotar per vers. Melodi,
+MusicXML og standardtempo blir framleis handsama under **Melodiar og skandering**.
+
+Utkast er private. Publisering krev publiseringsrett i den aktuelle redaksjonen;
+vanleg arkivinnhald krev full fagtilgang. Versjonskontroll stoppar overskriving av
+samtidige endringar. Historikken bevarer tidlegare tekst og grunngjeving.
+Publisert tekst blir vist som eit redaksjonelt tillegg over den statiske sida,
+med tilgang til opphavleg tekst. Originalarkivet og kjeldebileta blir ikkje endra.
+Dersom innhaldstenesta er nede, er den innsjeka teksten framleis tilgjengeleg.
+Publiserte rettingar er normalt synlege ved ny sidelasting innan eitt minutt.
+
+Den faste knappen **Gi tilbakemelding** opnar kommentar og elementval på den
+same sida. Elementlista fungerer òg med tastatur. Utan JavaScript opnar lenkja
+eit skjema i redaksjonsappen. Meldinga bevarer side, kjeldeidentitet, tekstutdrag
+og relevant melodi-/skanderingsversjon. Kontaktdata er valfrie og private;
+kreditering krev namn og uttrykkeleg samtykke. Innsendingar har idempotensnøkkel
+og ei grense på tolv per time. Ingen tilbakemelding publiserer ei retting automatisk.
+
+`verktoy/sideinnhald.py` byggjer den komprimerte innhaldskatalogen frå dei
+ferdigbygde sidene. Det er ein del av `verktoy/bygg.py`. `verktoy/lag_pages.py`
+bruker nøyaktig dei same feltgrensene ved pakking av offentlege sider. Endra
+kjeldefelt får ny identitet, så ei eldre retting ikkje blir lagd på eit anna felt.
+API-a `/api/content`, `/api/lyrics` og `/api/scansion` eksporterer berre
+publiserte rettingar. `/api/site-feedback` tek imot private tilbakemeldingar.
+
+Migreringa `data/migrations/20261206-sideinnhald.sql` er additiv og inngår òg i
+`data/schema.sql`. Ho opprettar innhaldsrettingar, historikk og tilbakemeldingar
+utan å endre melodiar, register eller eksisterande vurderingar.

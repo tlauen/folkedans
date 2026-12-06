@@ -47,9 +47,10 @@ const http=require('node:http'),fs=require('node:fs/promises'),path=require('nod
   await page.getByRole('searchbox').fill('Roland og Magnus kongen');
   assert.equal(await page.locator('.dance-card:visible').count(),1);
   await page.locator('.dance-card:visible').click();
-  await page.waitForFunction(()=>document.querySelector('[data-note=play]')?.disabled===false);
+  await page.locator('a[href="syng-med/"]').waitFor();
   const positions=await page.evaluate(()=>['#film','#dansen','#tekst'].map(id=>document.querySelector(id).getBoundingClientRect().top));
   assert.ok(positions[0]<positions[1]&&positions[1]<positions[2]);
+  await page.locator('.player-box .media-soundcloud').waitFor();
   assert.equal(await page.locator('.player-box .media-soundcloud').count(),1);
   await page.route('https://www.youtube-nocookie.com/embed/**',route=>route.fulfill({contentType:'text/html',body:'<!doctype html><title>Syntetisk filmspelar</title><p>Film</p>'}));
   await page.locator('#film').screenshot({path:path.join(tmpdir(),'folkedanspedia-film-papir.png')});
@@ -59,13 +60,13 @@ const http=require('node:http'),fs=require('node:fs/promises'),path=require('nod
   assert.match(await iframe.getAttribute('src'),/youtube-nocookie\.com\/embed\/P_bMhW-GQAs/);
   assert.equal(await iframe.getAttribute('referrerpolicy'),'strict-origin-when-cross-origin');
   await page.locator('#source').selectOption('nd');
-  assert.equal(await page.locator('#melodi').isVisible(),false);
+  assert.equal(await page.locator('a[href="syng-med/"]:visible').count(),0);
   assert.equal(await page.locator('a[href="syng-med/"]:visible').count(),0);
   assert.match(await page.locator('#ord').innerText(),/Dvergefienden/i);
   assert.doesNotMatch(await page.locator('#ord').innerText(),/jallar/);
   assert.equal(await page.locator('#balladearkivet').isVisible(),true);
   await page.locator('#source').selectOption('nfs');
-  assert.equal(await page.locator('#melodi').isVisible(),true);
+  assert.equal(await page.locator('a[href="syng-med/"]:visible').count(),1);
   const archive=page.locator('#balladearkivet');
   const tsb=await archive.getAttribute('data-ballad-tsb');
   const index=JSON.parse(await fs.readFile(path.join(root,'ballade/sok-oppskrifter.json'),'utf8'));
@@ -96,6 +97,7 @@ const http=require('node:http'),fs=require('node:fs/promises'),path=require('nod
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
   await page.screenshot({path:path.join(tmpdir(),'folkedanspedia-roland-mobile.png'),fullPage:true});
   await page.goto(base+'/folkedanspedia/roland-og-magnus-kongjen/syng-med/');
+  await page.getByRole('button',{name:'Heile songen og skandering',exact:true}).click();
   await page.waitForFunction(()=>document.querySelector('#scan-player')?.dataset.ready==='true');
   assert.equal(await page.locator('.scan-verse').count(),28);
   await page.locator('#vers-1 .scan-source summary').click();
@@ -104,7 +106,7 @@ const http=require('node:http'),fs=require('node:fs/promises'),path=require('nod
   assert.match(await page.locator('#scan-verses').innerText(),/Ron/);
   assert.ok(await page.locator('.scan-signs').count()>500);
   const beat=await page.evaluate(()=>window.scanKaraoke.cues.find(c=>c.kind==='syllable'&&c.start>4).start+.1);
-  await page.locator('[data-note=seek]').evaluate((el,b)=>{el.value=b;el.dispatchEvent(new Event('input'));},beat);
+  await page.locator('#scan-player [data-note=seek]').evaluate((el,b)=>{el.value=b;el.dispatchEvent(new Event('input'));},beat);
   await page.waitForFunction(()=>document.querySelector('.is-singing .scan-signs'));
   await page.getByRole('button',{name:'Spel frå vers 2',exact:true}).click();
   await page.getByRole('button',{name:'Pause',exact:true}).waitFor();

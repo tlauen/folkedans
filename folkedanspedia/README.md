@@ -35,3 +35,17 @@ Roland-sida følgjer namn → film → instruksjon → songtekst → resten.
 Innspelingar ligg ved «Lytt og øv». Filmspelaren blir lasta etter eit trykk;
 utan JavaScript opnar den same lenkja filmen på filmtenesta.
 `video-player.mjs` støttar registrerte YouTube- og Vimeo-lenkjer.
+
+Songtekst bruker no systemfont i 18 px. Lange songar får to kolonner etter
+«Vis alle» på breie skjermar, med heile vers samla. Omkvedet i Roland er delt på
+fire linjer. Ordforklaringar kan opnast ved ordet; samla ordforklaringar ligg
+rett etter teksten. NF:S og ND held fram med eigne ordlister og tekstar.
+
+`/roland-og-magnus-kongjen/syng-med/` er ei samla melodiside: første vers som
+standard og eit val for heile songen med skandering. Same val blir lagt til på
+andre melodisider der skandering er registrert. Modusbyte stoppar den andre
+avspelinga. Dei gamle heilesongadressene fungerer framleis.
+
+Avspelaren har fri innskriving av tempo innanfor det eksisterande intervallet
+40–160 slag/min. Runde knappar står som `−5 − [tempo] + +5`. Instrument,
+lydstyrke, gjentaking og opptakt ligg under Innstillingar.

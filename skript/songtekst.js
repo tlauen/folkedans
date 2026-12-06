@@ -27,6 +27,11 @@
     return s === "ja" || s === "true" || s === "1" || s === "yes";
   }
 
+  function safeHref(raw){
+    try { return ['http:','https:','mailto:'].includes(new URL(String(raw),location.href).protocol) ? String(raw) : '#'; }
+    catch { return '#'; }
+  }
+
   function inlineMd(rå){
     const bits = [];
     const s = String(rå ?? "");
@@ -36,7 +41,7 @@
     while ((m = re.exec(s))) {
       if (m.index > i) bits.push(esc(s.slice(i, m.index)));
       if (m[1] != null) {
-        bits.push(`<a href="${esc(m[2])}">${inlineMd(m[1])}</a>`);
+        bits.push(`<a href="${esc(safeHref(m[2]))}">${inlineMd(m[1])}</a>`);
       } else if (m[3] != null) {
         bits.push(`<strong>${inlineMd(m[3])}</strong>`);
       } else {
@@ -268,7 +273,7 @@
       const namn = l.namn || l.tittel || "Lenkje";
       const url = l.url || l.href || "";
       const ikon = ikonForUrl(url);
-      return `<a class="lenkeknapp" href="${esc(url)}" target="_blank" rel="noopener noreferrer">
+      return `<a class="lenkeknapp" href="${esc(safeHref(url))}" target="_blank" rel="noopener noreferrer">
         ${ikon ? `<span class="lenkje-ikon">${ikon}</span>` : ""}
         <span class="lenkje-tekst">${esc(namn)}</span>
       </a>`;
@@ -309,7 +314,7 @@
     if (!String(href).trim()) return "";
     const merkelapp = meta.tilbake_tekst || "← Tilbake til Bilbokvædi";
     return `<p class="muted" style="margin-top: 14px;">
-  <a href="${esc(href)}">${esc(merkelapp)}</a>
+  <a href="${esc(safeHref(href))}">${esc(merkelapp)}</a>
 </p>`;
   }
 
@@ -339,6 +344,14 @@
       return;
     }
 
+    let editorialLyrics=false;
+    if(rotEl.dataset.lyricsId){
+      try {
+        const api=window.FOLKEDANS_CONTENT_API||'https://folkedans-redaksjon.vercel.app/api/';
+        const response=await fetch(new URL('lyrics?'+new URLSearchParams({side:location.pathname.replace(/index\.html$/,'')}),api),{credentials:'omit',signal:AbortSignal.timeout(2500)});
+        if(response.ok){const edit=await response.json();if(edit?.id===rotEl.dataset.lyricsId&&typeof edit.text==='string'){rå=edit.text;editorialLyrics=true;}}
+      }catch{} // The checked-in song stays available when the editorial service is down.
+    }
     const { meta, kropp } = lesFrontMatter(rå);
     const tittel = meta.tittel || "";
     const sidetittel = meta.sidetittel || tittel;
@@ -358,6 +371,8 @@
     ${songboksHtml(meta)}
     ${tilbakeHtml(meta)}
     `;
+    if(editorialLyrics){const notice=document.createElement('p');notice.className='citation';notice.innerHTML='Redaksjonelt retta tekst · <a href="'+esc(url.href)+'">Opphavleg tekst</a>';rotEl.append(notice);}
+    if(rotEl.dataset.lyricsId)for(const node of rotEl.querySelectorAll('h1,h2,p,dt,dd'))node.dataset.contentId=rotEl.dataset.lyricsId;
   }
 
   last();

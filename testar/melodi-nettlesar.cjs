@@ -88,6 +88,7 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
       for(const track of group.tracks){
         if(group.tracks.length>1)await dialog.locator('[data-note=variant]').selectOption(track.id);
         await dialog.locator('[data-note=status]').filter({hasText:'Klar til avspeling.'}).waitFor();
+        if (!await dialog.locator('.note-settings').getAttribute('open').then(v=>v!==null)) await dialog.locator('.note-settings > summary').click();
         await dialog.locator('[data-note=instrument]').selectOption('piano');
         assert.equal(await dialog.locator('[data-note=pickup-label]').isVisible(),track.optional_pickup_duration>0 || !!track.optional_inner_notes?.length,track.id);
         const renderedText=await dialog.locator('[data-note=notation] svg text').allTextContents();
@@ -186,7 +187,7 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
     assert.equal(await dialog.locator('[data-note=phrase]').isHidden(),true);
     await dialog.locator('[data-note=summary-body]').waitFor({state:'visible'});
     assert.equal(await dialog.locator('[data-note=summary-up]').textContent(),'👍 7 har gitt tommel opp.');
-    assert.ok(await dialog.evaluate(n=>{const summary=n.querySelector('[data-note=summary]').getBoundingClientRect(),tempo=n.querySelector('[data-note=tempo]').getBoundingClientRect();return summary.top>=tempo.bottom&&summary.top-tempo.bottom<100;}),'Summary is placed next to the tempo controls.');
+    assert.ok(await dialog.evaluate(n=>{const summary=n.querySelector('[data-note=summary]').getBoundingClientRect(),tempo=n.querySelector('[data-note=tempo-value]').getBoundingClientRect();return summary.top>=tempo.bottom&&summary.top-tempo.bottom<100;}),'Summary is placed next to the tempo controls.');
     assert.equal(await dialog.locator('[data-note=summary-tempo]').textContent(),'Tempoet flest har føreslått (4), er 80 slag/min.');
     assert.ok(await dialog.locator('[data-note=notation] svg').count()>0);
     assert.equal(await dialog.locator('[data-note=notation] [data-beat]').getAttribute('data-beat'),'0');
@@ -201,6 +202,7 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
     assert.notEqual(await dialog.getByRole('link',{name:'Last ned MusicXML',exact:true}).getAttribute('download'),null);
     assert.ok((await dialog.locator('[data-note=musicxml]').getAttribute('href')).includes('falkvord-lommannsson.musicxml?v='));
     assert.equal(await dialog.locator('[data-note=pickup]').inputValue(),'silence');
+    if (!await dialog.locator('.note-settings').getAttribute('open').then(v=>v!==null)) await dialog.locator('.note-settings > summary').click();
     await dialog.locator('[data-note=pickup]').selectOption('silence');
     await page.waitForFunction(()=>!document.querySelector('dialog [data-note=pickup]').disabled);
     const beforeSilent=await page.evaluate(()=>window.noteSources.length);
@@ -211,6 +213,7 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
     assert.equal(silentSources.length,nonRest-1,'Silent pickup does not schedule its note.');
     assert.ok(silentSources[0].startDelay>.2&&silentSources[0].startDelay<.5,'First full bar retains the pickup duration.');
     await dialog.getByRole('button',{name:'Stopp',exact:true}).click();
+    if (!await dialog.locator('.note-settings').getAttribute('open').then(v=>v!==null)) await dialog.locator('.note-settings > summary').click();
     await dialog.locator('[data-note=pickup]').selectOption('note');
     await page.waitForFunction(()=>!document.querySelector('dialog [data-note=pickup]').disabled);
     const positions=[];
@@ -240,6 +243,7 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
     await dialog.locator('[data-note=seek]').evaluate(n=>{n.value=Number(n.max)-.125;n.dispatchEvent(new Event('input'));});
     await dialog.getByRole('button',{name:'Hald fram',exact:true}).click();
     await dialog.locator('[data-note=status]').filter({hasText:'Melodien er ferdig.'}).waitFor();
+    if (!await dialog.locator('.note-settings').getAttribute('open').then(v=>v!==null)) await dialog.locator('.note-settings > summary').click();
     await dialog.locator('[data-note=repeat]').check();
     await dialog.locator('[data-note=seek]').evaluate(n=>{n.value=Number(n.max)-.125;n.dispatchEvent(new Event('input'));});
     await dialog.getByRole('button',{name:'Hald fram',exact:true}).click();await page.waitForTimeout(250);
@@ -256,6 +260,7 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
     });
     await dialog.getByRole('button',{name:'Spel melodi',exact:true}).click();
     await dialog.getByRole('button',{name:'Pause',exact:true}).waitFor();
+    if (!await dialog.locator('.note-settings').getAttribute('open').then(v=>v!==null)) await dialog.locator('.note-settings > summary').click();
     await dialog.locator('[data-note=pickup]').selectOption('silence');
     await page.keyboard.press('Escape');
     const afterClose=await page.evaluate(()=>window.noteSources.length);
@@ -326,6 +331,7 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
     await page.locator('[data-note=status]').filter({hasText:'Klar til avspeling.'}).waitFor();
     assert.equal(await page.locator('[data-note=tempo]').inputValue(),'95');
     assert.match(await page.locator('[data-note=musicxml]').getAttribute('href'),/test-approved/);
+    if (!await page.locator('.note-settings').getAttribute('open').then(v=>v!==null)) await page.locator('.note-settings > summary').click();
     await page.locator('[data-note=pickup]').selectOption('note');
     await page.waitForFunction(()=>!document.querySelector('[data-note=pickup]').disabled);
     await page.getByRole('button',{name:'Spel melodi',exact:true}).click();
@@ -365,6 +371,7 @@ const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kje
       window.sessionFailures=0;
       Object.defineProperty(navigator,'audioSession',{configurable:true,value:{set type(value){window.sessionFailures++;throw new DOMException('Synthetic unsupported session','NotSupportedError')}}});
     });
+    if (!await page.locator('.note-settings').getAttribute('open').then(v=>v!==null)) await page.locator('.note-settings > summary').click();
     await page.locator('[data-note=pickup]').selectOption('note');
     await page.waitForFunction(()=>!document.querySelector('[data-note=pickup]').disabled);
     await page.getByRole('button',{name:'Spel melodi',exact:true}).click();

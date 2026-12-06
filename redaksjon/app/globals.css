@@ -850,3 +850,9 @@ footer p {
 .dance-sheet .sheet-dirty > th {
   background: #fff4d8;
 }
+
+.content-rich-editor { min-height:8rem; padding:1rem; border:1px solid var(--farge-kontrollkant,#7A6960); border-radius:3px; background:white; line-height:1.6; white-space:pre-wrap; }
+.content-rich-editor:focus { outline:3px solid #8B0000; outline-offset:3px; }
+.scansion-edit-token { display:grid; grid-template-columns:2fr 2fr 1fr 1fr; gap:.5rem; margin-bottom:.75rem; }
+.scansion-edit-token input { width:100%; min-width:0; }
+@media(max-width:650px) { .scansion-edit-token { grid-template-columns:1fr 1fr; } }

@@ -5,7 +5,12 @@
   try {
     const response = await fetch(new URL(dataSource, location.href));
     if (!response.ok) throw Error('Songen kunne ikkje hentast.');
-    const data = await response.json();
+    let data = await response.json();
+    try {
+      const api = window.FOLKEDANS_CONTENT_API || 'https://folkedans-redaksjon.vercel.app/api/';
+      const override = await fetch(new URL('scansion?'+new URLSearchParams({side:location.pathname.replace(/index\.html$/,'')}),api),{credentials:'omit',signal:AbortSignal.timeout(2500)});
+      if(override.ok){const approved=await override.json();if(approved?.id===data.id&&approved?.karaoke?.verses?.length)data=approved;}
+    } catch {}
     // Rhythm and pitches come from the checked scansion; playback settings are editorial.
     const primary = data.tracks[0];
     const local = ['localhost', '127.0.0.1'].includes(location.hostname);
@@ -100,7 +105,17 @@
       });
       heading.append(title, start, report);
       section.append(heading);
-      for (const line of verse.lines) {
+      const displayLines = verse.lines.flatMap(line => {
+        if(data.id !== 'roland-og-magnus-kongjen' || !line.chorus) return [line];
+        const groups=[[]];
+        for(let i=0;i<line.tokens.length;i++) {
+          const token=line.tokens[i], word=token.text?.toLowerCase();
+          if(groups.at(-1).length && (word==='med' || word==='blås' || (word==='i' && line.tokens[i+1]?.text?.startsWith('Ron')))) groups.push([]);
+          groups.at(-1).push(token);
+        }
+        return groups.map((tokens,index)=>({...line,tokens,chorus:index===0}));
+      });
+      for (const line of displayLines) {
         if (line.chorus) {
           const label = document.createElement('p');
           label.className = 'scan-chorus-label';
@@ -346,8 +361,9 @@
       },
     });
     window.scanPlayer = player;
-    window.scanKaraoke = {verses, cues};
+    window.scanKaraoke = {verses, cues, feedback:data.feedback};
     host.querySelector('.note-controls').append(followLabel, progress);
+    if(data.editorial){const note=document.createElement('p');note.className='note-credit';note.textContent='Redaksjonelt retta skandering. Jamfør med kjeldeutsnittet ved kvart vers.';host.querySelector('.note-source').after(note);}
     host.querySelector('[data-note=source]').textContent = data.source_description || 'Norske folkedansar: songdansar (1985), side 120 og 126.';
     const scoreTitle = document.createElement('h2');
     scoreTitle.className = 'scan-notation-title';

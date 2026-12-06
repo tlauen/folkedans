@@ -568,3 +568,22 @@ h2 {
 .practice-recordings { margin-top:20px }
 .player-box .practice-recordings .media-link { display:flex; margin:0; width:100% }
 @media(max-width:480px) { .film-play { width:56px; height:56px; font-size:24px } }
+
+/* Song text uses the reading font; headings keep the site's identity. */
+.verse-text { font-family:system-ui,-apple-system,sans-serif; font-size:18px; font-weight:400; }
+.chorus { font-size:inherit; }
+.all-verses > article { break-inside:avoid; }
+@media(min-width:1000px) {
+ .reading-grid:has(.many-verses:where(*)) { grid-template-columns:minmax(0,1fr) 320px; gap:40px; }
+ .reading-grid:has(details[open] .many-verses) { display:block; }
+ .reading-grid:has(details[open] .many-verses) .player-box { margin-top:24px; max-width:480px; }
+ .many-verses { column-count:2; column-gap:48px; }
+}
+#tekst + #ord { margin-top:20px; padding-top:24px; }
+.gloss-word { border:0; border-bottom:1px dotted currentColor; padding:0; background:transparent; border-radius:0; color:var(--accent); font:inherit; }
+.gloss-popover { position:fixed; inset:auto; width:min(360px,calc(100vw - 32px)); padding:18px; margin:0; border:1px solid var(--line); border-radius:5px; background:var(--bg); color:var(--ink); box-shadow:0 4px 18px #0002; }
+.gloss-popover::backdrop { background:transparent; }
+.melody-modes { display:flex; flex-wrap:wrap; gap:12px; margin:24px 0; }
+.melody-modes [aria-pressed="true"] { color:white; background:var(--accent); border-color:var(--accent); }
+#scan-player .scan-line { font-family:system-ui,-apple-system,sans-serif; font-size:1.15rem; }
+#scan-player > .note-controls .note-transport { flex-basis:auto; }

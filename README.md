@@ -171,3 +171,7 @@ Kjeldene og vedlikehaldsrutinen står i [notar/README.md](notar/README.md).
 Dei første 20 songane har 24 avspelingar frå *Norske folkedansar: songdansar*.
 Køyr `python3 verktoy/bygg.py` etter rettingar i notane og
 `npm run test:melodi` for nettlesarkontroll av spelaren.
+
+Tilbakemeldingar og redaksjonell tekstredigering er dokumenterte i
+[redaksjon/README.md](redaksjon/README.md#sideinnhald-og-tilbakemeldingar).
+Den offentlege tilbakemeldingsknappen blir lagd til ved pakking til Pages.
