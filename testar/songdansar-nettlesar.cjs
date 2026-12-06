@@ -25,11 +25,13 @@ const fs=require('node:fs');const path=require('node:path');const assert=require
    const check=await page.evaluate(()=>{const seek=document.querySelector('[data-note="seek"]');seek.value=Number(seek.max)*.8;seek.dispatchEvent(new Event('input'));return {xml:document.querySelector('[data-note="musicxml"]').href};});
    assert.ok(await page.locator('.note-position-marker:not([hidden])').count(),track.id+' sein markør');
    if(track.optional_inner_notes?.length){
+    await page.locator(".note-settings > summary").click();
     assert.equal(await page.locator('[data-note="pickup-label"]').isVisible(),true);
     await page.locator('[data-note="pickup"]').selectOption('note');
     await page.waitForFunction(()=>!document.querySelector('[data-note="play"]').disabled);
     await page.locator('[data-note="pickup"]').selectOption('silence');
     await page.waitForFunction(()=>!document.querySelector('[data-note="play"]').disabled);
+    await page.locator(".note-settings > summary").click();
    }
   }
   await page.locator('.note-original summary').click();
