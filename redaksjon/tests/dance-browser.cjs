@@ -163,7 +163,9 @@ module.exports = async ({ base, fixtures }) => {
       .locator("[data-note=status]")
       .filter({ hasText: "Spelar melodien." })
       .waitFor();
+    await p.locator(".note-settings > summary").click();
     await p.locator("[data-note=instrument]").selectOption("piano");
+    await p.locator(".note-settings > summary").click();
     await p
       .locator("[data-note=status]")
       .filter({ hasText: "Spelar melodien." })

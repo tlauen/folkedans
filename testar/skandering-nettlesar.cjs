@@ -71,7 +71,9 @@ const root=path.resolve(__dirname,'..');
     await page.getByRole('button',{name:'Stopp',exact:true}).click();
     assert.equal(await page.locator('.is-singing').count(),0);
 
+    await page.locator('.note-settings > summary').click();
     await page.locator('[data-note=pickup]').selectOption('silence');
+    await page.locator('.note-settings > summary').click();
     await page.waitForFunction(()=>!document.querySelector('[data-note=pickup]').disabled);
     const pickups=await page.evaluate(()=>window.scanKaraoke.verses.map(v=>window.scanPlayer.song.events.find(e=>Math.abs(e.start-v.start)<1e-6).midi));
     assert.deepEqual(pickups.slice(0,7),Array(7).fill(null));

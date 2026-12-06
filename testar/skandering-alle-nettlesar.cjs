@@ -68,12 +68,14 @@ const assert=require('node:assert/strict');
   const gap=await page.evaluate(()=>window.played[1].start-window.played[0].start);
   assert.ok(Math.abs(gap-(audible[1].start-audible[0].start)*60/(expectedSettings.tempo*expectedSettings.beat_unit))<1e-5,'Editorial tempo governs the actual audio clock');
   await page.getByRole('button',{name:'Stopp',exact:true}).click();
+  await page.locator('.note-settings > summary').click();
   await page.locator('[data-note=pickup]').selectOption('note');
   await page.waitForFunction(()=>!document.querySelector('[data-note=pickup]').disabled);
   assert.ok(await page.evaluate(()=>window.scanPlayer.song.events.filter(e=>e.optional_pickup).every(e=>e.midi!==null)));
   await page.locator('[data-note=pickup]').selectOption('silence');
   await page.waitForFunction(()=>!document.querySelector('[data-note=pickup]').disabled);
   const mismatch=await page.evaluate(()=>window.scanPlayer.song.events.filter(e=>e.optional_pickup&&e.midi!==null).length);assert.equal(mismatch,0);
+  await page.locator('.note-settings > summary').click();
   const sung=data.karaoke.verses.filter(v=>!v.optional_pickup);
   for(const v of sung){assert.notEqual(await page.evaluate(start=>window.scanPlayer.song.events.find(e=>e.start===start).midi,v.start),null);}
   const last=data.karaoke.verses.at(-1);
