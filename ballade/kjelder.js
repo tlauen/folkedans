@@ -77,7 +77,7 @@
         const a = element('a', (link.scope === 'manuscript' ? 'Opne manuskriptet i ' : 'Opne i ') + link.provider + ' ↗');
         a.href = url.href;
         li.append(a);
-        li.append(element('p', link.reviewed ? 'Sjekka av redaksjonen' : 'Ikkje sjekka av eit menneske', link.reviewed ? 'kjelde-status kjelde-sjekka' : 'kjelde-status'));
+        li.append(element('p', link.reviewed ? 'Sjekka av redaksjonen' : 'Ikkje sjekka av redaksjonen', link.reviewed ? 'kjelde-status kjelde-sjekka' : 'kjelde-status'));
         if (link.note) li.append(element('p', link.note));
         if (link.id && Number.isInteger(link.revision) && Number.isInteger(link.up) && Number.isInteger(link.down)) li.append(voting(link));
         fragment.append(li);

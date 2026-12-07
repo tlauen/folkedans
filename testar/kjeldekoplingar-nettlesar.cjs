@@ -18,7 +18,7 @@ const root=path.resolve(__dirname,'..');
  for(const width of [1280,390]){
   links=[{id:'synthetic-link',revision:1,provider:'SAMLA',scope:'page',url:'https://samla.no/viewer/image/test/218/',note:'Syntetisk testmerknad.',reviewed:false,up:0,down:0}];
   await page.setViewportSize({width,height:1000});await page.goto(base);
-  await page.getByText('Ikkje sjekka av eit menneske',{exact:true}).waitFor();
+  await page.getByText('Ikkje sjekka av redaksjonen',{exact:true}).waitFor();
   assert.deepEqual(await page.locator('.ballade-avslutning h2').allTextContents(),['Merknader til oppskrifta','Kjelde og handskrift','Utforsk vidare','Bidra med kunnskapen din']);assert.equal(await page.locator('.ballade-oppskrift tr').count(),35);assert.equal(await page.locator('.ballade-verktoy').count(),0);
   await page.locator('.kjelde-roysting').scrollIntoViewIfNeeded();assert(await page.evaluate(()=>document.body.scrollWidth<=innerWidth));
   await page.addScriptTag({content:axe.source});const violations=await page.evaluate(async()=>(await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}})).violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)})));assert.deepEqual(violations,[]);

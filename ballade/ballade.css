@@ -307,8 +307,8 @@ mark { background: #ffe7a0; color: #202b27; border-radius: 2px; }
 .ballade-merknader > h2 + br,
 .ballade-merknader > h2 + br + br { display: none; }
 
-.kjelde-status { display: inline-block; padding: .25rem .6rem; border: 1px solid var(--farge-border-sterk); border-radius: var(--radius-sm); background: var(--farge-plate); font-size: .85rem; }
-.kjelde-sjekka { background: #eaf2e9; color: #203d27; border-color: #b6ccb5; }
+.ballade-kjeldelenkjer li .kjelde-status { display: block; width: fit-content; max-width: 100%; box-sizing: border-box; margin: .35rem 0 1rem; padding: .3rem .65rem; border: 1px solid #d4a09a; border-radius: var(--radius-sm); background: #f9e9e6; color: #941b16; font-size: .85rem; line-height: 1.5; }
+.ballade-kjeldelenkjer li .kjelde-sjekka { background: #eaf2e9; color: #203d27; border-color: #b6ccb5; }
 .ballade-kjeldelenkjer > li + li { padding-top: 1rem; border-top: 1px solid var(--farge-border); margin-top: 1rem; }
 .kjelde-roysteknappar { display: flex; flex-wrap: wrap; gap: .6rem; }
 .kjelde-roysteknappar button { min-height: 44px; padding: .5rem .85rem; font: inherit; color: var(--farge-tekst); background: var(--farge-plate); border: 1px solid var(--farge-kontrollkant); border-radius: var(--radius-md); }

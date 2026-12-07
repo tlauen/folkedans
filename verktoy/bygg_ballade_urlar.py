@@ -208,8 +208,8 @@ def render(path):
     crumbs += '<li aria-current="page">' + escape(own['title'] if own else title) + '</li>'
     page = template.replace('<title>Balladearkivet – folkedans.net</title>', '<title>' + escape(title) + ' – Balladearkivet – folkedans.net</title>')
     if path in geo_by_source:
-        page = re.sub(r'/ballade/ballade\.css\?[^"\s]+', '/ballade/ballade.css?v=20261207-royster', page)
-        page = page.replace('</body>', '<script src="/ballade/kjelder.js?v=20261207-royster" defer></script>\n</body>')
+        page = re.sub(r'/ballade/ballade\.css\?[^"\s]+', '/ballade/ballade.css?v=20261207-kjeldestatus', page)
+        page = page.replace('</body>', '<script src="/ballade/kjelder.js?v=20261207-kjeldestatus" defer></script>\n</body>')
     if path in geo_by_source:
         page = re.sub(r'<section class="ballade-bidra" aria-labelledby="bidrag-tittel">.*?</section>', '', page, flags=re.S)
     page = re.sub(r'(<ol id="brodsmular">).*?(</ol>)', lambda m: m[1] + crumbs + m[2], page, flags=re.S)
