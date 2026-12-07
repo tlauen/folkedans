@@ -27,6 +27,12 @@ test("Sideinnhald: tilgang, utkast, publisering, kjeldevern og private tilbakeme
   const query = (sql: string, v: any[] = []) =>
     transaction(async (db: any) => db.query(sql, v));
   try {
+    assert.equal(
+      content.cleanContent(
+        '<p class="chorus other" onclick="alert(1)">Omkved</p>',
+      ),
+      '<p class="chorus">Omkved</p>',
+    );
     const schema = await readFile(
       new URL("../data/schema.sql", import.meta.url),
       "utf8",
@@ -77,14 +83,14 @@ test("Sideinnhald: tilgang, utkast, publisering, kjeldevern og private tilbakeme
       publish: true,
     });
     assert.equal((await content.publishedContent(path))[0].html, "Rett tittel");
-    assert.equal((await content.publishedContent(path))[0].version,2);
+    assert.equal((await content.publishedContent(path))[0].version, 2);
     await content.saveContent("draft@test.invalid", {
       ...input,
       version: 2,
       html: "Utkast nummer to",
     });
     assert.equal((await content.publishedContent(path))[0].html, "Rett tittel");
-    assert.equal((await content.publishedContent(path))[0].version,2);
+    assert.equal((await content.publishedContent(path))[0].version, 2);
     const feedback = {
       submission_id: randomUUID(),
       path,

@@ -116,18 +116,22 @@
           if(groups.at(-1).length && (word==='med' || word==='blås' || (word==='i' && line.tokens[i+1]?.text?.startsWith('Ron')))) groups.push([]);
           groups.at(-1).push(token);
         }
-        return groups.map((tokens,index)=>({...line,tokens,chorus:index===0}));
+        return groups.map((tokens,index)=>({...line,tokens,chorus:index===0,refrain:true}));
       });
       let firstLine = true;
       for (const line of displayLines) {
+        const repeatedRefrain = verse !== verses[0] && (line.refrain || line.chorus);
         if (line.chorus) {
           const label = document.createElement('p');
           label.className = 'scan-chorus-label';
+          label.hidden = Boolean(repeatedRefrain);
           label.textContent = 'Omkvede';
           section.append(label);
         }
         const paragraph = document.createElement('p');
         paragraph.className = 'scan-line';
+        // Keep the timing cues and audio intact, but display the refrain only once.
+        paragraph.hidden = Boolean(repeatedRefrain);
         if(firstLine){paragraph.append(title);firstLine=false;}
         for (const token of line.tokens) {
           if (token.kind === 'bar') {
@@ -294,7 +298,7 @@
         else high = middle;
       }
       const candidate = cues[low - 1];
-      const next = candidate && candidate.end > beat + 1e-6 && candidate.kind === 'syllable' ? candidate : null;
+      const next = candidate && candidate.end > beat + 1e-6 && candidate.kind === 'syllable' && !candidate.paragraph.hidden ? candidate : null;
       if (next !== currentCue) {
         currentCue?.span.classList.remove('is-singing');
         currentCue?.span.removeAttribute('aria-current');

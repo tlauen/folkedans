@@ -334,8 +334,7 @@ details[open]>summary {
   margin-bottom:20px
 }
 .all-verses>article {
-  padding:20px 0;
-  border-top:1px solid var(--line)
+  padding:20px 0
 }
 .source-note {
   padding-left:18px;
@@ -591,3 +590,6 @@ h2 {
 /* The number sits beside the first line, outside the editable verse text. */
 .numbered-verse { display:grid; grid-template-columns:2rem minmax(0,1fr); column-gap:.5rem; align-items:baseline; }
 .verse-number { font:700 18px/1.65 system-ui,-apple-system,sans-serif; }
+
+/* The complete refrain is shown once, after the first verse. */
+.all-verses .chorus { display:none; }

@@ -47,7 +47,7 @@
       if (all && !loaded) {
         loaded = true;
         const script = document.createElement("script");
-        script.src = "/skript/skandering.js?v=20261207-versnummer";
+        script.src = "/skript/skandering.js?v=20261207-versvising";
         script.dataset.source = new URL(
           "vers.json",
           new URL(group.karaoke_url, window.danseMelodiar.root),

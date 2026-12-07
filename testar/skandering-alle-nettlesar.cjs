@@ -43,7 +43,10 @@ const assert=require('node:assert/strict');
    const tokens=verse.lines.flatMap(l=>l.tokens).filter(t=>t.kind==='syllable');
    for(const t of [tokens[0],tokens.at(-1)]){
     await page.locator('[data-note=seek]').evaluate((n,b)=>{n.value=b;n.dispatchEvent(new Event('input'));},(t.start+t.end)/2);
-    assert.equal(await page.locator('.is-singing').getAttribute('data-start'),String(t.start));
+    // Repeated refrains retain their audio/timing, without a duplicate text marker.
+    const hiddenRefrain=verse!==data.karaoke.verses[0]&&verse.lines.some(line=>line.chorus&&line.tokens.some(token=>token.start===t.start));
+    if(hiddenRefrain)assert.equal(await page.locator('.is-singing').count(),0);
+    else assert.equal(await page.locator('.is-singing').getAttribute('data-start'),String(t.start));
     assert.equal(await page.locator('.is-current-verse').getAttribute('data-verse'),String(verse.number));
    }
   }

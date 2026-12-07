@@ -108,7 +108,7 @@ def prepare(file,path):
     css=soup.new_tag('link',rel='stylesheet',href='/stilar/tilbakemelding.css?v=20261206-1');soup.head.append(css)
     script=soup.new_tag('script',src='/skript/tilbakemelding.js?v=20261206-1',defer='');soup.body.append(script)
     if soup.select_one('[data-note-song]') and not soup.select_one('script[src*="melodi-side.js"]'):
-        melody=soup.new_tag('script',src='/skript/melodi-side.js?v=20261207-versnummer',defer='');soup.body.append(melody)
+        melody=soup.new_tag('script',src='/skript/melodi-side.js?v=20261207-versvising',defer='');soup.body.append(melody)
     file.write_text(str(soup))
 
 if __name__=='__main__':build()

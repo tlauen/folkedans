@@ -75,7 +75,13 @@ export function cleanContent(html: string) {
       "stad",
       "signatur",
     ],
-    allowedAttributes: { a: ["href", "name"], span: ["lang"], "*": ["lang"] },
+    allowedAttributes: {
+      a: ["href", "name"],
+      span: ["lang"],
+      p: ["class"],
+      "*": ["lang"],
+    },
+    allowedClasses: { p: ["chorus"] },
     allowedSchemes: ["http", "https", "mailto"],
     allowProtocolRelative: false,
     transformTags: {
@@ -121,7 +127,12 @@ export async function publishedContent(path: string) {
   const page = contentPage(path);
   if (!page) return [];
   return (
-    await rows<{ id: string; source_hash: string; html: string; version: number }>(
+    await rows<{
+      id: string;
+      source_hash: string;
+      html: string;
+      version: number;
+    }>(
       "SELECT id,source_hash,published_version AS version,published_html AS html FROM content_edits WHERE page_path=$1 AND published_html IS NOT NULL",
       [path],
     )
