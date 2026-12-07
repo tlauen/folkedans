@@ -83,7 +83,7 @@ const csv = require('papaparse').unparse([
     assert.equal(await page.locator('#ballade-lesar h1').textContent(),'Sivard Snarensvend');
     assert(await page.locator('#ballade-lesar').isVisible());
     await page.goto('https://local.test/ballade/agnete_og_havmannen/oppskrift1/');
-    await page.locator('.ballade-geografi a').last().click();
+    await page.locator('.ballade-utforsk a[href^="/ballade/geografi/"]').last().click();
     assert((await page.locator('#ballade-lesar h1').textContent()).includes('Kviteseid'));
     assert(await page.locator('a[href="/ballade/agnete_og_havmannen/oppskrift1/"]').count());
     // Navigasjon og songoversikt skal finnast også når JavaScript er av.
