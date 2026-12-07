@@ -344,3 +344,11 @@ Etter eit avbrot kan same kommando køyrast igjen; lagra svar blir brukte på ny
 Køyr utan `--fetch` for å samanlikne berre dei mellomlagra svara. Nye grunnkoplingar
 må importerast med migreringsskriptet. Katalogavvik står i JSON-fila og blir ikkje
 gjorde om til gjetta lenkjer.
+
+Berge-koplingane krev både rett protokollnummer og **serie F: Rikard Berges
+notatbøker**. Registerbøkene i serie H har overlappande nummer og skal ikkje
+brukast som manuskripttreff. Den avgrensa importrettinga i
+`data/migrations/20261207-source-link-series-repairs.json` rettar 70 tidlege
+framlegg berre dersom dei framleis har opphavleg ID, lenkje, status og versjon 1.
+Redaksjonelt lagra eller godkjende koplingar blir bevarte. Kvar automatisk retting
+blir loggført med før- og ettertilstand i oppskrifta sin endringshistorikk.

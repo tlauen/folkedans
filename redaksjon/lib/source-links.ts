@@ -230,7 +230,7 @@ export async function sourceLinkHistory(record: string) {
     before_state: unknown;
     after_state: unknown;
   }>(
-    `SELECT a.id,a.event,a.note,a.created_at,e.name,a.before_state,a.after_state FROM audit a JOIN editors e ON e.id=a.actor_id WHERE a.after_state->'source_link'->>'record_id'=$1 ORDER BY a.created_at DESC,a.id DESC LIMIT 20`,
+    `SELECT a.id,a.event,a.note,a.created_at,COALESCE(e.name,'Automatisk innhenting') AS name,a.before_state,a.after_state FROM audit a LEFT JOIN editors e ON e.id=a.actor_id WHERE a.after_state->'source_link'->>'record_id'=$1 ORDER BY a.created_at DESC,a.id DESC LIMIT 20`,
     [record],
   );
 }

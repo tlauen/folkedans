@@ -5,6 +5,7 @@ Svar blir mellomlagra og kan brukast på nytt etter avbrot. Ingen redaksjonsavgj
 blir overskrivne: dette er eit grunnlag som berre blir importert ved første innlegging.
 """
 import argparse
+from datetime import datetime, timezone
 from pathlib import Path
 import json, re, subprocess, hashlib, time, xml.etree.ElementTree as ET
 from urllib.parse import urlsplit, parse_qs
@@ -21,6 +22,14 @@ def roman(value):
     for c in value.upper()[::-1]:
         n=nums[c];result+=n if n>=last else -n;last=max(last,n)
     return result
+
+
+def berge_notebook_number(text):
+    """Notatbokserien F og registerserien H har overlappande nummer."""
+    if not re.search(r'Serie og underserie\(r\)\s+F:\s+Rikard Berges notatbøker', text):
+        return None
+    match = re.search(r'Protokollnr\./tidsrom\s+nr\.\s*([IVXLCDM]+|\d+)\s*/', text)
+    return match[1] if match else None
 
 
 def reference_key(value):
@@ -96,14 +105,15 @@ def main():
             try:
                 contents=BeautifulSoup(fetch(u,cache,args.fetch),'html.parser')
                 text=contents.get_text(' ',strip=True)
-                # Protokollnummeret blir kontrollert uavhengig av tittelen.
-                n=re.search(r'Protokollnr\./tidsrom\s+nr\.\s*([IVXLCDM]+|\d+)\s*/',text)
-                if not n or roman(n[1])!=int(m[1]):continue
+                # Registerbøkene (serie H) har eigne, overlappande nummer.
+                # TFM R. Berge viser her til notatbøkene i serie F.
+                number=berge_notebook_number(text)
+                if not number or roman(number)!=int(m[1]):continue
                 pages={}
                 for a in contents.select('a[href*="/view/"]'):
                     label=a.get_text(' ',strip=True)
                     if re.fullmatch(r'\d+[ab]?(?:\s*[-–]\s*\d+[ab]?)?',label):pages.setdefault(label,[]).append(a['href'])
-                books[('berge',str(int(m[1]))) ]={'signature':'TFM R. Berge '+n[1], 'url':u, 'pages':pages}
+                books[('berge',str(int(m[1]))) ]={'signature':'TFM R. Berge '+number, 'url':u, 'pages':pages}
             except Exception as e:errors.append(str(e))
         print('Digitalarkivet katalogside',len(seen),'bøker',len(books),flush=True)
         current=int(parse_qs(urlsplit(url).query).get('page',['1'])[0]);url=next((a['href'].strip() for a in doc.select('a[href]') if '/db/browse?' in a['href'] and parse_qs(urlsplit(a['href'].strip()).query).get('page')==[str(current+1)]),None)
@@ -126,7 +136,7 @@ def main():
         evidence+=('Sidetal '+page+' er knytt til denne biletsida i katalogen.' if scope=='page' else 'Lenkja går til manuskriptet; bestemt tekstside er ikkje fastslått.')
         evidence+=' Teksten er ikkje kontrollert linje for linje.'
         links.append({'id':hashlib.sha256((r['id']+'|'+provider+'|'+book['signature']).encode()).hexdigest()[:24], 'record_id':r['id'],'bin':r['bin'],'provider':provider,'url':target,'scope':scope,'status':'suggested','evidence':evidence,'note':'','reference':r['reference']})
-    output={'checked_at':'2026-12-07','method':'Eksakt manuskriptsignatur og, når eintydig, katalogført sidetal. Framlegg krev redaksjonell godkjenning.','books':len(books),'records':len(records),'links':links,'errors':errors}
+    output={'checked_at':datetime.now(timezone.utc).date().isoformat(),'method':'Eksakt manuskriptsignatur og, når eintydig, katalogført sidetal. Framlegg krev redaksjonell godkjenning.','books':len(books),'records':len(records),'links':links,'errors':errors}
     (ROOT/'redaksjon/data/kjeldekoplingar.json').write_text(json.dumps(output,ensure_ascii=False,indent=2)+'\n')
     print('Ferdig:',len(links),'koplingar;',len(books),'bøker;',len(errors),'avvik',flush=True)
 

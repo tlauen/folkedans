@@ -2,6 +2,8 @@ import { test, mock } from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { PGlite } from "@electric-sql/pglite";
+import repairs from "../data/migrations/20261207-source-link-series-repairs.json" with { type: "json" };
+import seed from "../data/kjeldekoplingar.json" with { type: "json" };
 test("Kjeldekoplingar: migrering, importvern, fagtilgang, retting, samtidige endringar og offentleg utval", async () => {
   const engine = new PGlite();
   const transaction = async (work: any) =>
@@ -117,6 +119,57 @@ test("Kjeldekoplingar: migrering, importvern, fagtilgang, retting, samtidige end
       sourceUrl("https://samla.no/viewer/piresolver?id=EFA_Hannaas_396")
         .provider,
       "SAMLA",
+    );
+    const wrong = repairs[0],
+      correct = seed.links.find(
+        (x) =>
+          x.record_id === wrong.record_id && x.provider === "Digitalarkivet",
+      )!;
+    await engine.query(
+      "INSERT INTO redaksjon.records(id,title,url,metadata) VALUES($1,'Syntetisk seriekontroll','/test-series/',$2)",
+      [wrong.record_id, JSON.stringify({ bin: correct.bin })],
+    );
+    await engine.query(
+      "INSERT INTO redaksjon.source_links(id,record_id,provider,url,scope,status) VALUES($1,$2,'Digitalarkivet',$3,'manuscript','suggested')",
+      [wrong.id, wrong.record_id, wrong.url],
+    );
+    await transaction(seedSourceLinks);
+    assert.equal(
+      (
+        await engine.query(
+          "SELECT id FROM redaksjon.source_links WHERE id=$1",
+          [wrong.id],
+        )
+      ).rows.length,
+      0,
+    );
+    assert.equal(
+      (
+        await engine.query<{ url: string }>(
+          "SELECT url FROM redaksjon.source_links WHERE id=$1",
+          [correct.id],
+        )
+      ).rows[0].url,
+      correct.url,
+    );
+    assert.equal(
+      (await sourceLinkHistory(wrong.record_id))[0].name,
+      "Automatisk innhenting",
+    );
+    // Ei redaksjonell lagring på den same gamle koplinga er verna.
+    await engine.query(
+      "INSERT INTO redaksjon.source_links(id,record_id,provider,url,scope,status,version) VALUES($1,$2,'Digitalarkivet',$3,'manuscript','suggested',2)",
+      [wrong.id, wrong.record_id, wrong.url],
+    );
+    await transaction(seedSourceLinks);
+    assert.equal(
+      (
+        await engine.query<{ version: number }>(
+          "SELECT version FROM redaksjon.source_links WHERE id=$1",
+          [wrong.id],
+        )
+      ).rows[0].version,
+      2,
     );
   } finally {
     await engine.close();
