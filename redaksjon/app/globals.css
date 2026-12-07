@@ -856,3 +856,17 @@ footer p {
 .scansion-edit-token { display:grid; grid-template-columns:2fr 2fr 1fr 1fr; gap:.5rem; margin-bottom:.75rem; }
 .scansion-edit-token input { width:100%; min-width:0; }
 @media(max-width:650px) { .scansion-edit-token { grid-template-columns:1fr 1fr; } }
+
+/* Kjeldekoplingar: eitt kontrollfelt per oppskrift, også utan kopling frå før. */
+.source-records { display: grid; gap: 1.5rem; }
+.source-records h2 { font-size: 1.35rem; }
+.source-link { border-top: 1px solid var(--border, #d8ccc6); padding-block: 1rem; }
+.source-link summary { cursor: pointer; line-height: 1.7; }
+.source-link-form { display: grid; gap: 1rem; margin-top: 1rem; }
+.source-link-form label { display: grid; gap: .35rem; }
+.source-link-form input, .source-link-form textarea, .source-link-form select { width: 100%; box-sizing: border-box; }
+.source-link-form button { justify-self: start; }
+.source-link-choices { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+.source-stat { display: inline-block; margin-right: 1.25rem; }
+.source-history { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .85rem; }
+@media (max-width: 600px) { .source-link-choices { grid-template-columns: 1fr; } }

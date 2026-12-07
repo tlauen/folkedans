@@ -34,6 +34,7 @@ export default async function Panel({
               <a href="/publisering">Publisering</a>
               <a href="/historikk">Historikk</a>
               <a href="/lydopptak">Lydopptak</a>
+              <a href="/kjeldekoplingar">Kjeldekoplingar</a>
             </section>
           )}
           <section aria-labelledby="konto-nav">

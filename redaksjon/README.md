@@ -304,3 +304,43 @@ publiserte rettingar. `/api/site-feedback` tek imot private tilbakemeldingar.
 Migreringa `data/migrations/20261206-sideinnhald.sql` er additiv og inngår òg i
 `data/schema.sql`. Ho opprettar innhaldsrettingar, historikk og tilbakemeldingar
 utan å endre melodiar, register eller eksisterande vurderingar.
+
+### Kjeldekoplingar til manuskript
+
+**Balladearkivet → Kjeldekoplingar** viser framlegg til koplingar frå oppskrifter
+til SAMLA og Digitalarkivet. Søk etter tittel, BIN, TSB, songar, innsamlar eller
+signatur. «Alle med kopling» viser gjennomgangslista. «Utan kopling» og «Alle
+oppskrifter» gjer det mogleg å leggje til lenkjer som redaktøren finn sjølv.
+Kvar oppskrift kan ha fleire lenkjer, også til både original og reinskrift.
+
+Framlegga i `data/kjeldekoplingar.json` er samanlikna etter eksakt manuskriptsignatur
+og, der katalogen gir eitt eintydig treff, sidetal. Det er ikkje ein kontroll av
+tekstidentitet. Lenka kan vise til ei bestemt biletside eller til heile
+manuskriptet; dette er synleg både i panelet og på den offentlege sida.
+
+Redaktørar med fagtilgang til kjelder kan leggje inn og rette framlegg. Berre
+redaktørar med publiseringsrett for kjelder kan godkjenne, avvise eller endre ei
+godkjend kopling. Berre status «Godkjent» blir eksportert til oppskriftssidene via
+`GET /api/source-links?bin=0633`. Endringar kjem ved neste sidelasting. Utan
+JavaScript står den historiske kjeldetilvisinga og merknadene framleis i HTML.
+Eit API-brot endrar ikkje sjølve kjeldeteksten. Endringshistorikken bevarer før-
+og ettertilstand. Samtidige rettingar blir stoppa med versjonskontroll.
+
+Før denne apputgåva blir publisert, køyr den avgrensa, additive migreringa mot
+ei direkte databasekopling til rett miljø frå `redaksjon/`:
+
+```sh
+node --env-file=.env.local --experimental-strip-types scripts/migrate-source-links.ts
+```
+
+Kontroller at miljøfila gjeld det tilsikta miljøet. Migreringa legg til den nye
+tabellen og grunnkoplingane med `ON CONFLICT DO NOTHING`; eksisterande vurderingar
+og rettingar blir aldri overskrivne. Full `npm run migrate` tek òg med dette.
+
+Innhentinga kan køyrast frå repo-rota med
+`python3 verktoy/finn_kjeldekoplingar.py --fetch`. Mellomlagra katalogsvar ligg som
+standard i `/tmp/ballade-kjelder-cache`, og framdrifta blir skriven til terminalen.
+Etter eit avbrot kan same kommando køyrast igjen; lagra svar blir brukte på nytt.
+Køyr utan `--fetch` for å samanlikne berre dei mellomlagra svara. Nye grunnkoplingar
+må importerast med migreringsskriptet. Katalogavvik står i JSON-fila og blir ikkje
+gjorde om til gjetta lenkjer.

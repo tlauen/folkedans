@@ -48,6 +48,26 @@ button { cursor: pointer; }
 .ballade-handlingar { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin-block: 1rem 1.5rem; }
 .ballade-oppskrift { max-width: 75ch; font-size: 1.07rem; line-height: 1.7; }
 .ballade-oppskrift table { width: auto; }
+.ballade-handskrift { max-width: 75ch; box-sizing: border-box; margin-block: 2rem; padding: 1.25rem 1.5rem; border: 1px solid var(--farge-border); border-left: 3px solid var(--farge-accent); border-radius: var(--radius-md); background: var(--farge-flate); }
+.ballade-handskrift h2 { margin: 0 0 .65rem; font-size: 1.4rem; }
+.ballade-handskrift p { margin: .5rem 0; }
+.ballade-handskrift-signatur { font-weight: 600; }
+.ballade-handskrift > a { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; margin-top: .35rem; font-weight: 600; text-underline-offset: 3px; }
+.ballade-avslutning { max-width: 75ch; margin-top: 2.5rem; }
+.ballade-avslutning .ballade-handskrift { margin-top: 0; }
+.ballade-reinskrift { color: var(--farge-mjuk-tekst); font-size: .95rem; }
+.ballade-merknader { margin-block: 2rem; }
+.ballade-merknader h2, .ballade-utforsk h2 { margin: 0 0 .75rem; font-size: 1.2rem; }
+.ballade-merknader p { margin: 0; line-height: 1.7; }
+.ballade-utforsk { padding-block: 1.5rem; border-top: 1px solid var(--farge-border); border-bottom: 1px solid var(--farge-border); }
+.ballade-utforsk dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem 2rem; margin: 0; }
+.ballade-utforsk dt { margin-bottom: .3rem; color: var(--farge-mjuk-tekst); font-size: .85rem; }
+.ballade-utforsk dd { margin: 0; overflow-wrap: anywhere; }
+.ballade-arkivlinje { margin-top: 2rem; color: var(--farge-mjuk-tekst); font-size: .85rem; }
+.ballade-arkivlinje p { line-height: 1.8; }
+.ballade-tilbake a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 480px) { .ballade-utforsk dl { grid-template-columns: 1fr; gap: 1rem; } }
+@media print { .ballade-utforsk, .ballade-tilbake { display: none; } }
 .ballade-oppskrift .ballade-rulle { overflow-x: visible; }
 .ballade-oppskrift td:first-child { padding-left: 0; }
 .ballade-resultat { list-style: none; padding: 0; }
@@ -274,3 +294,15 @@ mark { background: #ffe7a0; color: #202b27; border-radius: 2px; }
 .ballade-kombival-liste > .liste-meta { padding: .6rem; margin: 0; }
 
 .ballade-kombival-over { top: auto; bottom: calc(100% + .35rem); }
+.ballade-kjeldelenkjer { list-style: none; margin: .5rem 0 0; padding: 0; }
+.ballade-kjeldelenkjer a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-underline-offset: 3px; }
+.ballade-kjeldelenkjer li + li { margin-top: .5rem; }
+.ballade-kjeldelenkjer li p { font-size: .95rem; }
+.ballade-kjeldelenkjer:empty { display: none; }
+
+/* Gamle tomme tittelfelt og innleiande linjeskift skal ikkje gi eit tomt avsnitt. */
+.ballade-merknader > h2 + otittel:empty,
+.ballade-merknader > h2 + otittel:empty + br,
+.ballade-merknader > h2 + otittel:empty + br + br,
+.ballade-merknader > h2 + br,
+.ballade-merknader > h2 + br + br { display: none; }

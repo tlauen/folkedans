@@ -27,7 +27,7 @@ def ignored(directory, names):
 def copy_feedback_history(source, destination):
     # The editorial app is excluded from staging, but old scansion identities must survive.
     relative = Path('redaksjon/data/skandering.json')
-    for name in ['publisert-folkedans.json', 'turdans-pilot.json']:
+    for name in ['publisert-folkedans.json', 'turdans-pilot.json', 'kjeldekoplingar.json']:
         data = source / 'redaksjon/data' / name
         if data.exists():
             target = destination / 'redaksjon/data' / name

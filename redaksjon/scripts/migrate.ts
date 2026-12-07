@@ -1,5 +1,6 @@
 import { readFile } from "node:fs/promises";
 import pg from "pg";
+import { seedSourceLinks } from "../lib/source-link-seed.ts";
 import { seedDances, consolidateFandango } from "../lib/dance-seed.ts";
 import { seedSongdansar } from "../lib/songdans-seed.ts";
 import { seedAdministrator } from "../lib/editor-seed.ts";
@@ -34,6 +35,7 @@ try {
     `INSERT INTO record_links(record_id,role,entity_id,original_entity_id,raw) SELECT record_id,role,entity_id,entity_id,raw FROM jsonb_to_recordset($1::jsonb) AS x(record_id text,role text,entity_id text,raw text) ON CONFLICT DO NOTHING`,
     [JSON.stringify(seed.links)],
   );
+  await seedSourceLinks(db);
   await seedAdministrator(db, email);
   for (const name of ["lydopptak.json", "nfm-lydopptak.json"]) {
     const audio = JSON.parse(

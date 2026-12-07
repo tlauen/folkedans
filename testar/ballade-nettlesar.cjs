@@ -98,7 +98,7 @@ async function testSearchableFilters(page) {
       await page.emulateMedia({media:'print'});
       assert(await page.locator('.ballade-utskriftsreferanse').isVisible());
       assert(!await page.locator('.ballade-handlingar').isVisible());
-      assert(await page.getByText('Ekstra opplysninger',{exact:true}).isVisible());
+      assert(await page.getByRole('heading',{name:'Kjelde og handskrift',exact:true}).isVisible());
       if (viewport.width === 1440) await page.pdf({path:'/tmp/folkedans-ballade-utskrift.pdf',format:'A4',printBackground:true});
       await page.emulateMedia({media:'screen'});
       await page.locator('#ballade-sporsmal').fill('ramme Runinne');

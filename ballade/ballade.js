@@ -323,9 +323,18 @@
   });
 
   function sourceReference(source) {
-    const signature = source.querySelector('signatur')?.textContent.trim();
+    const signature = source.querySelector('signatur')?.textContent.trim() || source.closest('#ballade-lesar')?.querySelector('.ballade-handskrift-signatur')?.textContent.trim();
     const title = source.querySelector('h1')?.textContent.trim() || 'Balladeoppskrift';
     return `${title}. Balladearkivet 1997. BIN ${source.dataset.bin}, TSB ${source.dataset.tsb}.${signature ? ' ' + signature + '.' : ''} ${new URL(location.pathname, location.origin).href}`;
+  }
+  function readingCopy(source) {
+    const copy = source.cloneNode(true);
+    const ending = source.parentElement?.querySelector('.ballade-avslutning');
+    for (const selector of ['.ballade-merknader', '.ballade-handskrift']) {
+      const part = ending?.querySelector(selector);
+      if (part) copy.append(part.cloneNode(true));
+    }
+    return copy;
   }
   function copyReference(source) {
     return button('Kopier kjeldereferanse', async () => {
@@ -347,6 +356,11 @@
     for (const node of source.querySelectorAll('[id], a[name]')) {
       for (const attr of ['id', 'name']) if (node.hasAttribute(attr)) {
         const old = node.getAttribute(attr); names.set(old, prefix + old); node.setAttribute(attr, prefix + old);
+      }
+    }
+    for (const node of source.querySelectorAll('[aria-labelledby], [aria-describedby]')) {
+      for (const attr of ['aria-labelledby', 'aria-describedby']) if (node.hasAttribute(attr)) {
+        node.setAttribute(attr, node.getAttribute(attr).split(/\s+/).map(name => names.get(name) || name).join(' '));
       }
     }
     for (const a of source.querySelectorAll('a[href]')) {
@@ -400,7 +414,7 @@
       dialog.setAttribute('aria-label', 'Fullskjermlesing: ' + (source.querySelector('h1')?.textContent.trim() || 'balladeoppskrift'));
       const opener = document.activeElement;
       const close = button('Lukk fullskjerm (Esc)', () => dialog.close());
-      dialog.append(close, prefixAnchors(source.cloneNode(true), 'full-'));
+      dialog.append(close, prefixAnchors(readingCopy(source), 'full-'));
       dialog.addEventListener('close', () => { dialog.remove(); document.body.classList.remove('ballade-dialog-open'); opener?.focus(); });
       document.body.append(dialog); document.body.classList.add('ballade-dialog-open'); dialog.showModal(); close.focus();
     }), button('Skriv ut / lag PDF', () => window.print()), copyReference(source));
@@ -469,7 +483,7 @@
             if (!source) throw Error('Oppskrifta manglar tekst.');
             if (mine !== loadToken || token !== compareToken) return;
             const heading = el('h2'); heading.append(link(`Oppskrift ${row.variant} · BIN ${row.bin} · TSB ${row.tsb}`, row.url));
-            body.replaceChildren(heading, prefixAnchors(source, 'side-' + n + '-'), el('p', row.reference || 'Kjeldetilvising ikkje oppgitt'));
+            body.replaceChildren(heading, prefixAnchors(readingCopy(source), 'side-' + n + '-'), el('p', row.reference || 'Kjeldetilvising ikkje oppgitt'));
           } catch (error) {
             if (mine !== loadToken || token !== compareToken) return;
             body.replaceChildren(el('p', error.message), button('Prøv igjen', load));

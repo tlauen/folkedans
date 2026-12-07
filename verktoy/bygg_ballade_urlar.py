@@ -8,15 +8,16 @@ from html import escape
 
 from bs4 import BeautifulSoup, Doctype
 from ballade_tillegg import additions, supplement_register
-from geografi import collect, navigation
-from personregister import navigation as person_navigation
+from geografi import collect
 from arkiv_tilgjenge import prepare, report
 from delingsmetadata import archive_template
 from tema_register import render_topics
 from ballade_register_alias import register_aliases
+from ballade_avslutning import extract_notes, ending
 
 root = Path(__file__).resolve().parents[1] / 'ballade'
 data = json.loads((root / 'sok.json').read_text())
+source_links = json.loads((root.parent / 'redaksjon/data/kjeldekoplingar.json').read_text())['links']
 previous_routes = json.loads((root / 'urlar.json').read_text()) if (root / 'urlar.json').exists() else {}
 extra = additions(root.parent)
 extra_by_path = {item['path']: item for item in extra}
@@ -162,6 +163,9 @@ def render(path):
         heading.name = 'h1'
         heading.clear()
         heading.string = title
+    notes_content, reference, fair_copy = '', '', ''
+    if path in geo_by_source:
+        doc, notes_content, reference, fair_copy = extract_notes(doc)
     assessment = prepare(doc, path, title)
     accessibility.append(assessment)
     for table in list(doc.find_all('table')):
@@ -183,19 +187,14 @@ def render(path):
         row = geo_by_source[path]
         bin_match = re.search(r'BIN:\s*(\d+)', (root / 'arkiv' / path).read_text())
         content = ('<div class="ballade-oppskrift" data-bin="' + bin_match[1] + '" data-tsb="' + row['tsb'] + '" lang="' + escape(assessment['language'], quote=True) + '">' + content + '</div>')
-        content += '<p class="ballade-referanse">Balladearkivet 1997 · BIN ' + bin_match[1] + ' · TSB ' + row['tsb'] + '</p>'
         contribute_url = 'https://folkedans-redaksjon.vercel.app/bidra?' + urlencode({'oppskrift': row['url']})
-        content += ('<section class="ballade-bidra" aria-labelledby="bidrag-oppskrift-tittel">'
-                    '<div><h2 id="bidrag-oppskrift-tittel">Bidra med kunnskapen din</h2>'
-                    '<p>Føreslå endringar, meld feil eller bidra med opplysningar om oppskrifta.</p></div>'
-                    '<a class="ballade-bidra-knapp" href="' + escape(contribute_url, quote=True)
-                    + '">Send bidrag eller tilbakemelding</a></section>')
-        content += navigation(geo_by_source[path])
-        content += person_navigation(root.parent, geo_by_source[path])
+        links = [x for x in source_links if x['bin'] == bin_match[1] and x['status'] == 'approved']
+        content += ending(root.parent, row, bin_match[1], notes_content, reference, fair_copy, links, contribute_url, source_url)
     if path not in geo_by_source:
         content = '<div class="ballade-kjelde" lang="' + escape(assessment['language'], quote=True) + '">' + content + '</div>'
-    content += ('<p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a>'
-                '<a href="' + escape(source_url, quote=True) + '">Vis denne sida i historisk utgåve</a></p>')
+    if path not in geo_by_source:
+        content += ('<p class="ballade-verktoy"><a href="/ballade/">Til balladearkivet</a>'
+                    '<a href="' + escape(source_url, quote=True) + '">Vis denne sida i historisk utgåve</a></p>')
     own = next((item for item in data['titles'] if item['path'] == path), None)
     if own:
         audio_tsb = own['tsb'].upper().replace('TSB ', '')
@@ -208,6 +207,9 @@ def render(path):
         crumbs += '<li><a href="/ballade/' + routes[parent['path']] + '/">' + escape(parent['title']) + '</a></li>'
     crumbs += '<li aria-current="page">' + escape(own['title'] if own else title) + '</li>'
     page = template.replace('<title>Balladearkivet – folkedans.net</title>', '<title>' + escape(title) + ' – Balladearkivet – folkedans.net</title>')
+    if path in geo_by_source:
+        page = re.sub(r'/ballade/ballade\.css\?[^"\s]+', '/ballade/ballade.css?v=20261207-kjelder', page)
+        page = page.replace('</body>', '<script src="/ballade/kjelder.js?v=20261207" defer></script>\n</body>')
     if path in geo_by_source:
         page = re.sub(r'<section class="ballade-bidra" aria-labelledby="bidrag-tittel">.*?</section>', '', page, flags=re.S)
     page = re.sub(r'(<ol id="brodsmular">).*?(</ol>)', lambda m: m[1] + crumbs + m[2], page, flags=re.S)

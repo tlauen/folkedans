@@ -230,7 +230,7 @@ export async function historyLog(domains: Kind[], admin: boolean) {
       FROM audit a LEFT JOIN editors e ON e.id=a.actor_id
       LEFT JOIN changes c ON c.id=a.change_id
       WHERE (a.change_id IS NOT NULL AND ($2::boolean OR c.kind=ANY($1::text[])))
-         OR (a.event IN ('Lydkopling endra','Lydtillegg slått på','Lydtillegg slått av')
+         OR (a.event IN ('Lydkopling endra','Lydtillegg slått på','Lydtillegg slått av','Kjeldekopling endra')
              AND ($2::boolean OR 'source'=ANY($1::text[])))
       ORDER BY a.id DESC LIMIT 100
     )
@@ -245,6 +245,8 @@ export async function historyLog(domains: Kind[], admin: boolean) {
             ORDER BY s.id DESC LIMIT 1
           ), '[]'::jsonb)) link
           WHERE a.action<>'split' OR a.selected_links ? ((link->>'record_id') || '|' || (link->>'role'))
+          UNION
+          SELECT a.after_state->'source_link'->>'record_id'
           UNION
           SELECT l.record_id FROM record_links l
           WHERE NOT EXISTS (SELECT 1 FROM audit s WHERE s.change_id=a.change_id AND s.before_state IS NOT NULL)

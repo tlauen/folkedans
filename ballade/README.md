@@ -211,3 +211,12 @@ Hald originalmateriale og avleidde opplysningar frå kvarandre. Nye namnekopling
 Den historiske prosjektskildringa seier at tekstbasen var ufullstendig, korrekturlesinga mot originaldokument mangelfull og enkelte typologiseringar usikre. Moderniseringa er ikkje ein ny korrektur eller ei ny vitskapleg tekstutgåve. Kjeldeteksten kan innehalde feil, historiske språkformer, manglande opplysningar og fleire dokument frå same songsituasjon.
 
 Publisering skjer ved commit og push til GitHub og etterfølgjande GitHub Pages-bygging. Kontroller både testresultata og den offentlege sida; lokale endringar er ikkje offentlege før dei er publiserte.
+
+### Samla kjeldevising
+
+Oppskriftene viser historiske merknader før kortet «Kjelde og handskrift», deretter
+«Utforsk vidare», bidragskort og arkividentifikatorar. `verktoy/ballade_avslutning.py`
+flyttar visinga ved bygging og bevarer alle historiske tekstar; `ballade/arkiv/`
+blir ikkje redigert. Redaksjonelt godkjende manuskriptlenkjer blir henta frå panelet
+av `ballade/kjelder.js`. Nye automatiske forslag er berre synlege i gjennomgangslista
+fram til dei er godkjende. Retting av ei lenkje krev ikkje ombygging av nettsida.
