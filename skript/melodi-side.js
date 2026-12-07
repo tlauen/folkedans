@@ -24,7 +24,7 @@
     first.after(section);
     const css = document.createElement("link");
     css.rel = "stylesheet";
-    css.href = "/stilar/skandering.css?v=20261206-kompakt";
+    css.href = "/stilar/skandering.css?v=20261207-versnummer";
     document.head.append(css);
   }
   const full = document.getElementById("scan-player");
@@ -47,7 +47,7 @@
       if (all && !loaded) {
         loaded = true;
         const script = document.createElement("script");
-        script.src = "/skript/skandering.js?v=20261206-menu";
+        script.src = "/skript/skandering.js?v=20261207-versnummer";
         script.dataset.source = new URL(
           "vers.json",
           new URL(group.karaoke_url, window.danseMelodiar.root),

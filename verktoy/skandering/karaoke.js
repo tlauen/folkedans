@@ -72,9 +72,13 @@
       section.id = `vers-${verse.number}`;
       section.dataset.verse = verse.number;
       const heading = document.createElement('div');
-      heading.className = 'scan-verse-heading';
-      const title = document.createElement('h3');
-      title.textContent = `Vers ${verse.number}` + (data.tracks.length > 1 ? ` · ${data.tracks.find(t => t.id === verse.track_id).variant}` : '');
+      heading.className = 'scan-verse-actions';
+      const title = document.createElement('strong');
+      title.className = 'scan-verse-number';
+      title.textContent = String(verse.number);
+      const variant = data.tracks.length > 1 ? data.tracks.find(t => t.id === verse.track_id).variant : '';
+      section.setAttribute('aria-label', `Vers ${verse.number}` + (variant ? ` · ${variant}` : ''));
+      if(variant){const label=document.createElement('small');label.textContent=variant;heading.append(label);}
       const start = document.createElement('button');
       start.type = 'button';
       start.className = 'scan-start';
@@ -103,8 +107,7 @@
         const top = host.querySelector('.note-controls').getBoundingClientRect().height + 24;
         window.scrollBy({top: form.closest('details').getBoundingClientRect().top - top, behavior: 'instant'});
       });
-      heading.append(title, start, report);
-      section.append(heading);
+      heading.append(start, report);
       const displayLines = verse.lines.flatMap(line => {
         if(data.id !== 'roland-og-magnus-kongjen' || !line.chorus) return [line];
         const groups=[[]];
@@ -115,6 +118,7 @@
         }
         return groups.map((tokens,index)=>({...line,tokens,chorus:index===0}));
       });
+      let firstLine = true;
       for (const line of displayLines) {
         if (line.chorus) {
           const label = document.createElement('p');
@@ -124,6 +128,7 @@
         }
         const paragraph = document.createElement('p');
         paragraph.className = 'scan-line';
+        if(firstLine){paragraph.append(title);firstLine=false;}
         for (const token of line.tokens) {
           if (token.kind === 'bar') {
             const bar = document.createElement('span');
@@ -157,6 +162,7 @@
         }
         section.append(paragraph);
       }
+      section.append(heading);
       const source = document.createElement('details');
       source.className = 'scan-source';
       const summary = document.createElement('summary');

@@ -307,11 +307,11 @@ def public_document(source):
     html = document(f"{source['title']} – heile songen", content, 3)
     start = html.index('  <script src=')
     stop = html.index('\n</head>', start)
-    html = html[:start] + '''  <link rel="stylesheet" href="/stilar/skandering.css?v=20261206-kompakt">
+    html = html[:start] + '''  <link rel="stylesheet" href="/stilar/skandering.css?v=20261207-versnummer">
   <script>window.danseMelodiar={root:new URL('/',location.href),groups:[]};</script>
   <script src="/skript/notar.js?v=20261206-1" defer></script>
   <script src="/skript/notespelar.js?v=20261207-menu" defer></script>
-  <script src="/skript/skandering.js?v=20261206-utsnitt" defer></script>''' + html[stop:]
+  <script src="/skript/skandering.js?v=20261207-versnummer" defer></script>''' + html[stop:]
     return '\n'.join(line.rstrip() for line in html.replace('<body>', '<body class="scan-song-page">').split('\n'))
 
 

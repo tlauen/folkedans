@@ -587,3 +587,7 @@ h2 {
 .melody-modes [aria-pressed="true"] { color:white; background:var(--accent); border-color:var(--accent); }
 #scan-player .scan-line { font-family:system-ui,-apple-system,sans-serif; font-size:1.15rem; }
 #scan-player > .note-controls .note-transport { flex-basis:auto; }
+
+/* The number sits beside the first line, outside the editable verse text. */
+.numbered-verse { display:grid; grid-template-columns:2rem minmax(0,1fr); column-gap:.5rem; align-items:baseline; }
+.verse-number { font:700 18px/1.65 system-ui,-apple-system,sans-serif; }

@@ -10,7 +10,7 @@ from pathlib import Path
 from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[1]
-SELECT = 'h1, h2, h3, p, dt, dd, samlar, kjelde, stad, signatur, dato, .verse-text, .ballade-oppsett tr > td:last-child'
+SELECT = 'h1, h2, h3, p, dt, dd, samlar, kjelde, stad, signatur, dato, .verse-text, .ballade-oppsett tr > td:last-child, .all-verses > article > .verse-number'
 
 
 def blocks(soup, path):
@@ -21,7 +21,13 @@ def blocks(soup, path):
     title = title.get_text(' ', strip=True) if title else path
     result = []
     accepted = set()
+    reserved_headings = 0
     for node in main.select(SELECT):
+        # Keep the old heading slots so changing verse typography does not
+        # invalidate existing corrections and feedback for the verse text.
+        if node.name == 'strong' and 'verse-number' in node.get('class', []):
+            reserved_headings += 1
+            continue
         if any(id(parent) in accepted for parent in node.parents):
             continue
         if node.select_one('p, h1, h2, h3, td, .verse-text') and 'verse-text' not in node.get('class', []):
@@ -37,7 +43,7 @@ def blocks(soup, path):
         html = node.decode_contents().strip()
         source_hash = hashlib.sha256(html.encode()).hexdigest()
         scope = next((p.get('data-source') for p in [node,*node.parents] if p.name and p.get('data-source')), '')
-        position = len(result)
+        position = len(result) + reserved_headings
         key = hashlib.sha256(f'{path}\n{scope}\n{position}\n{source_hash}'.encode()).hexdigest()[:32]
         label = ('Vers' if node.name=='td' or 'verse-text' in node.get('class',[]) else 'Ordforklaring' if node.name in ('dt','dd') else 'Tittel' if node.name.startswith('h') else 'Tekst')
         result.append({'id':key,'source_hash':source_hash,'label':label + (f' · {scope.upper()}' if scope else '')+' · '+text[:85], 'html':html,'format':'html'})
@@ -102,7 +108,7 @@ def prepare(file,path):
     css=soup.new_tag('link',rel='stylesheet',href='/stilar/tilbakemelding.css?v=20261206-1');soup.head.append(css)
     script=soup.new_tag('script',src='/skript/tilbakemelding.js?v=20261206-1',defer='');soup.body.append(script)
     if soup.select_one('[data-note-song]') and not soup.select_one('script[src*="melodi-side.js"]'):
-        melody=soup.new_tag('script',src='/skript/melodi-side.js?v=20261207-1',defer='');soup.body.append(melody)
+        melody=soup.new_tag('script',src='/skript/melodi-side.js?v=20261207-versnummer',defer='');soup.body.append(melody)
     file.write_text(str(soup))
 
 if __name__=='__main__':build()

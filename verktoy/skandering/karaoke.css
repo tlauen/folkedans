@@ -17,8 +17,8 @@ html, body { overflow-x: clip; }
 #scan-verses { list-style: none; margin: 1rem 0; padding: 0; }
 .scan-verse { border-left: 4px solid transparent; padding: .5rem 0 1.5rem 1.2rem; margin: 0 0 2rem; scroll-margin-top: 13rem; }
 .scan-verse.is-current-verse { border-left-color: var(--farge-accent, #930b00); }
-.scan-verse-heading { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: .65rem; }
-.scan-verse-heading h3 { margin: 0; font-size: 1.2rem; }
+.scan-verse-actions { display:flex; align-items:center; gap:1rem; flex-wrap:wrap; margin:.75rem 0; }
+.scan-verse-number { display:inline; margin-right:.75rem; font-weight:700; }
 .scan-start { font-size: .95rem !important; padding: .35rem .7rem !important; }
 .scan-line { font-family: Georgia, 'Times New Roman', serif; font-size: 1.3rem; line-height: 1.5; margin: .6rem 0; }
 .scan-syllable { display: inline-flex; flex-direction: column; align-items: center; vertical-align: bottom; padding: .1rem .05rem; border-radius: 3px; }
