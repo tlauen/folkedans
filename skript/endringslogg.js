@@ -77,6 +77,10 @@
       const link = document.createElement('a'); link.textContent = 'Opne endringsloggen som eiga side'; more.append(link);
       tabs(content, location.pathname.includes('/ballade') ? 'balladearkivet' : 'folkedans', 'dialog-logg-', site => { link.href = pageURL.href + '#' + site; });
       dialog.append(top, content, more); document.body.append(dialog); window.fixRootLinks?.();
+      dialog.addEventListener('click', event => {
+        const anchor = event.target.closest?.('a[href]');
+        if (anchor && event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey && !anchor.target) dialog.close();
+      });
       dialog.addEventListener('close', () => { dialog.remove(); document.body.classList.remove('endringslogg-open'); opener.focus({preventScroll: true}); });
       dialog.addEventListener('click', e => { if (e.target !== dialog) return; const r = dialog.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dialog.close(); });
       document.body.classList.add('endringslogg-open'); dialog.showModal(); close.focus();
