@@ -6,7 +6,7 @@ import re
 import shutil
 from urllib.parse import urlencode
 
-PUBLIC = {'ballade', 'bilbokvadi', 'bilete', 'delar', 'folkedanspedia', 'innhald', 'kjelder', 'melodi', 'om', 'pdf', 'skript', 'song', 'stilar'}
+PUBLIC = {'endringslogg', 'ballade', 'bilbokvadi', 'bilete', 'delar', 'folkedanspedia', 'innhald', 'kjelder', 'melodi', 'om', 'pdf', 'skript', 'song', 'stilar'}
 ROOT = Path(__file__).resolve().parents[1]
 
 

@@ -15,7 +15,8 @@
     "build:notes": "node verktoy/bygg_notebibliotek.mjs",
     "test:songdansar": "node testar/songdansar-nettlesar.cjs",
     "test:feedback": "node testar/tilbakemelding-nettlesar.cjs",
-    "test:kjelder": "node testar/kjeldekoplingar-nettlesar.cjs"
+    "test:kjelder": "node testar/kjeldekoplingar-nettlesar.cjs",
+    "test:endringslogg": "node testar/endringslogg-nettlesar.cjs"
   },
   "devDependencies": {
     "axe-core": "4.14.1",

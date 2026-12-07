@@ -1,6 +1,6 @@
 (() => {
   // Endre denne når du har oppdatert topp/kolofon og vil tvinge refresh i Safari
-  const INC_VERSJON = "2026-11-30-tilgjenge";
+  const INC_VERSJON = "20261207-endringslogg";
   const DEV_NO_CACHE = false; // set true berre under testing
   const scriptSrc = document.currentScript?.src || "skript/inkluder.js";
   const scriptUrl = new URL(scriptSrc, window.location.href);
@@ -205,6 +205,13 @@
   // expose helpers for other scripts/tests
   window.fixRootLinks = fixRootLinks;
   window.medProsjektRot = medProsjektRot;
+
+  // Last berre ein liten inngang; sjølve endringsloggen blir henta når han blir opna.
+  if (!document.querySelector('script[src*="/skript/endringslogg.js"]')) {
+    const log = document.createElement('script');
+    log.src = medProsjektRot('/skript/endringslogg.js?v=20261207');
+    document.head.append(log);
+  }
 
   // Køyre
   ryddGamalIncludeCache();

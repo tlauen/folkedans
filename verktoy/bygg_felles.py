@@ -93,7 +93,7 @@ def includes(html, page, top, footer):
     # Felles ressursar må oppdaterast også i nettlesarar med varm CDN-cache.
     for resource in ('stilar/hovud.css', 'skript/inkluder.js'):
         pattern = r'(["\'][^"\']*' + re.escape(resource) + r')(?:\?[^"\']*)?(["\'])'
-        html = re.sub(pattern, lambda m: m[1] + '?v=20261130-uu1' + m[2], html)
+        html = re.sub(pattern, lambda m: m[1] + '?v=20261207-endringslogg' + m[2], html)
     return html
 
 

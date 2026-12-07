@@ -1,0 +1,347 @@
+{
+  "entries": [
+    {
+      "id": "felles-logg",
+      "site": "felles",
+      "date": "2026-12-07",
+      "title": "Endringsloggen er på plass",
+      "items": [
+        "Du finn no ei lesarvenleg endringslogg frå botnen av sidene, med eigne oversyn for Folkedans.net og Balladearkivet."
+      ],
+      "reconstructed": false,
+      "sources": []
+    },
+    {
+      "id": "ballade-kjeldelenkjer",
+      "site": "balladearkivet",
+      "date": "2026-12-07",
+      "title": "Frå avskrift til handskrift",
+      "items": [
+        "Koplingsframlegg til SAMLA og Digitalarkivet er tilgjengelege på oppskriftssidene. Ukontrollerte lenkjer er tydeleg merkte.",
+        "Du kan røyste ja eller nei om ei lenkje stemmer, og sjå røystetala frå andre lesarar. Røystene er skilde frå den faglege vurderinga i redaksjonen.",
+        "Merknader, kjeldetilvisingar, registerlenkjer og bidrag er samla i ei ryddigare avslutning etter viseteksten."
+      ],
+      "reconstructed": false,
+      "sources": [
+        "be98c990ac9e42545110400cf419165385ebe465",
+        "1d428c1c12a731ef60a9bd87a882e9cbe851f3ce",
+        "254a60d629147c20eeb770bfc16157dffe2deebb"
+      ],
+      "link": {
+        "url": "/ballade/liti_kjersti_og_bergekongen/oppskrift6/#handskrift-tittel",
+        "label": "Sjå eit døme på kjeldekortet"
+      }
+    },
+    {
+      "id": "folkedans-spelar",
+      "site": "folkedans",
+      "date": "2026-12-07",
+      "title": "Samla avspeling og enklare tilbakemelding",
+      "items": [
+        "Avspeling er samla, og tilbakemeldingar kan knytast til det konkrete innhaldet du les eller lyttar til."
+      ],
+      "reconstructed": true,
+      "sources": [
+        "58d6f48eb842eb0ec8f36797b7a5ecb1002a6bdc"
+      ]
+    },
+    {
+      "id": "ballade-versvising",
+      "site": "balladearkivet",
+      "date": "2026-12-07",
+      "title": "Ei rolegare leseflate",
+      "items": [
+        "Versnummera står ved første tekstlinje. Omkvedet blir vist éin gong, og skiljelinjene mellom versa er fjerna."
+      ],
+      "reconstructed": true,
+      "sources": [
+        "c9b4a1f48980f0d5f8facf57d01fbd63a200db09",
+        "7ae18544f5507d634955bb3cffe181ebfbbabed9"
+      ]
+    },
+    {
+      "id": "folkedans-pedia",
+      "site": "folkedans",
+      "date": "2026-12-06",
+      "title": "Folkedanspedia og betre kjeldevising",
+      "items": [
+        "Folkedanspedia gir eit eige oversyn over danseformer, med film og andre ressursar.",
+        "Heile-song-spelaren viser kjeldeutsnitt vers for vers. Du kan klikke på ord i skanderinga for å starte avspelinga der."
+      ],
+      "reconstructed": true,
+      "sources": [
+        "2d3ead56c68ee52ed063fcc322d6feeca71f6215",
+        "c3fbd66c5118ece0a59e321d9a63e29c02a2fcda",
+        "9720cf9fa9fd20f429e3cde71fc6db2b8c2caab4"
+      ],
+      "link": {
+        "url": "/folkedanspedia/",
+        "label": "Opne Folkedanspedia"
+      }
+    },
+    {
+      "id": "folkedans-fleire-songdansar",
+      "site": "folkedans",
+      "date": "2026-12-05",
+      "title": "Fleire notar og skanderingar",
+      "items": [
+        "Fleire songdansar har fått notar, avspeling og skandering. Melodilista er ordna etter boka.",
+        "Piano er standardinstrument, og du kan skrive inn tempoet direkte."
+      ],
+      "reconstructed": true,
+      "sources": [
+        "d7673113dc409e7b2b17042673fd97e012b657b2",
+        "e47f66d37a1cbd9712b02f9db9fa9e5db769d9b9",
+        "fca870584eb73909cedb90b76153bf97ae26d199",
+        "3d63c642f16146637acd4d14dbfc81cd6401274f"
+      ]
+    },
+    {
+      "id": "folkedans-redaksjon",
+      "site": "folkedans",
+      "date": "2026-12-04",
+      "title": "Danselister i redaksjonspanelet",
+      "items": [
+        "Danselistene kan vedlikehaldast i redaksjonspanelet, med innliming og redigering av fleire rader.",
+        "Skandering kan få eigne tilbakemeldingar. Opphavet til noteavskrifter og opplasta versjonar er tydelegare merkte."
+      ],
+      "reconstructed": true,
+      "sources": [
+        "e3510e78cf037bdf1fe0e7b47b1071548a7ef1be",
+        "8f65ee7be4403f3bf7f56e5ca3a1fb30e8fcd181",
+        "666b053c332d80c1fa8613e5ef673a65d83b7436"
+      ]
+    },
+    {
+      "id": "folkedans-fem-melodiar",
+      "site": "folkedans",
+      "date": "2026-12-03",
+      "title": "Notar til fleire av dei første songane i boka",
+      "items": [
+        "Fem songar som mangla melodiar tidleg i Songdansar, har fått notar og avspeling."
+      ],
+      "reconstructed": true,
+      "sources": [
+        "3f1d8e4161a1e4e6a0bd6b9c39280b82926b84c9"
+      ]
+    },
+    {
+      "id": "folkedans-notespelar",
+      "site": "folkedans",
+      "date": "2026-12-02",
+      "title": "Notar som kan spelast av",
+      "items": [
+        "Songdansane har fått ein notespelar med pianolyd, songtekst under notane, tempo og valfri opptakt.",
+        "Du kan melde om melodien verkar rett eller feil. Falkvord, Villemann og Horpa har òg avspeling av heile songen med skandering."
+      ],
+      "reconstructed": true,
+      "sources": [
+        "2bc18a745beeb657b2c8b69eda4704a8d56d1610",
+        "c6d39152e4bf56a1007d11f45002c31839159004",
+        "5127ae85bde78df991a1cd1ca15b25124b959941",
+        "0b629fa6b73d19db0c71bba28af09f62b6977e95"
+      ]
+    },
+    {
+      "id": "ballade-bidrag",
+      "site": "balladearkivet",
+      "date": "2026-12-02",
+      "title": "Eitt felles bidragsskjema",
+      "items": [
+        "Bruk same skjema for å føreslå rettingar, melde feil og bidra med opplysningar om ei oppskrift."
+      ],
+      "reconstructed": true,
+      "sources": [
+        "84ba99c8f77904272b34f04e509b58c6541d8295"
+      ]
+    },
+    {
+      "id": "ballade-framside",
+      "site": "balladearkivet",
+      "date": "2026-12-01",
+      "title": "Enklare å finne fram",
+      "items": [
+        "Framsida og temaregisteret er rydda, med grupper som kan opnast etter behov.",
+        "Innsamlar- og kjeldefilter har søkbare nedtrekkslister. Lydopptaka har fått eit eige søkjefilter."
+      ],
+      "reconstructed": true,
+      "sources": [
+        "7d26f1138167d50fedd2743ac84b8987093ec041",
+        "808722c8d59e3b4e76b739c7733b3830350501f8",
+        "9a702ebb10377fe94ac6d0ee80a4e59248732d5a",
+        "7eeb5694af066deb084a3c9c7fba1f3db95bcee1"
+      ]
+    },
+    {
+      "id": "ballade-nfm",
+      "site": "balladearkivet",
+      "date": "2026-12-01",
+      "title": "Fleire lydopptak og betre feilmelding",
+      "items": [
+        "Elleve opptak frå Norsk folkemusikksamling / Nasjonalbiblioteket er kopla til balladane med kjeldekreditering.",
+        "Du kan melde feil i balladetittel og TSB-nummer frå oppskriftssida."
+      ],
+      "reconstructed": true,
+      "sources": [
+        "48ce4ad860f19482f1fb73d67de4810889e759ba",
+        "d50aeb048a2c9e901dd723e01e07d8b7867a7132"
+      ]
+    },
+    {
+      "id": "ballade-lesar",
+      "site": "balladearkivet",
+      "date": "2026-11-30",
+      "title": "Tekstsøk og fleire lesemåtar",
+      "items": [
+        "Du kan søkje i sjølve oppskriftstekstane, samanlikne oppskrifter, lese i fullskjerm og skrive ut.",
+        "Lydopptak er knytte til balladetypar, med opplysningar om kjelde og songar."
+      ],
+      "reconstructed": true,
+      "sources": [
+        "654ce5b74c0d947098174f226124eda4ea8e6265",
+        "a6e61dfcb5886b1834680ec14d44107256d68c28"
+      ]
+    },
+    {
+      "id": "ballade-redaksjon",
+      "site": "balladearkivet",
+      "date": "2026-11-30",
+      "title": "Bidrag og redaksjonelt arbeid",
+      "items": [
+        "Publikum kan sende framlegg. Redaksjonen har fått verktøy for å vurdere og rette person-, kjelde- og stadopplysningar.",
+        "Godkjende registerendringar kan publiserast til arkivet, med historikk over avgjerdene."
+      ],
+      "reconstructed": true,
+      "sources": [
+        "77ef52f26623280a4fd95ea9d1219e1aab70f830",
+        "a4a87596f9950ddd02814f04e396da42ccc9dc87",
+        "eb95c1a090222704c85a3bdfc12a25f8cefa7395"
+      ]
+    },
+    {
+      "id": "ballade-lansering",
+      "site": "balladearkivet",
+      "date": "2026-11-29",
+      "title": "Balladearkivet kjem til Folkedans.net",
+      "items": [
+        "Den historiske arkivkopien er gjort tilgjengeleg med felles navigasjon, lesbare adresser og fotnotar på oppskriftssidene.",
+        "Du kan finne oppskrifter gjennom register over geografi, innsamlarar, songarar og kjelder. Arkivkopien kan òg lastast ned som ZIP."
+      ],
+      "reconstructed": true,
+      "sources": [
+        "0b91c958817c8edade569591387210b3953bf953",
+        "ff21e263a82565c86eb54ed2585c9ff0940fe055",
+        "05e1f2265f24ed5879d9b6738beb60c666c36e1e",
+        "5dda681cfee561b1c36a271c12fe8194115d71db",
+        "110d32144c3c04c01921e4049010821332cee346"
+      ]
+    },
+    {
+      "id": "folkedans-nakba",
+      "site": "folkedans",
+      "date": "2026-11-29",
+      "title": "Songoversynet er utvida",
+      "items": [
+        "Nakba er teken med i songoversynet."
+      ],
+      "reconstructed": true,
+      "sources": [
+        "37baefcbe3fd89098afa0ac657862e6620c0b343"
+      ]
+    },
+    {
+      "id": "folkedans-bilbokvaedi",
+      "site": "folkedans",
+      "date": "2026-10-23",
+      "title": "Rettingar i Bilbokvædi",
+      "items": [
+        "Songtekstar og omkvede i Bilbokvædi er oppdaterte."
+      ],
+      "reconstructed": true,
+      "sources": [
+        "ccafde0c93df230ff575f4cc391c34efd0a67f00",
+        "c658ef1986d955f86a4a94c39a8bacd760ee274f"
+      ]
+    },
+    {
+      "id": "folkedans-boklenkjer",
+      "site": "folkedans",
+      "date": "2026-10-20",
+      "title": "Oppdaterte boklenkjer",
+      "items": [
+        "Kjeldelenkjene til Norske folkedansar: Songdansar og Turdansar er oppdaterte."
+      ],
+      "reconstructed": true,
+      "sources": [
+        "978a923316da26c6df288369a4ba05195058d2c4"
+      ]
+    },
+    {
+      "id": "folkedans-smaug",
+      "site": "folkedans",
+      "date": "2026-05-21",
+      "title": "Smaugskvadet",
+      "items": [
+        "Bardskvadet har fått namnet Smaugskvadet, og teksten er oppdatert."
+      ],
+      "reconstructed": true,
+      "sources": [
+        "1b368e70a5b5ffca35cb2e47c4612483d5df6dcb"
+      ]
+    },
+    {
+      "id": "folkedans-bard",
+      "site": "folkedans",
+      "date": "2026-03-15",
+      "title": "Bardskvadet er lagt til",
+      "items": [
+        "Bardskvadet er lagt til mellom songtekstane."
+      ],
+      "reconstructed": true,
+      "sources": [
+        "6b4f2210b276b06c93f7959c761f282a0664cb2b"
+      ]
+    },
+    {
+      "id": "folkedans-nb",
+      "site": "folkedans",
+      "date": "2026-03-18",
+      "title": "Rettleiingar på rett bokside",
+      "items": [
+        "Sidetal i danselistene kan opne den tilhøyrande sida i digitaliserte bøker på Nasjonalbiblioteket."
+      ],
+      "reconstructed": true,
+      "sources": [
+        "dddd5a3f235cc17112c61b41aa54aca80d850055",
+        "8d3e6754dad724924a501b358d4cf904c54a25dd"
+      ]
+    },
+    {
+      "id": "folkedans-mobil",
+      "site": "folkedans",
+      "date": "2026-03-11",
+      "title": "Betre på mobil",
+      "items": [
+        "Visinga er tilpassa mindre skjermar."
+      ],
+      "reconstructed": true,
+      "sources": [
+        "093ba296ee69821edfeff4355414e079078be1f8",
+        "2c53da2514bbb3434b4035725c3fe7bdf05ec163"
+      ]
+    },
+    {
+      "id": "folkedans-start",
+      "site": "folkedans",
+      "date": "2026-03-05",
+      "title": "Første nettstadutgåve",
+      "items": [
+        "Den første utgåva av Folkedans.net er lagd inn, med oversyn og ressursar for folkedans."
+      ],
+      "reconstructed": true,
+      "sources": [
+        "dcf84c0201570a0292f888705f183fc035a590ac"
+      ]
+    }
+  ]
+}

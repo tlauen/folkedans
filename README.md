@@ -175,3 +175,16 @@ Køyr `python3 verktoy/bygg.py` etter rettingar i notane og
 Tilbakemeldingar og redaksjonell tekstredigering er dokumenterte i
 [redaksjon/README.md](redaksjon/README.md#sideinnhald-og-tilbakemeldingar).
 Den offentlege tilbakemeldingsknappen blir lagd til ved pakking til Pages.
+
+## Offentleg endringslogg
+
+Endringsloggen ligg på `/endringslogg/` og opnar som modal frå den felles kolofonen.
+Utan JavaScript går lenkja til den vanlege sida. Fanene skil Folkedans.net frå
+Balladearkivet; innhaldet er det same i begge visingane.
+
+Legg nye, lesarvenlege oppføringar i `innhald/endringslogg.json`, med dato, nettstad,
+kort tittel og nokre få punkt. Samle små rettingar. Bruk `reconstructed: true` og
+kjeldecommit(ar) for eldre oppføringar; ikkje presenter innsjekkingsdato som sikker
+publiseringsdato. Nye oppføringar skal gjelde endringar som faktisk blir publiserte.
+`python3 verktoy/bygg.py` byggjer sida og oppdaterer dei felles footerlenkjene.
+`npm run test:endringslogg` prøver modal, faner, tastatur og vising utan JavaScript.

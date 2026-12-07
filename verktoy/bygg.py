@@ -91,7 +91,7 @@ def main():
         stage = Path(directory) / 'folkedans'
         shutil.copytree(ROOT, stage, ignore=ignored)
         copy_feedback_history(ROOT, stage)
-        for script in ['balladearkiv/bygg_lokalt.py', 'balladearkiv/lag_sok.py', 'verktoy/bygg_ballade_urlar.py', 'verktoy/bygg_lyd.py', 'verktoy/bygg_geografi.py', 'verktoy/bygg_personregister.py', 'verktoy/bygg_balladesok.py', 'verktoy/bygg_melodiar.py', 'verktoy/bygg_folkedans.py', 'verktoy/bygg_skandering.py', 'verktoy/bygg_felles.py', 'verktoy/sideinnhald.py', 'verktoy/kontroller.py']:
+        for script in ['balladearkiv/bygg_lokalt.py', 'balladearkiv/lag_sok.py', 'verktoy/bygg_ballade_urlar.py', 'verktoy/bygg_lyd.py', 'verktoy/bygg_geografi.py', 'verktoy/bygg_personregister.py', 'verktoy/bygg_balladesok.py', 'verktoy/bygg_melodiar.py', 'verktoy/bygg_folkedans.py', 'verktoy/bygg_skandering.py', 'verktoy/bygg_endringslogg.py', 'verktoy/bygg_felles.py', 'verktoy/sideinnhald.py', 'verktoy/kontroller.py']:
             subprocess.run([sys.executable, str(stage / script)], cwd=stage, check=True)
         changed = [relative for relative in outputs(stage) if not (ROOT / relative).exists() or (ROOT / relative).read_bytes() != (stage / relative).read_bytes()]
         retired = json.loads((stage / 'ballade/genererte-sider.json').read_text()).get('retired', [])

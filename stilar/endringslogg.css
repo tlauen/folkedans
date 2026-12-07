@@ -1,0 +1,24 @@
+.endringslogg-open { overflow: hidden; }
+.endringslogg-dialog { box-sizing: border-box; width: min(54rem, calc(100vw - 2rem)); max-width: none; max-height: 88dvh; padding: 0; border: 1px solid var(--farge-border-sterk); border-radius: var(--radius-lg, 12px); background: var(--farge-bakgrunn, #faf8f3); color: var(--farge-tekst, #2b2b2b); box-shadow: 0 1rem 4rem #0003; }
+.endringslogg-dialog::backdrop { background: #0007; }
+.endringslogg-topp { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 1.5rem; border-bottom: 1px solid var(--farge-border); background: var(--farge-bakgrunn, #faf8f3); }
+.endringslogg-topp h2 { margin: 0; font-size: 1.8rem; }
+.endringslogg-topp button, .logg-faner button { min-height: 44px; font: inherit; padding: .6rem .9rem; border: 1px solid var(--farge-kontrollkant); border-radius: var(--radius-md, 6px); color: var(--farge-tekst); background: var(--farge-plate); cursor: pointer; }
+.endringslogg-innhald, .endringslogg-meir { padding: 1.25rem 1.5rem; }
+.endringslogg-meir { margin: 0; border-top: 1px solid var(--farge-border); }
+.endringslogg-side { max-width: 75ch; margin-inline: auto; }
+.logg-faner { display: flex; flex-wrap: wrap; gap: .5rem; margin-block: 0 1.25rem; }
+.logg-faner[hidden] { display: none; }
+.logg-faner button[aria-selected="true"] { background: var(--farge-accent); border-color: var(--farge-accent); color: #fff; font-weight: 600; }
+.logg-forklaring { color: var(--farge-mjuk-tekst); font-size: .9rem; line-height: 1.6; }
+.logg-liste { list-style: none; margin: 0; padding: 0; }
+.logg-oppforing { border-top: 1px solid var(--farge-border); margin-block: 1.5rem; padding-top: 1.25rem; }
+.logg-oppforing h3 { margin: .4rem 0 .75rem; font-size: 1.25rem; }
+.logg-oppforing > ul { padding-left: 1.2rem; line-height: 1.65; }
+.logg-oppforing > ul li + li { margin-top: .5rem; }
+.logg-dato { margin: 0; font: .85rem system-ui,sans-serif; color: var(--farge-mjuk-tekst); }
+.logg-rekonstruert { margin-left: .5rem; }
+:where(.endringslogg-dialog,.endringslogg-side) :is(a,button):focus-visible { outline: 3px solid var(--farge-accent); outline-offset: 3px; }
+@media (max-width: 480px) { .endringslogg-topp { padding: .8rem 1rem; } .endringslogg-innhald,.endringslogg-meir { padding: 1rem; } }
+@media print { .logg-faner,.logg-rekonstruert { display: none; } [data-logg-site][hidden] { display: block; } }
+@media (max-width: 360px) { .endringslogg-topp { gap: .5rem; } .endringslogg-topp h2 { font-size: 1.4rem; } }
