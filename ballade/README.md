@@ -218,5 +218,5 @@ Oppskriftene viser historiske merknader før kortet «Kjelde og handskrift», de
 «Utforsk vidare», bidragskort og arkividentifikatorar. `verktoy/ballade_avslutning.py`
 flyttar visinga ved bygging og bevarer alle historiske tekstar; `ballade/arkiv/`
 blir ikkje redigert. Redaksjonelt godkjende manuskriptlenkjer blir henta frå panelet
-av `ballade/kjelder.js`. Nye automatiske forslag er berre synlege i gjennomgangslista
-fram til dei er godkjende. Retting av ei lenkje krev ikkje ombygging av nettsida.
+av `ballade/kjelder.js`. Automatiske forslag blir viste med merket «Ikkje sjekka av eit menneske».
+Publikum kan røyste ja eller nei; redaksjonell godkjenning er ei eiga vurdering. Retting av ei lenkje krev ikkje ombygging av nettsida.

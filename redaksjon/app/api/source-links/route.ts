@@ -1,10 +1,15 @@
 import { NextResponse, connection } from "next/server";
 import { unstable_cache } from "next/cache";
 import { publicSourceLinks } from "@/lib/source-links";
-const cached = unstable_cache(publicSourceLinks, ["public-source-links-v1"], {
-  tags: ["public-source-links"],
-  revalidate: 86400,
-});
+const cached = (bin: string) =>
+  unstable_cache(
+    () => publicSourceLinks(bin),
+    ["public-source-links-v2", bin],
+    {
+      tags: ["public-source-links", "source-votes:" + bin],
+      revalidate: 3600,
+    },
+  )();
 const headers = {
   "Access-Control-Allow-Origin": "*",
   "Cache-Control": "no-store",
@@ -18,7 +23,13 @@ export async function GET(request: Request) {
       { status: 400, headers },
     );
   try {
-    return NextResponse.json({ bin, links: await cached(bin) }, { headers });
+    const links = await cached(bin);
+    // Gamle nettlesarar manglar merking for ukontrollerte lenkjer.
+    const visible =
+      new URL(request.url).searchParams.get("v") === "2"
+        ? links
+        : links.filter((link) => link.reviewed);
+    return NextResponse.json({ bin, links: visible }, { headers });
   } catch {
     return NextResponse.json(
       { error: "Kjeldekoplingane er mellombels utilgjengelege." },

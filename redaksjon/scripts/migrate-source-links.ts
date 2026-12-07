@@ -22,6 +22,12 @@ try {
       "utf8",
     ),
   );
+  await db.query(
+    await readFile(
+      new URL("../data/migrations/20261207-source-votes.sql", import.meta.url),
+      "utf8",
+    ),
+  );
   await seedSourceLinks(db);
   const after = (
     await db.query(

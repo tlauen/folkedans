@@ -320,8 +320,8 @@ manuskriptet; dette er synleg både i panelet og på den offentlege sida.
 
 Redaktørar med fagtilgang til kjelder kan leggje inn og rette framlegg. Berre
 redaktørar med publiseringsrett for kjelder kan godkjenne, avvise eller endre ei
-godkjend kopling. Berre status «Godkjent» blir eksportert til oppskriftssidene via
-`GET /api/source-links?bin=0633`. Endringar kjem ved neste sidelasting. Utan
+godkjend kopling. Status «Til gjennomgang» og «Godkjent» blir eksportert til oppskriftssidene via
+`GET /api/source-links?bin=0633&v=2`, med tydeleg skilje mellom dei. Endringar kjem ved neste sidelasting. Utan
 JavaScript står den historiske kjeldetilvisinga og merknadene framleis i HTML.
 Eit API-brot endrar ikkje sjølve kjeldeteksten. Endringshistorikken bevarer før-
 og ettertilstand. Samtidige rettingar blir stoppa med versjonskontroll.
@@ -352,3 +352,27 @@ brukast som manuskripttreff. Den avgrensa importrettinga i
 framlegg berre dersom dei framleis har opphavleg ID, lenkje, status og versjon 1.
 Redaksjonelt lagra eller godkjende koplingar blir bevarte. Kvar automatisk retting
 blir loggført med før- og ettertilstand i oppskrifta sin endringshistorikk.
+
+### Offentlege kjeldekoplingar og lesarrøyster
+
+Koplingar med status «Til gjennomgang» er no offentlege med merket **Ikkje sjekka
+av eit menneske**. Godkjende koplingar er merkte **Sjekka av redaksjonen**.
+Avviste koplingar er skjulte. Publikum kan røyste ja eller nei utan innlogging;
+røystetala er synlege, men gir aldri automatisk fagleg godkjenning.
+
+Den nye klienten brukar `/api/source-links?bin=0633&v=2`. Utan `v=2` får eldre
+klientar framleis berre godkjende lenkjer, sidan dei ikkje kan vise merkinga.
+`POST /api/source-links/vote` tek imot ID, lenkjerevisjon, eit tilfeldig
+nettlesar-ID og ja/nei. Same røyst kan sendast om att utan å bli talt fleire gonger.
+Ein lesar kan endre røysta. Dette er nettlesarrøyster, ikkje stadfesta unike personar;
+ny nettlesar eller sletta nettlesarlagring kan gi ei ny røyst.
+
+Ved retting av URL eller sidetype får koplinga ein ny revisjon med eigne røystetal.
+Gamle røyster blir bevarte på den gamle revisjonen. Endra merknad eller fagstatus
+nullstiller ikkje røystene. Ein forelda innsending blir avvist med forklaring.
+Den anonyme nettlesar-ID-en blir lagra som ein separat, salta hash per lenkje og
+revisjon. Rå IP-adresser blir ikkje lagra i røystene; kortvarig innsendingsteljar
+brukar ein dagsavgrensa hash. Maks 240 endringar i timen per avsendarnøkkel.
+
+Køyr `scripts/migrate-source-links.ts` før apputgåva blir publisert. Ho tek med
+`data/migrations/20261207-source-votes.sql` utan å endre eksisterande vurderingar.

@@ -46,7 +46,7 @@ test("Kjeldekoplingar: migrering, importvern, fagtilgang, retting, samtidige end
     const original = (await sourceLinkRecords("0633", "linked", "", 1))
       .records[0].links[0];
     assert.ok(original);
-    assert.deepEqual(await publicSourceLinks("0633"), []);
+    assert.equal((await publicSourceLinks("0633"))[0].reviewed, false);
     const input = {
       id: original.id,
       record_id: "A054:0633",

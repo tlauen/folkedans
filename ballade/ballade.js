@@ -334,6 +334,8 @@
       const part = ending?.querySelector(selector);
       if (part) copy.append(part.cloneNode(true));
     }
+    // Klona leseflater har ikkje dei opphavlege hendingslyttarane for røysting.
+    for (const form of copy.querySelectorAll('.kjelde-roysting, .kjelde-roysteforklaring')) form.remove();
     return copy;
   }
   function copyReference(source) {

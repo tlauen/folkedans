@@ -17,6 +17,9 @@ export type SourceLink = {
   evidence: string;
   note: string;
   version: number;
+  target_revision: number;
+  up?: number;
+  down?: number;
 };
 export type SourceRecord = {
   id: string;
@@ -90,7 +93,7 @@ export async function sourceLinkRecords(
     lastPage = Math.max(1, Math.ceil(count / 50)),
     current = Math.max(1, Math.min(page, lastPage));
   const records = await rows<SourceRecord>(
-    `SELECT r.id,r.title,r.url,r.metadata,COALESCE((SELECT jsonb_agg(s ORDER BY s.provider,s.id) FROM source_links s WHERE s.record_id=r.id),'[]'::jsonb) AS links FROM records r ${where} ORDER BY r.metadata->>'bin',r.id LIMIT 50 OFFSET $5`,
+    `SELECT r.id,r.title,r.url,r.metadata,COALESCE((SELECT jsonb_agg(to_jsonb(s)||jsonb_build_object('up',(SELECT count(*) FROM source_link_votes v WHERE v.link_id=s.id AND v.target_revision=s.target_revision AND v.rating='yes'),'down',(SELECT count(*) FROM source_link_votes v WHERE v.link_id=s.id AND v.target_revision=s.target_revision AND v.rating='no')) ORDER BY s.provider,s.id) FROM source_links s WHERE s.record_id=r.id),'[]'::jsonb) AS links FROM records r ${where} ORDER BY r.metadata->>'bin',r.id LIMIT 50 OFFSET $5`,
     [...params, (current - 1) * 50],
   );
   const stats = await rows<{ status: string; n: string }>(
@@ -100,8 +103,23 @@ export async function sourceLinkRecords(
 }
 export async function publicSourceLinks(bin: string) {
   if (!/^\d{4}$/.test(bin)) throw new AppError("Ugyldig BIN.");
-  return rows<{ url: string; provider: string; scope: string; note: string }>(
-    `SELECT s.url,s.provider,s.scope,s.note FROM source_links s JOIN records r ON r.id=s.record_id WHERE r.metadata->>'bin'=$1 AND s.status='approved' ORDER BY s.provider,s.id`,
+  return rows<{
+    id: string;
+    revision: number;
+    url: string;
+    provider: string;
+    scope: string;
+    note: string;
+    reviewed: boolean;
+    up: number;
+    down: number;
+  }>(
+    `SELECT s.id,s.target_revision AS revision,s.url,s.provider,s.scope,s.note,(s.status='approved') AS reviewed,
+       COALESCE(v.up,0)::int AS up,COALESCE(v.down,0)::int AS down
+     FROM source_links s JOIN records r ON r.id=s.record_id
+     LEFT JOIN LATERAL(SELECT count(*) FILTER(WHERE rating='yes') AS up,count(*) FILTER(WHERE rating='no') AS down
+       FROM source_link_votes WHERE link_id=s.id AND target_revision=s.target_revision) v ON true
+     WHERE r.metadata->>'bin'=$1 AND s.status IN ('suggested','approved') ORDER BY s.provider,s.id`,
     [bin],
   );
 }
@@ -190,7 +208,7 @@ export async function saveSourceLink(
     const after = (
       await db.query<SourceLink>(
         `INSERT INTO source_links(id,record_id,provider,url,scope,status,note,evidence) VALUES($1,$2,$3,$4,$5,$6,$7,$8)
-      ON CONFLICT(id) DO UPDATE SET provider=$3,url=$4,scope=$5,status=$6,note=$7,evidence=$8,version=source_links.version+1,updated_at=now() RETURNING *`,
+      ON CONFLICT(id) DO UPDATE SET provider=$3,url=$4,scope=$5,status=$6,note=$7,evidence=$8,target_revision=CASE WHEN source_links.url<>$4 OR source_links.scope<>$5 THEN source_links.target_revision+1 ELSE source_links.target_revision END,version=source_links.version+1,updated_at=now() RETURNING *`,
         [
           id,
           input.record_id,

@@ -50,7 +50,7 @@ function LinkForm({
             <option value="suggested">Til gjennomgang</option>
             {publish && (
               <>
-                <option value="approved">Godkjent – vis offentleg</option>
+                <option value="approved">Sjekka av redaksjonen</option>
                 <option value="rejected">Avvist – skjul offentleg</option>
               </>
             )}
@@ -126,9 +126,11 @@ export default async function Sources({
       <Messages error={p.feil} saved={p.lagra} />
       <p className="notice">
         Framlegga byggjer på manuskriptsignatur og katalogførte sidetal. Dei er
-        ikkje kontrollerte linje for linje. Berre godkjende koplingar blir viste
-        på oppskriftssidene. Ei lenkje til heile manuskriptet er merkt særskilt.
-        Godkjenning og retting slår gjennom ved neste sidelasting.
+        ikkje kontrollerte linje for linje. Alle koplingar utan status «Avvist»
+        blir viste offentleg. Dei som ikkje er godkjende, er merkte «Ikkje
+        sjekka av eit menneske». Lesarrøyster endrar ikkje den redaksjonelle
+        vurderinga. Ei lenkje til heile manuskriptet er merkt særskilt.
+        Rettingar slår gjennom ved neste sidelasting.
       </p>
       <p>
         {data.stats.map((s) => (
@@ -209,6 +211,10 @@ export default async function Sources({
                   </a>
                 </p>
                 <p>{link.evidence}</p>
+                <p>
+                  Lesarrøyster for denne lenkja: Ja {link.up || 0} · Nei{" "}
+                  {link.down || 0}
+                </p>
                 {edit && (publish || link.status !== "approved") ? (
                   <LinkForm record={r} link={link} publish={publish} />
                 ) : (
