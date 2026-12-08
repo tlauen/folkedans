@@ -593,3 +593,30 @@ h2 {
 
 /* The complete refrain is shown once, after the first verse. */
 .all-verses .chorus { display:none; }
+
+/* Originalnotar og kjeldesider frå PDF-ar leverte av Noregs Ungdomslag. */
+.book-facsimile, .book-illustration { margin: 1.5rem 0; }
+.book-facsimile img { display: block; width: 100%; height: auto; }
+.book-illustration img { display: block; width: min(100%, 462px); height: auto; }
+.book-facsimile figcaption, .book-illustration figcaption { margin-top: .6rem; font-size: .9rem; color: var(--muted, #655e52); }
+.book-instruction { margin: 1.8rem 0; }
+.book-instruction h3 { margin-top: .25rem; }
+.book-instruction .citation { margin-bottom: .25rem; }
+.book-originals { margin-top: 1.5rem; }
+
+/* Felles dansesidemodular: Penpot «Film først» og designsystem 06–07. */
+.book-prose { max-width: 75ch; line-height: 1.7; }
+.dance-instruction { margin-top: 44px; }
+.dance-instruction > section.content-section { margin-top: 0; }
+.dance-instruction > .player-box { margin-top: 44px; }
+.source-row > div { min-width: 0; }
+.source-row a { overflow-wrap: anywhere; }
+.source-row > span { color: var(--muted); font-size: .9rem; }
+@media (max-width: 800px) {
+  .source-row > .source-action { grid-column: 2; justify-self: start; }
+  .dance-instruction > .player-box { margin-top: 0; }
+}
+@media (max-width: 360px) {
+  .note-player .note-controls > .note-tempo { max-width: 100%; }
+  .note-player .note-tempo > label { flex-wrap: wrap; }
+}

@@ -2,7 +2,7 @@
   "name": "folkedans-kontroll",
   "private": true,
   "scripts": {
-    "test": "node --test testar/nettstad.test.cjs testar/lyd.test.cjs testar/melodi.test.cjs testar/notespelar-styring.test.cjs testar/skandering-tidskart.test.cjs testar/folkedanspedia-video.test.cjs",
+    "test": "node --test testar/nettstad.test.cjs testar/lyd.test.cjs testar/melodi.test.cjs testar/notespelar-styring.test.cjs testar/skandering-tidskart.test.cjs testar/folkedanspedia-video.test.cjs testar/seksmannsril.test.cjs",
     "test:skandering": "node testar/skandering-alle-nettlesar.cjs",
     "test:skanderingsutsnitt": "node testar/skanderingsutsnitt-nettlesar.cjs",
     "test:folkedanspedia": "node testar/folkedanspedia-nettlesar.cjs",

@@ -8,3 +8,8 @@ Miniatyrbilete frå Leikarringen BUL Oslo sine YouTube-filmar:
 Henta 6. desember 2026 frå `i.ytimg.com/vi/<video-id>/maxresdefault.jpg`.
 Filene er lagra uendra. Dei blir brukte på korta til dei respektive dansane
 og som startbilete før den innebygde filmspelaren blir opna.
+
+`seksmannsril-fra-asker.jpg`: Uendra Vimeo-miniatyr for filmen
+https://vimeo.com/244389163, henta via oEmbed 8. desember 2026.
+Fjelli Ungdomslag / Folkepedia, produsent Noregs Ungdomslag (2017).
+Full filmkreditering står på dansesida.
