@@ -1,10 +1,11 @@
 const picker = document.getElementById('source');
+const sourceView = document.getElementById('utforsk-kjeldene');
 function selectSource(value) {
   if (!['nfs', 'nd'].includes(value)) return;
   picker.value = value;
   // Stop the NF:S melody before hiding it: ND has a different melody.
   if (value === 'nd') document.querySelector('#melodi [data-note="stop"]')?.click();
-  document.querySelectorAll('[data-source]').forEach(panel => {
+  sourceView.querySelectorAll('[data-source]').forEach(panel => {
     panel.hidden = panel.dataset.source !== value;
   });
   document.getElementById('source-status').textContent = value === 'nfs'

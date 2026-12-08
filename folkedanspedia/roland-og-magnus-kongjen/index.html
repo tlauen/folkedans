@@ -10,6 +10,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,450;9..144,500;9..144,650&amp;display=swap" rel="stylesheet"/>
   <link href="/stilar/notespelar.css?v=20261207-menu" rel="stylesheet"/>
   <link href="/folkedanspedia/prototype.css?v=20261208-modular" rel="stylesheet"/>
+  <link href="/folkedanspedia/dance-views.css?v=20261208" rel="stylesheet"/>
+  <script>
+   document.documentElement.classList.add('dance-views-js');
+  </script>
  </head>
  <body>
   <a class="skip" href="#hovudinnhald">
@@ -23,7 +27,7 @@
        Folkedanspedia
       </a>
       <p class="tagline">
-       Ein prototype på noko som kan bli ganske kult.
+       Finn ein dans. Sjå, lær og utforsk.
       </p>
      </div>
      <nav aria-label="Hovudmeny">
@@ -54,8 +58,19 @@
     Roland og Magnus kongjen
    </h1>
    <p class="lead">
-    Også kalla «Roland og Magnus kongen» · Ballade · 3 bokkjelder
+    Også kalla «Roland og Magnus kongen» · Songdans · Stordans
    </p>
+   <nav aria-label="Vel innhald" class="dance-views-nav" data-dance-views="">
+    <a aria-controls="laer-dansen" aria-current="location" href="#laer-dansen">
+     Lær dansen
+    </a>
+    <a aria-controls="gaa-i-djupna" href="#gaa-i-djupna">
+     Gå i djupna
+    </a>
+    <a aria-controls="utforsk-kjeldene" href="#utforsk-kjeldene">
+     Utforsk kjeldene
+    </a>
+   </nav>
    <section class="film-feature" id="film">
     <h2 class="visually-hidden">
      Sjå dansen
@@ -77,1330 +92,1461 @@
      </a>
     </p>
    </section>
-   <nav aria-label="På denne sida" class="section-nav">
-    <a href="#film">
-     Film
-    </a>
-    <a href="#dansen">
-     Instruksjon
-    </a>
-    <a href="#tekst">
-     Songtekst
-    </a>
-    <a href="#ord">
-     Ordforklaringar
-    </a>
-    <a href="#bakgrunn">
-     Bakgrunn
-    </a>
-    <a href="#balladearkivet">
-     Balladearkivet
-    </a>
-    <a href="#kjelder">
-     Kjelder
-    </a>
-   </nav>
-   <div class="source-picker">
-    <div>
-     <label for="source">
-      Du ser versjonen frå
-     </label>
-     <select id="source">
-      <option value="nfs">
-       Norske folkedansar: Songdansar (1985)
-      </option>
-      <option value="nd">
-       Norske dansevisur (1923)
-      </option>
-     </select>
-    </div>
-    <a href="#kjelder">
-     Sjå alle tre kjeldene
-    </a>
-   </div>
-   <p class="citation" id="source-status" role="status">
-    NF:S · 28 vers · s. 157–160
-   </p>
-   <section class="content-section" id="dansen">
-    <h2>
-     Instruksjon
+   <section aria-labelledby="laer-dansen-tittel" class="dance-view is-active" data-dance-view="" id="laer-dansen">
+    <h2 id="laer-dansen-tittel">
+     Lær dansen
     </h2>
-    <div data-source="nfs">
-     <p class="quote">
-      Dansemåten har alltid vore stordans.
-     </p>
-     <p class="citation">
-      Norske folkedansar: songdansar (1985), s. 160.
-     </p>
-    </div>
-    <div data-source="nd" hidden="">
+    <p class="view-intro">
+     Lær omkvedet og finn den felles rytmen før de prøver stordans.
+    </p>
+    <div class="learn-preparation">
+     <h3>
+      Før de byrjar
+     </h3>
      <p>
-      Ingen særskild danseinstruksjon funnen ved Roland-oppføringa på s. 127–130.
+      Sjå filmen saman. Vel ein forsongar som kan melodien og nokre vers; resten kan bli med på det faste omkvedet.
      </p>
      <p>
-      Songdansar (1985) opplyser at dansemåten har vore stordans.
-      <button data-select-source="nfs" type="button">
-       Sjå NF:S-versjonen
-      </button>
+      Her er ei
+      <strong>
+       enkel startøving med ring og attersteg
+      </strong>
+      . Boka kallar dansemåten stordans, men gir ikkje ei eiga stegskildring ved denne visa.
      </p>
     </div>
-   </section>
-   <div class="reading-grid" id="tekst">
-    <section>
+    <ol class="learn-steps">
+     <li>
+      <h3>
+       Finn rytmen saman
+      </h3>
+      <p>
+       Still dykk i ein stor ring og hald kvarandre i hendene. Prøv attersteg roleg: to steg mot venstre og eitt tilbake mot høgre, med mjuk svikt. La ein som kan stega, vise dei.
+      </p>
+     </li>
+     <li>
+      <h3>
+       La forsongaren leie verset
+      </h3>
+      <p>
+       Hald fram med stega medan forsongaren syng. De treng ikkje kunne alle orda for å vere med og danse.
+      </p>
+     </li>
+     <li>
+      <h3>
+       Syng omkvedet saman
+      </h3>
+      <p>
+       Alle blir med frå «Rida dei ut av Franklandet». Hald den same rytmen gjennom omkvedet og inn i neste vers.
+      </p>
+     </li>
+     <li>
+      <h3>
+       Prøv eit kort utdrag først
+      </h3>
+      <p>
+       Start med eitt eller nokre få vers. Når songen og stega sit, kan de lære meir av stordansen med hjelp frå ein erfaren dansar og filmen.
+      </p>
+     </li>
+    </ol>
+    <p class="learn-tip">
+     <strong>
+      Omkvedet er nøkkelen inn.
+     </strong>
+     Øv på det fleire gonger før de tek med versa. La songen styre tempoet, slik at alle får tid til både ord og steg.
+    </p>
+    <p class="citation">
+     Pedagogisk startøving. Bokas opplysning om dansemåten står under «Gå i djupna». Songteksten nedanfor er frå
+     <cite>
+      Norske folkedansar: songdansar
+     </cite>
+     (1985).
+    </p>
+    <div class="reading-grid" id="tekst">
+     <section>
+      <h2>
+       Songtekst
+      </h2>
+      <div data-source="nfs">
+       <div class="numbered-verse">
+        <strong class="verse-number">
+         1
+        </strong>
+        <div class="verse-text">
+         <p>
+          «Seks mine jallar heime vere,
+         </p>
+         <p>
+          gøymer det gullet balde,
+         </p>
+         <p>
+          are seks på hei’ings-londo
+         </p>
+         <p>
+          røyne dei jønni kalde!»
+         </p>
+         <p class="chorus">
+          – Rida dei ut av Franklandet
+          <br/>
+          med dyre dros i sadel,
+          <br/>
+          blås i hornet Olivant
+          <br/>
+          i Ronsevoll. –
+         </p>
+        </div>
+       </div>
+       <p class="citation">
+        Vers 1 og omkvede · NF:S (1985), s. 157. Skanderingsmerka står på originalsidene under Kjelder.
+       </p>
+       <details>
+        <summary>
+         Les alle 28 versa
+        </summary>
+        <div class="all-verses many-verses">
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           2
+          </strong>
+          <div class="verse-text">
+           <p>
+            Dei vunde opp sitt silkjesegl
+           </p>
+           <p>
+            så hågt i sigle-rå,
+           </p>
+           <p>
+            så sigler dei åt hei’ings-londo
+           </p>
+           <p>
+            i virkevikune två.
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           3
+          </strong>
+          <div class="verse-text">
+           <p>
+            Årine og ankaret -
+           </p>
+           <p>
+            toke i kvite sand:
+           </p>
+           <p>
+            det var Roland, konungsfrenden,
+           </p>
+           <p>
+            tro den fysste på land.
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           4
+          </strong>
+          <div class="verse-text">
+           <p>
+            Det var blåmanns-heri, -
+           </p>
+           <p>
+            fjøll og dalar fylte:
+           </p>
+           <p>
+            «Det er kappar or kristne londo,
+           </p>
+           <p>
+            skin’e som hjelmen gylte!»
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           5
+          </strong>
+          <div class="verse-text">
+           <p>
+            Det var blåmannskongjen,
+           </p>
+           <p>
+            toss hava livt så lengje:
+           </p>
+           <p>
+            «Dei heve hardfang kristen manns
+           </p>
+           <p>
+            som skatten kons heve fengji.
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           6
+          </strong>
+          <div class="verse-text">
+           <p>
+            Kunne me kje skatten kons
+           </p>
+           <p>
+            av dessom le’e få,
+           </p>
+           <p>
+            så skò me opp på Ronsevollen,
+           </p>
+           <p>
+            og slåst i dagane trjå!»
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           7
+          </strong>
+          <div class="verse-text">
+           <p>
+            Fram sotte blåmanns-fjøldi,
+           </p>
+           <p>
+            ho skygde fyre sol;
+           </p>
+           <p>
+            då fælte seg alle jamningane,
+           </p>
+           <p>
+            bad Roland blåse i horn.
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           8
+          </strong>
+          <div class="verse-text">
+           <p>
+            Roland svara dei med vreide,
+           </p>
+           <p>
+            stod or munne skum:
+           </p>
+           <p>
+            «Eg skò hogge så store hogg
+           </p>
+           <p>
+            at det skò spørjast til doms!»
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           9
+          </strong>
+          <div class="verse-text">
+           <p>
+            Dei slogest utpå Ronsevollen
+           </p>
+           <p>
+            i dagane två og trjå;
+           </p>
+           <p>
+            hei’ingan’ fall fyr Rolandssverdet
+           </p>
+           <p>
+            som storren fyr godom ljå.
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           10
+          </strong>
+          <div class="verse-text">
+           <p>
+            Dei slogest utpå Ronsevollen,
+           </p>
+           <p>
+            våre dei alle vreide,
+           </p>
+           <p>
+            hei’ingan’ fall fyr Rolandssverdet
+           </p>
+           <p>
+            som snjoren driv uti heie.
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           11
+          </strong>
+          <div class="verse-text">
+           <p>
+            Fram sotte blåmanns-fjøldi,
+           </p>
+           <p>
+            ho skygde fyre sol,
+           </p>
+           <p>
+            fælte seg alle jamningane,
+           </p>
+           <p>
+            bad Roland blåse i horn.
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           12
+          </strong>
+          <div class="verse-text">
+           <p>
+            Roland svara dei med hæde,
+           </p>
+           <p>
+            honom rann blod og skum:
+           </p>
+           <p>
+            «Eg skò hogge så store hogg,
+           </p>
+           <p>
+            det skò spørjast til doms.»
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           13
+          </strong>
+          <div class="verse-text">
+           <p>
+            Dei slogest utpå Ronsevollen,
+           </p>
+           <p>
+            blod rann som elvi strid;
+           </p>
+           <p>
+            hestane gat kje på jordi stigji,
+           </p>
+           <p>
+            dei trødde på mannelik.
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           14
+          </strong>
+          <div class="verse-text">
+           <p>
+            Dei slogest utpå Ronsevollen,
+           </p>
+           <p>
+            trøytte drengjir og mode:
+           </p>
+           <p>
+            soli fekk inkje skine bjart
+           </p>
+           <p>
+            fyr røykjen av manneblodet.
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           15
+          </strong>
+          <div class="verse-text">
+           <p>
+            Fram sotte blåmanns-fjøldi,
+           </p>
+           <p>
+            ho skygde fyre sol,
+           </p>
+           <p>
+            reddast kvòr ein jamningen,
+           </p>
+           <p>
+            bad Roland blåse i horn.
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           16
+          </strong>
+          <div class="verse-text">
+           <p>
+            Han sette luren fyr blodga munne,
+           </p>
+           <p>
+            bles han i av harde:
+           </p>
+           <p>
+            ljodet ber av ivi hei og fjøll,
+           </p>
+           <p>
+            det rivna bå’ gjår og jarir.
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           17
+          </strong>
+          <div class="verse-text">
+           <p>
+            Sette ’n luren fyr blodga munne,
+           </p>
+           <p>
+            bles han i med vreide:
+           </p>
+           <p>
+            det skulve torp og gardar
+           </p>
+           <p>
+            i nie døger av leie.
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           18
+          </strong>
+          <div class="verse-text">
+           <p>
+            Det var Roland, konungsfrenden,
+           </p>
+           <p>
+            bles uti gylte horn:
+           </p>
+           <p>
+            det rivna mur og marmorstein
+           </p>
+           <p>
+            og Magnus kongjens torn.
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           19
+          </strong>
+          <div class="verse-text">
+           <p>
+            Fram så rokk det luraljodet,
+           </p>
+           <p>
+            det sokk i sliregjengje
+           </p>
+           <p>
+            Roland bles si’ augo or haus,
+           </p>
+           <p>
+            så hardt ’o hei’ingan’ trengde.
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           20
+          </strong>
+          <div class="verse-text">
+           <p>
+            Det var Magnus kongjen, -
+           </p>
+           <p>
+            brest’e han i å gråte:
+           </p>
+           <p>
+            «Hot tru felar frenden min?
+           </p>
+           <p>
+            No høyrer eg luren låte!»
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           21
+          </strong>
+          <div class="verse-text">
+           <p>
+            Det var Magnus kongjen, -
+           </p>
+           <p>
+            skundar han si ferd:
+           </p>
+           <p>
+            daud låg Roland, konungsfrenden,
+           </p>
+           <p>
+            og heldt i hond sitt sverd.
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           22
+          </strong>
+          <div class="verse-text">
+           <p>
+            «Gangje tvei av alle ut
+           </p>
+           <p>
+            og takje med dikkon makar,
+           </p>
+           <p>
+            sjå om de kan Dvergedolg
+           </p>
+           <p>
+            av Rolandshondi taka.»
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           23
+          </strong>
+          <div class="verse-text">
+           <p>
+            Att’e kjem’e drengjine, -
+           </p>
+           <p>
+            seier dei i frå:
+           </p>
+           <p>
+            «Me kunne inkje Dvergedolg
+           </p>
+           <p>
+            av Rolandshondi få.»
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           24
+          </strong>
+          <div class="verse-text">
+           <p>
+            Fram gjeng Magnus kongjen -
+           </p>
+           <p>
+            med så stor’e trega:
+           </p>
+           <p>
+            Roland rette sverdet frå seg,
+           </p>
+           <p>
+            som han vil kongjen det gjeva.
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           25
+          </strong>
+          <div class="verse-text">
+           <p>
+            Fram gjeng Magnus kongjen -
+           </p>
+           <p>
+            med så stor ei trå:
+           </p>
+           <p>
+            Roland rette sverdet frå seg,
+           </p>
+           <p>
+            som han vill’ kongjen det få.
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           26
+          </strong>
+          <div class="verse-text">
+           <p>
+            Heim kom Magnus kongjen. -
+           </p>
+           <p>
+            Settest dei alle traude
+           </p>
+           <p>
+            skipet var fullt med sylv og gull,
+           </p>
+           <p>
+            hei’ingan’ dei var daude.
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           27
+          </strong>
+          <div class="verse-text">
+           <p>
+            «Kvi sitje de her så mode? -
+           </p>
+           <p>
+            drukne og inkje kåte?
+           </p>
+           <p>
+            Hava de på sotto legji,
+           </p>
+           <p>
+            hell rauste drengjir låtest?»
+           </p>
+          </div>
+         </article>
+         <article class="numbered-verse">
+          <strong class="verse-number">
+           28
+          </strong>
+          <div class="verse-text">
+           <p>
+            «Du tar inkje, droningji undrast
+           </p>
+           <p>
+            om me hava sorgji fengji:
+           </p>
+           <p>
+            låtest hev Roland, konungsfrenden,
+           </p>
+           <p>
+            og dertil nyte drengjir.»
+           </p>
+           <p class="chorus">
+            – Rida dei ut av Franklandet
+            <br/>
+            med dyre dros i sadel,
+            <br/>
+            blås i hornet Olivant
+            <br/>
+            i Ronsevoll. –
+           </p>
+          </div>
+         </article>
+        </div>
+       </details>
+      </div>
+     </section>
+     <aside aria-labelledby="laer-lytt-tittel" class="player-box">
+      <h3 id="laer-lytt-tittel">
+       Høyr songen
+      </h3>
+      <p>
+       Lær melodien og det faste omkvedet først. Ein som kan versa, kan leie songen.
+      </p>
+      <a class="button primary" href="syng-med/">
+       Lytt til melodien
+      </a>
+      <div class="media-links practice-recordings">
+       <a class="button" href="https://soundcloud.com/tlauen/sets/roland-og-magnus-kongjen">
+        Lytt på SoundCloud
+       </a>
+      </div>
+     </aside>
+    </div>
+    <section class="content-section" id="ord">
      <h2>
-      Songtekst
+      Ord på vegen
      </h2>
      <div data-source="nfs">
-      <div class="numbered-verse">
-       <strong class="verse-number">
-        1
-       </strong>
-       <div class="verse-text">
-        <p>
-         «Seks mine jallar heime vere,
-        </p>
-        <p>
-         gøymer det gullet balde,
-        </p>
-        <p>
-         are seks på hei’ings-londo
-        </p>
-        <p>
-         røyne dei jønni kalde!»
-        </p>
-        <p class="chorus">
-         – Rida dei ut av Franklandet
-         <br/>
-         med dyre dros i sadel,
-         <br/>
-         blås i hornet Olivant
-         <br/>
-         i Ronsevoll. –
-        </p>
-       </div>
-      </div>
       <p class="citation">
-       Vers 1 og omkvede · NF:S (1985), s. 157. Skanderingsmerka står på originalsidene under Kjelder.
+       Norske folkedansar: songdansar (1985), s. 159–160. Ordlyden frå boka.
       </p>
-      <details>
+      <details class="glossary-disclosure">
        <summary>
-        Les alle 28 versa
+        Ordforklaringar (46)
        </summary>
-       <div class="all-verses many-verses">
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          2
-         </strong>
-         <div class="verse-text">
-          <p>
-           Dei vunde opp sitt silkjesegl
-          </p>
-          <p>
-           så hågt i sigle-rå,
-          </p>
-          <p>
-           så sigler dei åt hei’ings-londo
-          </p>
-          <p>
-           i virkevikune två.
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          3
-         </strong>
-         <div class="verse-text">
-          <p>
-           Årine og ankaret -
-          </p>
-          <p>
-           toke i kvite sand:
-          </p>
-          <p>
-           det var Roland, konungsfrenden,
-          </p>
-          <p>
-           tro den fysste på land.
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          4
-         </strong>
-         <div class="verse-text">
-          <p>
-           Det var blåmanns-heri, -
-          </p>
-          <p>
-           fjøll og dalar fylte:
-          </p>
-          <p>
-           «Det er kappar or kristne londo,
-          </p>
-          <p>
-           skin’e som hjelmen gylte!»
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          5
-         </strong>
-         <div class="verse-text">
-          <p>
-           Det var blåmannskongjen,
-          </p>
-          <p>
-           toss hava livt så lengje:
-          </p>
-          <p>
-           «Dei heve hardfang kristen manns
-          </p>
-          <p>
-           som skatten kons heve fengji.
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          6
-         </strong>
-         <div class="verse-text">
-          <p>
-           Kunne me kje skatten kons
-          </p>
-          <p>
-           av dessom le’e få,
-          </p>
-          <p>
-           så skò me opp på Ronsevollen,
-          </p>
-          <p>
-           og slåst i dagane trjå!»
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          7
-         </strong>
-         <div class="verse-text">
-          <p>
-           Fram sotte blåmanns-fjøldi,
-          </p>
-          <p>
-           ho skygde fyre sol;
-          </p>
-          <p>
-           då fælte seg alle jamningane,
-          </p>
-          <p>
-           bad Roland blåse i horn.
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          8
-         </strong>
-         <div class="verse-text">
-          <p>
-           Roland svara dei med vreide,
-          </p>
-          <p>
-           stod or munne skum:
-          </p>
-          <p>
-           «Eg skò hogge så store hogg
-          </p>
-          <p>
-           at det skò spørjast til doms!»
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          9
-         </strong>
-         <div class="verse-text">
-          <p>
-           Dei slogest utpå Ronsevollen
-          </p>
-          <p>
-           i dagane två og trjå;
-          </p>
-          <p>
-           hei’ingan’ fall fyr Rolandssverdet
-          </p>
-          <p>
-           som storren fyr godom ljå.
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          10
-         </strong>
-         <div class="verse-text">
-          <p>
-           Dei slogest utpå Ronsevollen,
-          </p>
-          <p>
-           våre dei alle vreide,
-          </p>
-          <p>
-           hei’ingan’ fall fyr Rolandssverdet
-          </p>
-          <p>
-           som snjoren driv uti heie.
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          11
-         </strong>
-         <div class="verse-text">
-          <p>
-           Fram sotte blåmanns-fjøldi,
-          </p>
-          <p>
-           ho skygde fyre sol,
-          </p>
-          <p>
-           fælte seg alle jamningane,
-          </p>
-          <p>
-           bad Roland blåse i horn.
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          12
-         </strong>
-         <div class="verse-text">
-          <p>
-           Roland svara dei med hæde,
-          </p>
-          <p>
-           honom rann blod og skum:
-          </p>
-          <p>
-           «Eg skò hogge så store hogg,
-          </p>
-          <p>
-           det skò spørjast til doms.»
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          13
-         </strong>
-         <div class="verse-text">
-          <p>
-           Dei slogest utpå Ronsevollen,
-          </p>
-          <p>
-           blod rann som elvi strid;
-          </p>
-          <p>
-           hestane gat kje på jordi stigji,
-          </p>
-          <p>
-           dei trødde på mannelik.
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          14
-         </strong>
-         <div class="verse-text">
-          <p>
-           Dei slogest utpå Ronsevollen,
-          </p>
-          <p>
-           trøytte drengjir og mode:
-          </p>
-          <p>
-           soli fekk inkje skine bjart
-          </p>
-          <p>
-           fyr røykjen av manneblodet.
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          15
-         </strong>
-         <div class="verse-text">
-          <p>
-           Fram sotte blåmanns-fjøldi,
-          </p>
-          <p>
-           ho skygde fyre sol,
-          </p>
-          <p>
-           reddast kvòr ein jamningen,
-          </p>
-          <p>
-           bad Roland blåse i horn.
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          16
-         </strong>
-         <div class="verse-text">
-          <p>
-           Han sette luren fyr blodga munne,
-          </p>
-          <p>
-           bles han i av harde:
-          </p>
-          <p>
-           ljodet ber av ivi hei og fjøll,
-          </p>
-          <p>
-           det rivna bå’ gjår og jarir.
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          17
-         </strong>
-         <div class="verse-text">
-          <p>
-           Sette ’n luren fyr blodga munne,
-          </p>
-          <p>
-           bles han i med vreide:
-          </p>
-          <p>
-           det skulve torp og gardar
-          </p>
-          <p>
-           i nie døger av leie.
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          18
-         </strong>
-         <div class="verse-text">
-          <p>
-           Det var Roland, konungsfrenden,
-          </p>
-          <p>
-           bles uti gylte horn:
-          </p>
-          <p>
-           det rivna mur og marmorstein
-          </p>
-          <p>
-           og Magnus kongjens torn.
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          19
-         </strong>
-         <div class="verse-text">
-          <p>
-           Fram så rokk det luraljodet,
-          </p>
-          <p>
-           det sokk i sliregjengje
-          </p>
-          <p>
-           Roland bles si’ augo or haus,
-          </p>
-          <p>
-           så hardt ’o hei’ingan’ trengde.
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          20
-         </strong>
-         <div class="verse-text">
-          <p>
-           Det var Magnus kongjen, -
-          </p>
-          <p>
-           brest’e han i å gråte:
-          </p>
-          <p>
-           «Hot tru felar frenden min?
-          </p>
-          <p>
-           No høyrer eg luren låte!»
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          21
-         </strong>
-         <div class="verse-text">
-          <p>
-           Det var Magnus kongjen, -
-          </p>
-          <p>
-           skundar han si ferd:
-          </p>
-          <p>
-           daud låg Roland, konungsfrenden,
-          </p>
-          <p>
-           og heldt i hond sitt sverd.
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          22
-         </strong>
-         <div class="verse-text">
-          <p>
-           «Gangje tvei av alle ut
-          </p>
-          <p>
-           og takje med dikkon makar,
-          </p>
-          <p>
-           sjå om de kan Dvergedolg
-          </p>
-          <p>
-           av Rolandshondi taka.»
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          23
-         </strong>
-         <div class="verse-text">
-          <p>
-           Att’e kjem’e drengjine, -
-          </p>
-          <p>
-           seier dei i frå:
-          </p>
-          <p>
-           «Me kunne inkje Dvergedolg
-          </p>
-          <p>
-           av Rolandshondi få.»
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          24
-         </strong>
-         <div class="verse-text">
-          <p>
-           Fram gjeng Magnus kongjen -
-          </p>
-          <p>
-           med så stor’e trega:
-          </p>
-          <p>
-           Roland rette sverdet frå seg,
-          </p>
-          <p>
-           som han vil kongjen det gjeva.
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          25
-         </strong>
-         <div class="verse-text">
-          <p>
-           Fram gjeng Magnus kongjen -
-          </p>
-          <p>
-           med så stor ei trå:
-          </p>
-          <p>
-           Roland rette sverdet frå seg,
-          </p>
-          <p>
-           som han vill’ kongjen det få.
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          26
-         </strong>
-         <div class="verse-text">
-          <p>
-           Heim kom Magnus kongjen. -
-          </p>
-          <p>
-           Settest dei alle traude
-          </p>
-          <p>
-           skipet var fullt med sylv og gull,
-          </p>
-          <p>
-           hei’ingan’ dei var daude.
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          27
-         </strong>
-         <div class="verse-text">
-          <p>
-           «Kvi sitje de her så mode? -
-          </p>
-          <p>
-           drukne og inkje kåte?
-          </p>
-          <p>
-           Hava de på sotto legji,
-          </p>
-          <p>
-           hell rauste drengjir låtest?»
-          </p>
-         </div>
-        </article>
-        <article class="numbered-verse">
-         <strong class="verse-number">
-          28
-         </strong>
-         <div class="verse-text">
-          <p>
-           «Du tar inkje, droningji undrast
-          </p>
-          <p>
-           om me hava sorgji fengji:
-          </p>
-          <p>
-           låtest hev Roland, konungsfrenden,
-          </p>
-          <p>
-           og dertil nyte drengjir.»
-          </p>
-          <p class="chorus">
-           – Rida dei ut av Franklandet
-           <br/>
-           med dyre dros i sadel,
-           <br/>
-           blås i hornet Olivant
-           <br/>
-           i Ronsevoll. –
-          </p>
-         </div>
-        </article>
-       </div>
+       <dl class="glossary">
+        <div>
+         <dt>
+          dyre dros
+         </dt>
+         <dd>
+          kostelege eigneluter.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          jallar
+         </dt>
+         <dd>
+          jarlar
+         </dd>
+        </div>
+        <div>
+         <dt>
+          gullet balle
+         </dt>
+         <dd>
+          det gode, herlege gullet
+         </dd>
+        </div>
+        <div>
+         <dt>
+          are
+         </dt>
+         <dd>
+          andre
+         </dd>
+        </div>
+        <div>
+         <dt>
+          heiingslondo
+         </dt>
+         <dd>
+          hedningelanda. Maurarane var muslimar
+         </dd>
+        </div>
+        <div>
+         <dt>
+          røyne dei jønni kalde
+         </dt>
+         <dd>
+          dei strir, brukar våpen.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          vunde
+         </dt>
+         <dd>
+          fortid fleirtal av vinde, binde
+         </dd>
+        </div>
+        <div>
+         <dt>
+          sigle-rå
+         </dt>
+         <dd>
+          råa, masta som ber råseglet
+         </dd>
+        </div>
+        <div>
+         <dt>
+          virkevikune två
+         </dt>
+         <dd>
+          arbeidsvekene to.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          toke
+         </dt>
+         <dd>
+          fortid fleirtal av take; tok
+         </dd>
+        </div>
+        <div>
+         <dt>
+          konungsfrenden
+         </dt>
+         <dd>
+          I Rolandssoga er Roland nemnd systerson til kongen
+         </dd>
+        </div>
+        <div>
+         <dt>
+          tro
+         </dt>
+         <dd>
+          trødde.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          blåmanns-heri
+         </dt>
+         <dd>
+          maurarhæren
+         </dd>
+        </div>
+        <div>
+         <dt>
+          kappar
+         </dt>
+         <dd>
+          kjemper.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          hardfang kristen manns
+         </dt>
+         <dd>
+          kristen manns harde framferd
+         </dd>
+        </div>
+        <div>
+         <dt>
+          skatten kons heve fengji
+         </dt>
+         <dd>
+          som har fått skatten vår: som vi har betalt skatt til.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          dessom léo
+         </dt>
+         <dd>
+          denne heren
+         </dd>
+        </div>
+        <div>
+         <dt>
+          två og trjå
+         </dt>
+         <dd>
+          to og tre.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          sotte
+         </dt>
+         <dd>
+          søkte
+         </dd>
+        </div>
+        <div>
+         <dt>
+          fjøldi
+         </dt>
+         <dd>
+          flokken, mengda
+         </dd>
+        </div>
+        <div>
+         <dt>
+          fælte
+         </dt>
+         <dd>
+          grudde
+         </dd>
+        </div>
+        <div>
+         <dt>
+          javningane
+         </dt>
+         <dd>
+          likemenn, dei vidgjetne kjempene til kong Karl
+         </dd>
+        </div>
+        <div>
+         <dt>
+          blåse i horn
+         </dt>
+         <dd>
+          det vidgjetne hornet Olifant.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          til doms
+         </dt>
+         <dd>
+          til domedag.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          storren
+         </dt>
+         <dd>
+          storrgraset.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          snjoren
+         </dt>
+         <dd>
+          snøen.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          hæ’e
+         </dt>
+         <dd>
+          spott.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          gat
+         </dt>
+         <dd>
+          kunne, av gjeta.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          mode
+         </dt>
+         <dd>
+          kraftlause.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          blodga
+         </dt>
+         <dd>
+          blodut
+         </dd>
+        </div>
+        <div>
+         <dt>
+          av harde
+         </dt>
+         <dd>
+          hardt, kvast
+         </dd>
+        </div>
+        <div>
+         <dt>
+          gjår og jarir
+         </dt>
+         <dd>
+          belte og saumar.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          skulve
+         </dt>
+         <dd>
+          skolv, fortid fleirtal
+         </dd>
+        </div>
+        <div>
+         <dt>
+          torp
+         </dt>
+         <dd>
+          mindre gard
+         </dd>
+        </div>
+        <div>
+         <dt>
+          nie døger av leie
+         </dt>
+         <dd>
+          ni dagsreiser borte. Etter Rolandssoga bles han så høgt at det høyrdest 15 franske mil.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          det sokk i sliregjengje
+         </dt>
+         <dd>
+          det ljoma, song i sverdslirene.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          hot tru felar
+         </dt>
+         <dd>
+          tru kva feiler, vantar.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          makar
+         </dt>
+         <dd>
+          likemenn
+         </dd>
+        </div>
+        <div>
+         <dt>
+          Dvergedolg
+         </dt>
+         <dd>
+          Rolands sverd.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          så stor’e trega
+         </dt>
+         <dd>
+          stor sorg.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          så stor ei trå
+         </dt>
+         <dd>
+          så stor saknad
+         </dd>
+        </div>
+        <div>
+         <dt>
+          få
+         </dt>
+         <dd>
+          gi, fli.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          traude
+         </dt>
+         <dd>
+          sorgtunge, sture, i eit einaste vers er det fortalt at kongen vann over maurarane, med det tok likevel ikkje bort sorga over tapet av Roland.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          på sotto legji
+         </dt>
+         <dd>
+          lege på sjukeseng
+         </dd>
+        </div>
+        <div>
+         <dt>
+          rauste dregjir låtest
+         </dt>
+         <dd>
+          modige kjemper falle, mista livet.
+         </dd>
+        </div>
+        <div>
+         <dt>
+          nyte
+         </dt>
+         <dd>
+          djerve, dugande.
+         </dd>
+        </div>
+       </dl>
       </details>
      </div>
-     <div data-source="nd" hidden="">
-      <div class="numbered-verse">
-       <strong class="verse-number">
-        1
-       </strong>
-       <div class="verse-text">
-        <p>
-         «Seks mine sveinar heime vera,
-        </p>
-        <p>
-         dei gøyme det gulle baalde;
-        </p>
-        <p>
-         dei are seks paa heiningslaando
-        </p>
-        <p>
-         dei røyne dei jønni kalde.»
-        </p>
-        <p class="chorus">
-         Rida dei ut av Franklande med dyre dros i sadel;
-         <br/>
-         blaas i hornet Olivant paa Rusarvoll.
-        </p>
-       </div>
+    </section>
+   </section>
+   <section aria-labelledby="gaa-i-djupna-tittel" class="dance-view" data-dance-view="" id="gaa-i-djupna">
+    <h2 id="gaa-i-djupna-tittel">
+     Gå i djupna
+    </h2>
+    <p class="view-intro">
+     Bokas opplysning om dansemåten, songøving med skandering og bakgrunnen for visa.
+    </p>
+    <nav aria-label="I djupnedelen" class="section-nav">
+     <a href="#dansen">
+      Dansemåten i boka
+     </a>
+     <a href="#bakgrunn">
+      Bakgrunn
+     </a>
+     <a href="#melodi-oving">
+      Øv på songen
+     </a>
+    </nav>
+    <div class="reading-grid dance-instruction">
+     <section class="content-section" id="dansen">
+      <h2>
+       Instruksjon
+      </h2>
+      <div data-source="nfs">
+       <p class="quote">
+        Dansemåten har alltid vore stordans.
+       </p>
+       <p class="citation">
+        Norske folkedansar: songdansar (1985), s. 160.
+       </p>
       </div>
-      <p class="citation">
-       Tekstutdrag frå ND (1923), s. 127. Stavemåten følgjer boka.
+     </section>
+     <aside class="player-box" id="melodi-oving">
+      <h2>
+       Lytt og øv
+      </h2>
+      <div data-source="nfs">
+       <p>
+        Melodien og skanderinga frå Songdansar (1985).
+       </p>
+       <a class="button primary" href="syng-med/#heile-songen">
+        Øv med skandering
+       </a>
+       <p class="muted">
+        Skanderingsteikn over stavingane, tekstmarkør, tempo og alle 28 versa.
+       </p>
+       <a href="/melodi/data/roland-og-magnus-kongjen.musicxml">
+        Last ned MusicXML
+       </a>
+      </div>
+     </aside>
+    </div>
+    <p class="source-note">
+     Bokoppføringa gir inga detaljert rettleiing i steg, tak eller føring av stordansen. Startøvinga under «Lær dansen» er ei pedagogisk hjelp; ho er ikkje ein ordrett bokinstruksjon.
+    </p>
+    <section class="content-section" id="bakgrunn">
+     <h2>
+      Bakgrunn
+     </h2>
+     <div class="book-prose" data-source="nfs">
+      <h3>
+       OPPLYSNINGAR
+      </h3>
+      <p>
+       Det er berre teikna ned ein melodi utan omkvede til denne visa hjå oss, noko som gjorde henne mindre eigna til dans. Hulda Garborg tok henne inn i Norske Dansevisur 1923 med den norske tonen til verset og omkvedet frå den færøyske forma av same visa. Klara Semb tok inn visa i NF I først i 1934 og da med færøytonen til både vers og omkvede. Den færøyske tonen, som vi også nyttar her, er prenta i Hjalmar Thuren: Folkesangen paa Færøerne, Kbh. 1908 nr. 54 og er frå Sørvåg. NF I har sett orda litt annleis under tonen i takt 4,7 og 17-18 enn Thuren, som vi følgjer. Opptakten skriv seg frå NF I.
       </p>
       <p>
-       <a href="https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=132">
-        Les alle 19 versa i boka
-       </a>
+       Teksten er ein restitusjon henta frå Norsk Folkedikting. Han har også vore nytta i avkorta form i tidlegare utgåver av NF I. Omkvedet er omsett frå færøysk. Hovudkjelda for restitusjonen er Landstad 1853, og Landstad skriv: «Jeg har fundet Visen i en gammel Visefugge, men da det første der forekommende Vers har Løbe-nr. 7, maa man antage at Begyndelsen mangler. Den har formodentlig handlet om Hensigten af Rolands Tog til Spanien, nemlig at kræve Skat og omvende Hedninger med Sværd. Kvædet er endnu almindelig bekjendt i Silgjord forsaavidt som de Fleste, der kære sig om de gamle Viser, veed Besked om det og kan enkelte Vers, men jeg har ikke været saa heldig at træffe Nogen, der har kunnet det heelt og holdent. Imidlertid har jeg ved disse Stev og Stumper faaet en Deel Supplementer og Varianter, der ere benyttede.»
+      </p>
+      <p>
+       Visefuggen har tilhørt kvedaren Lavrants Groven. Ingen andre samlarar har funne nye heilslege variantar av visa, berre brotstykke på 1-4 vers, dei fleste er frå Telemark, men også nokre frå Setesdal.
+      </p>
+      <p>
+       Visa er dikta over ein bolk av den norrøne Karlamagnus saga frå det 13. hundreåret. Soga byggjer si prosaforteljing på det franske kjempediktet Rolandskvedet frå 1100-talet. Roland er ein historisk person. Han var greve frå Bretagne og i hirden til Karl den store (Carolus Magnus). Karl sender hæren sin til Spania for å slåst mot maurarane (arabarane/blåmennene). På tilbakevegen blir dei overfalne av ein baskisk hær i Roncevalles under leiing av Judas Galenon. Her fell Roland i år 778.
+      </p>
+      <p>
+       Denne hendinga vart eit segnmotiv som breidde seg utover heile Europa, frå Middelhavslanda i sør til Island i nord, frå Frankrike og England i vest til Russland i aust. Roland vart ei overmenneskeleg kjempe og eit ideal for alle riddarar. Slik visa er overlevert oss, er ikkje første delen om ferda til Spania med, slik som i Karlamagnus saga. Heller ikkje svikmotivet som fører til at Roland fell. Etter Rolands råd blir stefaren hans, Guinelun jarl, send til kong Marsilius som enno held den sterke maurarborga Saraguze. Dette likar jarlen så ille at han let seg bestikke til å svike Roland. Roland skal bli att i Spania med ein liten hær for å vakte landet og tryggje hovudhæren som dreg attende til Frankrike med kong Karl i spissen. Alle jamningane (dei fremste krigarane) er att saman med Roland. Når den utalige maurarflokken går til åtak, er Roland for byrg til å blåse i stridshornet sitt. Når så Roland til sist blæs, seier Guinelun til Karl at Roland blæs for moro skuld. Først da Roland blæs tredje gongen, ottast Karl at det er alvor. Han let Guinelun fengsle og snur hæren. Men da er det for seint, Roland har falle, men ikkje sju av dei sterkaste riddarane kan slite sverdet or Roland si hand. Først når kongen sjølv går borttil, ligg sverdet laust i handa.
+      </p>
+      <p>
+       Dansemåten har alltid vore stordans.
+      </p>
+      <p class="citation">
+       Norske folkedansar: songdansar (1985), s. 160. Ordrett frå boka.
       </p>
      </div>
     </section>
-    <aside class="player-box">
-     <h2>
-      Lytt og øv
-     </h2>
-     <div data-source="nfs">
-      <p>
-       Melodien og skanderinga frå Songdansar (1985).
-      </p>
-      <a class="button primary" href="syng-med/">
-       Spel melodien
-      </a>
-      <p class="muted">
-       Skanderingsteikn over stavingane, tekstmarkør, tempo og alle 28 versa.
-      </p>
-      <a href="/melodi/data/roland-og-magnus-kongjen.musicxml">
-       Last ned MusicXML
-      </a>
-     </div>
-     <div data-source="nd" hidden="">
-      <p>
-       Denne versjonen har ein annan versmelodi enn NF:S. Omkvedet har eigne notar.
-      </p>
-      <a class="button" href="https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=132">
-       Sjå notane i boka
-      </a>
-      <p class="muted">
-       Denne melodivarianten har ikkje avspelar i prototypen.
-      </p>
-     </div>
-     <div class="media-links practice-recordings">
-      <a class="button" href="https://soundcloud.com/tlauen/sets/roland-og-magnus-kongjen">
-       Lytt på SoundCloud
-      </a>
-     </div>
-    </aside>
-   </div>
-   <section class="content-section" id="ord">
-    <h2>
-     Ord på vegen
-    </h2>
-    <div data-source="nfs">
-     <p class="citation">
-      Norske folkedansar: songdansar (1985), s. 159–160. Ordlyden frå boka.
-     </p>
-     <details class="glossary-disclosure">
-      <summary>
-       Ordforklaringar (46)
-      </summary>
-      <dl class="glossary">
-       <div>
-        <dt>
-         dyre dros
-        </dt>
-        <dd>
-         kostelege eigneluter.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         jallar
-        </dt>
-        <dd>
-         jarlar
-        </dd>
-       </div>
-       <div>
-        <dt>
-         gullet balle
-        </dt>
-        <dd>
-         det gode, herlege gullet
-        </dd>
-       </div>
-       <div>
-        <dt>
-         are
-        </dt>
-        <dd>
-         andre
-        </dd>
-       </div>
-       <div>
-        <dt>
-         heiingslondo
-        </dt>
-        <dd>
-         hedningelanda. Maurarane var muslimar
-        </dd>
-       </div>
-       <div>
-        <dt>
-         røyne dei jønni kalde
-        </dt>
-        <dd>
-         dei strir, brukar våpen.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         vunde
-        </dt>
-        <dd>
-         fortid fleirtal av vinde, binde
-        </dd>
-       </div>
-       <div>
-        <dt>
-         sigle-rå
-        </dt>
-        <dd>
-         råa, masta som ber råseglet
-        </dd>
-       </div>
-       <div>
-        <dt>
-         virkevikune två
-        </dt>
-        <dd>
-         arbeidsvekene to.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         toke
-        </dt>
-        <dd>
-         fortid fleirtal av take; tok
-        </dd>
-       </div>
-       <div>
-        <dt>
-         konungsfrenden
-        </dt>
-        <dd>
-         I Rolandssoga er Roland nemnd systerson til kongen
-        </dd>
-       </div>
-       <div>
-        <dt>
-         tro
-        </dt>
-        <dd>
-         trødde.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         blåmanns-heri
-        </dt>
-        <dd>
-         maurarhæren
-        </dd>
-       </div>
-       <div>
-        <dt>
-         kappar
-        </dt>
-        <dd>
-         kjemper.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         hardfang kristen manns
-        </dt>
-        <dd>
-         kristen manns harde framferd
-        </dd>
-       </div>
-       <div>
-        <dt>
-         skatten kons heve fengji
-        </dt>
-        <dd>
-         som har fått skatten vår: som vi har betalt skatt til.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         dessom léo
-        </dt>
-        <dd>
-         denne heren
-        </dd>
-       </div>
-       <div>
-        <dt>
-         två og trjå
-        </dt>
-        <dd>
-         to og tre.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         sotte
-        </dt>
-        <dd>
-         søkte
-        </dd>
-       </div>
-       <div>
-        <dt>
-         fjøldi
-        </dt>
-        <dd>
-         flokken, mengda
-        </dd>
-       </div>
-       <div>
-        <dt>
-         fælte
-        </dt>
-        <dd>
-         grudde
-        </dd>
-       </div>
-       <div>
-        <dt>
-         javningane
-        </dt>
-        <dd>
-         likemenn, dei vidgjetne kjempene til kong Karl
-        </dd>
-       </div>
-       <div>
-        <dt>
-         blåse i horn
-        </dt>
-        <dd>
-         det vidgjetne hornet Olifant.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         til doms
-        </dt>
-        <dd>
-         til domedag.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         storren
-        </dt>
-        <dd>
-         storrgraset.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         snjoren
-        </dt>
-        <dd>
-         snøen.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         hæ’e
-        </dt>
-        <dd>
-         spott.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         gat
-        </dt>
-        <dd>
-         kunne, av gjeta.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         mode
-        </dt>
-        <dd>
-         kraftlause.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         blodga
-        </dt>
-        <dd>
-         blodut
-        </dd>
-       </div>
-       <div>
-        <dt>
-         av harde
-        </dt>
-        <dd>
-         hardt, kvast
-        </dd>
-       </div>
-       <div>
-        <dt>
-         gjår og jarir
-        </dt>
-        <dd>
-         belte og saumar.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         skulve
-        </dt>
-        <dd>
-         skolv, fortid fleirtal
-        </dd>
-       </div>
-       <div>
-        <dt>
-         torp
-        </dt>
-        <dd>
-         mindre gard
-        </dd>
-       </div>
-       <div>
-        <dt>
-         nie døger av leie
-        </dt>
-        <dd>
-         ni dagsreiser borte. Etter Rolandssoga bles han så høgt at det høyrdest 15 franske mil.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         det sokk i sliregjengje
-        </dt>
-        <dd>
-         det ljoma, song i sverdslirene.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         hot tru felar
-        </dt>
-        <dd>
-         tru kva feiler, vantar.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         makar
-        </dt>
-        <dd>
-         likemenn
-        </dd>
-       </div>
-       <div>
-        <dt>
-         Dvergedolg
-        </dt>
-        <dd>
-         Rolands sverd.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         så stor’e trega
-        </dt>
-        <dd>
-         stor sorg.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         så stor ei trå
-        </dt>
-        <dd>
-         så stor saknad
-        </dd>
-       </div>
-       <div>
-        <dt>
-         få
-        </dt>
-        <dd>
-         gi, fli.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         traude
-        </dt>
-        <dd>
-         sorgtunge, sture, i eit einaste vers er det fortalt at kongen vann over maurarane, med det tok likevel ikkje bort sorga over tapet av Roland.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         på sotto legji
-        </dt>
-        <dd>
-         lege på sjukeseng
-        </dd>
-       </div>
-       <div>
-        <dt>
-         rauste dregjir låtest
-        </dt>
-        <dd>
-         modige kjemper falle, mista livet.
-        </dd>
-       </div>
-       <div>
-        <dt>
-         nyte
-        </dt>
-        <dd>
-         djerve, dugande.
-        </dd>
-       </div>
-      </dl>
-     </details>
-    </div>
-    <div data-source="nd" hidden="">
-     <p class="citation">
-      Alle dei tre fotnotane ved visa i Norske dansevisur (1923).
-     </p>
-     <dl class="glossary">
-      <div>
-       <dt>
-        Olivant
-       </dt>
-       <dd>
-        Namnet på Rolandshornet. (s. 127)
-       </dd>
-      </div>
-      <div>
-       <dt>
-        Dvergedolg
-       </dt>
-       <dd>
-        «Dvergefienden», sverdet til Roland. (s. 129)
-       </dd>
-      </div>
-      <div>
-       <dt>
-        raude
-       </dt>
-       <dd>
-        «Raude av harm». (s. 129)
-       </dd>
-      </div>
-     </dl>
-    </div>
    </section>
-   <section class="content-section" id="bakgrunn">
-    <h2>
-     Bakgrunn
+   <section aria-labelledby="utforsk-kjeldene-tittel" class="dance-view" data-dance-view="" id="utforsk-kjeldene">
+    <h2 id="utforsk-kjeldene-tittel">
+     Utforsk kjeldene
     </h2>
-    <div class="book-prose" data-source="nfs">
+    <p class="view-intro">
+     Bokutgåver, originalsidene med skandering og 50 oppskrifter i Balladearkivet.
+    </p>
+    <nav aria-label="I kjeldedelen" class="section-nav">
+     <a href="#kjelder">
+      Bokkjelder
+     </a>
+     <a href="#source-versions">
+      Samanlikn bokutgåvene
+     </a>
+     <a href="#balladearkivet">
+      Balladearkivet
+     </a>
+    </nav>
+    <section class="content-section" id="source-versions">
      <h3>
-      OPPLYSNINGAR
+      Samanlikn bokutgåvene
      </h3>
      <p>
-      Det er berre teikna ned ein melodi utan omkvede til denne visa hjå oss, noko som gjorde henne mindre eigna til dans. Hulda Garborg tok henne inn i Norske Dansevisur 1923 med den norske tonen til verset og omkvedet frå den færøyske forma av same visa. Klara Semb tok inn visa i NF I først i 1934 og da med færøytonen til både vers og omkvede. Den færøyske tonen, som vi også nyttar her, er prenta i Hjalmar Thuren: Folkesangen paa Færøerne, Kbh. 1908 nr. 54 og er frå Sørvåg. NF I har sett orda litt annleis under tonen i takt 4,7 og 17-18 enn Thuren, som vi følgjer. Opptakten skriv seg frå NF I.
+      NF:S og ND har ulik tekst og melodi. Bokvalet her endrar berre kjeldedelen; læringsdelen bruker alltid NF:S-teksten.
      </p>
-     <p>
-      Teksten er ein restitusjon henta frå Norsk Folkedikting. Han har også vore nytta i avkorta form i tidlegare utgåver av NF I. Omkvedet er omsett frå færøysk. Hovudkjelda for restitusjonen er Landstad 1853, og Landstad skriv: «Jeg har fundet Visen i en gammel Visefugge, men da det første der forekommende Vers har Løbe-nr. 7, maa man antage at Begyndelsen mangler. Den har formodentlig handlet om Hensigten af Rolands Tog til Spanien, nemlig at kræve Skat og omvende Hedninger med Sværd. Kvædet er endnu almindelig bekjendt i Silgjord forsaavidt som de Fleste, der kære sig om de gamle Viser, veed Besked om det og kan enkelte Vers, men jeg har ikke været saa heldig at træffe Nogen, der har kunnet det heelt og holdent. Imidlertid har jeg ved disse Stev og Stumper faaet en Deel Supplementer og Varianter, der ere benyttede.»
+     <div class="source-picker">
+      <div>
+       <label for="source">
+        Du ser versjonen frå
+       </label>
+       <select id="source">
+        <option value="nfs">
+         Norske folkedansar: Songdansar (1985)
+        </option>
+        <option value="nd">
+         Norske dansevisur (1923)
+        </option>
+       </select>
+      </div>
+      <a href="#kjelder">
+       Sjå alle tre kjeldene
+      </a>
+     </div>
+     <p class="citation" id="source-status" role="status">
+      NF:S · 28 vers · s. 157–160
      </p>
-     <p>
-      Visefuggen har tilhørt kvedaren Lavrants Groven. Ingen andre samlarar har funne nye heilslege variantar av visa, berre brotstykke på 1-4 vers, dei fleste er frå Telemark, men også nokre frå Setesdal.
-     </p>
-     <p>
-      Visa er dikta over ein bolk av den norrøne Karlamagnus saga frå det 13. hundreåret. Soga byggjer si prosaforteljing på det franske kjempediktet Rolandskvedet frå 1100-talet. Roland er ein historisk person. Han var greve frå Bretagne og i hirden til Karl den store (Carolus Magnus). Karl sender hæren sin til Spania for å slåst mot maurarane (arabarane/blåmennene). På tilbakevegen blir dei overfalne av ein baskisk hær i Roncevalles under leiing av Judas Galenon. Her fell Roland i år 778.
-     </p>
-     <p>
-      Denne hendinga vart eit segnmotiv som breidde seg utover heile Europa, frå Middelhavslanda i sør til Island i nord, frå Frankrike og England i vest til Russland i aust. Roland vart ei overmenneskeleg kjempe og eit ideal for alle riddarar. Slik visa er overlevert oss, er ikkje første delen om ferda til Spania med, slik som i Karlamagnus saga. Heller ikkje svikmotivet som fører til at Roland fell. Etter Rolands råd blir stefaren hans, Guinelun jarl, send til kong Marsilius som enno held den sterke maurarborga Saraguze. Dette likar jarlen så ille at han let seg bestikke til å svike Roland. Roland skal bli att i Spania med ein liten hær for å vakte landet og tryggje hovudhæren som dreg attende til Frankrike med kong Karl i spissen. Alle jamningane (dei fremste krigarane) er att saman med Roland. Når den utalige maurarflokken går til åtak, er Roland for byrg til å blåse i stridshornet sitt. Når så Roland til sist blæs, seier Guinelun til Karl at Roland blæs for moro skuld. Først da Roland blæs tredje gongen, ottast Karl at det er alvor. Han let Guinelun fengsle og snur hæren. Men da er det for seint, Roland har falle, men ikkje sju av dei sterkaste riddarane kan slite sverdet or Roland si hand. Først når kongen sjølv går borttil, ligg sverdet laust i handa.
-     </p>
-     <p>
-      Dansemåten har alltid vore stordans.
-     </p>
-     <p class="citation">
-      Norske folkedansar: songdansar (1985), s. 160. Ordrett frå boka.
-     </p>
-    </div>
-    <div class="book-prose" data-source="nd" hidden="">
-     <p>
-      Ved Roland-oppføringa på s. 127–130 står det notar, 19 vers og tre fotnotar. Egne bakgrunnsavsnitt er ikkje funne der.
-     </p>
-     <p>
-      <button data-select-source="nfs" type="button">
-       Les bakgrunnsstoffet frå NF:S
+     <div data-source="nfs">
+      <p>
+       <a href="#tekst">
+        Les dei 28 versa frå Songdansar (1985).
+       </a>
+       Dei fulle originalsidene med notar og skandering ligg nedanfor. <a href="#dansen">Les bokas opplysning om dansemåten.</a>
+      </p>
+     </div>
+     <div data-source="nd" hidden="">
+      <h3>
+       Dansemåte i ND
+      </h3>
+      <div>
+       <p>
+        Ingen særskild danseinstruksjon funnen ved Roland-oppføringa på s. 127–130.
+       </p>
+       <p>
+        Songdansar (1985) opplyser at dansemåten har vore stordans.
+        <button data-select-source="nfs" type="button">
+         Sjå NF:S-versjonen
+        </button>
+       </p>
+      </div>
+      <h3>
+       Songtekst frå Norske dansevisur
+      </h3>
+      <div>
+       <div class="numbered-verse">
+        <strong class="verse-number">
+         1
+        </strong>
+        <div class="verse-text">
+         <p>
+          «Seks mine sveinar heime vera,
+         </p>
+         <p>
+          dei gøyme det gulle baalde;
+         </p>
+         <p>
+          dei are seks paa heiningslaando
+         </p>
+         <p>
+          dei røyne dei jønni kalde.»
+         </p>
+         <p class="chorus">
+          Rida dei ut av Franklande med dyre dros i sadel;
+          <br/>
+          blaas i hornet Olivant paa Rusarvoll.
+         </p>
+        </div>
+       </div>
+       <p class="citation">
+        Tekstutdrag frå ND (1923), s. 127. Stavemåten følgjer boka.
+       </p>
+       <p>
+        <a href="https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=132">
+         Les alle 19 versa i boka
+        </a>
+       </p>
+      </div>
+      <h3>
+       Ordforklaringar frå ND
+      </h3>
+      <div>
+       <p class="citation">
+        Alle dei tre fotnotane ved visa i Norske dansevisur (1923).
+       </p>
+       <dl class="glossary">
+        <div>
+         <dt>
+          Olivant
+         </dt>
+         <dd>
+          Namnet på Rolandshornet. (s. 127)
+         </dd>
+        </div>
+        <div>
+         <dt>
+          Dvergedolg
+         </dt>
+         <dd>
+          «Dvergefienden», sverdet til Roland. (s. 129)
+         </dd>
+        </div>
+        <div>
+         <dt>
+          raude
+         </dt>
+         <dd>
+          «Raude av harm». (s. 129)
+         </dd>
+        </div>
+       </dl>
+      </div>
+      <h3>
+       Opplysningar frå ND
+      </h3>
+      <div class="book-prose">
+       <p>
+        Ved Roland-oppføringa på s. 127–130 står det notar, 19 vers og tre fotnotar. Egne bakgrunnsavsnitt er ikkje funne der.
+       </p>
+       <p>
+        <button data-select-source="nfs" type="button">
+         Les bakgrunnsstoffet frå NF:S
+        </button>
+       </p>
+      </div>
+      <div>
+       <p>
+        Denne versjonen har ein annan versmelodi enn NF:S. Omkvedet har eigne notar.
+       </p>
+       <a class="button" href="https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=132">
+        Sjå notane i boka
+       </a>
+       <p class="muted">
+        Denne melodivarianten har ikkje avspelar i prototypen.
+       </p>
+      </div>
+     </div>
+     <details class="book-originals" data-source="nfs">
+      <summary>
+       Sjå originalsidene med skandering
+      </summary>
+      <p>
+       <a href="/folkedanspedia/kjelder/roland-songdansar-157-160.pdf">
+        Opne boksidene som PDF
+       </a>
+      </p>
+      <figure class="book-facsimile">
+       <a href="/folkedanspedia/kjelder/roland-157.png">
+        <img alt="Originalside 157: tittel, notar og vers 1–3" loading="lazy" src="/folkedanspedia/kjelder/roland-157.png"/>
+       </a>
+       <figcaption>
+        Norske folkedansar: songdansar (1985), s. 157.
+       </figcaption>
+      </figure>
+      <figure class="book-facsimile">
+       <a href="/folkedanspedia/kjelder/roland-158.png">
+        <img alt="Originalside 158: vers 4–17" loading="lazy" src="/folkedanspedia/kjelder/roland-158.png"/>
+       </a>
+       <figcaption>
+        Norske folkedansar: songdansar (1985), s. 158.
+       </figcaption>
+      </figure>
+      <figure class="book-facsimile">
+       <a href="/folkedanspedia/kjelder/roland-159.png">
+        <img alt="Originalside 159: vers 18–28 og ordforklaringar" loading="lazy" src="/folkedanspedia/kjelder/roland-159.png"/>
+       </a>
+       <figcaption>
+        Norske folkedansar: songdansar (1985), s. 159.
+       </figcaption>
+      </figure>
+      <figure class="book-facsimile">
+       <a href="/folkedanspedia/kjelder/roland-160.png">
+        <img alt="Originalside 160: ordforklaringar og opplysningar" loading="lazy" src="/folkedanspedia/kjelder/roland-160.png"/>
+       </a>
+       <figcaption>
+        Norske folkedansar: songdansar (1985), s. 160.
+       </figcaption>
+      </figure>
+     </details>
+    </section>
+    <section class="content-section" id="kjelder">
+     <h2>
+      Kjelder til denne dansen
+     </h2>
+     <div class="source-row">
+      <span>
+       NF:S · 1985
+      </span>
+      <div>
+       <h3>
+        Norske folkedansar: Songdansar
+       </h3>
+       <p>
+        S. 157–160 · 28 vers med skandering, ordforklaringar og opplysningar.
+       </p>
+       <small>
+        Klara Semb · Noregs boklag / Det norske samlaget
+       </small>
+       <p>
+        <a href="https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa">
+         Opne boka hos Nasjonalbiblioteket
+        </a>
+       </p>
+      </div>
+      <button class="button source-action" data-select-source="nfs" type="button">
+       Vel kjelda
       </button>
-     </p>
-    </div>
-   </section>
-   <section class="content-section archive-connection" data-ballad-tsb="E029" id="balladearkivet">
-    <p class="prototype">
-     TSB E029 · 50 oppskrifter
-    </p>
-    <h2>
-     Visa i Balladearkivet
-    </h2>
-    <p class="archive-intro">
-     Roland og Magnus kongjen finst i mange oppskrifter frå den munnlege tradisjonen. Utforsk ulike tekstar, omkvede og kjeldeopplysningar til same balladen.
-    </p>
-    <a class="button primary" href="/ballade/roland_og_magnus_kongjen/">
-     Sjå alle 50 oppskriftene i Balladearkivet →
-    </a>
-    <h3>
-     Nokre vegar inn i tradisjonen
-    </h3>
-    <ul class="archive-examples">
-     <li>
-      <a href="/ballade/roland_og_magnus_kongjen/oppskrift1/">
-       Etter Laurantz Groven · Seljord
-      </a>
+     </div>
+     <div class="source-row">
       <span>
-       Olea Crøger · 1840-åra
+       ND · 1923
       </span>
-     </li>
-     <li>
-      <a href="/ballade/roland_og_magnus_kongjen/oppskrift8/">
-       Etter Steinar Gibøen · Rauland
-      </a>
+      <div>
+       <h3>
+        Norske dansevisur
+       </h3>
+       <p>
+        S. 127–130 · 19 vers, notar og tre fotnotar.
+       </p>
+       <small>
+        Hulda Garborg · 4. utgåve · Aschehoug
+       </small>
+       <p>
+        <a href="https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291">
+         Opne boka hos Nasjonalbiblioteket
+        </a>
+       </p>
+      </div>
+      <button class="button source-action" data-select-source="nd" type="button">
+       Vel kjelda
+      </button>
+     </div>
+     <div class="source-row">
       <span>
-       Sophus Bugge · 1867
+       HID · 2002
       </span>
-     </li>
-     <li>
-      <a href="/ballade/roland_og_magnus_kongjen/oppskrift22/">
-       Etter Hæge Bjønnemyr · Mo
-      </a>
-      <span>
-       Moltke Moe · 1891
-      </span>
-     </li>
-    </ul>
-    <p class="citation">
-     Oppskrifta etter Laurantz Groven er særleg interessant saman med bakgrunnsstoffet om Landstad og Groven sitt visehefte. Kvar oppskrift har sin eigen tekst og sine eigne kjeldeopplysningar.
-    </p>
-   </section>
-   <section class="content-section" id="kjelder">
-    <h2>
-     Kjelder til denne dansen
-    </h2>
-    <div class="source-row">
-     <span>
-      NF:S · 1985
-     </span>
-     <div>
-      <h3>
-       Norske folkedansar: Songdansar
-      </h3>
+      <div>
+       <h3>
+        Haralds illustrerte danseviser
+       </h3>
+       <p>
+        Harald Aadnevik. Registrert kjelde; innhaldet er ikkje gjennomgått i prototypen.
+       </p>
+      </div>
+     </div>
+     <details>
+      <summary>
+       Kjeldekontroll i denne prototypen
+      </summary>
       <p>
-       S. 157–160 · 28 vers med skandering, ordforklaringar og opplysningar.
+       ND-oppføringa i dagens tabell lenkjer til 1920-utgåva, men side 127 høyrer til 1923-utgåva. Her er rett digitalutgåve brukt. Dei avlesne NF:S-sidene er frå 1985-utgåva. Bokutgåver og ulik ordlyd vert haldne frå kvarandre.
       </p>
-      <small>
-       Klara Semb · Noregs boklag / Det norske samlaget
-      </small>
-      <p>
-       <a href="https://www.nb.no/items/e9e39468a63b5e2ab61f1590c22353aa">
-        Opne boka hos Nasjonalbiblioteket
+     </details>
+    </section>
+    <section class="content-section archive-connection" data-ballad-tsb="E029" id="balladearkivet">
+     <p class="prototype">
+      TSB E029 · 50 oppskrifter
+     </p>
+     <h2>
+      Visa i Balladearkivet
+     </h2>
+     <p class="archive-intro">
+      Roland og Magnus kongjen finst i mange oppskrifter frå den munnlege tradisjonen. Utforsk ulike tekstar, omkvede og kjeldeopplysningar til same balladen.
+     </p>
+     <a class="button primary" href="/ballade/roland_og_magnus_kongjen/">
+      Sjå alle 50 oppskriftene i Balladearkivet →
+     </a>
+     <h3>
+      Nokre vegar inn i tradisjonen
+     </h3>
+     <ul class="archive-examples">
+      <li>
+       <a href="/ballade/roland_og_magnus_kongjen/oppskrift1/">
+        Etter Laurantz Groven · Seljord
        </a>
-      </p>
-     </div>
-     <button class="button source-action" data-select-source="nfs" type="button">
-      Vel kjelda
-     </button>
-    </div>
-    <div class="source-row">
-     <span>
-      ND · 1923
-     </span>
-     <div>
-      <h3>
-       Norske dansevisur
-      </h3>
-      <p>
-       S. 127–130 · 19 vers, notar og tre fotnotar.
-      </p>
-      <small>
-       Hulda Garborg · 4. utgåve · Aschehoug
-      </small>
-      <p>
-       <a href="https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291">
-        Opne boka hos Nasjonalbiblioteket
+       <span>
+        Olea Crøger · 1840-åra
+       </span>
+      </li>
+      <li>
+       <a href="/ballade/roland_og_magnus_kongjen/oppskrift8/">
+        Etter Steinar Gibøen · Rauland
        </a>
-      </p>
-     </div>
-     <button class="button source-action" data-select-source="nd" type="button">
-      Vel kjelda
-     </button>
-    </div>
-    <div class="source-row">
-     <span>
-      HID · 2002
-     </span>
-     <div>
-      <h3>
-       Haralds illustrerte danseviser
-      </h3>
-      <p>
-       Harald Aadnevik. Registrert kjelde; innhaldet er ikkje gjennomgått i prototypen.
-      </p>
-     </div>
-    </div>
-    <details>
-     <summary>
-      Kjeldekontroll i denne prototypen
-     </summary>
-     <p>
-      ND-oppføringa i dagens tabell lenkjer til 1920-utgåva, men side 127 høyrer til 1923-utgåva. Her er rett digitalutgåve brukt. Dei avlesne NF:S-sidene er frå 1985-utgåva. Bokutgåver og ulik ordlyd vert haldne frå kvarandre.
+       <span>
+        Sophus Bugge · 1867
+       </span>
+      </li>
+      <li>
+       <a href="/ballade/roland_og_magnus_kongjen/oppskrift22/">
+        Etter Hæge Bjønnemyr · Mo
+       </a>
+       <span>
+        Moltke Moe · 1891
+       </span>
+      </li>
+     </ul>
+     <p class="citation">
+      Oppskrifta etter Laurantz Groven er særleg interessant saman med bakgrunnsstoffet om Landstad og Groven sitt visehefte. Kvar oppskrift har sin eigen tekst og sine eigne kjeldeopplysningar.
      </p>
-    </details>
-    <details class="book-originals" data-source="nfs">
-     <summary>
-      Sjå originalsidene med skandering
-     </summary>
-     <p>
-      <a href="/folkedanspedia/kjelder/roland-songdansar-157-160.pdf">
-       Opne boksidene som PDF
-      </a>
-     </p>
-     <figure class="book-facsimile">
-      <a href="/folkedanspedia/kjelder/roland-157.png">
-       <img alt="Originalside 157: tittel, notar og vers 1–3" loading="lazy" src="/folkedanspedia/kjelder/roland-157.png"/>
-      </a>
-      <figcaption>
-       Norske folkedansar: songdansar (1985), s. 157.
-      </figcaption>
-     </figure>
-     <figure class="book-facsimile">
-      <a href="/folkedanspedia/kjelder/roland-158.png">
-       <img alt="Originalside 158: vers 4–17" loading="lazy" src="/folkedanspedia/kjelder/roland-158.png"/>
-      </a>
-      <figcaption>
-       Norske folkedansar: songdansar (1985), s. 158.
-      </figcaption>
-     </figure>
-     <figure class="book-facsimile">
-      <a href="/folkedanspedia/kjelder/roland-159.png">
-       <img alt="Originalside 159: vers 18–28 og ordforklaringar" loading="lazy" src="/folkedanspedia/kjelder/roland-159.png"/>
-      </a>
-      <figcaption>
-       Norske folkedansar: songdansar (1985), s. 159.
-      </figcaption>
-     </figure>
-     <figure class="book-facsimile">
-      <a href="/folkedanspedia/kjelder/roland-160.png">
-       <img alt="Originalside 160: ordforklaringar og opplysningar" loading="lazy" src="/folkedanspedia/kjelder/roland-160.png"/>
-      </a>
-      <figcaption>
-       Norske folkedansar: songdansar (1985), s. 160.
-      </figcaption>
-     </figure>
-    </details>
+    </section>
    </section>
   </main>
   <footer class="site-footer">
@@ -1417,13 +1563,15 @@
   </script>
   <script defer="" src="/skript/notespelar.js?v=20261207-menu">
   </script>
-  <script defer="" src="/folkedanspedia/source-picker.js">
+  <script defer="" src="/folkedanspedia/source-picker.js?v=20261208-views">
   </script>
   <script defer="" src="/folkedanspedia/media-links.js">
   </script>
   <script src="/folkedanspedia/video-player.mjs?v=20261206" type="module">
   </script>
   <script defer="" src="/folkedanspedia/glossary.js?v=1">
+  </script>
+  <script defer="" src="/folkedanspedia/dance-views.js?v=20261208">
   </script>
  </body>
 </html>

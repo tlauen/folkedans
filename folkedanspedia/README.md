@@ -3,7 +3,7 @@
 Avgrensa testområde frå Penpot-utkastet «Dansen i sentrum». Publisert på
 `/folkedanspedia/`, med `noindex`. Framsida til folkedans.net er uendra.
 
-Roland og Seksmannsril har eigne dansesider. Dei andre korta lenkjer til dagens melodisider.
+Roland, Seksmannsril og Stigelin har eigne dansesider. Dei andre korta lenkjer til dagens melodisider.
 NF:S-teksten på dansesida er ordrett avskriven frå PDF-en levert av
 Noregs Ungdomslag (s. 157–160). Originalsidene ligg under Kjelder.
 Syng-med-sida bruker skanderingsfila i
@@ -35,7 +35,7 @@ midtstilt med eit mjukt skuggeslør; bilete frå registrert film har prioritet.
 Biletkreditering står utanfor korta. Framsida held på dei seks eksisterande
 songdøma og har fått turdansdømet Seksmannsril. Alle seks standardbileta er lagra for vidare utviding av utvalet.
 
-Roland-sida følgjer namn → film → instruksjon → songtekst → resten.
+Roland-sida bruker no dei tre inngangane skildra nedanfor.
 Innspelingar ligg ved «Lytt og øv». Filmspelaren blir lasta etter eit trykk;
 utan JavaScript opnar den same lenkja filmen på filmtenesta.
 `video-player.mjs` støttar registrerte YouTube- og Vimeo-lenkjer.
@@ -87,3 +87,51 @@ Klara Semb-arkivet er kopla til Seksmannsril med katalogtreffa
 NSFF/KS/D/122, /123 og /128. Dette er namnetreff, ikkje stadfesta identitet
 med Asker-forma eller slåtten frå boka. Nettilgangen og kontrollstatusen står
 ved lenkjene. Ingen av dei generelle Færøydans-kjeldene er kopla til Roland.
+
+## Tre inngangar: Seksmannsril, Stigelin og Roland
+
+Desse tre dømesidene bruker «Lær dansen», «Gå i djupna» og «Utforsk
+kjeldene». Berre den første delen er synleg ved vanleg opning; film og dei
+tre inngangane er felles. `dance-views.js` vel éin del om gongen, støttar
+tilbake/fram og opnar rett del ved bokmerke, også gamle anker som `#dansen`.
+Valet blir ikkje lagra på tvers av dansar. Utan JavaScript kan alle delane
+lesast etter kvarandre. Stilane er avgrensa til desse dømesidene.
+
+Seksmannsril har ei ny, forenkla rettleiing. Den eksisterande bokinstruksjonen
+og bakgrunnen er flytta til djupnedelen utan tekstendringar. Kjelder,
+originalsider, filmkreditering og arkivtreff ligg i kjeldedelen.
+
+Stigelin følgjer Folkepedia sin filmvariant under «Lær dansen»: stillstand på
+den gjentekne verselinja. Små, jamne springsteg er merkte som øvingsforslag.
+Djupnedelen forklarer heile bokvarianten med eigne ord og lenkjer til
+originalinstruksjonen. Boka held fram med attersteg der filmen står stille.
+Instruksjon og opplysningar er kontrollerte visuelt mot NB sine sidebilete
+av NF:S (1985), s. 147–149, URN:NBN:no-nb_digibok_2007080604038.
+NB sin `page`-parameter er skanneposisjonen: trykt s. 147 er `page=149`,
+s. 148 er `page=150`, og s. 149 er `page=151`.
+
+Songteksten er frå bokvarianten, utan skanderingsmerke. Den eigne
+syng-med-sida bruker dei eksisterande Stigelin-dataa og same avspelar som
+Roland. Ingen melodidata eller offentlege melodisider er endra.
+
+Balladekoplinga er kontrollert mot den oppgitte arkivoppskrifta, BIN 1511,
+TSB D139, og det lokale søkjeregisteret. Dette er ei eiga oppskrift med
+«så frydelig», ikkje teksten i Songdansboka. Tilvisinga til Liestøl VIII
+er ikkje kontrollert mot originalhandskrifta. Det er ikkje lagt til
+ukontrollerte SAMLA- eller Digitalarkivet-lenkjer.
+
+Roland har ei merkt, pedagogisk startøving i læringsdelen, saman med
+NF:S-songteksten og ordforklaringane. Boka si opplysning om stordans og den
+ordrette bakgrunnen ligg i djupnedelen. Ho gir ikkje ei detaljert
+stegskildring ved visa; ei slik skildring er ikkje lagd til som boktekst.
+ND-utdraget, ND-ordforklaringane, bokvalet, originalsidene og Balladearkivet
+ligg i kjeldedelen. `source-picker.js` endrar berre denne delen, slik at
+bokvalet aldri skjuler eller byter ut NF:S-songteksten i læringsdelen.
+
+### Penpot-oppteikning
+
+[Folkedanspedia · Tre inngangar](https://design.penpot.app/?screen=workspace&team-id=3db45ae8-1dfd-81ce-8009-01c2e7f75c05&file-id=7d3e61e0-34c6-81f6-8009-0672bf4c34ad&page-id=7639cb91-8437-807e-8009-1118629c3c4f)
+ligg i den eksisterande designfila. Ho dokumenterer innhaldsreglane og alle
+tre tilstandane for Roland på stor skjerm og mobil, med redigerbar tekst,
+navigasjon og modular. Inngangane er klikkbare i prototypen. Tekstane i oppteikninga er utdrag; nettsidene har
+fullt innhald. Dei tidlegare utforskingssidene i Penpot er bevarte.

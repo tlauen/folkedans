@@ -48,7 +48,7 @@ const http=require('node:http'),fs=require('node:fs/promises'),path=require('nod
   assert.equal(await page.locator('.dance-card:visible').count(),1);
   await page.locator('.dance-card:visible').click();
   await page.locator('a[href="syng-med/"]').waitFor();
-  const positions=await page.evaluate(()=>['#film','#dansen','#tekst'].map(id=>document.querySelector(id).getBoundingClientRect().top));
+  const positions=await page.evaluate(()=>['#film','#laer-dansen','#tekst'].map(id=>document.querySelector(id).getBoundingClientRect().top));
   assert.ok(positions[0]<positions[1]&&positions[1]<positions[2]);
   await page.locator('.player-box .media-soundcloud').waitFor();
   assert.equal(await page.locator('.player-box .media-soundcloud').count(),1);
@@ -59,14 +59,19 @@ const http=require('node:http'),fs=require('node:fs/promises'),path=require('nod
   await iframe.waitFor();
   assert.match(await iframe.getAttribute('src'),/youtube-nocookie\.com\/embed\/P_bMhW-GQAs/);
   assert.equal(await iframe.getAttribute('referrerpolicy'),'strict-origin-when-cross-origin');
+  await page.getByRole('navigation',{name:'Vel innhald',exact:true}).getByRole('link',{name:'Utforsk kjeldene',exact:true}).click();
   await page.locator('#source').selectOption('nd');
   assert.equal(await page.locator('a[href="syng-med/"]:visible').count(),0);
   assert.equal(await page.locator('a[href="syng-med/"]:visible').count(),0);
-  assert.match(await page.locator('#ord').innerText(),/Dvergefienden/i);
-  assert.doesNotMatch(await page.locator('#ord').innerText(),/jallar/);
+  assert.match(await page.locator('#source-versions').innerText(),/Dvergefienden/i);
+  assert.doesNotMatch(await page.locator('#source-versions').innerText(),/jallar/);
   assert.equal(await page.locator('#balladearkivet').isVisible(),true);
-  await page.locator('#source').selectOption('nfs');
+  await page.getByRole('navigation',{name:'Vel innhald',exact:true}).getByRole('link',{name:'Lær dansen',exact:true}).click();
+  assert.match(await page.locator('#tekst').innerText(),/Seks mine jallar/);
   assert.equal(await page.locator('a[href="syng-med/"]:visible').count(),1);
+  await page.getByRole('navigation',{name:'Vel innhald',exact:true}).getByRole('link',{name:'Utforsk kjeldene',exact:true}).click();
+  await page.locator('#source').selectOption('nfs');
+  assert.equal(await page.locator('a[href="syng-med/"]:visible').count(),0);
   const archive=page.locator('#balladearkivet');
   const tsb=await archive.getAttribute('data-ballad-tsb');
   const index=JSON.parse(await fs.readFile(path.join(root,'ballade/sok-oppskrifter.json'),'utf8'));
@@ -80,6 +85,8 @@ const http=require('node:http'),fs=require('node:fs/promises'),path=require('nod
    assert.match(await response.text(),/Roland og Magnus kongjen/);
   }
   await archive.screenshot({path:path.join(tmpdir(),'folkedanspedia-balladearkivet.png')});
+  await page.getByRole('navigation',{name:'Vel innhald',exact:true}).getByRole('link',{name:'Lær dansen',exact:true}).click();
+  assert.equal(await page.locator('a[href="syng-med/"]:visible').count(),1);
   const glossary=page.locator('#ord [data-source="nfs"]');
   assert.equal(await glossary.locator('dl').count(),1);
   await glossary.locator('summary').click();
@@ -91,7 +98,7 @@ const http=require('node:http'),fs=require('node:fs/promises'),path=require('nod
   await page.locator('.media-link img').evaluateAll(images=>Promise.all(images.map(image=>image.decode())));
   await page.locator('#tekst').screenshot({path:path.join(tmpdir(),'folkedanspedia-tekst-papir.png')});
   await page.locator('#ord').screenshot({path:path.join(tmpdir(),'folkedanspedia-ord-kompakt.png')});
-  await page.locator('.player-box').screenshot({path:path.join(tmpdir(),'folkedanspedia-media.png')});
+  await page.locator('.player-box:visible').screenshot({path:path.join(tmpdir(),'folkedanspedia-media.png')});
   await page.screenshot({path:path.join(tmpdir(),'folkedanspedia-roland-desktop.png'),fullPage:true});
   await page.setViewportSize({width:390,height:844});
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
@@ -116,7 +123,67 @@ const http=require('node:http'),fs=require('node:fs/promises'),path=require('nod
   await page.screenshot({path:path.join(tmpdir(),'folkedanspedia-syng-mobile.png'),fullPage:true});
   await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
   const violations=await page.evaluate(async()=> (await axe.run()).violations.filter(v=>['serious','critical'].includes(v.impact)).map(v=>v.id));
-  assert.deepEqual(violations,[]);assert.deepEqual(errors,[]);
-  console.log('OK: søk, kjeldebyte, mobil, 28 vers, skandering, avspelingsstart/pause og tilgjenge.');
+  assert.deepEqual(violations,[]);
+
+  // Learning must not expose book/archival content, including in the accessibility tree.
+  for(const slug of ['seksmannsril-fra-asker','stigelin','roland-og-magnus-kongjen']){
+   const url=base+'/folkedanspedia/'+slug+'/';
+   await page.goto(url);
+   const navigation=page.getByRole('navigation',{name:'Vel innhald',exact:true});
+   assert.equal(await page.locator('[data-dance-view]:visible').count(),1);
+   assert.equal(await page.locator('#laer-dansen').isVisible(),true);
+   assert.equal(await page.locator('#dansen').isVisible(),false);
+   assert.equal(await page.locator('#kjelder').isVisible(),false);
+   await navigation.getByRole('link',{name:'Gå i djupna',exact:true}).click();
+   assert.equal(await page.locator('#dansen').isVisible(),true);
+   assert.equal(await page.locator('#laer-dansen').isVisible(),false);
+   assert.equal(await page.locator('#kjelder').isVisible(),false);
+   await navigation.getByRole('link',{name:'Utforsk kjeldene',exact:true}).click();
+   assert.equal(await page.locator('#kjelder').isVisible(),true);
+   assert.equal(await page.locator('#dansen').isVisible(),false);
+   // A source link can reveal the original instruction in the other view.
+   await page.locator('#utforsk-kjeldene a[href="#dansen"]').click();
+   await page.waitForFunction(()=>!document.getElementById('gaa-i-djupna').hidden);
+   await page.goBack();
+   await page.waitForFunction(()=>!document.getElementById('utforsk-kjeldene').hidden);
+   await page.goForward();
+   await page.waitForFunction(()=>!document.getElementById('gaa-i-djupna').hidden);
+   await page.goto(url+'#kjelder');
+   assert.equal(await page.locator('#kjelder').isVisible(),true);
+   await page.reload();
+   assert.equal(await page.locator('#kjelder').isVisible(),true);
+   for(const width of [1280,390,320]){
+    await page.setViewportSize({width,height:900});
+    for(const label of ['Lær dansen','Gå i djupna','Utforsk kjeldene']){
+     await navigation.getByRole('link',{name:label,exact:true}).click();
+     assert.equal(await page.locator('[data-dance-view]:visible').count(),1);
+     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,`${slug}, ${width}, ${label}`);
+     await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
+     assert.deepEqual(await page.evaluate(async()=> (await axe.run()).violations.filter(v=>['serious','critical'].includes(v.impact)).map(v=>v.id)),[]);
+    }
+    await navigation.getByRole('link',{name:'Lær dansen',exact:true}).click();
+    await page.screenshot({path:path.join(tmpdir(),`folkedanspedia-${slug}-laer-${width}.png`),fullPage:true});
+   }
+   // Navigation links retain native keyboard activation.
+   await navigation.getByRole('link',{name:'Gå i djupna',exact:true}).focus();
+   await page.keyboard.press('Enter');
+   await page.waitForFunction(()=>!document.getElementById('gaa-i-djupna').hidden);
+  }
+  await page.goto(base+'/folkedanspedia/stigelin/syng-med/#heile-songen');
+  await page.waitForFunction(()=>document.querySelector('#scan-player')?.dataset.ready==='true');
+  assert.equal(await page.locator('.scan-verse').count(),8);
+  await page.getByRole('button',{name:'Spel frå vers 2',exact:true}).click();
+  await page.getByRole('button',{name:'Pause',exact:true}).waitFor();
+  await page.getByRole('button',{name:'Pause',exact:true}).click();
+  assert.equal(await page.evaluate(()=>window.scanPlayer.playing),false);
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+  // With scripting disabled, all source material is still readable.
+  const noScript=await browser.newContext({javaScriptEnabled:false});
+  const plain=await noScript.newPage();
+  await plain.goto(base+'/folkedanspedia/stigelin/');
+  assert.equal(await plain.locator('[data-dance-view]:visible').count(),3);
+  await noScript.close();
+  assert.deepEqual(errors,[]);
+  console.log('OK: søk, kjeldebyte, tre inngangar, bokmerke, historikk, tastatur, mobil, 28/8 vers, skandering og tilgjenge.');
  }finally{await browser.close();server.close();}
 })().catch(e=>{console.error(e);process.exit(1)});

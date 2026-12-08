@@ -1,0 +1,41 @@
+/* Berre dei tre dømesidene brukar dei tre inngangane. Utan JS er alt lesbart. */
+.dance-views-js .dance-view:not(.is-active) { display:none; }
+.dance-views-nav {
+  display:flex; flex-wrap:wrap; gap:0;
+  margin:28px 0 0; border-bottom:1px solid var(--line);
+}
+.dance-views-nav a {
+  padding:14px 20px; border-bottom:3px solid transparent;
+  color:var(--muted); font-weight:600;
+}
+.dance-views-nav a[aria-current] {
+  color:var(--accent); border-bottom-color:var(--accent); text-decoration:none;
+}
+.dance-views-nav a:hover { background:var(--plate); }
+.dance-view { margin-top:40px; }
+.dance-view > h2 { margin-bottom:12px; }
+.view-intro { max-width:70ch; color:var(--muted); margin-bottom:28px; }
+.dance-view .reading-grid { gap:48px; }
+.dance-view .reading-grid > * { min-width:0; }
+.dance-view .reading-grid > .content-section { margin-top:0; padding-top:0; border-top:0; }
+.dance-view .reading-grid > .player-box { margin-top:0; }
+.learn-preparation { max-width:70ch; }
+.learn-preparation h3 { margin-top:28px; }
+.learn-steps { list-style:none; counter-reset:dance-step; padding:0; margin:24px 0; }
+.learn-steps > li { counter-increment:dance-step; position:relative; padding:22px 0 22px 48px; border-top:1px solid var(--line); }
+.learn-steps > li::before { content:counter(dance-step); position:absolute; left:0; top:22px; color:var(--accent); font:500 1.5rem/1.25 Fraunces,Georgia,serif; }
+.learn-steps h3 { font-size:1.35rem; margin:0 0 10px; }
+.learn-steps p:last-child { margin-bottom:0; }
+.learn-tip { padding:20px 24px; border-left:3px solid var(--accent); background:var(--plate); }
+.dance-view .section-nav { margin:24px 0 32px; }
+.dance-view .book-prose h3 { margin-top:28px; }
+.learn-song { margin-top:32px; }
+.learn-song .verse-text { line-height:1.8; }
+@media(max-width:800px) { .dance-view .reading-grid { gap:28px; } }
+@media(max-width:480px) {
+  .dance-views-nav { display:grid; grid-template-columns:1fr; }
+  .dance-views-nav a { padding:10px 12px; border-bottom:0; border-left:3px solid transparent; }
+  .dance-views-nav a[aria-current] { border-left-color:var(--accent); background:var(--plate); }
+  .dance-view { margin-top:28px; }
+  .learn-steps > li { padding-left:36px; }
+}
