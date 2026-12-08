@@ -186,5 +186,8 @@ Legg nye, lesarvenlege oppføringar i `innhald/endringslogg.json`, med dato, net
 kort tittel og nokre få punkt. Samle små rettingar. Bruk `reconstructed: true` og
 kjeldecommit(ar) for eldre oppføringar; ikkje presenter innsjekkingsdato som sikker
 publiseringsdato. Nye oppføringar skal gjelde endringar som faktisk blir publiserte.
+Folkedanspedia skal haldast utanfor endringsloggen for Folkedans.net inntil
+brukaren seier noko anna. Dette gjeld òg ved publisering av endringar i prototypen.
+
 `python3 verktoy/bygg.py` byggjer sida og oppdaterer dei felles footerlenkjene.
 `npm run test:endringslogg` prøver modal, faner, tastatur og vising utan JavaScript.

@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "id": "folkedanspedia-seksmannsril",
-      "site": "folkedans",
-      "date": "2026-12-08",
-      "title": "Seksmannsril i Folkedanspedia",
-      "items": [
-        "Seksmannsril frå Asker har fått ei dømeside med film, boktekst, illustrasjon, notar og arkivlenkjer. Melodien kan spelast med tempojustering.",
-        "Roland-sida har fått original boktekst og ordforklaringar. Dei to dansesidene brukar same kjeldeliste og øvingsmodul."
-      ],
-      "reconstructed": false,
-      "sources": [],
-      "link": {
-        "url": "/folkedanspedia/seksmannsril-fra-asker/",
-        "label": "Sjå Seksmannsril frå Asker"
-      }
-    },
-    {
       "id": "felles-logg",
       "site": "felles",
       "date": "2026-12-07",
@@ -79,9 +63,8 @@
       "id": "folkedans-pedia",
       "site": "folkedans",
       "date": "2026-12-06",
-      "title": "Folkedanspedia og betre kjeldevising",
+      "title": "Betre kjeldevising i heilesongspelaren",
       "items": [
-        "Folkedanspedia gir eit eige oversyn over danseformer, med film og andre ressursar.",
         "Heile-song-spelaren viser kjeldeutsnitt vers for vers. Du kan klikke på ord i skanderinga for å starte avspelinga der."
       ],
       "reconstructed": true,
@@ -89,11 +72,7 @@
         "2d3ead56c68ee52ed063fcc322d6feeca71f6215",
         "c3fbd66c5118ece0a59e321d9a63e29c02a2fcda",
         "9720cf9fa9fd20f429e3cde71fc6db2b8c2caab4"
-      ],
-      "link": {
-        "url": "/folkedanspedia/",
-        "label": "Opne Folkedanspedia"
-      }
+      ]
     },
     {
       "id": "folkedans-fleire-songdansar",

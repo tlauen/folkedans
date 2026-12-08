@@ -1,0 +1,8 @@
+---
+description: Folkedanspedia skal haldast utanfor endringsloggen for Folkedans.net
+alwaysApply: true
+---
+
+Hald Folkedanspedia (òg omtalt som Folkedansepedia) utanfor endringsloggen for Folkedans.net inntil brukaren seier noko anna.
+
+Ikkje legg endringar i Folkedanspedia inn i `innhald/endringslogg.json`, heller ikkje når brukaren ber om publisering.
