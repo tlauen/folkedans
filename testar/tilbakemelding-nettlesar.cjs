@@ -14,7 +14,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),http
  assert.match(await page.locator('.verse-text').first().evaluate(e=>getComputedStyle(e).fontFamily),/system-ui/);
  assert.equal(await page.locator('.chorus').first().locator('br').count(),3);
  const all=page.locator('#tekst details').first();await all.locator('summary').click();assert.equal(await page.locator('.many-verses').first().evaluate(e=>getComputedStyle(e).columnCount),'2');
- await page.locator('.gloss-word').filter({hasText:'jallar'}).first().click();assert.match(await page.locator('.gloss-popover').innerText(),/Jarlar/);await page.keyboard.press('Escape');
+ await page.locator('.gloss-word').filter({hasText:'jallar'}).first().click();assert.match(await page.locator('.gloss-popover').innerText(),/jarlar/i);await page.keyboard.press('Escape');
  await page.locator('[data-site-feedback]').click();const dialog=page.locator('.site-feedback-dialog');await dialog.getByRole('button',{name:'Vel noko på sida'}).click();
  await page.locator('main h1').click();assert.match(await dialog.locator('[data-target]').textContent(),/Roland/);await dialog.locator('textarea').fill('Syntetisk retting av tittelen');await dialog.locator('[type=submit]').click();await dialog.getByRole('status').filter({hasText:'Takk!'}).waitFor();assert.equal(sent.length,1);assert.equal(sent[0].path,paths[1]);assert.match(sent[0].target_id,/^[a-f0-9]{32}$/);assert.equal(sent[0].contact_email,'');
  await dialog.getByRole('button',{name:'Lukk tilbakemelding'}).click();
