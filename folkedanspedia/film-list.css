@@ -1,0 +1,7 @@
+.more-films { margin:18px 0 0; font-size:.95rem; }
+.film-alternatives { max-width:760px; }
+.film-alternatives > details { border-top:1px solid var(--line); margin:0; padding:10px 0; }
+.film-alternatives > details:last-child { border-bottom:1px solid var(--line); }
+.film-alternatives summary { font-weight:600; }
+.film-alternatives .film-start img { object-fit:contain; }
+.film-alternatives .film-caption { margin-bottom:16px; }

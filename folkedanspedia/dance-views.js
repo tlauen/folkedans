@@ -19,12 +19,17 @@
       if (link.hash === `#${view.id}`) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
     }
+    document.dispatchEvent(new Event('folkedans-view-change'));
   }
 
   function followHash() {
     const target = targetFromHash();
     const view = target?.closest('[data-dance-view]');
     show(view || views[0]);
+    if (view) {
+      const disclosure = target.closest('details');
+      if (disclosure) disclosure.open = true;
+    }
     // A native fragment jump can run while the destination is still hidden.
     if (view) requestAnimationFrame(() => target.scrollIntoView());
   }

@@ -169,6 +169,41 @@ const http=require('node:http'),fs=require('node:fs/promises'),path=require('nod
    await page.keyboard.press('Enter');
    await page.waitForFunction(()=>!document.getElementById('gaa-i-djupna').hidden);
   }
+  await page.route('https://player.vimeo.com/video/**',route=>route.fulfill({contentType:'text/html',body:'<!doctype html><title>Syntetisk filmspelar</title><p>Film</p>'}));
+  await page.goto(base+'/folkedanspedia/seksmannsril-fra-asker/');
+  assert.equal(await page.locator('#fleire-filmar').isVisible(),false);
+  await page.locator('#film .film-start').click();
+  await page.locator('#film iframe').waitFor();
+  await page.getByRole('link',{name:'Sjå fleire filmar (3)',exact:true}).click();
+  await page.waitForFunction(()=>!document.getElementById('gaa-i-djupna').hidden);
+  const alternatives=[['bul-oslo','N0e2gCIk0f8'],['springarn','4dOkShO0Ob4'],['froy','fYugakpToBo']];
+  for(const [slug,id] of alternatives){
+   const detail=page.locator('#film-'+slug);
+   await detail.locator('summary').click();
+   assert.equal(await page.locator('.film-alternatives details[open]').count(),1);
+   await detail.locator('.film-start').click();
+   await detail.locator('iframe').waitFor();
+   assert.match(await detail.locator('iframe').getAttribute('src'),new RegExp('/embed/'+id+'\\?'));
+   assert.equal(await page.locator('.film-player iframe').count(),1,'Berre den sist starta filmen skal spele.');
+  }
+  await page.locator('#film-froy a[href="#film-kjelde-froy"]').click();
+  await page.waitForFunction(()=>!document.getElementById('utforsk-kjeldene').hidden);
+  assert.equal(await page.locator('.film-player iframe').count(),0,'Ingen skjult film skal halde fram med lyd.');
+  await page.goto(base+'/folkedanspedia/seksmannsril-fra-asker/#film-springarn');
+  await page.waitForFunction(()=>document.getElementById('film-springarn').open);
+  for(const width of [1280,390,320]){
+   await page.setViewportSize({width,height:900});
+   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+   await page.screenshot({path:path.join(tmpdir(),`folkedanspedia-fleire-filmar-${width}.png`),fullPage:true});
+  }
+  await page.addScriptTag({path:require.resolve('axe-core/axe.min.js')});
+  assert.deepEqual(await page.evaluate(async()=> (await axe.run()).violations.filter(v=>['serious','critical'].includes(v.impact)).map(v=>v.id)),[]);
+  await page.locator('#film-springarn .film-start').click();
+  await page.locator('#film-springarn iframe').waitFor();
+  await page.locator('#film-springarn summary').click();
+  await page.waitForFunction(()=>document.querySelectorAll('.film-player iframe').length===0);
+  await page.getByRole('navigation',{name:'Vel innhald',exact:true}).getByRole('link',{name:'Lær dansen',exact:true}).click();
+  assert.equal(await page.locator('#film .film-start').getAttribute('href'),'https://vimeo.com/244389163');
   await page.goto(base+'/folkedanspedia/stigelin/syng-med/#heile-songen');
   await page.waitForFunction(()=>document.querySelector('#scan-player')?.dataset.ready==='true');
   assert.equal(await page.locator('.scan-verse').count(),8);
@@ -184,6 +219,6 @@ const http=require('node:http'),fs=require('node:fs/promises'),path=require('nod
   assert.equal(await plain.locator('[data-dance-view]:visible').count(),3);
   await noScript.close();
   assert.deepEqual(errors,[]);
-  console.log('OK: søk, kjeldebyte, tre inngangar, bokmerke, historikk, tastatur, mobil, 28/8 vers, skandering og tilgjenge.');
+  console.log('OK: tre inngangar, kjelder, fire rilfilmar, stopp av skjult film, bokmerke, mobil, 28/8 vers, skandering og tilgjenge.');
  }finally{await browser.close();server.close();}
 })().catch(e=>{console.error(e);process.exit(1)});

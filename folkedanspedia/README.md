@@ -135,3 +135,23 @@ ligg i den eksisterande designfila. Ho dokumenterer innhaldsreglane og alle
 tre tilstandane for Roland på stor skjerm og mobil, med redigerbar tekst,
 navigasjon og modular. Inngangane er klikkbare i prototypen. Tekstane i oppteikninga er utdrag; nettsidene har
 fullt innhald. Dei tidlegare utforskingssidene i Penpot er bevarte.
+
+### Fleire filmar av same dans
+
+Seksmannsril har tre andre filmar i tillegg til hovudfilmen frå Folkepedia:
+Leikarringen i BUL Oslo, Folkedanslaget Springar’n og Leikarringen Frøy.
+«Sjå fleire filmar (3)» opnar djupnedelen. Dei tre filmane ligg i ei
+utfellbar liste med `details` og felles `name`, så berre éi rad er open.
+Kjeldedelen har eigne filmtitlar, publiseringskanalar og original-lenkjer.
+Tittel og kanal er kontrollerte med YouTube oEmbed; Springar’n er knytt til
+opptaket etter brukarens opplysning. Utføringsskilnader er ikkje kartlagde.
+
+Hovudfilmen og læringsinstruksjonen blir ikkje endra når ein opnar ein annan
+film. `video-player.mjs` gjenopprettar miniatyren for den førre spelaren når
+ein ny blir starta. Når ei filmrad blir lukka, eller `dance-views.js` melder
+at ein annan innhaldsdel er vald, blir skjulte filmar stoppa. Direkte anker
+til ei filmrad opnar både rett innhaldsdel og rada. Utan JavaScript verkar
+dei vanlege filmlenkjene framleis.
+
+Penpot-sida «Folkedanspedia · Tre inngangar» har eit eige brett 08 med
+filmoversikta og avspelingsreglane.

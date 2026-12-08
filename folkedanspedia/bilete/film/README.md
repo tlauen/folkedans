@@ -19,3 +19,17 @@ https://vimeo.com/268579951, henta via oEmbed 8. desember 2026.
 Dansarar frå Eidsvåg barne- og ungdomsskule / Folkepedia,
 produsent Noregs Ungdomslag (2018). Full filmkreditering står i
 «Utforsk kjeldene» på Stigelin-sida.
+
+Tre fleire Seksmannsril-filmar, henta uendra frå YouTube sine
+`hqdefault.jpg`-miniatyrar 8. desember 2026:
+
+- `seksmannsril-bul-oslo.jpg`: https://www.youtube.com/watch?v=N0e2gCIk0f8
+  – Leikarringen i BUL Oslo; kanal Leikarringen BUL Oslo.
+- `seksmannsril-springarn.jpg`: https://www.youtube.com/watch?v=4dOkShO0Ob4
+  – Folkedanslaget Springar’n etter brukarens opplysning;
+  kanal Svein Arne Sølvberg.
+- `seksmannsril-froy.jpg`: https://www.youtube.com/watch?v=fYugakpToBo
+  – Leikarringen Frøy; kanal Leikarringen Frøy.
+
+Filmtitlar og kanalar er kontrollerte med YouTube oEmbed. Det er ikkje
+utleidd opptaksdatoar eller skilnader i dansemåte frå desse metadataa.
