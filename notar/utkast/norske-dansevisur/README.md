@@ -37,8 +37,10 @@ Dei seks siste ventar på brukaren sitt val om eventuelle andre kjelder.
 61 avskrifter dekkjer 61 av dei 68 oppføringane i lista, med alle fire
 melodiane til «Draumkvædet» og to versdøme til «So tente eg meg».
 «Harald kongen og Heming unge» ventar på rytmekontroll; spørsmålet om dei
-seks oppføringane utan boknotar er enno ikkje avklart. Dette er ikkje
-publiserte eller musikalsk godkjende avskrifter. `status.json` og
+seks oppføringane utan boknotar er enno ikkje avklart. Brukaren har godkjent at dei 61 avskriftene blir publiserte, medan dei sju
+uavklarte oppføringane blir utelatne. Publiseringsutvalet ligg i
+`redaksjon/data/dansevisur.json`. Visuell og teknisk kontroll er ikkje ei
+menneskeleg gjennomlytting. `status.json` og
 `provelytting.json` blir oppdaterte ved kvar bygging.
 
 ```sh

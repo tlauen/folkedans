@@ -3,6 +3,7 @@ import pg from "pg";
 import { seedSourceLinks } from "../lib/source-link-seed.ts";
 import { seedDances, consolidateFandango } from "../lib/dance-seed.ts";
 import { seedSongdansar } from "../lib/songdans-seed.ts";
+import { seedDansevisur } from "../lib/dansevisur-seed.ts";
 import { seedTurdansar } from "../lib/turdans-seed.ts";
 import { seedAdministrator } from "../lib/editor-seed.ts";
 import { publicPath, type Kind } from "../lib/domain.ts";
@@ -64,6 +65,7 @@ try {
   await seedSongdansar(db);
   await consolidateFandango(db);
   await seedTurdansar(db);
+  await seedDansevisur(db);
   await db.query("COMMIT");
   console.log(
     "Databaseskjema og offentlege arkivopplysningar er klare. Eksisterande endringar er tekne vare på.",

@@ -11,7 +11,7 @@ ROOT=Path(__file__).resolve().parents[1]
 
 def build(root=ROOT):
     source_scores={t['id']:t.get('score_images',[]) for t in json.loads((root/'redaksjon/data/turdans-pilot.json').read_text())}
-    book_tracks={t['id']:t for t in json.loads((root/'redaksjon/data/turdansar.json').read_text())['tracks']}
+    book_tracks={t['id']:t for name in ['turdansar.json','dansevisur.json'] for t in json.loads((root/'redaksjon/data'/name).read_text())['tracks']}
     source_scores.update({key:t['score_images'] for key,t in book_tracks.items()})
     snapshot=json.loads((root/'redaksjon/data/publisert-folkedans.json').read_text())
     out=root/'skript/kjelder/lister';out.mkdir(parents=True,exist_ok=True)
@@ -56,7 +56,7 @@ def build(root=ROOT):
         group['tracks'].append(dict(id=track['id'],variant=track['variant'],tempo=track['tempo'],beat_unit=track['beat_unit'],instrument=track['instrument'],generation=track.get('generation'),contributor=track['contributor'],revision=track['revision'],content_hash=track['content_hash'],musicxml=xml,source_url=track['source_url'],comment=track['source_label'],score_images=track.get('score_images',source_scores.get(track['id'],[]))))
         if track['id'] in book_tracks:
             source=book_tracks[track['id']]
-            group['source_code']='NF:T'
+            group['source_code']=source['source_code']
             group['table_page']=source['table_page']
             group['tracks'][-1]['book_notation']=True
             group['tracks'][-1]['comment']=source['comment']
