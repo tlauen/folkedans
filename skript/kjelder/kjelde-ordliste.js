@@ -109,9 +109,9 @@ window.KJELDE_ORDLISTE = {
   },
   "ND": {
     tittel: "Norske dansevisur",
-    tekst: "Hulda Garborg (1913)",
-    url: "https://www.nb.no/items/5b4c39b69c7804615452aac4f29b0052",
-    nb: "https://www.nb.no/items/5b4c39b69c7804615452aac4f29b0052",
+    tekst: "Hulda Garborg (1923, 4. utgåva)",
+    url: "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291",
+    nb: "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291",
     start: 4
   },
   "NF:S": {

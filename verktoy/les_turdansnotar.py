@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Køyr Audiveris på lokale turdansutkast med logg og omstart per slått.
+"""Køyr Audiveris på lokale noteutkast med logg og omstart per slått.
 
 Utdata er rå maskinavskrifter. Ei vellukka køyring er ikkje ein notekontroll.
 """
@@ -21,11 +21,12 @@ def main():
     parser.add_argument("--tessdata", type=Path, required=True)
     parser.add_argument("--jobs", type=int, default=3)
     parser.add_argument("--numbers", type=int, nargs="*")
+    parser.add_argument("--pattern", default="nft-*.pdf", help="Filnamnsmønster for lokale inndata")
     args = parser.parse_args()
     app = args.app / "Contents"
     java = app / "runtime/Contents/Home/bin/java"
     args.output.mkdir(parents=True, exist_ok=True)
-    inputs = sorted(args.input.glob("nft-*.pdf"))
+    inputs = sorted(args.input.glob(args.pattern))
     if args.numbers:
         inputs = [p for p in inputs if int(p.stem.split("-")[1]) in args.numbers]
 

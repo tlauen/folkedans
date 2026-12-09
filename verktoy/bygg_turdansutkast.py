@@ -69,7 +69,8 @@ def export(track):
             ET.SubElement(bar, "ending", number=marks["ending"], type=marks["kind"])
         if marks.get("repeat"):
             ET.SubElement(bar, "repeat", direction=marks["repeat"])
-    for measure in bars:
+    # Nokre triolar har to notar med ulik lengd; dei har eksplisitte grupper.
+    for measure in ([] if track.get("tuplet_groups") else bars):
         notes = measure.findall("note")
         index = 0
         while index < len(notes):

@@ -1,0 +1,1346 @@
+[
+  {
+    "printed_page": 1,
+    "image_sequence": 5,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0005/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0005",
+    "image_sha256": "b332abb3b0c8f4e573dc850708c4cbf95803d7f5db36396972fd57b4a6660f0e",
+    "alto_sha256": "e770d2970210ad1b0c02b2ed2b9c783de14812fed02ba6172dee88ecd78909f9"
+  },
+  {
+    "printed_page": 2,
+    "image_sequence": 6,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0006/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0006",
+    "image_sha256": "b273873807c8979ccfd9b1af0628c2e962363af4436840b01de52ab7152bd4a2",
+    "alto_sha256": "01d654daf48ee8370e6ac9e4c46bd082aa8449f6a2df472d03ad99195c02ba7b"
+  },
+  {
+    "printed_page": 3,
+    "image_sequence": 7,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0007/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0007",
+    "image_sha256": "a1f9cc76a35209cc9dc72bc5086308e7a849cd2d5ea8163836a7d3ad1f87f63a",
+    "alto_sha256": "1be9016d5598463065ef339fa80e4a138d9f5b9df79d9c0610b0d18c3eb07e3d"
+  },
+  {
+    "printed_page": 4,
+    "image_sequence": 8,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0008/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0008",
+    "image_sha256": "3a0505caf43766ea70a02f4f4265a3b99dd32f1b94c3f6c8cdbf336cb2573113",
+    "alto_sha256": "d83d3cb9e80a199cbd7037bfdf661705463affa95f3b01f483bd2e602baf2fe8"
+  },
+  {
+    "printed_page": 5,
+    "image_sequence": 9,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0009/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0009",
+    "image_sha256": "e9b51dda383d26700322d429f0bc308fe9fcf3efb0cb41030e3f8b1bb4db6c5a",
+    "alto_sha256": "97e5f6c0d2794646350cdc9b1dfa0f952b83de3076bb8eed8e5dfdbe1abab16a"
+  },
+  {
+    "printed_page": 6,
+    "image_sequence": 10,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0010/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0010",
+    "image_sha256": "97033afb4972b8cf06a96bbf82d862bb4361a5ed57d7369dd0a24a1ab232e61d",
+    "alto_sha256": "ff92fffa039b315c47998748c9d7e3f784841df60309a3b0c2aa261c1effcb65"
+  },
+  {
+    "printed_page": 7,
+    "image_sequence": 11,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0011/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0011",
+    "image_sha256": "1fea6a15308ea4eb23925d202f751d4aef80748953b69db5df1323d86eaaea81",
+    "alto_sha256": "6b03c7d4eb567bec07b15b17724d2e7fcd8669d6ef78f978aff09238b93ed3d0"
+  },
+  {
+    "printed_page": 8,
+    "image_sequence": 12,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0012/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0012",
+    "image_sha256": "167eb98889f12098a4d0033f751feed817399b0049a087f58c7803d5e106d7dd",
+    "alto_sha256": "37ae44edcbe8a45e85c0775cde3383d09843e8743fbcf671f1af3a7f5c5f25f6"
+  },
+  {
+    "printed_page": 9,
+    "image_sequence": 13,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0013/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0013",
+    "image_sha256": "7ee96155a7884c1bddd6679e4b4f0501d4ce7eba9b22ededdb6d0a0ecd72a2ab",
+    "alto_sha256": "a4d157639a61c37567f633f43363a7c86ffe4e7d8b69f69dd21f6b3ee5022f19"
+  },
+  {
+    "printed_page": 10,
+    "image_sequence": 14,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0014/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0014",
+    "image_sha256": "4787246190e2b90474de8ebc12d3411e01520547beead7c8fade910c795f03fb",
+    "alto_sha256": "3701bbad92ecb10b1a3dde5d7828e545f21ad8f0556b4b8cb0b687caa0254938"
+  },
+  {
+    "printed_page": 11,
+    "image_sequence": 15,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0015/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0015",
+    "image_sha256": "4ae2e2d569a590aa104e8468cf508832d6befefe41d7bd23491fb40e9b65407b",
+    "alto_sha256": "737fc40c3ec2ff87eaf7ec01f600a13c7970c318bf7debe1b90f9e0e0e33d596"
+  },
+  {
+    "printed_page": 12,
+    "image_sequence": 16,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0016/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0016",
+    "image_sha256": "6a0a1c0a8691ce6f54012b68a442ebcc59b729dc7eebe5e142a4c0d43ecca3cf",
+    "alto_sha256": "bc988ae5c9b212bbe42f27d453f26dbc04216dd06ba8a751e98e0454a7fdab25"
+  },
+  {
+    "printed_page": 13,
+    "image_sequence": 17,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0017/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0017",
+    "image_sha256": "cca70fabfa9ca44c7653824d980b9e756cd6d096a1e64e90ee56d06e8d84ffcd",
+    "alto_sha256": "30dc1316e7eb52a43bcebf7015be43e9d7109492a279696745be30f1c6b953ce"
+  },
+  {
+    "printed_page": 14,
+    "image_sequence": 18,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0018/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0018",
+    "image_sha256": "0ec8ef0e8a0eeb0b2b260c2f1e93612a0bc8ae94bc3094e118bb72120b6273d8",
+    "alto_sha256": "03306c5b2091f80c6fea8c179c607545335ffc237f7d46bcbfc9f425f6cf557c"
+  },
+  {
+    "printed_page": 15,
+    "image_sequence": 19,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0019/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0019",
+    "image_sha256": "679c52d2c454811fc7b9001c7209cba3c9e4fd856e478c4c1518be2472508062",
+    "alto_sha256": "61b85df749337645cfc42879bbc0f08c698768828b1d147f69a6d271106aa947"
+  },
+  {
+    "printed_page": 16,
+    "image_sequence": 20,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0020/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0020",
+    "image_sha256": "2f31af2d2c9c6cf9b177243a39ed7f38484d08a09e45ca0d4b0a66dc197d4dfd",
+    "alto_sha256": "2e7651b5ca2a68fcfb45f77def492413c875064db4f7536012cde9d6a027608f"
+  },
+  {
+    "printed_page": 17,
+    "image_sequence": 21,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0021/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0021",
+    "image_sha256": "64941bc7431aee7cb1fea2f04a718547a620e5aa1009cbc200f386b7315a42a4",
+    "alto_sha256": "52a91ab663c3fb92747e03bc6d96a37bf2adbb220ea47c218e3a22d14007dbca"
+  },
+  {
+    "printed_page": 18,
+    "image_sequence": 22,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0022/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0022",
+    "image_sha256": "be37abf8af3c7e3ae958bad53bd82159f7941f3d0ba70a2386100cef5eadfc9e",
+    "alto_sha256": "044b152618930b1bd34833fe15a4a48339d1718e7509376277beef3be9b56e1f"
+  },
+  {
+    "printed_page": 19,
+    "image_sequence": 23,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0023/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0023",
+    "image_sha256": "902d0f4e3610e1e4c3ec6e4042c12f2b8d47b09a2f5564ce5adaf509bb6b8776",
+    "alto_sha256": "c8d089454702356c1bf0ee93645326ee69cdea9016a6d30b4341cef4c66927c5"
+  },
+  {
+    "printed_page": 20,
+    "image_sequence": 24,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0024/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0024",
+    "image_sha256": "f7953306bdc9c16c78ce96873c9b67c23bc511fc252330bd909063f5fddf93a7",
+    "alto_sha256": "a30844152384a4f099d56fa1fbfc8be3abe36468cc8772f862bd33912b01bc98"
+  },
+  {
+    "printed_page": 21,
+    "image_sequence": 25,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0025/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0025",
+    "image_sha256": "b9a2c0b386ee917731b9e3def8795bd06a4a0fd3066b4f3a55b5e34c8b0ebf4a",
+    "alto_sha256": "9ea88c598cf2c2b12572ef4cb9bc9e4f748fd67a94f3cfd41b252d02d3581ea6"
+  },
+  {
+    "printed_page": 22,
+    "image_sequence": 26,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0026/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0026",
+    "image_sha256": "83f0506c28e062170555da622b374401b3358926fa6e34465f10254a37c63b75",
+    "alto_sha256": "08f69232c648ead9980bffd596cde9d6fef3a89e4939e0dc471993e06f6c28ea"
+  },
+  {
+    "printed_page": 23,
+    "image_sequence": 27,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0027/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0027",
+    "image_sha256": "39310205b823d860bf87f1e879a661ab6760bea21b2b19fb7cf96916f7c45e8d",
+    "alto_sha256": "a6ef85f3c1a08814695502a31e3668c42dc1b1d64b9bd978b15e078e2a9540f5"
+  },
+  {
+    "printed_page": 24,
+    "image_sequence": 28,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0028/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0028",
+    "image_sha256": "8d514483563a1a9d1a35ad63a5d7027062806bd79ba7457cf9308169f0f0b71f",
+    "alto_sha256": "66ecd5dc72f48c5c7f50f9aa5f8456b9c4c341cd40517c213fa1e6c2ee0fc74f"
+  },
+  {
+    "printed_page": 25,
+    "image_sequence": 29,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0029/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0029",
+    "image_sha256": "e16eeb74ef7aef0545046713ee89600fbd87a7a0dc73a21eccdd8abeaf3885e5",
+    "alto_sha256": "f2e15a1662cefcb1cfe3d41d3a62bbc9a0e342eaae6f3f04a38d5f98ed748ebb"
+  },
+  {
+    "printed_page": 26,
+    "image_sequence": 30,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0030/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0030",
+    "image_sha256": "0d8e0d76f48259ab37e13c1f9c542f5ce9a901126de062dee3d67602febbb0c7",
+    "alto_sha256": "597dd8c8004b035b84391461349c3ae1159461c59cac57de7c27347e50542edf"
+  },
+  {
+    "printed_page": 27,
+    "image_sequence": 31,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0031/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0031",
+    "image_sha256": "7c0a51e98c3981a22a2ceb4e997f6f04e54224759aa5ce5545ced310c8684279",
+    "alto_sha256": "2ceeb13911cf3f68d1899c58d0c81e57f7487af773fa44b309fec3fff602b787"
+  },
+  {
+    "printed_page": 28,
+    "image_sequence": 32,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0032/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0032",
+    "image_sha256": "d2c2921d31f3bc992e30056549b5fd4b395f9a4f6e0b0819c252079968ee7df7",
+    "alto_sha256": "e1668635de4742ccb6401f0acc620e3f1fc7618f43cae8802972384bb4497504"
+  },
+  {
+    "printed_page": 29,
+    "image_sequence": 33,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0033/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0033",
+    "image_sha256": "faf66075f11a94957b7f3a13f5211369a872f8d99afe14ed413f199b0bc18b61",
+    "alto_sha256": "c388670d9cc4fb09d33dfc5eb37bdd889581659a5f5034b38c69350e0e175cd6"
+  },
+  {
+    "printed_page": 30,
+    "image_sequence": 34,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0034/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0034",
+    "image_sha256": "db2fc3d6703acd8ba252d81c91c249e655cd66111d2c389a6a041a632898f707",
+    "alto_sha256": "a1ca86d2321212a877440e63326f9274f06196a9281add14294279d9abd9b3b5"
+  },
+  {
+    "printed_page": 31,
+    "image_sequence": 35,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0035/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0035",
+    "image_sha256": "44901cf159b56bfe7abc46fe855d937a8941a6761366d644e47fd2d39249f5cd",
+    "alto_sha256": "d888ebf74a7c9e91bf2b69d7e6c0907a38e91008ef353787b5466b64aae9406a"
+  },
+  {
+    "printed_page": 32,
+    "image_sequence": 36,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0036/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0036",
+    "image_sha256": "cb792e1f07085c0ee26711f908c9095a7fa3700777030164331d6d47106d9689",
+    "alto_sha256": "657765ff757a0e18747b9384ee81c8c6c20822b6721faaf5192f58ffb2f8e399"
+  },
+  {
+    "printed_page": 33,
+    "image_sequence": 37,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0037/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0037",
+    "image_sha256": "482a4df079b800368de08dace6be5699aca7077ed512eee33ce04e6d2b90fe61",
+    "alto_sha256": "950dc7b25247face2fcd19c57e0c0b38d5a1b0d2491af0d36879c5f27612083d"
+  },
+  {
+    "printed_page": 34,
+    "image_sequence": 38,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0038/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0038",
+    "image_sha256": "3a403a34aa85c5e516de095dc9210c9381538eb4502430d567c8472d4f256501",
+    "alto_sha256": "0796b9324a4ba72b9f64c8128440c8f2f1507251df468203b48f0ebcc16a46e0"
+  },
+  {
+    "printed_page": 35,
+    "image_sequence": 39,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0039/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0039",
+    "image_sha256": "6bf51261f72c59a3f32fdfc1c5a4539ad0dcb6d65b8fa0933daccc563bdc27ae",
+    "alto_sha256": "600602982505df872c1629ddabc99579fea2968d7e8a2e3d771adb2666c823b9"
+  },
+  {
+    "printed_page": 36,
+    "image_sequence": 40,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0040/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0040",
+    "image_sha256": "be10b0591d2d8a22b2d0bbf7d117b7fa322abcd0f3318005fbd598ca6faa4f75",
+    "alto_sha256": "89c6da6100e85e6720675291796aa9ba7f19e2e6ac893d2a99ce7f69a11d5a6d"
+  },
+  {
+    "printed_page": 37,
+    "image_sequence": 41,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0041/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0041",
+    "image_sha256": "02769c132f789b56c7bace3f957bb9a303ac9e52544a9c4bf3545f6a03c47fce",
+    "alto_sha256": "0ea5d792586b6267ca35c860c5928ce0bd09104e00efe94a446076690b2efeeb"
+  },
+  {
+    "printed_page": 38,
+    "image_sequence": 42,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0042/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0042",
+    "image_sha256": "8e322c4fd1bae364baf4a03723ca3a46fc762597b87fcffe68ad569c4bc28565",
+    "alto_sha256": "133723e8ba4fc9b80de2dbb4902bdce81fefa7d61149d75611a432b499bea0b4"
+  },
+  {
+    "printed_page": 39,
+    "image_sequence": 43,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0043/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0043",
+    "image_sha256": "e23c0411a5837a582b791395056048df360a44b3991b5d8afb75020c3d6dc9f2",
+    "alto_sha256": "218e7150b131d5b871d279a9174456672da2b9c7b6f1642d0036c568494db716"
+  },
+  {
+    "printed_page": 40,
+    "image_sequence": 44,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0044/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0044",
+    "image_sha256": "de73d410fb069c17b3da8856ff2d1159ac88d4fcedbddd65e61ab996cbffb65d",
+    "alto_sha256": "cd79d3a0965c4c4d3db10022f56c393d6815861e269b500379bce51ff75e1f28"
+  },
+  {
+    "printed_page": 41,
+    "image_sequence": 45,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0045/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0045",
+    "image_sha256": "e6014620b72c85df430edec79dcecad165cb29274e488bd7f49500fe0a682105",
+    "alto_sha256": "d3187a0f7c10981f98911148a85c8c67989f3bbba79ce91fa1c221bd93939c14"
+  },
+  {
+    "printed_page": 42,
+    "image_sequence": 46,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0046/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0046",
+    "image_sha256": "32d1b24ff0c2dec001984ab6561468f242338783d99850c676906a18a028ee22",
+    "alto_sha256": "1e06b4c179359e1c42a3226eb767510b9f1b085079cbbcba07f2da5f945a728e"
+  },
+  {
+    "printed_page": 43,
+    "image_sequence": 47,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0047/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0047",
+    "image_sha256": "3934a3a1e210752d9a2ae20f8f2e8faa5d4c48aae0d693578d64a4e9da84b25f",
+    "alto_sha256": "45346a1ab203ecdfa1f3a18718244c5ad23517d9f2de21c0bdb38341d9d78d43"
+  },
+  {
+    "printed_page": 44,
+    "image_sequence": 48,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0048/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0048",
+    "image_sha256": "162827f75f804f7166af077f56b69d90aaa21ebdf21068bf8a41cb88d1c35c9b",
+    "alto_sha256": "34a264e33941e3b4160d85a38cd4f023db244a7baddca7adebfc1daa81f620f5"
+  },
+  {
+    "printed_page": 45,
+    "image_sequence": 49,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0049/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0049",
+    "image_sha256": "12daac2c053f43e8a0553254a6364556b410dfa6719e031f6e02f87f1ca02c64",
+    "alto_sha256": "da6ba96f053d765902e77dd8e51629345e6a3bced4d1b7fd3d681e988aa8c65c"
+  },
+  {
+    "printed_page": 46,
+    "image_sequence": 50,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0050/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0050",
+    "image_sha256": "2e9b8bbedf45076038e2f6adae0bb9ccbd9bbdeb5ee71a905322e7946be86c2a",
+    "alto_sha256": "c9085273dd910d6f00957f556fe204b120539db6ce689599d2141877e69ce51e"
+  },
+  {
+    "printed_page": 47,
+    "image_sequence": 51,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0051/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0051",
+    "image_sha256": "030544b100658eaa34686825588ea02d5b1e99cbe61363cd75c917a9336d3cc6",
+    "alto_sha256": "0a99c77d5c035e5a2e6bc8f1bbccc6d69b07305fb6dfb6e49a03af89975c992a"
+  },
+  {
+    "printed_page": 48,
+    "image_sequence": 52,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0052/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0052",
+    "image_sha256": "8a3924d66cb3f7d1bd99186b1c9224515b8ef720cd43a9e30e804bc8452fb688",
+    "alto_sha256": "94211b069d0df22b6f3db23069d8555a83d00b4986fe645ea8e930e205beed69"
+  },
+  {
+    "printed_page": 49,
+    "image_sequence": 53,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0053/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0053",
+    "image_sha256": "ba2970f516922a0094b29fe2da9796a15cae7b6ca40fb4b5ff0b9078eef2420a",
+    "alto_sha256": "181507a08515661664f8d7098fc4eadd4711a115970405ae7be94688556f59db"
+  },
+  {
+    "printed_page": 50,
+    "image_sequence": 54,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0054/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0054",
+    "image_sha256": "d32866ce4216d11ee608a9e64d641e8581594471ba884cb707ade334735d1ea9",
+    "alto_sha256": "242ec178f84ff68de2befdb025f82e24c3f04dd19588e95b3cda3b9fa5ce3578"
+  },
+  {
+    "printed_page": 51,
+    "image_sequence": 55,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0055/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0055",
+    "image_sha256": "805ae456fd0a74b2153560f402df230e27062e32762c83dd4ab81942e190652b",
+    "alto_sha256": "bb0c223abaabbab392c5773403beea0c064c41e54ccf7214c4a90b36ab4905e6"
+  },
+  {
+    "printed_page": 52,
+    "image_sequence": 56,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0056/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0056",
+    "image_sha256": "bc8bad97211104570246aebf0b2bf1668b3b224150e5eb477c225ff8daad39f4",
+    "alto_sha256": "ba1645d8e6b1d97e2a82981cd47d70525cfb9b629c53a181b3fa7610c5cb97fa"
+  },
+  {
+    "printed_page": 53,
+    "image_sequence": 57,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0057/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0057",
+    "image_sha256": "ecd3818311be84bc08638406f74bc32fce609624a5b92ab1ec969aa49fc2ecd5",
+    "alto_sha256": "bd0fae311f490ded4d4a81ad3da53ab256d00344a315004c771172b20d36c972"
+  },
+  {
+    "printed_page": 54,
+    "image_sequence": 58,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0058/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0058",
+    "image_sha256": "77564975abdb6b618a11ffcf6e67ddd93c6a08c68bc616bd57288c0afdefd18f",
+    "alto_sha256": "9d7aea33dc6ebbc1d9014814bd47eaf68f8c3d5f660db98b59e576d1cfa8a866"
+  },
+  {
+    "printed_page": 55,
+    "image_sequence": 59,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0059/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0059",
+    "image_sha256": "0b18b55b1d2a17ab93fa7944a335d8386621ab6b1d81f38624ae7ca305542b56",
+    "alto_sha256": "8e1661bf4275cbcc2eaea17db2e2743f236ffcc122d31e6b3e38c07910776255"
+  },
+  {
+    "printed_page": 56,
+    "image_sequence": 60,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0060/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0060",
+    "image_sha256": "34eb865df40ae6c9e7a1138b7b789ebf40739a1abc3a3477f3e35c3fae0e2f6d",
+    "alto_sha256": "70a9b2d7ee419756b2e6202dfc6e284ab844f16feb5ce7dd0ec91d98f53946a5"
+  },
+  {
+    "printed_page": 57,
+    "image_sequence": 61,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0061/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0061",
+    "image_sha256": "14afcf0e8a43aca8dd6c3a3ad725dd579132aebec1b9a391bb1ba64c5c1b3cc7",
+    "alto_sha256": "945a93e8e0b93b6e6400b212c36636f3c8858f2f39147f89ff3f63b3959070ce"
+  },
+  {
+    "printed_page": 58,
+    "image_sequence": 62,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0062/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0062",
+    "image_sha256": "5e7dfae5fcc29043663ef6aa6c84fda81eba87492f63b8c049a2bc6cd02934f5",
+    "alto_sha256": "4fe6bf2c2164a4e7a43a2b593d6f9fb5f805463a231576cd0409e765fcef9e83"
+  },
+  {
+    "printed_page": 59,
+    "image_sequence": 63,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0063/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0063",
+    "image_sha256": "fa428a4b3996477ccea238fdee3b6be01991aca948aa9974c7c5e302e1c1d79e",
+    "alto_sha256": "7bc262bf88f90fc6c8dbe79a08c76eff97e3b896b0680a1566f199e921a35874"
+  },
+  {
+    "printed_page": 60,
+    "image_sequence": 64,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0064/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0064",
+    "image_sha256": "61b071afe782f0c10baba7527776b2ae90ccb0de2dcae368dc428721252f430e",
+    "alto_sha256": "dbc4ab1f50633836b888a5727fe63047dd39a992dd43288e387bb357a7a2d88c"
+  },
+  {
+    "printed_page": 61,
+    "image_sequence": 65,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0065/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0065",
+    "image_sha256": "0f8ddc4a480f878b337ea95b43c7a982fd210f4533aa45740a5947b604dbf7e1",
+    "alto_sha256": "1aadaf6dc3d8e8a0a52e4b49f9b02d37de2a4c185c6eb9d502c4f7ed8970cb17"
+  },
+  {
+    "printed_page": 62,
+    "image_sequence": 66,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0066/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0066",
+    "image_sha256": "c950cb2c925622eee3df39f83aef54b88d74e264483563734f1b17027534db4f",
+    "alto_sha256": "96231257bd63c2918328eb16066eb595939c11d3f1f9704145f2c5194a1cd0a2"
+  },
+  {
+    "printed_page": 63,
+    "image_sequence": 67,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0067/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0067",
+    "image_sha256": "3f427ecbfb57d736c32932a1492ea71421df9cae757b722f1b363356b7fc7e03",
+    "alto_sha256": "9a3622ae66d5143843ec60424cb666be1baa0bd817728d06087784947fe45bad"
+  },
+  {
+    "printed_page": 64,
+    "image_sequence": 68,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0068/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0068",
+    "image_sha256": "5ee2a452974f0b1042a28e60f8befcbabd208746ab888b7fff9d8e3781da4553",
+    "alto_sha256": "55de54130d7b53cf5622621fce48a42b600bc7b6b4b836d467d7d58e40b7644b"
+  },
+  {
+    "printed_page": 65,
+    "image_sequence": 69,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0069/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0069",
+    "image_sha256": "8769d6cbf45c773f93902d662ed96b8cc26f09eebfc3322ac37ad604db93bc91",
+    "alto_sha256": "24e66a4a03cf14a3d9576d9320494b1140fe565ea75f16014567748624a14cda"
+  },
+  {
+    "printed_page": 66,
+    "image_sequence": 70,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0070/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0070",
+    "image_sha256": "00c23c348ee2472c834109961b736a5b2f37cc6af208aa52a58adba946f2a331",
+    "alto_sha256": "9ccfcf9942e971d9dd560eb094331eadb513e2403d743056fd265ea8e2838d7d"
+  },
+  {
+    "printed_page": 67,
+    "image_sequence": 71,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0071/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0071",
+    "image_sha256": "04bda4569ba188fec17db034160dc7947ac48a2a5c2dd1506c5c1af337ab9681",
+    "alto_sha256": "22532abd9596735ef609e0e3f1f0847845cbc05b319310c942b9920daa605e54"
+  },
+  {
+    "printed_page": 68,
+    "image_sequence": 72,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0072/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0072",
+    "image_sha256": "2c354389bd5aff14f44c7876fb513f64f5faec2c183b301fb53db893b389ffa8",
+    "alto_sha256": "688f4db6ae5df71d6112c0abc63353abce854d5023f6a1332aa088922515ff9c"
+  },
+  {
+    "printed_page": 69,
+    "image_sequence": 73,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0073/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0073",
+    "image_sha256": "960e0b38f0f6bd92cac1f7e32a277499137dc84ca887d0d55f4a82b8a87a5515",
+    "alto_sha256": "6431daf8174d1c365cb9958259072b16a63746a6aabf671621825e4a5aa358d9"
+  },
+  {
+    "printed_page": 70,
+    "image_sequence": 74,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0074/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0074",
+    "image_sha256": "34132b9e4830b6965c1aad3913f3db3dc7e7f38d314b9b2559bb111264e00db0",
+    "alto_sha256": "02ccf3b9bfe34ff7e80fdb358a217b762e3324ab5269ddaea12a108252284a2e"
+  },
+  {
+    "printed_page": 71,
+    "image_sequence": 75,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0075/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0075",
+    "image_sha256": "14a3415edfdcce5aa8a1575cd7e90bceb58d431e6626c1f434d631da853a5426",
+    "alto_sha256": "692a79b483f538b354da546d14ba4f7c8d9b3662df82ca682006c2cdbd0ac58b"
+  },
+  {
+    "printed_page": 72,
+    "image_sequence": 76,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0076/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0076",
+    "image_sha256": "bd8031a67895c5eb35b69cee873174e1c05422c7fa477ab5d4603b3ce3d9ef4f",
+    "alto_sha256": "28a69a7cb626ceaed41eaf251ecb03d50dc71761580ff6851906d76f717217c9"
+  },
+  {
+    "printed_page": 73,
+    "image_sequence": 77,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0077/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0077",
+    "image_sha256": "16826b8a9eec5352879194774c59b504079d2b537b1320492105bab8c67e71db",
+    "alto_sha256": "100c7cf4ab5b4cd30cc8c21e5da937bf98a31fbdde5352f335e142c1d4b43e41"
+  },
+  {
+    "printed_page": 74,
+    "image_sequence": 78,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0078/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0078",
+    "image_sha256": "4b47a55cd405b59a2047c16daf2e9975d1852a0eea2498f86e6495cfda615899",
+    "alto_sha256": "1219ec43da81374cad9acd43d8d5ae9e45d1e493a5ab84520d418ba76c7a33f5"
+  },
+  {
+    "printed_page": 75,
+    "image_sequence": 79,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0079/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0079",
+    "image_sha256": "69460d3e22ffa21a13418529a2aa6f4a641bbaacea42650c5686fc19c43fd81d",
+    "alto_sha256": "6be088afed15b355c3b660253f536d07165c0a71f5cd4165683b828596a5453f"
+  },
+  {
+    "printed_page": 76,
+    "image_sequence": 80,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0080/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0080",
+    "image_sha256": "8d1a95ba8ba2960a1ef969f058e3a483e81e314d7cbc1fc2a793520539263db3",
+    "alto_sha256": "cf9b482cd14dce54cd4e1bac585c7021f8a85d93442bfea6166182f875990d87"
+  },
+  {
+    "printed_page": 77,
+    "image_sequence": 81,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0081/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0081",
+    "image_sha256": "95445a5f549aacf8a7f44698281c0eb229f49127a66865e7f079b297352f112c",
+    "alto_sha256": "5fadb9ba64132960d6797171850f7d444250ced003fb309b089a299f932fe9c8"
+  },
+  {
+    "printed_page": 78,
+    "image_sequence": 82,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0082/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0082",
+    "image_sha256": "0a729eb5b23c055392817cb7687d67b170e3b14f739ad9405e55758b847d1f35",
+    "alto_sha256": "db1c55855953b284a0a086213404298cd44fa75c7db12ce2ecf52c874a0be8a5"
+  },
+  {
+    "printed_page": 79,
+    "image_sequence": 83,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0083/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0083",
+    "image_sha256": "74e866c7dad62bcc95a637cd89c198ddccd674327d38a942521388c1147908d7",
+    "alto_sha256": "04cba1f548dc3c830556c2c388ad9a5cbaa4d9989a53d299b85af80304a01d2c"
+  },
+  {
+    "printed_page": 80,
+    "image_sequence": 84,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0084/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0084",
+    "image_sha256": "efd9d327996d92a329bc8034404a7a2f0fd053f43efa5123e285499fdeb3a28c",
+    "alto_sha256": "408005055ad30f3d470077a9d5a7f2633830d7e8dbfcc8f9e67ef2401b05da6d"
+  },
+  {
+    "printed_page": 81,
+    "image_sequence": 85,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0085/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0085",
+    "image_sha256": "669193fbd2720c0618b17a3847df758073ec1f5d987c94be9bad0a831fb40752",
+    "alto_sha256": "441291d7049124245cbe52ab3fad4b43681232ef84998d9b49c39b4170bf8329"
+  },
+  {
+    "printed_page": 82,
+    "image_sequence": 86,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0086/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0086",
+    "image_sha256": "3c0d2d379aae7b7281a7c20d5ef822beac2da9140950366bfaed2f87cb57e3b6",
+    "alto_sha256": "b307e9103a36e31da89e290648e1b6f21cc82b8b8d96fee6d5addc9eb99f1b6e"
+  },
+  {
+    "printed_page": 83,
+    "image_sequence": 87,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0087/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0087",
+    "image_sha256": "0704f284d3288d457712d93165f60923e84a2deaca55b0bf308512a45526d08e",
+    "alto_sha256": "389e93246d95a3757d58b1e8d38ddf0e2c7a1614580520814707b07ad9ac313f"
+  },
+  {
+    "printed_page": 84,
+    "image_sequence": 88,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0088/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0088",
+    "image_sha256": "64e9d4e9dc3c892424053ee0a46985b405673d95e2000c7d00dbcaf0b3049833",
+    "alto_sha256": "e142cb5fcc370e95ece997f408f07c44bd8b3891d3f7a647588821eec8f75126"
+  },
+  {
+    "printed_page": 85,
+    "image_sequence": 89,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0089/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0089",
+    "image_sha256": "991d63f4329fb0b1257d1a5d75dbd6c9ab13970e85c0165e99d6f492c4aaa871",
+    "alto_sha256": "bda581cc6803ba0f1bc79ee725cf033ca6f3b729ed2a1998ab86e027d668b03a"
+  },
+  {
+    "printed_page": 86,
+    "image_sequence": 90,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0090/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0090",
+    "image_sha256": "4d727af9a9302d3b59d68714060e70c40748c14e6f24a83ea4e30c15a0b2aa32",
+    "alto_sha256": "edddc021ffcbb8b2025333adb986190af61c4f0a20698e1d9e572f03c9e2846e"
+  },
+  {
+    "printed_page": 87,
+    "image_sequence": 91,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0091/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0091",
+    "image_sha256": "a1819810a256d6b34b7908e33f4b0c81c81c711fa6fdf39fb3e1607d5d3540c0",
+    "alto_sha256": "710dd8de09a992d5b5e40348ec3ae170216baa626dafd36491b7b5bbdbdab5a6"
+  },
+  {
+    "printed_page": 88,
+    "image_sequence": 92,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0092/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0092",
+    "image_sha256": "a9861c5aa2a0da01f88a44907e1b601faddfb9400f809e7be49a2a215c8364c3",
+    "alto_sha256": "968e8058aa2329f4027b15e56172aaed697dd75e3fc643b61f70cca99affd6ad"
+  },
+  {
+    "printed_page": 89,
+    "image_sequence": 93,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0093/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0093",
+    "image_sha256": "490550a8935b2a020487d317f2ec562d30c24d5cdd5dc03f9a7543ab1352c957",
+    "alto_sha256": "2146cfb2991c05bf9817282b9d3a99d201d78b4199a2d099873169105469cfaa"
+  },
+  {
+    "printed_page": 90,
+    "image_sequence": 94,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0094/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0094",
+    "image_sha256": "ab95032d2932a5d0ea184a5a9c00800d6ebafc8eebe3a338a4521a193b85aebd",
+    "alto_sha256": "23acae29dccabf5fe7e2b308babb2afbdded6a70132384a0f92c68456aa75503"
+  },
+  {
+    "printed_page": 91,
+    "image_sequence": 95,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0095/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0095",
+    "image_sha256": "cb64369ebfef3fa0b215d9597c422db37bef5c078212193f671fb762f9ffff39",
+    "alto_sha256": "28ebc473308d3223b93ec962f1b79270ac81e4053744eb24e525891877b3c13c"
+  },
+  {
+    "printed_page": 92,
+    "image_sequence": 96,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0096/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0096",
+    "image_sha256": "011fab5a81c8cc3bd0fe99fb5207d5d92ba32c41a1e4e34e3c5b6fc2e475ce72",
+    "alto_sha256": "7bd4c81efb0f3f30e2d334e06d69ae0d110c12f977d34f4b4583d0e6e666d5b2"
+  },
+  {
+    "printed_page": 93,
+    "image_sequence": 97,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0097/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0097",
+    "image_sha256": "6beb1252c96a5d68560bd9c8a5a17327b0b2ae21239bdc7e5eb612a363ed3688",
+    "alto_sha256": "b7d84b73090346510c77cf7e5ebf63df5ce6776614bdef3facadb2cb04eff055"
+  },
+  {
+    "printed_page": 94,
+    "image_sequence": 98,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0098/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0098",
+    "image_sha256": "7b69697454af06e5aae94cbd25b858904b006fd305e22cbf4cc513902bfea4bb",
+    "alto_sha256": "72aaaf55491629ab94cadbd6aaefb0caeb6efc7dd4a8dae6a75d3ed1e28db9d2"
+  },
+  {
+    "printed_page": 95,
+    "image_sequence": 99,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0099/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0099",
+    "image_sha256": "b688620fe9f6d2eaf39dca75e3e12659509547305b02ad22de1e69d9dcd39a3f",
+    "alto_sha256": "319369261958b1f3ecbc87034f247423d613f586eb7c03bbc94b829b52eb1fbe"
+  },
+  {
+    "printed_page": 96,
+    "image_sequence": 100,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0100/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0100",
+    "image_sha256": "3f4ff0488bf86f59e7652ae1bb34ba61a81d5b0e8c4399c67c05b5bb9808a133",
+    "alto_sha256": "2dbbdcc9afa1395e74678bf1837db7baf8b956db50ddd7d9378bcc7ab757901b"
+  },
+  {
+    "printed_page": 97,
+    "image_sequence": 101,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0101/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0101",
+    "image_sha256": "84255fde6610003998319ef26a22686d022665e60b3da9ca18163aa8ed1fe084",
+    "alto_sha256": "403b944ace0cdce69bd3f57b9b64dd5cffcb1e21cb3f55ff0706f547784dd3d3"
+  },
+  {
+    "printed_page": 98,
+    "image_sequence": 102,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0102/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0102",
+    "image_sha256": "a27b7f182638e9dfb7dd9b2b8868f5c116e2287e895068ef30ffb6f318d87d98",
+    "alto_sha256": "0b94854cd12f96c14eb587596572841747bd1e33893dab53b362b1b04aa6a260"
+  },
+  {
+    "printed_page": 99,
+    "image_sequence": 103,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0103/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0103",
+    "image_sha256": "cb17ec9118f2a994d3b0dc1a950b2dc7a0125f515e29b41b6934b8b098e33ddc",
+    "alto_sha256": "3ac067017a0a0b8ebe0f280d31e54bfe3669af6e3dce01699e812457cef3990d"
+  },
+  {
+    "printed_page": 100,
+    "image_sequence": 104,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0104/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0104",
+    "image_sha256": "985a41916631a516b334cb39e486a86bfa529e96b3f7df0ac2d442e3b04693d2",
+    "alto_sha256": "92e4e1a05050272ada5ed7cd73304cfb979a6d5b1f9278ea1530fd940b616b8c"
+  },
+  {
+    "printed_page": 101,
+    "image_sequence": 105,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0105/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0105",
+    "image_sha256": "8c4f38b85d7cd47d84775454c08cfcbafb2db1ea12c9421adb76962a3178d4a4",
+    "alto_sha256": "560bb93070ac928b6f6cbc798901098dce7f97d8a2bd21c0f6b66d07e039570e"
+  },
+  {
+    "printed_page": 102,
+    "image_sequence": 106,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0106/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0106",
+    "image_sha256": "9e061fe94be34454f703ca164cc6b9dc2d9f2413a42798288d31ed2a5d06a0f3",
+    "alto_sha256": "db13bdcdd1a02b8f9c097591f6e1b2a8e5a4b1c329f27087c200529383aa706f"
+  },
+  {
+    "printed_page": 103,
+    "image_sequence": 107,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0107/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0107",
+    "image_sha256": "c35c8c6d9fda3221405f28e607f0bc9686fe5da6ee07e20bfdda4476c831f19b",
+    "alto_sha256": "0ab2c86fac0584f61941504d1fa9cd1b40765cbc420ae3e404919c259687c91e"
+  },
+  {
+    "printed_page": 104,
+    "image_sequence": 108,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0108/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0108",
+    "image_sha256": "ff50e00bbecab97951bafd8f29b3c6ce744618d3962832d3003100085f5b83fb",
+    "alto_sha256": "015a7999d8767a4b0ccf04836a7ce6931f1d053b207d647be4bf7b741fe5f441"
+  },
+  {
+    "printed_page": 105,
+    "image_sequence": 109,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0109/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0109",
+    "image_sha256": "08d3da106a9f14c4b365883c08ef5acb2d98c6e230e3a933360ddd99ade5e261",
+    "alto_sha256": "218e89e64bbb1d34d9f7855e9abd8be9399c61bdab03c0749d803955e08b4ea9"
+  },
+  {
+    "printed_page": 106,
+    "image_sequence": 110,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0110/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0110",
+    "image_sha256": "3f011f25317a5ae96155d46149d4cc4d3f00890f22e9dcaa0050987a28f27064",
+    "alto_sha256": "5e32719348bd3062a67f370847d015a0ff704e40ead8bb238c5f1a92cc456156"
+  },
+  {
+    "printed_page": 107,
+    "image_sequence": 111,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0111/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0111",
+    "image_sha256": "ecd19d4544922bdde6a10c93feabd6b2e6ee739e7d048eeaac53f2215a7d7a43",
+    "alto_sha256": "5dbcaaffe8a6d01452d54df3fdddf52690f73764574463389c0df0f05c55865b"
+  },
+  {
+    "printed_page": 108,
+    "image_sequence": 112,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0112/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0112",
+    "image_sha256": "7ac9a69668d81974843846cf6895e97a0ffc902ad6579c7df5a6b66ac09b8b62",
+    "alto_sha256": "24494c3d479f15167e5ead07ed536308fbbcdd336c0a8dfa37f3eca172f4821e"
+  },
+  {
+    "printed_page": 109,
+    "image_sequence": 113,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0113/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0113",
+    "image_sha256": "78449fc5c6d918197a0e8710591e14652aa756f94b2216a43ef6edbf7a8726d7",
+    "alto_sha256": "385be2dee8e8957f1db37c2ab2fa3b0dbfd3f4d9378dc0e03c9212a2b95352d6"
+  },
+  {
+    "printed_page": 110,
+    "image_sequence": 114,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0114/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0114",
+    "image_sha256": "d67919899c4642c0b7b3bd2ea60c24eedb623c2593579571bba1fe2d72e0c931",
+    "alto_sha256": "1ee006ea4fc12857a858dcffe77e295ad141f7f2cf63765087ea8e868e5b9418"
+  },
+  {
+    "printed_page": 111,
+    "image_sequence": 115,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0115/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0115",
+    "image_sha256": "fcfbc20ce85684c9bb6b2cdad6f1e0ac80c5414fa6072d18b07c90af19d68739",
+    "alto_sha256": "f87bdb0c985ca9036d5da51dc129dc5ae307863aef1f10507cf1eb1835a377f2"
+  },
+  {
+    "printed_page": 112,
+    "image_sequence": 116,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0116/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0116",
+    "image_sha256": "baa20857eec6c1e6507bf774a2d5fed758a21f0d4a10563075fdf796177c298b",
+    "alto_sha256": "4488892baa9f3b257faa804adff74debd217f20aef457c855f6ea17312b386fd"
+  },
+  {
+    "printed_page": 113,
+    "image_sequence": 117,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0117/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0117",
+    "image_sha256": "741e41d1101a48d44d595104bc68899de7ac20f29e90aeca23cce93e21c71a32",
+    "alto_sha256": "2ef25b0ef042dd1c510b6daf0400765754cfd2d05e4de924572639bc40103832"
+  },
+  {
+    "printed_page": 114,
+    "image_sequence": 118,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0118/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0118",
+    "image_sha256": "f4bec7cb8c9096f08b338dd18e7cfac403ba75c7dba24f75b7aa95f69625bd53",
+    "alto_sha256": "cb9b3211ec2e7534c1e567e9e1ace01480cffa3fb5ff2aed5e1904ca39231f77"
+  },
+  {
+    "printed_page": 115,
+    "image_sequence": 119,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0119/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0119",
+    "image_sha256": "634e22087c315ac42c5cb679868f67d5e72fb2a1a9d80a513ba97ff6b9207920",
+    "alto_sha256": "5403f598ae78c83c126249ff6bb8006336e5999f8038e7f51a41db175a3498bd"
+  },
+  {
+    "printed_page": 116,
+    "image_sequence": 120,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0120/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0120",
+    "image_sha256": "338e8682322ff8c6d9d73612268041c9a12b3217e6410c673bbfb9a29e3b2efd",
+    "alto_sha256": "6fdbef320ba37106d6b08dd0e07cd77de0e9e5fbe2991469e22a84c15dee8573"
+  },
+  {
+    "printed_page": 117,
+    "image_sequence": 121,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0121/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0121",
+    "image_sha256": "248d97e37610c85fad02f8e28ccaf32eff37a618cf53ee8e49d80551b21bca15",
+    "alto_sha256": "6c35737873f5a33aeac5e56545d267124b509feb7f6763c9ed43ebae06cf4bdf"
+  },
+  {
+    "printed_page": 118,
+    "image_sequence": 122,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0122/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0122",
+    "image_sha256": "05bb3c4b2359f7eaeba9303423c8e6cb08a1c69113147ab8cda95534ceb88826",
+    "alto_sha256": "aa7a5305582548d69a8c04f0d15522f29862f5bf30b8ec32a387214e703f5bff"
+  },
+  {
+    "printed_page": 119,
+    "image_sequence": 123,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0123/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0123",
+    "image_sha256": "fc71b4e5017d8edcdba1d5f5a4ba1572d69c9e038bae35411628a9cf9c36da6a",
+    "alto_sha256": "7f7d2ee07bcdfc2c3e3f314a8805478dcc3f754ca292f94b5c714b7e3f41bd55"
+  },
+  {
+    "printed_page": 120,
+    "image_sequence": 124,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0124/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0124",
+    "image_sha256": "b04199344d521ffe93195e37a2074aa22d8a0dc9e1de656a041e435a12c410b9",
+    "alto_sha256": "0aa6e39e0af05774a2d5ffee5006dffeb6f1f18428a96aaa02f237b531e04b97"
+  },
+  {
+    "printed_page": 121,
+    "image_sequence": 125,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0125/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0125",
+    "image_sha256": "51c7e00370522777e4292f2ecc591e6f61213af22fca60d1ab3b8bc4def0f5e3",
+    "alto_sha256": "bdb66056ecb3db6f52d0f05cfe94b6c3d75cb67930c0dbf48796e1f32d4accb3"
+  },
+  {
+    "printed_page": 122,
+    "image_sequence": 126,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0126/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0126",
+    "image_sha256": "8b27efeba40cb6c1ee72a857dc98c6b2a4252ab337a398b16e02c66afdd3aa45",
+    "alto_sha256": "47873644ca0c13c153efe014ae8ac3938b13da7527803ae5be48b64b9ccb4bc9"
+  },
+  {
+    "printed_page": 123,
+    "image_sequence": 127,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0127/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0127",
+    "image_sha256": "c5309b06928b7137593733a4964e9a358c1d58f6189454303b3aa1afc4575d94",
+    "alto_sha256": "770f5c9e04456489add6d7fe468389d9594564de295a0a9feaf1d28c7d996992"
+  },
+  {
+    "printed_page": 124,
+    "image_sequence": 128,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0128/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0128",
+    "image_sha256": "49d119ed14c3021b7fcca43ef1bea9529414b25c5aec7887f7b59f45ae29db13",
+    "alto_sha256": "c8f7633acc3cfa50cc82c99d59b0223e60407558dca570b3ade23203d1dc32be"
+  },
+  {
+    "printed_page": 125,
+    "image_sequence": 129,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0129/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0129",
+    "image_sha256": "666a7effd169499f7da2b1d608db8f7ef1088bd62115a245cfca4f306fca599a",
+    "alto_sha256": "64a53e77d65edd84497a1ebc80bc58867ccc282a933b53c71f8b2a77f510b59b"
+  },
+  {
+    "printed_page": 126,
+    "image_sequence": 130,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0130/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0130",
+    "image_sha256": "1e9d6a694a4b41b02c2176d91393d15f90b86ec5d63e0e3659908ef55d4af6f9",
+    "alto_sha256": "d819e55d2f35a55cf97f5e015f249e5fb5317803318ecc2fd83b4189c86f0552"
+  },
+  {
+    "printed_page": 127,
+    "image_sequence": 131,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0131/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0131",
+    "image_sha256": "bdffb9b9c043c7d5b88479b22465f4b3d6d62410bc485d252f088ca8a24c84f8",
+    "alto_sha256": "dfecf200d5ee9e382c82baeabcbe59fdc728b8cd646ebe7700e605037f168a7d"
+  },
+  {
+    "printed_page": 128,
+    "image_sequence": 132,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0132/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0132",
+    "image_sha256": "e438e35de54f9e0aa3ba88dbcdcabe3c2742eda610bca894d32cc07edfdfacae",
+    "alto_sha256": "d7e06af847430e21863dbd8cb7d1ba6f92e641514075f4b371842ead2374b34f"
+  },
+  {
+    "printed_page": 129,
+    "image_sequence": 133,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0133/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0133",
+    "image_sha256": "539719704bff60b625671bec8182f60b933590755177fc4b686c825d796be4d5",
+    "alto_sha256": "c44d9ec25845375099c1763412928850d46a62d2220dd47c9e38a1c29f1d6c69"
+  },
+  {
+    "printed_page": 130,
+    "image_sequence": 134,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0134/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0134",
+    "image_sha256": "d9f2d7a20699d8de62e3545e7249a1f8b84a8b956b84279ef6a3da5962d7e60f",
+    "alto_sha256": "3e9c12bc76e5e09f2292d4d1678f3fcc1395f4f5271ac94f6d24e2caf5f06ebd"
+  },
+  {
+    "printed_page": 131,
+    "image_sequence": 135,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0135/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0135",
+    "image_sha256": "3afc0f2a022d2a8918f011f308388479af8f71d4057e35b7fff07410c151e584",
+    "alto_sha256": "4d9fa6f9539ffcf13959cbe27fb45edb1809aaaa68a676029e309ee7aa54006a"
+  },
+  {
+    "printed_page": 132,
+    "image_sequence": 136,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0136/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0136",
+    "image_sha256": "a09706d9f6e2bcdd015e675c183e644491fb3f9acebcf86ca4d494039c56c00a",
+    "alto_sha256": "21c768b190a11c8366428906da8fd7ba9fba59694a74c58d111c2a4b2f22b039"
+  },
+  {
+    "printed_page": 133,
+    "image_sequence": 137,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0137/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0137",
+    "image_sha256": "f8a79c36134e40b3b6d3aece450baa0caccc175c210fede206e4be5865302e8d",
+    "alto_sha256": "37671ee8d52916ff1f4f38ebed9439378703069a06e5d40bec6a62d2099daf09"
+  },
+  {
+    "printed_page": 134,
+    "image_sequence": 138,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0138/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0138",
+    "image_sha256": "4ffc06d98b39159afffc57924d7927388ca2574e20af8f13649f8fd93adada7e",
+    "alto_sha256": "cd2c9536b95c6b7bdf9ec17e21bd61fd53b7445a0eba3ddb307d2be8f373749e"
+  },
+  {
+    "printed_page": 135,
+    "image_sequence": 139,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0139/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0139",
+    "image_sha256": "39c9a66addfd73c25c551deb9e908f2b847afe0a8077391dce649100bfe10504",
+    "alto_sha256": "85bfa0a601ca2f242520732c2f202a39d32e5d91686395de4e615bd575469cd3"
+  },
+  {
+    "printed_page": 136,
+    "image_sequence": 140,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0140/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0140",
+    "image_sha256": "bc30e8e84f836a0d58dd83be5f2f4d16337adf9330e0a4b85627a5b68c765e73",
+    "alto_sha256": "a47ad76782c523ac6149a034ae2322275df0875298cd93562c23e1fd036ea21b"
+  },
+  {
+    "printed_page": 137,
+    "image_sequence": 141,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0141/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0141",
+    "image_sha256": "98ef41f603ba8a80d07d08f45abb4f79dc21fa3fd764cfd1f1db6ce9c4cb5b29",
+    "alto_sha256": "5ab1132f1a51eae161453351e0b18656118249b1f1842431fd85fd22b628a7d6"
+  },
+  {
+    "printed_page": 138,
+    "image_sequence": 142,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0142/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0142",
+    "image_sha256": "8113f54df89568f25692bb4f16b74bba1989088c3ec074dc8b81ac765e3f44b1",
+    "alto_sha256": "e87d966140cd4f74de3361e458bc43da28e951d47e4c291c9c68962a64abc76b"
+  },
+  {
+    "printed_page": 139,
+    "image_sequence": 143,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0143/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0143",
+    "image_sha256": "1c42448d10ed63df2b2ef1a44de3f92ce4cabdfb218cd01656dc6cc4648e805a",
+    "alto_sha256": "f7a0b2ff4551b3a549f579c3a890895196c4273d6f23d217f7814561e9f41da2"
+  },
+  {
+    "printed_page": 140,
+    "image_sequence": 144,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0144/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0144",
+    "image_sha256": "391c98f6d41a1e178c8cb7f26153c9b9da5fe8a4ff090fd07913fd32a9b2e943",
+    "alto_sha256": "0cacf61aaa0c3046987d2643f49e7d1e1d2b96cca20c1910adba0d965e31b8e4"
+  },
+  {
+    "printed_page": 141,
+    "image_sequence": 145,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0145/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0145",
+    "image_sha256": "06abe5b6e38000d489c1e472bacc3db33b19391dd5fae7a8a4305da94d0f531e",
+    "alto_sha256": "108f374b4471025013bf3b226cf4ef3fd54870b2f4472c0b8fe2fd2195e0c328"
+  },
+  {
+    "printed_page": 142,
+    "image_sequence": 146,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0146/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0146",
+    "image_sha256": "13fe1f4fc241fa76a4855ad29ed1e8e40ca9eb3c1ba8c87caa673067d1c91864",
+    "alto_sha256": "0615e87d9af68b83ff3e8e0a154c23977ded83718c1b5ae52fccfdda871c77e1"
+  },
+  {
+    "printed_page": 143,
+    "image_sequence": 147,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0147/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0147",
+    "image_sha256": "83495e0a3b97fa956b2d459338478fee7699a813d6b8d541ed2d4ca6a02efe5e",
+    "alto_sha256": "7296d350b4c42ce2ab839775b8972d20f47e07d57c5d97ef928049d847ba26b6"
+  },
+  {
+    "printed_page": 144,
+    "image_sequence": 148,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0148/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0148",
+    "image_sha256": "8ad2b59394309a10139fea6a884542137ec7a66a17b4e1271ce8c84cea7fd0f2",
+    "alto_sha256": "2950ebca369ff1548321488440698a521a4bf60639cefee0a98c738d3ff34d97"
+  },
+  {
+    "printed_page": 145,
+    "image_sequence": 149,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0149/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0149",
+    "image_sha256": "9a56c59e2c29d584ea6eb0307751069ab201f3e4e10b9742c4382c537a8f13ff",
+    "alto_sha256": "44afa4e0431af5a698adc4c772672c03ddb09b50253e9b026cb2a545c1bdfc57"
+  },
+  {
+    "printed_page": 146,
+    "image_sequence": 150,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0150/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0150",
+    "image_sha256": "6cce261307dfef4c1f9f3c9d06cc998418f7dbe48764eec27288c6dcb1f50094",
+    "alto_sha256": "6064b8ed55e95597e5d66d24583457b071c08025f40a6cf9d4d7460c83ec018c"
+  },
+  {
+    "printed_page": 147,
+    "image_sequence": 151,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0151/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0151",
+    "image_sha256": "5ae4a23a48ecb690cddd9a46c6b533c0df1e7ff434f778cfc4f5964d9f160cbb",
+    "alto_sha256": "c7632262e02c5e75998d0108cc32961691189b3737255ad0e7955bc022ac6e8f"
+  },
+  {
+    "printed_page": 148,
+    "image_sequence": 152,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0152/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0152",
+    "image_sha256": "29d648ea44abf34b8825d557a9afeb444446a97939d9ca7b8039c86af3a0e18e",
+    "alto_sha256": "c73d9018588fada43a70401627c8d860cd42ea8fb450636359617f0b3060797b"
+  },
+  {
+    "printed_page": 149,
+    "image_sequence": 153,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0153/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0153",
+    "image_sha256": "1afa2582a00c5ba1c352998b233443b1485d3aea7800f21b58726aec6f61fadf",
+    "alto_sha256": "381131c261993c182d4f1fa979d809b5879df66edd547754d9b89c99d3436ce7"
+  },
+  {
+    "printed_page": 150,
+    "image_sequence": 154,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0154/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0154",
+    "image_sha256": "81601925d7f3df06689109a66a1881c519c8dda4806856975a7395c39dbc2f64",
+    "alto_sha256": "5b7d01f15e200c1d7cc75980aa1f4fb91d05391f221cdd34dd69038f9b599d23"
+  },
+  {
+    "printed_page": 151,
+    "image_sequence": 155,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0155/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0155",
+    "image_sha256": "23a9e92d06e7960a41a63e689eee1be7e105fb0e14e498019eade74d53dfbfa2",
+    "alto_sha256": "581ba7b185138951b2fef540bf470939b292849613a934d4c697fa361e3e492b"
+  },
+  {
+    "printed_page": 152,
+    "image_sequence": 156,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0156/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0156",
+    "image_sha256": "0addb70c514d2eded0512df41b1c47ea5a34f9613107a40c99e9487984ed8f36",
+    "alto_sha256": "f69e288169980ec3dabad9f4eba6fed5496d1ccb18740980ab48558714f2a175"
+  },
+  {
+    "printed_page": 153,
+    "image_sequence": 157,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0157/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0157",
+    "image_sha256": "8fcfdbc178fed27b476b68defc7f289ad3784e408d4273194a9761eebfc66589",
+    "alto_sha256": "569412413e69a6a02d256411e987243e5e8b0df1ebde7c05b64fde48876bd979"
+  },
+  {
+    "printed_page": 154,
+    "image_sequence": 158,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0158/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0158",
+    "image_sha256": "b511ad4708ef2b6b5e4f87486d0c32177a8b3b75e0c0a02a081920a9170091d2",
+    "alto_sha256": "c4c46c0ec7e7ec9e83112a3ed0ea84e9eb49aab748e639f96bb13f6b64b3f1c9"
+  },
+  {
+    "printed_page": 155,
+    "image_sequence": 159,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0159/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0159",
+    "image_sha256": "73a0f82c3861218e20ead147aad0f2d61a4f65c15661bfa5f594ee0e8708205a",
+    "alto_sha256": "1e4c08dcd0bb79cc52a9a46ef34a80e38e01f0af6c86b65ac2c1d0e1316c2bf6"
+  },
+  {
+    "printed_page": 156,
+    "image_sequence": 160,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0160/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0160",
+    "image_sha256": "3578859fa102d1175d5b23e1f9a743be6e8a8cf05aec82f49d71c1c867fa7db3",
+    "alto_sha256": "2c8c06d0865567080f8cedf1db20d403027e60f26c32912ba620a7d6846a330e"
+  },
+  {
+    "printed_page": 157,
+    "image_sequence": 161,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0161/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0161",
+    "image_sha256": "514877193b30b8443d1383beedd53228672880bd38e2671a2f22c9162c512687",
+    "alto_sha256": "6475600ad9dae29db65f7fb204461d1d78e8390046c4b367cebbcdd5c936bc18"
+  },
+  {
+    "printed_page": 158,
+    "image_sequence": 162,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0162/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0162",
+    "image_sha256": "2976d930fbf0d423dc20f34cd8d6e8da04fe275d97edcb24e9d90054c9416881",
+    "alto_sha256": "a59fc0f2e5b525e009c7d73bc5a4223a88813ab94c70c5885b537772a0965c33"
+  },
+  {
+    "printed_page": 159,
+    "image_sequence": 163,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0163/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0163",
+    "image_sha256": "a41a5fe7a1fe018689dfab2b7a6f16a6fecb4741b7753915cdd0e76df8ddc987",
+    "alto_sha256": "3382b8f953408af41b10fd1e835214f54c744465ea7513255cb1cff5111db061"
+  },
+  {
+    "printed_page": 160,
+    "image_sequence": 164,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0164/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0164",
+    "image_sha256": "5ae677f75dad9638fd4955ccb1d03020e41f9e905f4f419e9cf390017d22353d",
+    "alto_sha256": "8590ecb5251d33d64e6324bfbdb6d12714e56e9ff3222dd1ea23506bf09e2b9e"
+  },
+  {
+    "printed_page": 161,
+    "image_sequence": 165,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0165/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0165",
+    "image_sha256": "b9c4a5256eee3b9b613fc444493ded11ea3991eba89256f608c4e796a3f396b7",
+    "alto_sha256": "974cf255aadf171b9751270dffff04ac6617373af7d9cd297c778f6d70cef82f"
+  },
+  {
+    "printed_page": 162,
+    "image_sequence": 166,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0166/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0166",
+    "image_sha256": "d1c4c60385568d20a692428a4bcbecc2c38e4def607a53a08115fc645e11bcfc",
+    "alto_sha256": "87a5ee8fbc1e49b81a5c62c013b246e4f57ce392f3cf7c1e620e54bf22822016"
+  },
+  {
+    "printed_page": 163,
+    "image_sequence": 167,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0167/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0167",
+    "image_sha256": "f0b1b60dbdffc19295f4dcdb80d751aa08cfba5a091e40ad77256a2a4c8f5d21",
+    "alto_sha256": "717efb88318b8839d03e75069bae318521a3ef2af8277ddafa8a72daa3a269c1"
+  },
+  {
+    "printed_page": 164,
+    "image_sequence": 168,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0168/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0168",
+    "image_sha256": "308b66500a1b9e6b49f12e856b120368d1dc2458f38c883d9993bc3cf9bb0fe8",
+    "alto_sha256": "d9b4dd6658bc024d1b6b309fd3845ecac3eaca1592c59ce459bca661ff1face6"
+  },
+  {
+    "printed_page": 165,
+    "image_sequence": 169,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0169/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0169",
+    "image_sha256": "0c5c1270b483e16ec90ed4957321c8d7f37e2bfddc5771024a069f27c8fb25f4",
+    "alto_sha256": "1ef013252833714773f60ac9f4078b1f160809522028f7a28d6ea54f568612bd"
+  },
+  {
+    "printed_page": 166,
+    "image_sequence": 170,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0170/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0170",
+    "image_sha256": "66becaf53368965e620e5a159cfd2bf723d56776847b5d51c3620b071dda9048",
+    "alto_sha256": "2c44065258daff8476aeef2414423cad10dd18e090013f2e6b5895dfe62109f1"
+  },
+  {
+    "printed_page": 167,
+    "image_sequence": 171,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0171/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0171",
+    "image_sha256": "910cc11f3b631c5d6bdd7a95a1db9569d3a52fd8a5ef20f0c929b80016d873f7",
+    "alto_sha256": "db98608803d71d98aa6309f22dc71573db39b3ddd7a5a221dfd1603e193dee05"
+  },
+  {
+    "printed_page": 168,
+    "image_sequence": 172,
+    "image_url": "https://www.nb.no/services/image/resolver/URN:NBN:no-nb_digibok_2011092708168_0172/full/full/0/native.jpg",
+    "alto_url": "https://api.nb.no:443/catalog/v1/metadata/fbaf04438dfe2aa363a48836dc604291/altos/URN:NBN:no-nb_digibok_2011092708168_0172",
+    "image_sha256": "b2a5429a6b9bac8b0b06c55a114426dc0f11a916b6c08d7605549749d81cb4df",
+    "alto_sha256": "b2eac629a61abf68e4fa84157d271a978d492884295949ce8c0f86c7c29f038d"
+  }
+]

@@ -1,0 +1,374 @@
+{
+  "total_rows": 68,
+  "manual_tracks": 61,
+  "rows_with_playback": 61,
+  "musical_approval": false,
+  "tracks": [
+    {
+      "id": "nd-aasmund-fraegdegjaevar",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-bendik-og-aarolilja",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-storebror-og-veslebror",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-unge-raamund",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-falkvor-lommansson",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-haugebonden",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-maalfrid-mi-fruve",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-liti-kersti",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-gudmund-og-signeliti",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-knut-liten-og-sylvelin",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-olav-liljukrans",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-olafur-liljuros",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-margit-hjukse",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-solfager-og-ormekongen",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-nykken-paa-kyrkjeveg",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-veva-vadmaal",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-toro-liti",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-agnus-dei",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-ormen-lange",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-reven-og-bjonnen",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-reven-og-nils-fiskar",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-han-mass-og-han-lasse",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-fanteguten",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-tor-brynjulv-og-flugo",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-aa-koyre-vatten",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-bukkevisa",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-per-spelmann",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-kraakevisa",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-aka-paa-isen-haale",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-inga-litimor",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-anne-sveltihel",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-eg-gjaette-tulla",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-haavard-hedde",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-eg-veit-ei-liti-gjente",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-aa-tostein-tala-til-staven-sin",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-paal-paa-haugom",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-fraanarormen-og-yslandsgalten",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-dvergemoy",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-sigurd-svein",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-nykken-og-heiemo",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-den-bakvende-visa",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-rotnams-knut",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-truls-med-bogen",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-ifjor-gjaett-eg-gjeitinn",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-ei-gjente-eg-saag",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-det-var-i-kveld",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-olav-liljukrans-ny-tone",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-maidans",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-eg-ser-deg-utfor-gluggen",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-ro-fjorden",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-stev-5",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-heimreisa-fraa-saeteren",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-akkedas-millom-mann-og-kjerring",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-so-tente-eg-meg",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-so-tente-eg-meg-vers-7",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-so-rodde-me-ut",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-draumkvaedet-i",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-draumkvaedet-ii",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-draumkvaedet-iii",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-draumkvaedet-iv",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    },
+    {
+      "id": "nd-roland-og-magnus-kongen",
+      "status": "manual-local-preview",
+      "visual_check": true,
+      "musical_approval": false
+    }
+  ]
+}

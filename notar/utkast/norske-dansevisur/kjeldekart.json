@@ -1,0 +1,1049 @@
+{
+  "source_code": "ND",
+  "title": "Norske dansevisur",
+  "author": "Hulda Garborg",
+  "year": 1923,
+  "edition": "4. utgaava",
+  "item_id": "fbaf04438dfe2aa363a48836dc604291",
+  "urn": "URN:NBN:no-nb_digibok_2011092708168",
+  "digital_page_offset": 4,
+  "songs": [
+    {
+      "id": "nd-0c58adbe-8719-55a7-8745-7fee56192b7a",
+      "row_id": "0c58adbe-8719-55a7-8745-7fee56192b7a",
+      "title": "Aasmund Frægdegjævar",
+      "printed_page": 9,
+      "image_sequence": 13,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-aasmund-fraegdegjaevar"
+      ],
+      "note_pages": [
+        9
+      ],
+      "source_kind": "own-score"
+    },
+    {
+      "id": "nd-4c2d11c1-6970-5b68-891a-67f0de75ab85",
+      "row_id": "4c2d11c1-6970-5b68-891a-67f0de75ab85",
+      "title": "Bendik og Aarolilja",
+      "printed_page": 13,
+      "image_sequence": 17,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-bendik-og-aarolilja"
+      ],
+      "note_pages": [
+        13
+      ],
+      "source_kind": "own-score"
+    },
+    {
+      "id": "nd-a68412ad-40d2-5f33-9058-66eef215a478",
+      "row_id": "a68412ad-40d2-5f33-9058-66eef215a478",
+      "title": "Storebror og Veslebror",
+      "printed_page": 15,
+      "image_sequence": 19,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-storebror-og-veslebror"
+      ],
+      "note_pages": [
+        15,
+        16
+      ],
+      "source_kind": "own-score"
+    },
+    {
+      "id": "nd-82c19a5b-9eec-57fa-a919-97ea8f67e036",
+      "row_id": "82c19a5b-9eec-57fa-a919-97ea8f67e036",
+      "title": "Fraanarormen og Yslandsgalten",
+      "printed_page": 18,
+      "image_sequence": 22,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-fraanarormen-og-yslandsgalten"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        18
+      ]
+    },
+    {
+      "id": "nd-a248724b-97a3-559b-8f3e-dd05926cce6c",
+      "row_id": "a248724b-97a3-559b-8f3e-dd05926cce6c",
+      "title": "Unge Raamund",
+      "printed_page": 20,
+      "image_sequence": 24,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-unge-raamund"
+      ],
+      "note_pages": [
+        20,
+        21
+      ],
+      "source_kind": "own-score"
+    },
+    {
+      "id": "nd-d1849ae9-1e0a-5f25-a7e9-a8d3b1547775",
+      "row_id": "d1849ae9-1e0a-5f25-a7e9-a8d3b1547775",
+      "title": "Falkvor Lommansson",
+      "printed_page": 23,
+      "image_sequence": 27,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-falkvor-lommansson"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        23
+      ]
+    },
+    {
+      "id": "nd-b3f7e859-0e6c-5c4d-bf57-fc9d35f79c84",
+      "row_id": "b3f7e859-0e6c-5c4d-bf57-fc9d35f79c84",
+      "title": "Haugebonden",
+      "printed_page": 26,
+      "image_sequence": 30,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-haugebonden"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        26,
+        27
+      ]
+    },
+    {
+      "id": "nd-6c24cb9a-b5d7-5f7c-955f-de9f31302b3a",
+      "row_id": "6c24cb9a-b5d7-5f7c-955f-de9f31302b3a",
+      "title": "Maalfrid mi fruve",
+      "printed_page": 29,
+      "image_sequence": 33,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-maalfrid-mi-fruve"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        29,
+        30
+      ]
+    },
+    {
+      "id": "nd-05f2c864-acae-5d37-9923-bc0b7db76268",
+      "row_id": "05f2c864-acae-5d37-9923-bc0b7db76268",
+      "title": "Liti Kersti",
+      "printed_page": 31,
+      "image_sequence": 35,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-liti-kersti"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        31
+      ]
+    },
+    {
+      "id": "nd-3e609e9e-ee61-5622-9623-a569ba530c82",
+      "row_id": "3e609e9e-ee61-5622-9623-a569ba530c82",
+      "title": "Gudmund og Signeliti",
+      "printed_page": 34,
+      "image_sequence": 38,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-gudmund-og-signeliti"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        34
+      ]
+    },
+    {
+      "id": "nd-b4fef75c-7bb7-558b-849c-5ec1f3a6da72",
+      "row_id": "b4fef75c-7bb7-558b-849c-5ec1f3a6da72",
+      "title": "Knut liten og Sylvelin",
+      "printed_page": 36,
+      "image_sequence": 40,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-knut-liten-og-sylvelin"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        36
+      ]
+    },
+    {
+      "id": "nd-c9e0620c-e8a5-5074-9732-a3cf05b37b9c",
+      "row_id": "c9e0620c-e8a5-5074-9732-a3cf05b37b9c",
+      "title": "Olav Liljukrans",
+      "printed_page": 38,
+      "image_sequence": 42,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-olav-liljukrans"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "id": "nd-94202982-fa12-58f0-a3a6-030fd15a5ce3",
+      "row_id": "94202982-fa12-58f0-a3a6-030fd15a5ce3",
+      "title": "Olafur Liljurós",
+      "printed_page": 41,
+      "image_sequence": 45,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-olafur-liljuros"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        41
+      ]
+    },
+    {
+      "id": "nd-05cd484e-0ee2-583c-99ed-1e4cba611986",
+      "row_id": "05cd484e-0ee2-583c-99ed-1e4cba611986",
+      "title": "Margit Hjukse",
+      "printed_page": 43,
+      "image_sequence": 47,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-margit-hjukse"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        43
+      ]
+    },
+    {
+      "id": "nd-ac165c86-3579-5491-af41-c9ddc2738e5c",
+      "row_id": "ac165c86-3579-5491-af41-c9ddc2738e5c",
+      "title": "Solfager og Ormekongen",
+      "printed_page": 44,
+      "image_sequence": 48,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-solfager-og-ormekongen"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        44,
+        45
+      ]
+    },
+    {
+      "id": "nd-6ef7aa2b-9e7a-51d6-bc86-567363ff9389",
+      "row_id": "6ef7aa2b-9e7a-51d6-bc86-567363ff9389",
+      "title": "Olav og Kari",
+      "printed_page": 46,
+      "image_sequence": 50,
+      "status": "book-melody-reference",
+      "track_ids": [
+        "nd-solfager-og-ormekongen"
+      ],
+      "melody_reference_page": 44,
+      "note": "Boka seier: Same tone som Solfager og Ormekongen.",
+      "source_kind": "internal-reference",
+      "note_pages": [
+        44,
+        45
+      ]
+    },
+    {
+      "id": "nd-2f1ab086-e478-5151-a9f0-3647b4716c48",
+      "row_id": "2f1ab086-e478-5151-a9f0-3647b4716c48",
+      "title": "Nykken paa kyrkjeveg",
+      "printed_page": 48,
+      "image_sequence": 52,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-nykken-paa-kyrkjeveg"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        48
+      ]
+    },
+    {
+      "id": "nd-b56c9dd7-9f98-5b76-90d9-f90033cdddbc",
+      "row_id": "b56c9dd7-9f98-5b76-90d9-f90033cdddbc",
+      "title": "Torø liti",
+      "printed_page": 50,
+      "image_sequence": 54,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-toro-liti"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        50,
+        51
+      ]
+    },
+    {
+      "id": "nd-a4cb7ef2-91c1-5c4a-9ef1-0bc4b85888c0",
+      "row_id": "a4cb7ef2-91c1-5c4a-9ef1-0bc4b85888c0",
+      "title": "Veva vadmaal",
+      "printed_page": 50,
+      "image_sequence": 54,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-veva-vadmaal"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        50
+      ]
+    },
+    {
+      "id": "nd-86d2a0a7-9e61-529d-b3ab-796157cf26b5",
+      "row_id": "86d2a0a7-9e61-529d-b3ab-796157cf26b5",
+      "title": "Agnus dei",
+      "printed_page": 52,
+      "image_sequence": 56,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-agnus-dei"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        52
+      ]
+    },
+    {
+      "id": "nd-fe21dfff-8f6a-52f5-a765-4ff72fbbddb9",
+      "row_id": "fe21dfff-8f6a-52f5-a765-4ff72fbbddb9",
+      "title": "Ormen lange",
+      "printed_page": 53,
+      "image_sequence": 57,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-ormen-lange"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        53
+      ]
+    },
+    {
+      "id": "nd-55581893-4b85-5c34-9344-269f084bd5e8",
+      "row_id": "55581893-4b85-5c34-9344-269f084bd5e8",
+      "title": "Dvergemøy",
+      "printed_page": 55,
+      "image_sequence": 59,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-dvergemoy"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        55,
+        56
+      ]
+    },
+    {
+      "id": "nd-f2e6e463-7c7e-589e-a283-2401cac8c6c5",
+      "row_id": "f2e6e463-7c7e-589e-a283-2401cac8c6c5",
+      "title": "Reven og Bjønnen",
+      "printed_page": 64,
+      "image_sequence": 68,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-reven-og-bjonnen"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        64
+      ]
+    },
+    {
+      "id": "nd-3768b195-9d65-57ae-a6c7-255f39ae094c",
+      "row_id": "3768b195-9d65-57ae-a6c7-255f39ae094c",
+      "title": "Reven og Nils fiskar",
+      "printed_page": 65,
+      "image_sequence": 69,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-reven-og-nils-fiskar"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        65
+      ]
+    },
+    {
+      "id": "nd-4f945783-f6ad-5aa5-bc39-fb9f1cb1fd73",
+      "row_id": "4f945783-f6ad-5aa5-bc39-fb9f1cb1fd73",
+      "title": "Han Mass og han Lasse",
+      "printed_page": 67,
+      "image_sequence": 71,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-han-mass-og-han-lasse"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        67,
+        68
+      ]
+    },
+    {
+      "id": "nd-07c4c306-afa8-59a6-b5c2-dcd9c6526f1f",
+      "row_id": "07c4c306-afa8-59a6-b5c2-dcd9c6526f1f",
+      "title": "Fanteguten",
+      "printed_page": 69,
+      "image_sequence": 73,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-fanteguten"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        69
+      ]
+    },
+    {
+      "id": "nd-27482315-8ea5-533e-ad6c-e5f6f46d1541",
+      "row_id": "27482315-8ea5-533e-ad6c-e5f6f46d1541",
+      "title": "Tor Brynjulv og flugo",
+      "printed_page": 71,
+      "image_sequence": 75,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-tor-brynjulv-og-flugo"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        71
+      ]
+    },
+    {
+      "id": "nd-053146d5-ac0b-5f65-baa9-ebe81a8117c9",
+      "row_id": "053146d5-ac0b-5f65-baa9-ebe81a8117c9",
+      "title": "Aa køyre vatten",
+      "printed_page": 72,
+      "image_sequence": 76,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-aa-koyre-vatten"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        72,
+        73
+      ]
+    },
+    {
+      "id": "nd-298b8601-4486-5bd1-95d9-4c618199c7e5",
+      "row_id": "298b8601-4486-5bd1-95d9-4c618199c7e5",
+      "title": "Bukkevisa",
+      "printed_page": 74,
+      "image_sequence": 78,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-bukkevisa"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        74
+      ]
+    },
+    {
+      "id": "nd-567ee49d-6a68-5bfa-93d3-833979879abb",
+      "row_id": "567ee49d-6a68-5bfa-93d3-833979879abb",
+      "title": "Per Spelmann",
+      "printed_page": 74,
+      "image_sequence": 78,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-per-spelmann"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        74,
+        75
+      ]
+    },
+    {
+      "id": "nd-1ef0c7b9-6d3d-5580-808e-3a5a8d1b2b7e",
+      "row_id": "1ef0c7b9-6d3d-5580-808e-3a5a8d1b2b7e",
+      "title": "Kraakevisa",
+      "printed_page": 75,
+      "image_sequence": 79,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-kraakevisa"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        75
+      ]
+    },
+    {
+      "id": "nd-0d13c926-c8a1-57f9-ac2f-00f333d475b3",
+      "row_id": "0d13c926-c8a1-57f9-ac2f-00f333d475b3",
+      "title": "Aka paa isen haale",
+      "printed_page": 77,
+      "image_sequence": 81,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-aka-paa-isen-haale"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        77
+      ]
+    },
+    {
+      "id": "nd-ab4eda69-06a6-5f9b-bcf8-ef9d3c0340e9",
+      "row_id": "ab4eda69-06a6-5f9b-bcf8-ef9d3c0340e9",
+      "title": "Inga Litimor",
+      "printed_page": 79,
+      "image_sequence": 83,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-inga-litimor"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        79
+      ]
+    },
+    {
+      "id": "nd-838bae66-fe60-5ef0-92c8-8b30e3c3f493",
+      "row_id": "838bae66-fe60-5ef0-92c8-8b30e3c3f493",
+      "title": "Anne Sveltihel",
+      "printed_page": 80,
+      "image_sequence": 84,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-anne-sveltihel"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        80,
+        81
+      ]
+    },
+    {
+      "id": "nd-97e70752-fd0e-5a16-82fb-efaaafedd7ac",
+      "row_id": "97e70752-fd0e-5a16-82fb-efaaafedd7ac",
+      "title": "Eg gjætte Tulla",
+      "printed_page": 82,
+      "image_sequence": 86,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-eg-gjaette-tulla"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        82,
+        83
+      ]
+    },
+    {
+      "id": "nd-69357a25-b85c-5136-bad8-ba1d021d7b4a",
+      "row_id": "69357a25-b85c-5136-bad8-ba1d021d7b4a",
+      "title": "Haavard Hedde",
+      "printed_page": 83,
+      "image_sequence": 87,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-haavard-hedde"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        83,
+        84
+      ]
+    },
+    {
+      "id": "nd-4c3c85ca-c11e-54b5-a1a6-f2b1f2fdc7f6",
+      "row_id": "4c3c85ca-c11e-54b5-a1a6-f2b1f2fdc7f6",
+      "title": "Eg veit ei liti gjente",
+      "printed_page": 85,
+      "image_sequence": 89,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-eg-veit-ei-liti-gjente"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        85
+      ]
+    },
+    {
+      "id": "nd-65b90c9f-8671-54a1-a0eb-4353158c2c90",
+      "row_id": "65b90c9f-8671-54a1-a0eb-4353158c2c90",
+      "title": "Aa Tostein tala til staven sin",
+      "printed_page": 86,
+      "image_sequence": 90,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-aa-tostein-tala-til-staven-sin"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        86
+      ]
+    },
+    {
+      "id": "nd-3dc49bf7-ea77-5e06-ba7e-7d7dae462ab4",
+      "row_id": "3dc49bf7-ea77-5e06-ba7e-7d7dae462ab4",
+      "title": "Paal paa haugom",
+      "printed_page": 87,
+      "image_sequence": 91,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-paal-paa-haugom"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        87,
+        88
+      ]
+    },
+    {
+      "id": "nd-6c6510d9-6b66-5be3-a270-12bb493a1ffd",
+      "row_id": "6c6510d9-6b66-5be3-a270-12bb493a1ffd",
+      "title": "Trolldans",
+      "printed_page": 89,
+      "image_sequence": 93,
+      "status": "book-melody-reference",
+      "track_ids": [
+        "nd-olafur-liljuros"
+      ],
+      "melody_reference_page": 41,
+      "note": "Boka viser til Olafur reið með bjørgum fram, første lina i Olafur Liljurós.",
+      "source_kind": "internal-reference",
+      "note_pages": [
+        41
+      ]
+    },
+    {
+      "id": "nd-dfb37039-e793-559b-acb8-420a89e3c1ec",
+      "row_id": "dfb37039-e793-559b-acb8-420a89e3c1ec",
+      "title": "Draumkvædet",
+      "printed_page": 115,
+      "image_sequence": 119,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-draumkvaedet-i",
+        "nd-draumkvaedet-ii",
+        "nd-draumkvaedet-iii",
+        "nd-draumkvaedet-iv"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        115,
+        116,
+        118,
+        119
+      ]
+    },
+    {
+      "id": "nd-9475db07-0922-5022-9355-7b2586cb3bf1",
+      "row_id": "9475db07-0922-5022-9355-7b2586cb3bf1",
+      "title": "Sigurd svein",
+      "printed_page": 121,
+      "image_sequence": 125,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-sigurd-svein"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        121
+      ]
+    },
+    {
+      "id": "nd-07edba11-110a-50d9-b71b-1bb08aa18a3e",
+      "row_id": "07edba11-110a-50d9-b71b-1bb08aa18a3e",
+      "title": "Harald kongen og Heming unge",
+      "printed_page": 124,
+      "image_sequence": 128,
+      "status": "awaiting-rhythm-review",
+      "track_ids": [],
+      "source_kind": "own-score",
+      "review_note": "Doble stammer og rytmevariantar i boknotasjonen må tolkast før avspeling. Spørsmål sendt til brukaren."
+    },
+    {
+      "id": "nd-e16d3d0e-3b3d-5ad7-8f7d-5e5c6c852330",
+      "row_id": "e16d3d0e-3b3d-5ad7-8f7d-5e5c6c852330",
+      "title": "Roland og Magnus kongen",
+      "printed_page": 127,
+      "image_sequence": 131,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-roland-og-magnus-kongen"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        127
+      ]
+    },
+    {
+      "id": "nd-8e8ae87c-960a-5d77-b75d-2f56f3bcc2ec",
+      "row_id": "8e8ae87c-960a-5d77-b75d-2f56f3bcc2ec",
+      "title": "Nykken og Heiemo",
+      "printed_page": 130,
+      "image_sequence": 134,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-nykken-og-heiemo"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        130
+      ]
+    },
+    {
+      "id": "nd-45152a66-dc2d-5cd4-9f82-a0bad04d8f1b",
+      "row_id": "45152a66-dc2d-5cd4-9f82-a0bad04d8f1b",
+      "title": "Ormen lange (andre luten)",
+      "printed_page": 132,
+      "image_sequence": 136,
+      "status": "book-melody-reference",
+      "track_ids": [
+        "nd-ormen-lange"
+      ],
+      "melody_reference_page": 53,
+      "note": "Andre luten held fram teksten til Ormen lange på side 53; boka viser til fyrste luten.",
+      "source_kind": "internal-reference",
+      "note_pages": [
+        53
+      ]
+    },
+    {
+      "id": "nd-e9e25adb-7ff0-518a-9688-32263c3da797",
+      "row_id": "e9e25adb-7ff0-518a-9688-32263c3da797",
+      "title": "Den bakvende visa",
+      "printed_page": 137,
+      "image_sequence": 141,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-den-bakvende-visa"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        137
+      ]
+    },
+    {
+      "id": "nd-fac91fd3-2cdb-55ca-8215-0a90bb3dbe60",
+      "row_id": "fac91fd3-2cdb-55ca-8215-0a90bb3dbe60",
+      "title": "Røtnams Knut",
+      "printed_page": 138,
+      "image_sequence": 142,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-rotnams-knut"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        138,
+        139
+      ]
+    },
+    {
+      "id": "nd-898f080e-bf55-5b24-afb0-45ae82af15f1",
+      "row_id": "898f080e-bf55-5b24-afb0-45ae82af15f1",
+      "title": "Truls med bogen",
+      "printed_page": 139,
+      "image_sequence": 143,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-truls-med-bogen"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        139
+      ]
+    },
+    {
+      "id": "nd-a0f57679-6799-5068-b02d-c1460f7e9900",
+      "row_id": "a0f57679-6799-5068-b02d-c1460f7e9900",
+      "title": "Ro fjorden",
+      "printed_page": 141,
+      "image_sequence": 145,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-ro-fjorden"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        141
+      ]
+    },
+    {
+      "id": "nd-93928ee0-307d-5c3d-bb0e-83ee0c8d49e8",
+      "row_id": "93928ee0-307d-5c3d-bb0e-83ee0c8d49e8",
+      "title": "Eg ser deg utfor gluggen",
+      "printed_page": 142,
+      "image_sequence": 146,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-eg-ser-deg-utfor-gluggen"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        142
+      ]
+    },
+    {
+      "id": "nd-e5d1c6fc-9cd4-53c7-83de-7fca902a2371",
+      "row_id": "e5d1c6fc-9cd4-53c7-83de-7fca902a2371",
+      "title": "So rodde me ut paa seiegrunnen",
+      "printed_page": 143,
+      "image_sequence": 147,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-so-rodde-me-ut"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        143,
+        144
+      ]
+    },
+    {
+      "id": "nd-29312e21-6704-5dcc-a4ac-1cdd290c7e05",
+      "row_id": "29312e21-6704-5dcc-a4ac-1cdd290c7e05",
+      "title": "Ifjor gjætt' eg gjeitinn",
+      "printed_page": 144,
+      "image_sequence": 148,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-ifjor-gjaett-eg-gjeitinn"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        144
+      ]
+    },
+    {
+      "id": "nd-a369f906-e13e-5ee9-8e6f-d9dab720104b",
+      "row_id": "a369f906-e13e-5ee9-8e6f-d9dab720104b",
+      "title": "Astrid, mi Astrid",
+      "printed_page": 145,
+      "image_sequence": 149,
+      "status": "no-score-in-book",
+      "track_ids": [],
+      "note": "Tekst utan notar i denne boka; val av eventuell annan kjelde ventar på avklaring.",
+      "source_kind": "no-score"
+    },
+    {
+      "id": "nd-2e1fd553-d8da-5ccc-b76e-42c9615e8d25",
+      "row_id": "2e1fd553-d8da-5ccc-b76e-42c9615e8d25",
+      "title": "Aasof Edland",
+      "printed_page": 146,
+      "image_sequence": 150,
+      "status": "book-melody-reference",
+      "track_ids": [
+        "nd-stev-5"
+      ],
+      "melody_reference_page": 109,
+      "note": "Boka viser til tone nr. 5 i Stev, trykt på side 109.",
+      "source_kind": "internal-reference",
+      "note_pages": [
+        109
+      ]
+    },
+    {
+      "id": "nd-1e17fc15-9ba2-50f0-80de-bc2ef27bfeb8",
+      "row_id": "1e17fc15-9ba2-50f0-80de-bc2ef27bfeb8",
+      "title": "Nyst munde det regna",
+      "printed_page": 147,
+      "image_sequence": 151,
+      "status": "no-score-in-book",
+      "track_ids": [],
+      "note": "Tekst utan notar i denne boka; val av eventuell annan kjelde ventar på avklaring.",
+      "source_kind": "no-score"
+    },
+    {
+      "id": "nd-4d740417-8803-5497-8a9f-3dd78f78dadd",
+      "row_id": "4d740417-8803-5497-8a9f-3dd78f78dadd",
+      "title": "Ei gjente eg saag",
+      "printed_page": 148,
+      "image_sequence": 152,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-ei-gjente-eg-saag"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        148
+      ]
+    },
+    {
+      "id": "nd-ffd85d57-d454-5d46-a2bd-de8c8b54df3d",
+      "row_id": "ffd85d57-d454-5d46-a2bd-de8c8b54df3d",
+      "title": "Fram dansar ein haugkall",
+      "printed_page": 150,
+      "image_sequence": 154,
+      "status": "no-score-in-book",
+      "track_ids": [],
+      "note": "Tekst utan notar i denne boka; val av eventuell annan kjelde ventar på avklaring.",
+      "source_kind": "no-score"
+    },
+    {
+      "id": "nd-330c916c-0844-52cd-9740-960f9c5361d9",
+      "row_id": "330c916c-0844-52cd-9740-960f9c5361d9",
+      "title": "Det var ikveld",
+      "printed_page": 151,
+      "image_sequence": 155,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-det-var-i-kveld"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        151
+      ]
+    },
+    {
+      "id": "nd-c121fa6f-34f4-5aaf-a45e-564fc93f2e97",
+      "row_id": "c121fa6f-34f4-5aaf-a45e-564fc93f2e97",
+      "title": "Sporven",
+      "printed_page": 152,
+      "image_sequence": 156,
+      "status": "no-score-in-book",
+      "track_ids": [],
+      "note": "Tekst utan notar i denne boka; val av eventuell annan kjelde ventar på avklaring.",
+      "source_kind": "no-score"
+    },
+    {
+      "id": "nd-87576637-0fa2-5646-95c9-1bb6f07c57a3",
+      "row_id": "87576637-0fa2-5646-95c9-1bb6f07c57a3",
+      "title": "Blaamann",
+      "printed_page": 153,
+      "image_sequence": 157,
+      "status": "no-score-in-book",
+      "track_ids": [],
+      "note": "Tekst utan notar i denne boka; val av eventuell annan kjelde ventar på avklaring.",
+      "source_kind": "no-score"
+    },
+    {
+      "id": "nd-0a5657b2-7bd4-50aa-a3ef-6c22c03ca543",
+      "row_id": "0a5657b2-7bd4-50aa-a3ef-6c22c03ca543",
+      "title": "Heimreisa fraa sæteren",
+      "printed_page": 154,
+      "image_sequence": 158,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-heimreisa-fraa-saeteren"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        154,
+        155
+      ]
+    },
+    {
+      "id": "nd-d71278b7-3f63-5785-973d-7e1e3b587a64",
+      "row_id": "d71278b7-3f63-5785-973d-7e1e3b587a64",
+      "title": "Akkedas millom mann og kjerring",
+      "printed_page": 155,
+      "image_sequence": 159,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-akkedas-millom-mann-og-kjerring"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        155,
+        156
+      ]
+    },
+    {
+      "id": "nd-9356a98d-e265-56f1-88b3-3a1b263fe75a",
+      "row_id": "9356a98d-e265-56f1-88b3-3a1b263fe75a",
+      "title": "So tente eg meg hjaa ein telebondemann",
+      "printed_page": 158,
+      "image_sequence": 162,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-so-tente-eg-meg",
+        "nd-so-tente-eg-meg-vers-7"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        158,
+        159
+      ]
+    },
+    {
+      "id": "nd-db5486a2-d76e-5b04-90de-69496e4b3afd",
+      "row_id": "db5486a2-d76e-5b04-90de-69496e4b3afd",
+      "title": "Maidans",
+      "printed_page": 159,
+      "image_sequence": 163,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-maidans"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        159,
+        160
+      ]
+    },
+    {
+      "id": "nd-b6608603-efa2-5764-ab47-08e8a56d7285",
+      "row_id": "b6608603-efa2-5764-ab47-08e8a56d7285",
+      "title": "Olav Liljukrans (ny tone)",
+      "printed_page": 159,
+      "image_sequence": 163,
+      "status": "manual-local-preview",
+      "track_ids": [
+        "nd-olav-liljukrans-ny-tone"
+      ],
+      "source_kind": "own-score",
+      "note_pages": [
+        159
+      ]
+    },
+    {
+      "id": "nd-216300b5-5e9b-5a9a-94aa-04b1959073b2",
+      "row_id": "216300b5-5e9b-5a9a-94aa-04b1959073b2",
+      "title": "Blaareven og kvitebjørnen",
+      "printed_page": 163,
+      "image_sequence": 167,
+      "status": "no-score-in-book",
+      "track_ids": [],
+      "note": "Boka viser til Rabnabryllaup i Kraakelund, men trykkjer ikkje notar til denne tonen.",
+      "source_kind": "no-score"
+    },
+    {
+      "id": "nd-403f6e2f-5925-54d2-939b-3993528efc2d",
+      "row_id": "403f6e2f-5925-54d2-939b-3993528efc2d",
+      "title": "Gamal jolebukk-vise",
+      "printed_page": 164,
+      "image_sequence": 168,
+      "status": "book-melody-reference",
+      "track_ids": [
+        "nd-bukkevisa"
+      ],
+      "melody_reference_page": 74,
+      "note": "Boka seier: Tone: Bukkevisa.",
+      "source_kind": "internal-reference",
+      "note_pages": [
+        74
+      ]
+    }
+  ],
+  "counts": {
+    "rows": 68,
+    "own_score": 57,
+    "internal_melody_reference": 5,
+    "no_score_in_book": 6
+  }
+}
