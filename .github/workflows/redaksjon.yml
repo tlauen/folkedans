@@ -37,4 +37,5 @@ jobs:
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm run migrate
       - run: npm test
+      - run: node --experimental-strip-types --test ../testar/dansevisurutkast.test.cjs
       - run: npm run build
