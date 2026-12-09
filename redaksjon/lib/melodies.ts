@@ -385,8 +385,8 @@ export async function setMelodyTempo(
   tempo: number,
   version: number,
 ) {
-  if (!Number.isInteger(tempo) || tempo < 40 || tempo > 160)
-    throw new AppError("Tempoet må vere mellom 40 og 160 slag/min.");
+  if (!Number.isInteger(tempo) || tempo < 40 || tempo > 240)
+    throw new AppError("Tempoet må vere mellom 40 og 240 slag/min.");
   await transaction(async (db) => {
     const user = await publishingEditor(db, email);
     const before = (

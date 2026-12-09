@@ -8,7 +8,7 @@ export const melodyFeedbackInput = z
     revision: z.string().min(1).max(100),
     content_hash: z.string().regex(/^[a-f0-9]{64}$/),
     rating: z.enum(["right", "wrong"]).nullable(),
-    tempo: z.number().int().min(40).max(160).nullable(),
+    tempo: z.number().int().min(40).max(240).nullable(),
     beat: z.number().finite().min(0).max(4096),
     comment: z.string().trim().max(2000),
     submission_id: z.uuid(),

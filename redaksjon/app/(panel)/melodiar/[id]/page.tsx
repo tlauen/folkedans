@@ -179,7 +179,7 @@ export default async function MelodyPage({
                 name="tempo"
                 type="number"
                 min="40"
-                max="160"
+                max="240"
                 defaultValue={track.tempo}
                 required
               />

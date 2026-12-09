@@ -5239,6 +5239,7 @@ window.DANSEMELODIAR = [
       "Fandango frå Austlandet"
     ],
     "row_ids": [
+      "693e5940-87d1-5003-868f-0d13749b61a2",
       "7abe981d-0e1d-5eaa-8388-fcbc85930908"
     ],
     "tracks": [
@@ -5261,6 +5262,3281 @@ window.DANSEMELODIAR = [
         "score_images": [
           "melodi/notar/fandango-austlandet.jpg"
         ]
+      }
+    ]
+  },
+  {
+    "id": "nft-001",
+    "custom": true,
+    "title": "Gilleråsen frå Gjemnes",
+    "source_code": "NF:T",
+    "table_page": "100",
+    "source_title": "Norske folkedansar: turdansar (1991), side 339",
+    "aliases": [
+      "Gilleråsen frå Gjemnes"
+    ],
+    "row_ids": [
+      "1f882572-1a7a-5441-9d60-edb3705bec97"
+    ],
+    "tracks": [
+      {
+        "id": "nft-001",
+        "variant": "Slått nr. 1",
+        "tempo": 144,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-eb5fc521784f9a761c2df6fc479a4dfd808a38c0dbcbe0f141155e467f1c6ce5",
+        "content_hash": "eb5fc521784f9a761c2df6fc479a4dfd808a38c0dbcbe0f141155e467f1c6ce5",
+        "musicxml": "melodi/data/nft-001.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=339",
+        "comment": "Firedel = 144, oppgjeve av Klara Semb i boka.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-001-339.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-003",
+    "custom": true,
+    "title": "Krabbelur frå Fræna",
+    "source_code": "NF:T",
+    "table_page": "105",
+    "source_title": "Norske folkedansar: turdansar (1991), side 340",
+    "aliases": [
+      "Krabbelur frå Fræna"
+    ],
+    "row_ids": [
+      "93f2a1b3-876b-5635-a252-646c94088195"
+    ],
+    "tracks": [
+      {
+        "id": "nft-003",
+        "variant": "Slått nr. 3",
+        "tempo": 144,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-28f0c258c8b3f637e6a08364768f8d4161df66ea4f23f1ee359841ca55831782",
+        "content_hash": "28f0c258c8b3f637e6a08364768f8d4161df66ea4f23f1ee359841ca55831782",
+        "musicxml": "melodi/data/nft-003.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=340",
+        "comment": "Boka oppgjev firedel ≈ 140–152; 144 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-003-340.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-006",
+    "custom": true,
+    "title": "Pjokkum frå Sandsvær",
+    "source_code": "NF:T",
+    "table_page": "120",
+    "source_title": "Norske folkedansar: turdansar (1991), side 341",
+    "aliases": [
+      "Pjokkum frå Sandsvær"
+    ],
+    "row_ids": [
+      "fcaeb1cb-12d4-5adf-ab43-83e12782dc07"
+    ],
+    "tracks": [
+      {
+        "id": "nft-006",
+        "variant": "Slått nr. 6",
+        "tempo": 120,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-57d2ea5d687efb97be07376572d65a316e355c90cddeeb68e909e03c90b133b1",
+        "content_hash": "57d2ea5d687efb97be07376572d65a316e355c90cddeeb68e909e03c90b133b1",
+        "musicxml": "melodi/data/nft-006.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=341",
+        "comment": "Boka oppgjev firedel ≈ 112–132; 120 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-006-341.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-013",
+    "custom": true,
+    "title": "Ril/tretur – Askerril",
+    "source_code": "NF:T",
+    "table_page": "136",
+    "source_title": "Norske folkedansar: turdansar (1991), side 346",
+    "aliases": [
+      "Ril/tretur – Askerril"
+    ],
+    "row_ids": [
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "d9008219-b23a-5331-bab7-172a3c58a2fb"
+    ],
+    "tracks": [
+      {
+        "id": "nft-013",
+        "variant": "Slått nr. 13",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "content_hash": "4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "musicxml": "melodi/data/nft-013.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=346",
+        "comment": "Boka oppgjev firedel ≈ 96–120; 104 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-013-346.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-112",
+    "custom": true,
+    "title": "Sjutrøaren frå Senja",
+    "source_code": "NF:T",
+    "table_page": "289",
+    "source_title": "Norske folkedansar: turdansar (1991), side 416",
+    "aliases": [
+      "Sjutrøaren frå Senja"
+    ],
+    "row_ids": [
+      "6ca7b7d1-7c52-5690-a261-29c929d27f97"
+    ],
+    "tracks": [
+      {
+        "id": "nft-112",
+        "variant": "Slått nr. 112",
+        "tempo": 78,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-b3e59b28cc5e928cf55416d2519c2ccef89c9b4df30acf727156344d6822326d",
+        "content_hash": "b3e59b28cc5e928cf55416d2519c2ccef89c9b4df30acf727156344d6822326d",
+        "musicxml": "melodi/data/nft-112.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=416",
+        "comment": "Boka oppgjev firedel ≈ 72–84; 78 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-112-416.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-114",
+    "custom": true,
+    "title": "Lottistå",
+    "source_code": "NF:T",
+    "table_page": "293",
+    "source_title": "Norske folkedansar: turdansar (1991), side 417",
+    "aliases": [
+      "Lottistå"
+    ],
+    "row_ids": [
+      "05656bfb-aaad-5578-9253-3d6f9bf43cd5",
+      "f564557e-6192-5317-a5c9-f72048ce952c"
+    ],
+    "tracks": [
+      {
+        "id": "nft-114",
+        "variant": "Slått nr. 114",
+        "tempo": 100,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-c8b4d80ba65ee09388085efd0dbfd6351b4e811f6ffe6ad0b0f3f6e7bdb7127b",
+        "content_hash": "c8b4d80ba65ee09388085efd0dbfd6351b4e811f6ffe6ad0b0f3f6e7bdb7127b",
+        "musicxml": "melodi/data/nft-114.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=417",
+        "comment": "Boka oppgjev firedel ≈ 88–116; 100 er valt til prøvelytting. Ingen oppdikta tempoendring mellom takt 1–4 og 5–8.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-114-417.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-119",
+    "custom": true,
+    "title": "Herr Smett frå Senja",
+    "source_code": "NF:T",
+    "table_page": "303",
+    "source_title": "Norske folkedansar: turdansar (1991), side 419",
+    "aliases": [
+      "Herr Smett frå Senja"
+    ],
+    "row_ids": [
+      "249f6372-92a3-5c69-9175-183dfca6a989"
+    ],
+    "tracks": [
+      {
+        "id": "nft-119",
+        "variant": "Slått nr. 119",
+        "tempo": 120,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-e2245d79e10871d6dc9feaa1bf4c425cd291a1aa935080ebb58c166df7bd21db",
+        "content_hash": "e2245d79e10871d6dc9feaa1bf4c425cd291a1aa935080ebb58c166df7bd21db",
+        "musicxml": "melodi/data/nft-119.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=419",
+        "comment": "Boka oppgjev firedel ≈ 112–132; 120 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-119-419.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-002",
+    "custom": true,
+    "title": "Gilrosen frå Senja",
+    "source_code": "NF:T",
+    "table_page": "103",
+    "source_title": "Norske folkedansar: turdansar (1991), side 339",
+    "aliases": [
+      "Gilrosen frå Senja"
+    ],
+    "row_ids": [
+      "dcddb9b2-3ff4-5836-9817-448df210c4c0"
+    ],
+    "tracks": [
+      {
+        "id": "nft-002",
+        "variant": "Slått nr. 2",
+        "tempo": 156,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-b8b99b7bebf9e300d2f5c4413026101ef6ef868c32dada230b40f81f5c01efa9",
+        "content_hash": "b8b99b7bebf9e300d2f5c4413026101ef6ef868c32dada230b40f81f5c01efa9",
+        "musicxml": "melodi/data/nft-002.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=339",
+        "comment": "Boka oppgjev firedel ≈ 152–160; 156 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-002-339.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-117",
+    "custom": true,
+    "title": "Tantoli",
+    "source_code": "NF:T",
+    "table_page": "299",
+    "source_title": "Norske folkedansar: turdansar (1991), side 418",
+    "aliases": [
+      "Tantoli"
+    ],
+    "row_ids": [
+      "212606a8-8c32-582e-8920-048bdbae904b"
+    ],
+    "tracks": [
+      {
+        "id": "nft-117",
+        "variant": "Slått nr. 117",
+        "tempo": 76,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-0b13b52e4db263750c56a6ebd034651b67c5f0cbcfbb1b57c2dd3a6a920aca10",
+        "content_hash": "0b13b52e4db263750c56a6ebd034651b67c5f0cbcfbb1b57c2dd3a6a920aca10",
+        "musicxml": "melodi/data/nft-117.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=418",
+        "comment": "Boka oppgjev firedel ≈ 72–80; 76 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-117-418.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-111",
+    "custom": true,
+    "title": "Rugen",
+    "source_code": "NF:T",
+    "table_page": "287",
+    "source_title": "Norske folkedansar: turdansar (1991), side 416",
+    "aliases": [
+      "Rugen"
+    ],
+    "row_ids": [
+      "e53c2234-6189-5492-b3ac-7fc3e9e47dcc"
+    ],
+    "tracks": [
+      {
+        "id": "nft-111",
+        "variant": "Slått nr. 111",
+        "tempo": 78,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-6c10dc33ad3a0c12e508a3e104033abad3a583016841a8187260baa4f1905fb8",
+        "content_hash": "6c10dc33ad3a0c12e508a3e104033abad3a583016841a8187260baa4f1905fb8",
+        "musicxml": "melodi/data/nft-111.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=416",
+        "comment": "Boka oppgjev firedel = 72–84; 78 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-111-416.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-116",
+    "custom": true,
+    "title": "Niaren frå Senja",
+    "source_code": "NF:T",
+    "table_page": "298",
+    "source_title": "Norske folkedansar: turdansar (1991), side 418",
+    "aliases": [
+      "Niaren frå Senja"
+    ],
+    "row_ids": [
+      "8df760e5-c435-5b28-9c94-20f925d855a5"
+    ],
+    "tracks": [
+      {
+        "id": "nft-116",
+        "variant": "Slått nr. 116",
+        "tempo": 100,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-6e5b39fdea21135df9ab77705f86488caa284d4f5eab1375d7fa8c41baca00d2",
+        "content_hash": "6e5b39fdea21135df9ab77705f86488caa284d4f5eab1375d7fa8c41baca00d2",
+        "musicxml": "melodi/data/nft-116.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=418",
+        "comment": "Boka oppgjev firedel ≈ 88–116; 100 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-116-418.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-115",
+    "custom": true,
+    "title": "Klappdans frå Østfold",
+    "source_code": "NF:T",
+    "table_page": "296",
+    "source_title": "Norske folkedansar: turdansar (1991), side 417",
+    "aliases": [
+      "Klappdans frå Østfold"
+    ],
+    "row_ids": [
+      "e98ec922-64c8-5607-8ece-d96fdae44afd"
+    ],
+    "tracks": [
+      {
+        "id": "nft-115",
+        "variant": "Slått nr. 115",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-09cd8831e1ff78524b10b428266053b6412eb239773767f3076cb23b2ba9caf7",
+        "content_hash": "09cd8831e1ff78524b10b428266053b6412eb239773767f3076cb23b2ba9caf7",
+        "musicxml": "melodi/data/nft-115.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=417",
+        "comment": "Boka oppgjev firedel = 96–112; 104 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-115-417.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-052",
+    "custom": true,
+    "title": "Feiar",
+    "source_code": "NF:T",
+    "table_page": "182",
+    "source_title": "Norske folkedansar: turdansar (1991), side 370",
+    "aliases": [
+      "Feiar"
+    ],
+    "row_ids": [
+      "1341f67c-7c5c-59d6-8460-70c92d9f3333",
+      "4ceec676-ec0b-5540-910d-31413789fc4a",
+      "7c7d048b-b932-516a-916b-dff51717a7ca",
+      "8f1cb16c-a83e-5ae0-8330-9ea893b12781",
+      "c66a14a0-c4f9-538a-bc1a-892e70503747"
+    ],
+    "tracks": [
+      {
+        "id": "nft-052",
+        "variant": "Slått nr. 52",
+        "tempo": 92,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-210faf5ecf55f6651218eb3742729fae577b7792769904827549388ddba01f94",
+        "content_hash": "210faf5ecf55f6651218eb3742729fae577b7792769904827549388ddba01f94",
+        "musicxml": "melodi/data/nft-052.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=370",
+        "comment": "Boka oppgjev firedel ≈ 80–108; 92 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-052-370.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-009-sekskrossedans",
+    "custom": true,
+    "title": "Sekskrossedans frå Brekke",
+    "source_code": "NF:T",
+    "table_page": "126",
+    "source_title": "Norske folkedansar: turdansar (1991), side 343",
+    "aliases": [
+      "Sekskrossedans frå Brekke"
+    ],
+    "row_ids": [
+      "f789e79e-790d-553d-81ae-36faea02c5b2"
+    ],
+    "tracks": [
+      {
+        "id": "nft-009-sekskrossedans",
+        "variant": "Slått nr. 9",
+        "tempo": 76,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-eb4c4859c4a1c792520c219763567eb7232c6e0a181617cc512a5ac4e4cf4b5b",
+        "content_hash": "eb4c4859c4a1c792520c219763567eb7232c6e0a181617cc512a5ac4e4cf4b5b",
+        "musicxml": "melodi/data/nft-009-sekskrossedans.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=343",
+        "comment": "Boka: firedel ≈ 72–80 i første del, ≈ 144–160 frå takt 5. Prøvelytting brukar 76 og 152.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-009-343.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-009-tre-og-nikrossedans",
+    "custom": true,
+    "title": "Tre- og nikrossedans frå Brekke",
+    "source_code": "NF:T",
+    "table_page": "122",
+    "source_title": "Norske folkedansar: turdansar (1991), side 343",
+    "aliases": [
+      "Tre- og nikrossedans frå Brekke"
+    ],
+    "row_ids": [
+      "782a31ee-8f20-5f29-82cd-84787a6d0d34",
+      "a12f8773-5818-5ebe-859a-1399086542a8"
+    ],
+    "tracks": [
+      {
+        "id": "nft-009-tre-og-nikrossedans",
+        "variant": "Slått nr. 9",
+        "tempo": 76,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-574c498c218dd3f6053cee719d31026ecce6909c0e268dce4ed66647f6204729",
+        "content_hash": "574c498c218dd3f6053cee719d31026ecce6909c0e268dce4ed66647f6204729",
+        "musicxml": "melodi/data/nft-009-tre-og-nikrossedans.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=343",
+        "comment": "Boka: firedel ≈ 72–80 i første del, ≈ 144–160 frå takt 5. Prøvelytting brukar 76 og 152.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-009-343.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-040",
+    "custom": true,
+    "title": "Firetur frå Namdalen – Johannes Moe",
+    "source_code": "NF:T",
+    "table_page": "167",
+    "source_title": "Norske folkedansar: turdansar (1991), side 363",
+    "aliases": [
+      "Firetur frå Namdalen – Johannes Moe"
+    ],
+    "row_ids": [
+      "0ef21878-a1cc-510f-bc01-c5587ab2f86e",
+      "40b7d9b5-3897-507a-aea3-28b9d60d156e"
+    ],
+    "tracks": [
+      {
+        "id": "nft-040",
+        "variant": "Slått nr. 40",
+        "tempo": 168,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-346d44836600a2154b68f8a8f36612928241f971907e9653a5a32fa5581ffbad",
+        "content_hash": "346d44836600a2154b68f8a8f36612928241f971907e9653a5a32fa5581ffbad",
+        "musicxml": "melodi/data/nft-040.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=363",
+        "comment": "Boka oppgjev firedel ≈ 162–180; 168 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-040-363.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-113-stoggen",
+    "custom": true,
+    "title": "Stoggen frå Hordaland",
+    "source_code": "NF:T",
+    "table_page": "291",
+    "source_title": "Norske folkedansar: turdansar (1991), side 416, 417",
+    "aliases": [
+      "Stoggen frå Hordaland"
+    ],
+    "row_ids": [
+      "ef7006d0-d40d-5a0c-807e-d8c35f155f80"
+    ],
+    "tracks": [
+      {
+        "id": "nft-113-stoggen",
+        "variant": "Slått nr. 113",
+        "tempo": 100,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-c999bc11d57392264c78db01397f5f505d0a4a4f04656369975222298c914b02",
+        "content_hash": "c999bc11d57392264c78db01397f5f505d0a4a4f04656369975222298c914b02",
+        "musicxml": "melodi/data/nft-113-stoggen.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=416",
+        "comment": "Boka oppgjev firedel ≈ 88–116; 100 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-113-416.jpg",
+          "melodi/notar/turdansar-nft-113-417.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-113-polkastoppen",
+    "custom": true,
+    "title": "Polkastoppen frå Østfold",
+    "source_code": "NF:T",
+    "table_page": "290",
+    "source_title": "Norske folkedansar: turdansar (1991), side 416, 417",
+    "aliases": [
+      "Polkastoppen frå Østfold"
+    ],
+    "row_ids": [
+      "cb9e3d82-1046-5c77-b6b7-bbbd32e0b9d5"
+    ],
+    "tracks": [
+      {
+        "id": "nft-113-polkastoppen",
+        "variant": "Slått nr. 113",
+        "tempo": 100,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-aa998e4abeea9994195b2d2a2ec0377d7023c9791a049de72aab234b37a50bb4",
+        "content_hash": "aa998e4abeea9994195b2d2a2ec0377d7023c9791a049de72aab234b37a50bb4",
+        "musicxml": "melodi/data/nft-113-polkastoppen.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=416",
+        "comment": "Boka oppgjev firedel ≈ 88–116; 100 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-113-416.jpg",
+          "melodi/notar/turdansar-nft-113-417.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-046",
+    "custom": true,
+    "title": "Sekstur frå Namdalen – Johannes Moe",
+    "source_code": "NF:T",
+    "table_page": "174",
+    "source_title": "Norske folkedansar: turdansar (1991), side 366",
+    "aliases": [
+      "Sekstur frå Namdalen – Johannes Moe"
+    ],
+    "row_ids": [
+      "0d3cb7f1-c9be-5b38-80a6-ec3ce2c8fa5e",
+      "ea9298a8-261e-59d1-8461-d06e57b66f46"
+    ],
+    "tracks": [
+      {
+        "id": "nft-046",
+        "variant": "Slått nr. 46",
+        "tempo": 168,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-d4e67c36c66922ae420a86929aeebb8fe77b09e776d9e49089f9d0fc818bf4f4",
+        "content_hash": "d4e67c36c66922ae420a86929aeebb8fe77b09e776d9e49089f9d0fc818bf4f4",
+        "musicxml": "melodi/data/nft-046.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=366",
+        "comment": "Boka oppgjev firedel ≈ 162–180; 168 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-046-366.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-062",
+    "custom": true,
+    "title": "Trondheimar / feiar med vals",
+    "source_code": "NF:T",
+    "table_page": "198",
+    "source_title": "Norske folkedansar: turdansar (1991), side 374",
+    "aliases": [
+      "Trondheimar / feiar med vals"
+    ],
+    "row_ids": [
+      "00bb0311-74dc-541a-bf39-0f14e15c4eed",
+      "741758e3-3e2b-5c87-8bfb-5c09f88b03cb"
+    ],
+    "tracks": [
+      {
+        "id": "nft-062",
+        "variant": "Slått nr. 62",
+        "tempo": 152,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-ee49ebc7349da06d6d4a02e9697dd3edd4214406e8b1b69a9bedf7f42d3dfee1",
+        "content_hash": "ee49ebc7349da06d6d4a02e9697dd3edd4214406e8b1b69a9bedf7f42d3dfee1",
+        "musicxml": "melodi/data/nft-062.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=374",
+        "comment": "Boka byrjar med vals: firedel ≈ 144–160. Frå takt 9 er det feiar i 2/4, firedel ≈ 84–96. Prøvelytting brukar 152 og 90.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-062-374.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-098",
+    "custom": true,
+    "title": "Kavalerisjokk",
+    "source_code": "NF:T",
+    "table_page": "283",
+    "source_title": "Norske folkedansar: turdansar (1991), side 408",
+    "aliases": [
+      "Kavalerisjokk"
+    ],
+    "row_ids": [
+      "92a3990b-45fa-56de-bb43-12dfa6b9371a"
+    ],
+    "tracks": [
+      {
+        "id": "nft-098",
+        "variant": "Slått nr. 98",
+        "tempo": 112,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-5755b904fb9eab5f20d9c881818085c3821a1009f13bd5303a4e727392692022",
+        "content_hash": "5755b904fb9eab5f20d9c881818085c3821a1009f13bd5303a4e727392692022",
+        "musicxml": "melodi/data/nft-098.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=408",
+        "comment": "Boka oppgjev firedel ≈ 112. To omløp av repetisjonen, deretter den trykte avslutninga «Siste gong».",
+        "score_images": [
+          "melodi/notar/turdansar-nft-098-408.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-007",
+    "custom": true,
+    "title": "Kørsdans frå Grue",
+    "source_code": "NF:T",
+    "table_page": "114",
+    "source_title": "Norske folkedansar: turdansar (1991), side 342",
+    "aliases": [
+      "Kørsdans frå Grue"
+    ],
+    "row_ids": [
+      "6ccbbe2d-a63a-5e36-98db-9ba5bfc51a6f"
+    ],
+    "tracks": [
+      {
+        "id": "nft-007",
+        "variant": "Slått nr. 7",
+        "tempo": 120,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-2ef93ffb8d7b3fcc43efe1c0c3f50b4cc7f06947621bc0758f45ecd97737f6ca",
+        "content_hash": "2ef93ffb8d7b3fcc43efe1c0c3f50b4cc7f06947621bc0758f45ecd97737f6ca",
+        "musicxml": "melodi/data/nft-007.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=342",
+        "comment": "Boka oppgjev firedel ≈ 112–132; 120 er valt til prøvelytting. Takt 10 er 3/4, dei andre taktane er 2/4.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-007-342.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-120",
+    "custom": true,
+    "title": "Tyrolaren frå Holt",
+    "source_code": "NF:T",
+    "table_page": "307",
+    "source_title": "Norske folkedansar: turdansar (1991), side 419",
+    "aliases": [
+      "Tyrolaren frå Holt"
+    ],
+    "row_ids": [
+      "cbd65377-bb48-5f6f-b485-bdd4eefb481e"
+    ],
+    "tracks": [
+      {
+        "id": "nft-120",
+        "variant": "Slått nr. 120",
+        "tempo": 138,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-3780f416b3e22f1b56015a83f38f35cdf1ff37e4aeeafa9c0b173fa026aba6b1",
+        "content_hash": "3780f416b3e22f1b56015a83f38f35cdf1ff37e4aeeafa9c0b173fa026aba6b1",
+        "musicxml": "melodi/data/nft-120.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=419",
+        "comment": "Boka oppgjev firedel = 132–144; 138 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-120-419.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-031",
+    "custom": true,
+    "title": "Ril / Honnfeiv – Johan Nagelhus",
+    "source_code": "NF:T",
+    "table_page": "136",
+    "source_title": "Norske folkedansar: turdansar (1991), side 357",
+    "aliases": [
+      "Ril / Honnfeiv – Johan Nagelhus"
+    ],
+    "row_ids": [
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "5c139f3b-80ff-59c0-8d07-e923d8373579",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "d9008219-b23a-5331-bab7-172a3c58a2fb"
+    ],
+    "tracks": [
+      {
+        "id": "nft-031",
+        "variant": "Slått nr. 31",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-3477383a894a662fde95864b06d9c3ef99e337514312f0e5735a5cf08fe66ff4",
+        "content_hash": "3477383a894a662fde95864b06d9c3ef99e337514312f0e5735a5cf08fe66ff4",
+        "musicxml": "melodi/data/nft-031.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=357",
+        "comment": "Boka oppgjev firedel ≈ 96–108; kjeldeopptaket er oppgjeve til 104. Prøvelytting brukar 104.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-031-357.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-039",
+    "custom": true,
+    "title": "Totur frå Holt",
+    "source_code": "NF:T",
+    "table_page": "164",
+    "source_title": "Norske folkedansar: turdansar (1991), side 362",
+    "aliases": [
+      "Totur frå Holt"
+    ],
+    "row_ids": [
+      "f4931283-53ae-526f-a727-391e4e092b6a"
+    ],
+    "tracks": [
+      {
+        "id": "nft-039",
+        "variant": "Slått nr. 39",
+        "tempo": 78,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-9214e1bf205a39a741c2838dbfd85e3fc12adb5fe54c4bdfd04489b7d813da22",
+        "content_hash": "9214e1bf205a39a741c2838dbfd85e3fc12adb5fe54c4bdfd04489b7d813da22",
+        "musicxml": "melodi/data/nft-039.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=362",
+        "comment": "Boka oppgjev firedel ≈ 72–84; 78 er valt til prøvelytting. Andre avslutning på takt 4 er uttrykkeleg 3/4.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-039-362.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-080",
+    "custom": true,
+    "title": "Bøhmerdans",
+    "source_code": "NF:T",
+    "table_page": "227",
+    "source_title": "Norske folkedansar: turdansar (1991), side 385",
+    "aliases": [
+      "Bøhmerdans"
+    ],
+    "row_ids": [
+      "3f5b4e3a-2b95-508b-91e6-e3bb68e2f65e"
+    ],
+    "tracks": [
+      {
+        "id": "nft-080",
+        "variant": "Slått nr. 80",
+        "tempo": 96,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-0178144f0fc786bd747f34f3dd050e628c7cfd206cc9e3890a21efd6955c99de",
+        "content_hash": "0178144f0fc786bd747f34f3dd050e628c7cfd206cc9e3890a21efd6955c99de",
+        "musicxml": "melodi/data/nft-080.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=385",
+        "comment": "Boka oppgjev firedel ≈ 96 (Klara Semb).",
+        "score_images": [
+          "melodi/notar/turdansar-nft-080-385.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-106-firetur-nes",
+    "custom": true,
+    "title": "Firetur frå Nes – alternativ slått 106",
+    "source_code": "NF:T",
+    "table_page": "277",
+    "source_title": "Norske folkedansar: turdansar (1991), side 413",
+    "aliases": [
+      "Firetur frå Nes – alternativ slått 106"
+    ],
+    "row_ids": [
+      "5084cbd0-679a-52c8-9a51-b9e3d6ee20e6"
+    ],
+    "tracks": [
+      {
+        "id": "nft-106-firetur-nes",
+        "variant": "Slått nr. 106",
+        "tempo": 168,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-1ba04dbbbb08db2f873e54d9473514443e7d5623f5805cecfb7974104f2e9da5",
+        "content_hash": "1ba04dbbbb08db2f873e54d9473514443e7d5623f5805cecfb7974104f2e9da5",
+        "musicxml": "melodi/data/nft-106-firetur-nes.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=413",
+        "comment": "Alternativ Englis nr. 30 frå Ringerike. Boka oppgjev firedel ≈ 160–176 for Firetur frå Nes; prøvelytting brukar 168.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-106-413.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-106-attetur-asker",
+    "custom": true,
+    "title": "Åttetur frå Asker – alternativ slått 106",
+    "source_code": "NF:T",
+    "table_page": "279",
+    "source_title": "Norske folkedansar: turdansar (1991), side 413",
+    "aliases": [
+      "Åttetur frå Asker – alternativ slått 106"
+    ],
+    "row_ids": [
+      "82163c8d-5d65-5261-ba91-f4fc44f73000"
+    ],
+    "tracks": [
+      {
+        "id": "nft-106-attetur-asker",
+        "variant": "Slått nr. 106",
+        "tempo": 148,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-97600ca1e8c771ce2a135bf46a714ed4ecd724c7d328c329e612898c006b1575",
+        "content_hash": "97600ca1e8c771ce2a135bf46a714ed4ecd724c7d328c329e612898c006b1575",
+        "musicxml": "melodi/data/nft-106-attetur-asker.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=413",
+        "comment": "Alternativ Englis nr. 30 frå Ringerike. Boka oppgjev firedel ≈ 144–152 for Åttetur frå Asker; prøvelytting brukar 148.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-106-413.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-126",
+    "custom": true,
+    "title": "Pariserpolka med turar",
+    "source_code": "NF:T",
+    "table_page": "322",
+    "source_title": "Norske folkedansar: turdansar (1991), side 424",
+    "aliases": [
+      "Pariserpolka med turar"
+    ],
+    "row_ids": [
+      "5de1dfea-bf84-59a5-a8f5-51283e6ce211"
+    ],
+    "tracks": [
+      {
+        "id": "nft-126",
+        "variant": "Slått nr. 126",
+        "tempo": 84,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-cce5ce515845ea39b72353d2de42064844849738df8ac4a5cbbfe0b728f3d189",
+        "content_hash": "cce5ce515845ea39b72353d2de42064844849738df8ac4a5cbbfe0b728f3d189",
+        "musicxml": "melodi/data/nft-126.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=424",
+        "comment": "Boka oppgjev firedel ≈ 84 (Klara Semb). I dobbeltgrepa i takt 23–24 spelar prøvelyttinga den øvste meloditonen.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-126-424.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-010",
+    "custom": true,
+    "title": "Sekskorsedansen frå Melvær",
+    "source_code": "NF:T",
+    "table_page": "131",
+    "source_title": "Norske folkedansar: turdansar (1991), side 344",
+    "aliases": [
+      "Sekskorsedansen frå Melvær"
+    ],
+    "row_ids": [
+      "de84887f-ce0a-5153-8f67-621e2f6146e2"
+    ],
+    "tracks": [
+      {
+        "id": "nft-010",
+        "variant": "Slått nr. 10",
+        "tempo": 76,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-99bd168efd111ae6db13c5dca6e55040955ac8ccdddaee93f5b88c6b634625fe",
+        "content_hash": "99bd168efd111ae6db13c5dca6e55040955ac8ccdddaee93f5b88c6b634625fe",
+        "musicxml": "melodi/data/nft-010.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=344",
+        "comment": "Firedel ≈ 76, tempoet i kjeldeopptaket. Rolig reinlenderrytme, som oppgjeve i boka.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-010-344.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-004",
+    "custom": true,
+    "title": "Tridans frå Meråker – springar etter J. J. Brekken",
+    "source_code": "NF:T",
+    "table_page": "111",
+    "source_title": "Norske folkedansar: turdansar (1991), side 340",
+    "aliases": [
+      "Tridans frå Meråker – springar etter J. J. Brekken"
+    ],
+    "row_ids": [
+      "87c5dd26-cf82-5404-bf82-cf6d1266df54"
+    ],
+    "tracks": [
+      {
+        "id": "nft-004",
+        "variant": "Slått nr. 4",
+        "tempo": 156,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-da3ff4b7b6eff6904754e6b9da5170122d592cac4f9d3b0749a79544f6c43e4e",
+        "content_hash": "da3ff4b7b6eff6904754e6b9da5170122d592cac4f9d3b0749a79544f6c43e4e",
+        "musicxml": "melodi/data/nft-004.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=340",
+        "comment": "Boka oppgjev firedel ≈ 152–160. Øvste meloditone er brukt i dobbeltgrepa.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-004-340.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-037",
+    "custom": true,
+    "title": "Firetur frå Landvik",
+    "source_code": "NF:T",
+    "table_page": "158",
+    "source_title": "Norske folkedansar: turdansar (1991), side 360",
+    "aliases": [
+      "Firetur frå Landvik"
+    ],
+    "row_ids": [
+      "5665f5d5-2d5f-5404-bd48-88e9007dbce1"
+    ],
+    "tracks": [
+      {
+        "id": "nft-037",
+        "variant": "Slått nr. 37",
+        "tempo": 80,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-adb94745d2a2b016e0c53a7423352a7af33578c4df02303c908aa504803830ba",
+        "content_hash": "adb94745d2a2b016e0c53a7423352a7af33578c4df02303c908aa504803830ba",
+        "musicxml": "melodi/data/nft-037.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=360",
+        "comment": "Boka oppgjev firedel ≈ 72–88 i todelen og 148–160 i valsen. Prøvelytting brukar 80 og 154; dei to helsingstaktene er i 3/4.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-037-360.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-066",
+    "custom": true,
+    "title": "Hopser med vals",
+    "source_code": "NF:T",
+    "table_page": "185",
+    "source_title": "Norske folkedansar: turdansar (1991), side 376",
+    "aliases": [
+      "Hopser med vals"
+    ],
+    "row_ids": [
+      "3c4865c5-cb92-5b20-b9a5-d1d506ee639e"
+    ],
+    "tracks": [
+      {
+        "id": "nft-066",
+        "variant": "Slått nr. 66",
+        "tempo": 102,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-36cf355eb683e3997a1bb3f3f7649430c6d591459c5a6db2590b8da3315a5dff",
+        "content_hash": "36cf355eb683e3997a1bb3f3f7649430c6d591459c5a6db2590b8da3315a5dff",
+        "musicxml": "melodi/data/nft-066.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=376",
+        "comment": "Firedel ≈ 96–108 i hopseren og 162–180 i valsen. Prøvelytting brukar 102 og 171.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-066-376.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-081",
+    "custom": true,
+    "title": "Mølledansen",
+    "source_code": "NF:T",
+    "table_page": "223",
+    "source_title": "Norske folkedansar: turdansar (1991), side 386",
+    "aliases": [
+      "Mølledansen"
+    ],
+    "row_ids": [
+      "2dbe61ef-8771-5e66-bfc1-353f38f91339"
+    ],
+    "tracks": [
+      {
+        "id": "nft-081",
+        "variant": "Slått nr. 81",
+        "tempo": 102,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-674e73e2fb4806cf5fa87987bd732d4be4a6397cd6d133c92cf8df1e26b76dcf",
+        "content_hash": "674e73e2fb4806cf5fa87987bd732d4be4a6397cd6d133c92cf8df1e26b76dcf",
+        "musicxml": "melodi/data/nft-081.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=386",
+        "comment": "Boka oppgjev firedel ≈ 96–108; prøvelytting brukar 102.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-081-386.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-078",
+    "custom": true,
+    "title": "Figaro – Niels Christian Brøgger",
+    "source_code": "NF:T",
+    "table_page": "209",
+    "source_title": "Norske folkedansar: turdansar (1991), side 384",
+    "aliases": [
+      "Figaro – Niels Christian Brøgger"
+    ],
+    "row_ids": [
+      "2a461375-003b-5187-92f7-fde75246f13f",
+      "330cbd14-63b4-54e5-ae42-3cf73646b0e2",
+      "b5060547-b310-519b-9233-cc57d37857b4"
+    ],
+    "tracks": [
+      {
+        "id": "nft-078",
+        "variant": "Slått nr. 78",
+        "tempo": 150,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-4ea067ebc50806086d2cfe9ffec240971e607e8cfba2c0ba1a8ab5bdeb7fc8ce",
+        "content_hash": "4ea067ebc50806086d2cfe9ffec240971e607e8cfba2c0ba1a8ab5bdeb7fc8ce",
+        "musicxml": "melodi/data/nft-078.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=384",
+        "comment": "Boka oppgjev firedel ≈ 140–160. Prøvelytting brukar 150 og øvste meloditone i dobbeltgrepa.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-078-384.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-085",
+    "custom": true,
+    "title": "Polonese – Trond Knudsen nr. 299",
+    "source_code": "NF:T",
+    "table_page": "263",
+    "source_title": "Norske folkedansar: turdansar (1991), side 397",
+    "aliases": [
+      "Polonese – Trond Knudsen nr. 299"
+    ],
+    "row_ids": [
+      "0bea2495-f52e-5056-a995-c37b80d00a99"
+    ],
+    "tracks": [
+      {
+        "id": "nft-085",
+        "variant": "Slått nr. 85",
+        "tempo": 84,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-2f141862078b41dff44d3751a93d801127f97461125275b56e03c4a3eefdb271",
+        "content_hash": "2f141862078b41dff44d3751a93d801127f97461125275b56e03c4a3eefdb271",
+        "musicxml": "melodi/data/nft-085.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=397",
+        "comment": "Boka oppgjev firedel ≈ 84.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-085-397.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-092",
+    "custom": true,
+    "title": "Åttapardansen – Dei Hytlan",
+    "source_code": "NF:T",
+    "table_page": "271",
+    "source_title": "Norske folkedansar: turdansar (1991), side 404",
+    "aliases": [
+      "Åttapardansen – Dei Hytlan"
+    ],
+    "row_ids": [
+      "4d5c9915-af4a-5506-8094-8518aaa18e57",
+      "d8f8bfcc-34d8-5c38-9ee4-cec09b8b3d10"
+    ],
+    "tracks": [
+      {
+        "id": "nft-092",
+        "variant": "Slått nr. 92",
+        "tempo": 83,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-02f93e677d57999c6266589575739b59433b3aad6a776ef2af6b23f42d269ee3",
+        "content_hash": "02f93e677d57999c6266589575739b59433b3aad6a776ef2af6b23f42d269ee3",
+        "musicxml": "melodi/data/nft-092.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=404",
+        "comment": "Boka oppgjev firedel ≈ 78–88. Reinlenderslått etter Ivar Fuglestad, brukt i boka som døme på lokal slåttetradisjon. Den valfrie parentesnoten i fyrste takt er med.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-092-404.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-096",
+    "custom": true,
+    "title": "Stjernetur – vals etter Syver Stene",
+    "source_code": "NF:T",
+    "table_page": "284",
+    "source_title": "Norske folkedansar: turdansar (1991), side 407",
+    "aliases": [
+      "Stjernetur – vals etter Syver Stene"
+    ],
+    "row_ids": [
+      "896536d6-cd26-5493-b234-1c56411ebb20"
+    ],
+    "tracks": [
+      {
+        "id": "nft-096",
+        "variant": "Slått nr. 96",
+        "tempo": 171,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-88ab49625fc9ca956795284831954c73aeca7d8b9d90d5ea5894140c281cc4d4",
+        "content_hash": "88ab49625fc9ca956795284831954c73aeca7d8b9d90d5ea5894140c281cc4d4",
+        "musicxml": "melodi/data/nft-096.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=407",
+        "comment": "Boka oppgjev firedel ≈ 162–180. Vals nr. 68 etter Syver Stene er teken med som døme på lokal musikktradisjon.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-096-407.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-118",
+    "custom": true,
+    "title": "Varsovienne",
+    "source_code": "NF:T",
+    "table_page": "301",
+    "source_title": "Norske folkedansar: turdansar (1991), side 418, 419",
+    "aliases": [
+      "Varsovienne"
+    ],
+    "row_ids": [
+      "697a66a6-4444-5dcb-b215-757c96410dca"
+    ],
+    "tracks": [
+      {
+        "id": "nft-118",
+        "variant": "Slått nr. 118",
+        "tempo": 141,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-7b196ace16acc423d9f18e3e4db3353e8245db107436cf7bae78bd8f07b5f0f8",
+        "content_hash": "7b196ace16acc423d9f18e3e4db3353e8245db107436cf7bae78bd8f07b5f0f8",
+        "musicxml": "melodi/data/nft-118.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=418",
+        "comment": "Boka oppgjev firedel = 138–144 (Klara Semb). Prøvelytting brukar 141.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-118-418.jpg",
+          "melodi/notar/turdansar-nft-118-419.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-125",
+    "custom": true,
+    "title": "Gamal reinlender / Sunnmørsreinlender – frå Vingelen",
+    "source_code": "NF:T",
+    "table_page": "312",
+    "source_title": "Norske folkedansar: turdansar (1991), side 424",
+    "aliases": [
+      "Gamal reinlender / Sunnmørsreinlender – frå Vingelen"
+    ],
+    "row_ids": [
+      "984c5baf-0b6e-534a-b10b-2856a9bf577f",
+      "a84c427a-2e5d-511d-9cbb-c10667358502"
+    ],
+    "tracks": [
+      {
+        "id": "nft-125",
+        "variant": "Slått nr. 125",
+        "tempo": 82,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-15ca5ef407e47dd80d27d43b4cd47c1c127da42a218ca6f3743b761ddee2aaae",
+        "content_hash": "15ca5ef407e47dd80d27d43b4cd47c1c127da42a218ca6f3743b761ddee2aaae",
+        "musicxml": "melodi/data/nft-125.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=424",
+        "comment": "Boka oppgjev firedel ≈ 76–88 (Klara Semb). Prøvelytting brukar 82.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-125-424.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-121",
+    "custom": true,
+    "title": "Tyrolarvals – Trond Knudsen nr. 122",
+    "source_code": "NF:T",
+    "table_page": "305",
+    "source_title": "Norske folkedansar: turdansar (1991), side 420",
+    "aliases": [
+      "Tyrolarvals – Trond Knudsen nr. 122"
+    ],
+    "row_ids": [
+      "c00dcc1c-0d54-585a-a4dd-8beef262e3bb"
+    ],
+    "tracks": [
+      {
+        "id": "nft-121",
+        "variant": "Slått nr. 121",
+        "tempo": 138,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-e9fcefd9480392fe8d8d8ac2ee9d3c30134b48021930a5c437a707fe9ec1e39e",
+        "content_hash": "e9fcefd9480392fe8d8d8ac2ee9d3c30134b48021930a5c437a707fe9ec1e39e",
+        "musicxml": "melodi/data/nft-121.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=420",
+        "comment": "Boka oppgjev firedel = 132–144; prøvelytting brukar 138.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-121-420.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-123",
+    "custom": true,
+    "title": "Pas d’Espagne",
+    "source_code": "NF:T",
+    "table_page": "309",
+    "source_title": "Norske folkedansar: turdansar (1991), side 422",
+    "aliases": [
+      "Pas d’Espagne"
+    ],
+    "row_ids": [
+      "7b527996-4bb3-58c7-81b2-cb80fc44fa1a"
+    ],
+    "tracks": [
+      {
+        "id": "nft-123",
+        "variant": "Slått nr. 123",
+        "tempo": 152,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-cad2f4d49a17b8ced124fd6551d2d7a7dc25f89c9bd4d31c79a6e6a872a13a25",
+        "content_hash": "cad2f4d49a17b8ced124fd6551d2d7a7dc25f89c9bd4d31c79a6e6a872a13a25",
+        "musicxml": "melodi/data/nft-123.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=422",
+        "comment": "Boka oppgjev firedel ≈ 144–160; prøvelytting brukar 152.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-123-422.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-095",
+    "custom": true,
+    "title": "Enkemannsvalsen",
+    "source_code": "NF:T",
+    "table_page": "286",
+    "source_title": "Norske folkedansar: turdansar (1991), side 406, 407",
+    "aliases": [
+      "Enkemannsvalsen"
+    ],
+    "row_ids": [
+      "f8337051-a48c-5c90-812c-42fa5b6d7d80"
+    ],
+    "tracks": [
+      {
+        "id": "nft-095",
+        "variant": "Slått nr. 95",
+        "tempo": 96,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-b2546c6e8ba2a1cc2fc535d66f13426c13146f3e85e91f2906725fd7b50de4d5",
+        "content_hash": "b2546c6e8ba2a1cc2fc535d66f13426c13146f3e85e91f2906725fd7b50de4d5",
+        "musicxml": "melodi/data/nft-095.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=406",
+        "comment": "Boka oppgjev firedel ≈ 96 i todelen og 168 i valsen.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-095-406.jpg",
+          "melodi/notar/turdansar-nft-095-407.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-008",
+    "custom": true,
+    "title": "Sjusprang frå Landvik",
+    "source_code": "NF:T",
+    "table_page": "116",
+    "source_title": "Norske folkedansar: turdansar (1991), side 342, 343",
+    "aliases": [
+      "Sjusprang frå Landvik"
+    ],
+    "row_ids": [
+      "ec99d0f4-52c0-5306-8b77-76577d89199e"
+    ],
+    "tracks": [
+      {
+        "id": "nft-008",
+        "variant": "Slått nr. 8",
+        "tempo": 78,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-3ff630eb7905189c7fd8ebf833d520094491865ed6ecc1a43aa52f85e6b1cdb4",
+        "content_hash": "3ff630eb7905189c7fd8ebf833d520094491865ed6ecc1a43aa52f85e6b1cdb4",
+        "musicxml": "melodi/data/nft-008.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=342",
+        "comment": "Firedel ≈ 72–84 i todelen og 152–160 i valsen. «rit.» i helsinga er her gjeve som 60 før valsen byrjar.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-008-342.jpg",
+          "melodi/notar/turdansar-nft-008-343.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-101",
+    "custom": true,
+    "title": "Åttetur med mølle – Daniel Hægstad nr. 11",
+    "source_code": "NF:T",
+    "table_page": "280",
+    "source_title": "Norske folkedansar: turdansar (1991), side 410",
+    "aliases": [
+      "Åttetur med mølle – Daniel Hægstad nr. 11"
+    ],
+    "row_ids": [
+      "28af6d52-e10b-58fc-b639-3eb9ce9ae76d"
+    ],
+    "tracks": [
+      {
+        "id": "nft-101",
+        "variant": "Slått nr. 101",
+        "tempo": 168,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-249e74618848147ae5fe9f309489cd5c7cf4abaddcd92bf1b013a00b4444834d",
+        "content_hash": "249e74618848147ae5fe9f309489cd5c7cf4abaddcd92bf1b013a00b4444834d",
+        "musicxml": "melodi/data/nft-101.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=410",
+        "comment": "Boka oppgjev firedel ≈ 160–176 (Klara Semb).",
+        "score_images": [
+          "melodi/notar/turdansar-nft-101-410.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-011",
+    "custom": true,
+    "title": "Krossdans frå Nordhordland",
+    "source_code": "NF:T",
+    "table_page": "133",
+    "source_title": "Norske folkedansar: turdansar (1991), side 344",
+    "aliases": [
+      "Krossdans frå Nordhordland"
+    ],
+    "row_ids": [
+      "aa0f716e-a85c-5e7b-8117-5623db7d54f4"
+    ],
+    "tracks": [
+      {
+        "id": "nft-011",
+        "variant": "Slått nr. 11",
+        "tempo": 152,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-69c753fea487149529dd9a839882dd264bcdb5e40e02eeeced04abda0672fa91",
+        "content_hash": "69c753fea487149529dd9a839882dd264bcdb5e40e02eeeced04abda0672fa91",
+        "musicxml": "melodi/data/nft-011.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=344",
+        "comment": "Boka oppgjev firedel ≈ 144–160 og notar utan taktstrekar. Prøvelytting brukar 152 og øvste meloditone i dobbeltgrepa; felestillet før melodien er ikkje spela som ein eigen tone.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-011-344.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-082-tur-1",
+    "custom": true,
+    "title": "Fransese – tur I",
+    "source_code": "NF:T",
+    "table_page": "230",
+    "source_title": "Norske folkedansar: turdansar (1991), side 387",
+    "aliases": [
+      "Fransese – tur I"
+    ],
+    "row_ids": [
+      "e758c6da-3c69-5498-8751-3645012a8dbb"
+    ],
+    "tracks": [
+      {
+        "id": "nft-082-tur-1",
+        "variant": "Slått nr. 82",
+        "tempo": 61,
+        "beat_unit": 1.5,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-c04afdad1ca70ede7037075a67aabaa4e7cd45b7a5f1101ccc87c8bcd5086bcf",
+        "content_hash": "c04afdad1ca70ede7037075a67aabaa4e7cd45b7a5f1101ccc87c8bcd5086bcf",
+        "musicxml": "melodi/data/nft-082-tur-1.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=387",
+        "comment": "Boka oppgjev punktert firedel ≈ 56–66; prøvelytting brukar 61.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-082-387.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-082-tur-2",
+    "custom": true,
+    "title": "Fransese – tur II",
+    "source_code": "NF:T",
+    "table_page": "230",
+    "source_title": "Norske folkedansar: turdansar (1991), side 388",
+    "aliases": [
+      "Fransese – tur II"
+    ],
+    "row_ids": [
+      "e758c6da-3c69-5498-8751-3645012a8dbb"
+    ],
+    "tracks": [
+      {
+        "id": "nft-082-tur-2",
+        "variant": "Slått nr. 82",
+        "tempo": 76,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-63fcd61315acd410238c8f3fd01a2106047b98f5575244c579a70be5add3257b",
+        "content_hash": "63fcd61315acd410238c8f3fd01a2106047b98f5575244c579a70be5add3257b",
+        "musicxml": "melodi/data/nft-082-tur-2.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=387",
+        "comment": "Boka oppgjev firedel ≈ 72–80. Øvste meloditone i dobbeltgrepa er brukt.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-082-388.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-082-tur-3",
+    "custom": true,
+    "title": "Fransese – tur III",
+    "source_code": "NF:T",
+    "table_page": "230",
+    "source_title": "Norske folkedansar: turdansar (1991), side 388, 389",
+    "aliases": [
+      "Fransese – tur III"
+    ],
+    "row_ids": [
+      "e758c6da-3c69-5498-8751-3645012a8dbb"
+    ],
+    "tracks": [
+      {
+        "id": "nft-082-tur-3",
+        "variant": "Slått nr. 82",
+        "tempo": 61,
+        "beat_unit": 1.5,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-bab6fb6eb5d6ea3a2b8bbb0552957d81651470f904b158dd0b3a921f982eb0b6",
+        "content_hash": "bab6fb6eb5d6ea3a2b8bbb0552957d81651470f904b158dd0b3a921f982eb0b6",
+        "musicxml": "melodi/data/nft-082-tur-3.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=387",
+        "comment": "Boka oppgjev punktert firedel ≈ 56–66. Prøvelytting brukar 61.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-082-388.jpg",
+          "melodi/notar/turdansar-nft-082-389.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-082-tur-4",
+    "custom": true,
+    "title": "Fransese – tur IV",
+    "source_code": "NF:T",
+    "table_page": "230",
+    "source_title": "Norske folkedansar: turdansar (1991), side 389",
+    "aliases": [
+      "Fransese – tur IV"
+    ],
+    "row_ids": [
+      "e758c6da-3c69-5498-8751-3645012a8dbb"
+    ],
+    "tracks": [
+      {
+        "id": "nft-082-tur-4",
+        "variant": "Slått nr. 82",
+        "tempo": 76,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-8d87491264d9a7afd311a29904051f66f1a156c95b35fb633c77aa87430bc1e6",
+        "content_hash": "8d87491264d9a7afd311a29904051f66f1a156c95b35fb633c77aa87430bc1e6",
+        "musicxml": "melodi/data/nft-082-tur-4.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=387",
+        "comment": "Boka oppgjev firedel ≈ 72–80. Takt 8 og 32 har 1½ firedel i den trykte noten; avskrifta held på dei trykte verdiane.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-082-389.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-082-tur-5",
+    "custom": true,
+    "title": "Fransese – tur V",
+    "source_code": "NF:T",
+    "table_page": "230",
+    "source_title": "Norske folkedansar: turdansar (1991), side 390",
+    "aliases": [
+      "Fransese – tur V"
+    ],
+    "row_ids": [
+      "e758c6da-3c69-5498-8751-3645012a8dbb"
+    ],
+    "tracks": [
+      {
+        "id": "nft-082-tur-5",
+        "variant": "Slått nr. 82",
+        "tempo": 76,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-66300df4d7f9d8d89aedd51b2943f2177b6dfdf866b05aba353ed890a9a69b48",
+        "content_hash": "66300df4d7f9d8d89aedd51b2943f2177b6dfdf866b05aba353ed890a9a69b48",
+        "musicxml": "melodi/data/nft-082-tur-5.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=387",
+        "comment": "Boka oppgjev firedel ≈ 72–80.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-082-390.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-082-tur-6",
+    "custom": true,
+    "title": "Fransese – tur VI",
+    "source_code": "NF:T",
+    "table_page": "230",
+    "source_title": "Norske folkedansar: turdansar (1991), side 390, 391",
+    "aliases": [
+      "Fransese – tur VI"
+    ],
+    "row_ids": [
+      "e758c6da-3c69-5498-8751-3645012a8dbb"
+    ],
+    "tracks": [
+      {
+        "id": "nft-082-tur-6",
+        "variant": "Slått nr. 82",
+        "tempo": 76,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-aac43bb530ab0fd90d765ebff88d257f0ab954f157e76a2d7242050339199836",
+        "content_hash": "aac43bb530ab0fd90d765ebff88d257f0ab954f157e76a2d7242050339199836",
+        "musicxml": "melodi/data/nft-082-tur-6.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=387",
+        "comment": "Boka oppgjev firedel ≈ 72–80, og 54–60 frå takt 57. Prøvelytting brukar 76 og 57; øvste meloditone i dobbeltgrepa.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-082-390.jpg",
+          "melodi/notar/turdansar-nft-082-391.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-083-tur-1",
+    "custom": true,
+    "title": "Lanciers – tur I",
+    "source_code": "NF:T",
+    "table_page": "244",
+    "source_title": "Norske folkedansar: turdansar (1991), side 392",
+    "aliases": [
+      "Lanciers – tur I"
+    ],
+    "row_ids": [
+      "56ef2b6f-e412-5369-918e-3f1aae6fc059"
+    ],
+    "tracks": [
+      {
+        "id": "nft-083-tur-1",
+        "variant": "Slått nr. 83",
+        "tempo": 136,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-c652ab7f6ede9f8fb4980dd836bef58e9b3a8577423bc8f2fc29241db2dd61cf",
+        "content_hash": "c652ab7f6ede9f8fb4980dd836bef58e9b3a8577423bc8f2fc29241db2dd61cf",
+        "musicxml": "melodi/data/nft-083-tur-1.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=392",
+        "comment": "Firedel ≈ 132–140. Førespel, fyrste tema to gonger, andre tema, så D.S. attende til fyrste tema éin gong. D.S. er skriven ut i avspelinga.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-083-392.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-083-tur-3",
+    "custom": true,
+    "title": "Lanciers – tur III",
+    "source_code": "NF:T",
+    "table_page": "244",
+    "source_title": "Norske folkedansar: turdansar (1991), side 393",
+    "aliases": [
+      "Lanciers – tur III"
+    ],
+    "row_ids": [
+      "56ef2b6f-e412-5369-918e-3f1aae6fc059"
+    ],
+    "tracks": [
+      {
+        "id": "nft-083-tur-3",
+        "variant": "Slått nr. 83",
+        "tempo": 136,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-01b9f869fdda0d7ac4dc10751219d7efd0530e0a88dd5d5a1f0120aab75f7d6b",
+        "content_hash": "01b9f869fdda0d7ac4dc10751219d7efd0530e0a88dd5d5a1f0120aab75f7d6b",
+        "musicxml": "melodi/data/nft-083-tur-3.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=392",
+        "comment": "Firedel ≈ 132–140. Førespelet og fire omgangar med D.S. er skrivne ut; fjerde omgang brukar siste avslutning.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-083-393.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-083-tur-4",
+    "custom": true,
+    "title": "Lanciers – tur IV",
+    "source_code": "NF:T",
+    "table_page": "244",
+    "source_title": "Norske folkedansar: turdansar (1991), side 393",
+    "aliases": [
+      "Lanciers – tur IV"
+    ],
+    "row_ids": [
+      "56ef2b6f-e412-5369-918e-3f1aae6fc059"
+    ],
+    "tracks": [
+      {
+        "id": "nft-083-tur-4",
+        "variant": "Slått nr. 83",
+        "tempo": 136,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-411259a3446d2a2f04603bef52fce473b9e9fcdb934da0e574687c9136d34b3a",
+        "content_hash": "411259a3446d2a2f04603bef52fce473b9e9fcdb934da0e574687c9136d34b3a",
+        "musicxml": "melodi/data/nft-083-tur-4.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=392",
+        "comment": "Firedel ≈ 132–140. Førespel og fire omgangar; D.S. og fjerde avslutning er skrivne ut.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-083-393.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-083-tur-2",
+    "custom": true,
+    "title": "Lanciers – tur II",
+    "source_code": "NF:T",
+    "table_page": "244",
+    "source_title": "Norske folkedansar: turdansar (1991), side 392",
+    "aliases": [
+      "Lanciers – tur II"
+    ],
+    "row_ids": [
+      "56ef2b6f-e412-5369-918e-3f1aae6fc059"
+    ],
+    "tracks": [
+      {
+        "id": "nft-083-tur-2",
+        "variant": "Slått nr. 83",
+        "tempo": 76,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-6798b983eb84d23097a9f684c7634a4a399d3eb541c756bdeab5dfcc3f492ec5",
+        "content_hash": "6798b983eb84d23097a9f684c7634a4a399d3eb541c756bdeab5dfcc3f492ec5",
+        "musicxml": "melodi/data/nft-083-tur-2.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=392",
+        "comment": "Firedel ≈ 72–80. Førespel og fire omgangar med trykte repetisjonar; siste omgang har fjerde avslutning. D.S. er skriven ut.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-083-392.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-083-tur-5",
+    "custom": true,
+    "title": "Lanciers – tur V",
+    "source_code": "NF:T",
+    "table_page": "244",
+    "source_title": "Norske folkedansar: turdansar (1991), side 394",
+    "aliases": [
+      "Lanciers – tur V"
+    ],
+    "row_ids": [
+      "56ef2b6f-e412-5369-918e-3f1aae6fc059"
+    ],
+    "tracks": [
+      {
+        "id": "nft-083-tur-5",
+        "variant": "Slått nr. 83",
+        "tempo": 84,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-f79ed6a55e9ef27925105dffb0e0598b3ed92ec4976e0c3e80e0b283a54b56df",
+        "content_hash": "f79ed6a55e9ef27925105dffb0e0598b3ed92ec4976e0c3e80e0b283a54b56df",
+        "musicxml": "melodi/data/nft-083-tur-5.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=392",
+        "comment": "Firedel ≈ 80–88. Førespel, fyrste tema to gonger, andre tema, D.S. til Fine. D.S. er skriven ut.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-083-394.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-084-tur-1",
+    "custom": true,
+    "title": "Kvadrilje – tur I",
+    "source_code": "NF:T",
+    "table_page": "254",
+    "source_title": "Norske folkedansar: turdansar (1991), side 394, 395",
+    "aliases": [
+      "Kvadrilje – tur I"
+    ],
+    "row_ids": [
+      "6edb5951-8028-5f3e-ba4c-5d02636dfb99"
+    ],
+    "tracks": [
+      {
+        "id": "nft-084-tur-1",
+        "variant": "Slått nr. 84",
+        "tempo": 92,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-6dd36558e0c9f39e84e3d160c5347f21ce823b9543150b4423119469c53c49ad",
+        "content_hash": "6dd36558e0c9f39e84e3d160c5347f21ce823b9543150b4423119469c53c49ad",
+        "musicxml": "melodi/data/nft-084-tur-1.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=394",
+        "comment": "Firedel ≈ 88–96. D.C. til Fine er skriven ut; fermaten i Fine er ikkje tidsforlengd.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-084-394.jpg",
+          "melodi/notar/turdansar-nft-084-395.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-084-tur-2",
+    "custom": true,
+    "title": "Kvadrilje – tur II",
+    "source_code": "NF:T",
+    "table_page": "254",
+    "source_title": "Norske folkedansar: turdansar (1991), side 395",
+    "aliases": [
+      "Kvadrilje – tur II"
+    ],
+    "row_ids": [
+      "6edb5951-8028-5f3e-ba4c-5d02636dfb99"
+    ],
+    "tracks": [
+      {
+        "id": "nft-084-tur-2",
+        "variant": "Slått nr. 84",
+        "tempo": 71,
+        "beat_unit": 1.5,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-7cc22084a70147be548501f50ff442421e223da26065acbf43c60e226062f175",
+        "content_hash": "7cc22084a70147be548501f50ff442421e223da26065acbf43c60e226062f175",
+        "musicxml": "melodi/data/nft-084-tur-2.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=394",
+        "comment": "Punktert firedel ≈ 66–76. D.C. til Fine er skriven ut.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-084-395.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-084-tur-3",
+    "custom": true,
+    "title": "Kvadrilje – tur III",
+    "source_code": "NF:T",
+    "table_page": "254",
+    "source_title": "Norske folkedansar: turdansar (1991), side 395",
+    "aliases": [
+      "Kvadrilje – tur III"
+    ],
+    "row_ids": [
+      "6edb5951-8028-5f3e-ba4c-5d02636dfb99"
+    ],
+    "tracks": [
+      {
+        "id": "nft-084-tur-3",
+        "variant": "Slått nr. 84",
+        "tempo": 92,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-57fe224e0b4c1a8b1ec04dcc16f39293acb0fda90e05581082de72bf74aefb08",
+        "content_hash": "57fe224e0b4c1a8b1ec04dcc16f39293acb0fda90e05581082de72bf74aefb08",
+        "musicxml": "melodi/data/nft-084-tur-3.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=394",
+        "comment": "Firedel ≈ 88–96. D.C. frå merket til Fine er skriven ut.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-084-395.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-084-tur-4",
+    "custom": true,
+    "title": "Kvadrilje – tur IV",
+    "source_code": "NF:T",
+    "table_page": "254",
+    "source_title": "Norske folkedansar: turdansar (1991), side 396",
+    "aliases": [
+      "Kvadrilje – tur IV"
+    ],
+    "row_ids": [
+      "6edb5951-8028-5f3e-ba4c-5d02636dfb99"
+    ],
+    "tracks": [
+      {
+        "id": "nft-084-tur-4",
+        "variant": "Slått nr. 84",
+        "tempo": 92,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-646805b77ef513763629b10a01d1ac04b742055d323f03da8b65b130695e0fe1",
+        "content_hash": "646805b77ef513763629b10a01d1ac04b742055d323f03da8b65b130695e0fe1",
+        "musicxml": "melodi/data/nft-084-tur-4.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=394",
+        "comment": "Firedel ≈ 88–96. D.C. til Fine er skriven ut; fermaten er ikkje tidsforlengd.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-084-396.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-084-tur-5",
+    "custom": true,
+    "title": "Kvadrilje – tur V",
+    "source_code": "NF:T",
+    "table_page": "254",
+    "source_title": "Norske folkedansar: turdansar (1991), side 396",
+    "aliases": [
+      "Kvadrilje – tur V"
+    ],
+    "row_ids": [
+      "6edb5951-8028-5f3e-ba4c-5d02636dfb99"
+    ],
+    "tracks": [
+      {
+        "id": "nft-084-tur-5",
+        "variant": "Slått nr. 84",
+        "tempo": 71,
+        "beat_unit": 1.5,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-d79032d0737c48fd46c4e6601d0755107da7951191557b8e95873389b1bcad7e",
+        "content_hash": "d79032d0737c48fd46c4e6601d0755107da7951191557b8e95873389b1bcad7e",
+        "musicxml": "melodi/data/nft-084-tur-5.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=394",
+        "comment": "Punktert firedel ≈ 66–76. Begge avslutningar og D.C. til Fine er skrivne ut.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-084-396.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "rad-e758c6da-3c69-5498-8751-3645012a8dbb",
+    "aggregate": true,
+    "source_title": "Fransese · NF:T, side 230",
+    "title": "Fransese",
+    "row_ids": [
+      "e758c6da-3c69-5498-8751-3645012a8dbb"
+    ],
+    "aliases": [],
+    "source_code": "NF:T",
+    "table_page": "230",
+    "tracks": [
+      {
+        "id": "nft-082-tur-1",
+        "variant": "Slått nr. 82",
+        "tempo": 61,
+        "beat_unit": 1.5,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-c04afdad1ca70ede7037075a67aabaa4e7cd45b7a5f1101ccc87c8bcd5086bcf",
+        "content_hash": "c04afdad1ca70ede7037075a67aabaa4e7cd45b7a5f1101ccc87c8bcd5086bcf",
+        "musicxml": "melodi/data/nft-082-tur-1.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=387",
+        "comment": "Boka oppgjev punktert firedel ≈ 56–66; prøvelytting brukar 61.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-082-387.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-082-tur-2",
+        "variant": "Slått nr. 82",
+        "tempo": 76,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-63fcd61315acd410238c8f3fd01a2106047b98f5575244c579a70be5add3257b",
+        "content_hash": "63fcd61315acd410238c8f3fd01a2106047b98f5575244c579a70be5add3257b",
+        "musicxml": "melodi/data/nft-082-tur-2.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=387",
+        "comment": "Boka oppgjev firedel ≈ 72–80. Øvste meloditone i dobbeltgrepa er brukt.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-082-388.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-082-tur-3",
+        "variant": "Slått nr. 82",
+        "tempo": 61,
+        "beat_unit": 1.5,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-bab6fb6eb5d6ea3a2b8bbb0552957d81651470f904b158dd0b3a921f982eb0b6",
+        "content_hash": "bab6fb6eb5d6ea3a2b8bbb0552957d81651470f904b158dd0b3a921f982eb0b6",
+        "musicxml": "melodi/data/nft-082-tur-3.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=387",
+        "comment": "Boka oppgjev punktert firedel ≈ 56–66. Prøvelytting brukar 61.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-082-388.jpg",
+          "melodi/notar/turdansar-nft-082-389.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-082-tur-4",
+        "variant": "Slått nr. 82",
+        "tempo": 76,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-8d87491264d9a7afd311a29904051f66f1a156c95b35fb633c77aa87430bc1e6",
+        "content_hash": "8d87491264d9a7afd311a29904051f66f1a156c95b35fb633c77aa87430bc1e6",
+        "musicxml": "melodi/data/nft-082-tur-4.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=387",
+        "comment": "Boka oppgjev firedel ≈ 72–80. Takt 8 og 32 har 1½ firedel i den trykte noten; avskrifta held på dei trykte verdiane.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-082-389.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-082-tur-5",
+        "variant": "Slått nr. 82",
+        "tempo": 76,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-66300df4d7f9d8d89aedd51b2943f2177b6dfdf866b05aba353ed890a9a69b48",
+        "content_hash": "66300df4d7f9d8d89aedd51b2943f2177b6dfdf866b05aba353ed890a9a69b48",
+        "musicxml": "melodi/data/nft-082-tur-5.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=387",
+        "comment": "Boka oppgjev firedel ≈ 72–80.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-082-390.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-082-tur-6",
+        "variant": "Slått nr. 82",
+        "tempo": 76,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-aac43bb530ab0fd90d765ebff88d257f0ab954f157e76a2d7242050339199836",
+        "content_hash": "aac43bb530ab0fd90d765ebff88d257f0ab954f157e76a2d7242050339199836",
+        "musicxml": "melodi/data/nft-082-tur-6.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=387",
+        "comment": "Boka oppgjev firedel ≈ 72–80, og 54–60 frå takt 57. Prøvelytting brukar 76 og 57; øvste meloditone i dobbeltgrepa.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-082-390.jpg",
+          "melodi/notar/turdansar-nft-082-391.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "rad-6edb5951-8028-5f3e-ba4c-5d02636dfb99",
+    "aggregate": true,
+    "source_title": "Kvadrilje · NF:T, side 254",
+    "title": "Kvadrilje",
+    "row_ids": [
+      "6edb5951-8028-5f3e-ba4c-5d02636dfb99"
+    ],
+    "aliases": [],
+    "source_code": "NF:T",
+    "table_page": "254",
+    "tracks": [
+      {
+        "id": "nft-084-tur-1",
+        "variant": "Slått nr. 84",
+        "tempo": 92,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-6dd36558e0c9f39e84e3d160c5347f21ce823b9543150b4423119469c53c49ad",
+        "content_hash": "6dd36558e0c9f39e84e3d160c5347f21ce823b9543150b4423119469c53c49ad",
+        "musicxml": "melodi/data/nft-084-tur-1.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=394",
+        "comment": "Firedel ≈ 88–96. D.C. til Fine er skriven ut; fermaten i Fine er ikkje tidsforlengd.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-084-394.jpg",
+          "melodi/notar/turdansar-nft-084-395.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-084-tur-2",
+        "variant": "Slått nr. 84",
+        "tempo": 71,
+        "beat_unit": 1.5,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-7cc22084a70147be548501f50ff442421e223da26065acbf43c60e226062f175",
+        "content_hash": "7cc22084a70147be548501f50ff442421e223da26065acbf43c60e226062f175",
+        "musicxml": "melodi/data/nft-084-tur-2.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=394",
+        "comment": "Punktert firedel ≈ 66–76. D.C. til Fine er skriven ut.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-084-395.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-084-tur-3",
+        "variant": "Slått nr. 84",
+        "tempo": 92,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-57fe224e0b4c1a8b1ec04dcc16f39293acb0fda90e05581082de72bf74aefb08",
+        "content_hash": "57fe224e0b4c1a8b1ec04dcc16f39293acb0fda90e05581082de72bf74aefb08",
+        "musicxml": "melodi/data/nft-084-tur-3.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=394",
+        "comment": "Firedel ≈ 88–96. D.C. frå merket til Fine er skriven ut.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-084-395.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-084-tur-4",
+        "variant": "Slått nr. 84",
+        "tempo": 92,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-646805b77ef513763629b10a01d1ac04b742055d323f03da8b65b130695e0fe1",
+        "content_hash": "646805b77ef513763629b10a01d1ac04b742055d323f03da8b65b130695e0fe1",
+        "musicxml": "melodi/data/nft-084-tur-4.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=394",
+        "comment": "Firedel ≈ 88–96. D.C. til Fine er skriven ut; fermaten er ikkje tidsforlengd.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-084-396.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-084-tur-5",
+        "variant": "Slått nr. 84",
+        "tempo": 71,
+        "beat_unit": 1.5,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-d79032d0737c48fd46c4e6601d0755107da7951191557b8e95873389b1bcad7e",
+        "content_hash": "d79032d0737c48fd46c4e6601d0755107da7951191557b8e95873389b1bcad7e",
+        "musicxml": "melodi/data/nft-084-tur-5.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=394",
+        "comment": "Punktert firedel ≈ 66–76. Begge avslutningar og D.C. til Fine er skrivne ut.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-084-396.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "rad-56ef2b6f-e412-5369-918e-3f1aae6fc059",
+    "aggregate": true,
+    "source_title": "Lanciers frå Vardø, Finnmark · NF:T, side 244",
+    "title": "Lanciers frå Vardø, Finnmark",
+    "row_ids": [
+      "56ef2b6f-e412-5369-918e-3f1aae6fc059"
+    ],
+    "aliases": [],
+    "source_code": "NF:T",
+    "table_page": "244",
+    "tracks": [
+      {
+        "id": "nft-083-tur-1",
+        "variant": "Slått nr. 83",
+        "tempo": 136,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-c652ab7f6ede9f8fb4980dd836bef58e9b3a8577423bc8f2fc29241db2dd61cf",
+        "content_hash": "c652ab7f6ede9f8fb4980dd836bef58e9b3a8577423bc8f2fc29241db2dd61cf",
+        "musicxml": "melodi/data/nft-083-tur-1.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=392",
+        "comment": "Firedel ≈ 132–140. Førespel, fyrste tema to gonger, andre tema, så D.S. attende til fyrste tema éin gong. D.S. er skriven ut i avspelinga.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-083-392.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-083-tur-3",
+        "variant": "Slått nr. 83",
+        "tempo": 136,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-01b9f869fdda0d7ac4dc10751219d7efd0530e0a88dd5d5a1f0120aab75f7d6b",
+        "content_hash": "01b9f869fdda0d7ac4dc10751219d7efd0530e0a88dd5d5a1f0120aab75f7d6b",
+        "musicxml": "melodi/data/nft-083-tur-3.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=392",
+        "comment": "Firedel ≈ 132–140. Førespelet og fire omgangar med D.S. er skrivne ut; fjerde omgang brukar siste avslutning.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-083-393.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-083-tur-4",
+        "variant": "Slått nr. 83",
+        "tempo": 136,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-411259a3446d2a2f04603bef52fce473b9e9fcdb934da0e574687c9136d34b3a",
+        "content_hash": "411259a3446d2a2f04603bef52fce473b9e9fcdb934da0e574687c9136d34b3a",
+        "musicxml": "melodi/data/nft-083-tur-4.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=392",
+        "comment": "Firedel ≈ 132–140. Førespel og fire omgangar; D.S. og fjerde avslutning er skrivne ut.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-083-393.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-083-tur-2",
+        "variant": "Slått nr. 83",
+        "tempo": 76,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-6798b983eb84d23097a9f684c7634a4a399d3eb541c756bdeab5dfcc3f492ec5",
+        "content_hash": "6798b983eb84d23097a9f684c7634a4a399d3eb541c756bdeab5dfcc3f492ec5",
+        "musicxml": "melodi/data/nft-083-tur-2.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=392",
+        "comment": "Firedel ≈ 72–80. Førespel og fire omgangar med trykte repetisjonar; siste omgang har fjerde avslutning. D.S. er skriven ut.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-083-392.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-083-tur-5",
+        "variant": "Slått nr. 83",
+        "tempo": 84,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-f79ed6a55e9ef27925105dffb0e0598b3ed92ec4976e0c3e80e0b283a54b56df",
+        "content_hash": "f79ed6a55e9ef27925105dffb0e0598b3ed92ec4976e0c3e80e0b283a54b56df",
+        "musicxml": "melodi/data/nft-083-tur-5.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=392",
+        "comment": "Firedel ≈ 80–88. Førespel, fyrste tema to gonger, andre tema, D.S. til Fine. D.S. er skriven ut.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-083-394.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "rad-54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+    "aggregate": true,
+    "source_title": "Ril frå Oppdal, Sør-Trøndelag · NF:T, side 143",
+    "title": "Ril frå Oppdal, Sør-Trøndelag",
+    "row_ids": [
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4"
+    ],
+    "aliases": [],
+    "source_code": "NF:T",
+    "table_page": "143",
+    "tracks": [
+      {
+        "id": "nft-013",
+        "variant": "Slått nr. 13",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "content_hash": "4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "musicxml": "melodi/data/nft-013.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=346",
+        "comment": "Boka oppgjev firedel ≈ 96–120; 104 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-013-346.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-031",
+        "variant": "Slått nr. 31",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-3477383a894a662fde95864b06d9c3ef99e337514312f0e5735a5cf08fe66ff4",
+        "content_hash": "3477383a894a662fde95864b06d9c3ef99e337514312f0e5735a5cf08fe66ff4",
+        "musicxml": "melodi/data/nft-031.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=357",
+        "comment": "Boka oppgjev firedel ≈ 96–108; kjeldeopptaket er oppgjeve til 104. Prøvelytting brukar 104.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-031-357.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "rad-d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+    "aggregate": true,
+    "source_title": "Ril frå Sandsvær, Buskerud · NF:T, side 153",
+    "title": "Ril frå Sandsvær, Buskerud",
+    "row_ids": [
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080"
+    ],
+    "aliases": [],
+    "source_code": "NF:T",
+    "table_page": "153",
+    "tracks": [
+      {
+        "id": "nft-013",
+        "variant": "Slått nr. 13",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "content_hash": "4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "musicxml": "melodi/data/nft-013.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=346",
+        "comment": "Boka oppgjev firedel ≈ 96–120; 104 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-013-346.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-031",
+        "variant": "Slått nr. 31",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-3477383a894a662fde95864b06d9c3ef99e337514312f0e5735a5cf08fe66ff4",
+        "content_hash": "3477383a894a662fde95864b06d9c3ef99e337514312f0e5735a5cf08fe66ff4",
+        "musicxml": "melodi/data/nft-031.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=357",
+        "comment": "Boka oppgjev firedel ≈ 96–108; kjeldeopptaket er oppgjeve til 104. Prøvelytting brukar 104.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-031-357.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "rad-99891d78-9556-5e15-8c75-38733266b20a",
+    "aggregate": true,
+    "source_title": "Ril frå Selbu, Sør-Trøndelag · NF:T, side 141",
+    "title": "Ril frå Selbu, Sør-Trøndelag",
+    "row_ids": [
+      "99891d78-9556-5e15-8c75-38733266b20a"
+    ],
+    "aliases": [],
+    "source_code": "NF:T",
+    "table_page": "141",
+    "tracks": [
+      {
+        "id": "nft-013",
+        "variant": "Slått nr. 13",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "content_hash": "4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "musicxml": "melodi/data/nft-013.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=346",
+        "comment": "Boka oppgjev firedel ≈ 96–120; 104 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-013-346.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-031",
+        "variant": "Slått nr. 31",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-3477383a894a662fde95864b06d9c3ef99e337514312f0e5735a5cf08fe66ff4",
+        "content_hash": "3477383a894a662fde95864b06d9c3ef99e337514312f0e5735a5cf08fe66ff4",
+        "musicxml": "melodi/data/nft-031.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=357",
+        "comment": "Boka oppgjev firedel ≈ 96–108; kjeldeopptaket er oppgjeve til 104. Prøvelytting brukar 104.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-031-357.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "rad-b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+    "aggregate": true,
+    "source_title": "Ril frå Vestfossen, Eiker · NF:T, side 148",
+    "title": "Ril frå Vestfossen, Eiker",
+    "row_ids": [
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a"
+    ],
+    "aliases": [],
+    "source_code": "NF:T",
+    "table_page": "148",
+    "tracks": [
+      {
+        "id": "nft-013",
+        "variant": "Slått nr. 13",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "content_hash": "4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "musicxml": "melodi/data/nft-013.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=346",
+        "comment": "Boka oppgjev firedel ≈ 96–120; 104 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-013-346.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-031",
+        "variant": "Slått nr. 31",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-3477383a894a662fde95864b06d9c3ef99e337514312f0e5735a5cf08fe66ff4",
+        "content_hash": "3477383a894a662fde95864b06d9c3ef99e337514312f0e5735a5cf08fe66ff4",
+        "musicxml": "melodi/data/nft-031.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=357",
+        "comment": "Boka oppgjev firedel ≈ 96–108; kjeldeopptaket er oppgjeve til 104. Prøvelytting brukar 104.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-031-357.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "rad-21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+    "aggregate": true,
+    "source_title": "Seksmannsril frå Asker, Akershus · NF:T, side 145",
+    "title": "Seksmannsril frå Asker, Akershus",
+    "row_ids": [
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128"
+    ],
+    "aliases": [],
+    "source_code": "NF:T",
+    "table_page": "145",
+    "tracks": [
+      {
+        "id": "nft-013",
+        "variant": "Slått nr. 13",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "content_hash": "4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "musicxml": "melodi/data/nft-013.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=346",
+        "comment": "Boka oppgjev firedel ≈ 96–120; 104 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-013-346.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-031",
+        "variant": "Slått nr. 31",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-3477383a894a662fde95864b06d9c3ef99e337514312f0e5735a5cf08fe66ff4",
+        "content_hash": "3477383a894a662fde95864b06d9c3ef99e337514312f0e5735a5cf08fe66ff4",
+        "musicxml": "melodi/data/nft-031.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=357",
+        "comment": "Boka oppgjev firedel ≈ 96–108; kjeldeopptaket er oppgjeve til 104. Prøvelytting brukar 104.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-031-357.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "rad-b9572907-d5ac-55f6-b9a7-7a5de6aa3c57",
+    "aggregate": true,
+    "source_title": "Seksril frå Sandsvær, Buskerud · NF:T, side 156",
+    "title": "Seksril frå Sandsvær, Buskerud",
+    "row_ids": [
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "aliases": [],
+    "source_code": "NF:T",
+    "table_page": "156",
+    "tracks": [
+      {
+        "id": "nft-013",
+        "variant": "Slått nr. 13",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "content_hash": "4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "musicxml": "melodi/data/nft-013.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=346",
+        "comment": "Boka oppgjev firedel ≈ 96–120; 104 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-013-346.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-031",
+        "variant": "Slått nr. 31",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-3477383a894a662fde95864b06d9c3ef99e337514312f0e5735a5cf08fe66ff4",
+        "content_hash": "3477383a894a662fde95864b06d9c3ef99e337514312f0e5735a5cf08fe66ff4",
+        "musicxml": "melodi/data/nft-031.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=357",
+        "comment": "Boka oppgjev firedel ≈ 96–108; kjeldeopptaket er oppgjeve til 104. Prøvelytting brukar 104.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-031-357.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "rad-2fe3727a-970d-5a55-805a-af193cecd00b",
+    "aggregate": true,
+    "source_title": "Tolvkrossedans frå Brekke i Sogn · NF:T, side 140",
+    "title": "Tolvkrossedans frå Brekke i Sogn",
+    "row_ids": [
+      "2fe3727a-970d-5a55-805a-af193cecd00b"
+    ],
+    "aliases": [],
+    "source_code": "NF:T",
+    "table_page": "140",
+    "tracks": [
+      {
+        "id": "nft-013",
+        "variant": "Slått nr. 13",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "content_hash": "4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "musicxml": "melodi/data/nft-013.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=346",
+        "comment": "Boka oppgjev firedel ≈ 96–120; 104 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-013-346.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-031",
+        "variant": "Slått nr. 31",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-3477383a894a662fde95864b06d9c3ef99e337514312f0e5735a5cf08fe66ff4",
+        "content_hash": "3477383a894a662fde95864b06d9c3ef99e337514312f0e5735a5cf08fe66ff4",
+        "musicxml": "melodi/data/nft-031.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=357",
+        "comment": "Boka oppgjev firedel ≈ 96–108; kjeldeopptaket er oppgjeve til 104. Prøvelytting brukar 104.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-031-357.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "rad-83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+    "aggregate": true,
+    "source_title": "Tretur frå Fana, Hordaland · NF:T, side 138",
+    "title": "Tretur frå Fana, Hordaland",
+    "row_ids": [
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3"
+    ],
+    "aliases": [],
+    "source_code": "NF:T",
+    "table_page": "138",
+    "tracks": [
+      {
+        "id": "nft-013",
+        "variant": "Slått nr. 13",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "content_hash": "4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "musicxml": "melodi/data/nft-013.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=346",
+        "comment": "Boka oppgjev firedel ≈ 96–120; 104 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-013-346.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-031",
+        "variant": "Slått nr. 31",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-3477383a894a662fde95864b06d9c3ef99e337514312f0e5735a5cf08fe66ff4",
+        "content_hash": "3477383a894a662fde95864b06d9c3ef99e337514312f0e5735a5cf08fe66ff4",
+        "musicxml": "melodi/data/nft-031.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=357",
+        "comment": "Boka oppgjev firedel ≈ 96–108; kjeldeopptaket er oppgjeve til 104. Prøvelytting brukar 104.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-031-357.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "rad-d9008219-b23a-5331-bab7-172a3c58a2fb",
+    "aggregate": true,
+    "source_title": "Tretur frå Sotra, Hordaland · NF:T, side 136",
+    "title": "Tretur frå Sotra, Hordaland",
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb"
+    ],
+    "aliases": [],
+    "source_code": "NF:T",
+    "table_page": "136",
+    "tracks": [
+      {
+        "id": "nft-013",
+        "variant": "Slått nr. 13",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "content_hash": "4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "musicxml": "melodi/data/nft-013.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=346",
+        "comment": "Boka oppgjev firedel ≈ 96–120; 104 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-013-346.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-031",
+        "variant": "Slått nr. 31",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-3477383a894a662fde95864b06d9c3ef99e337514312f0e5735a5cf08fe66ff4",
+        "content_hash": "3477383a894a662fde95864b06d9c3ef99e337514312f0e5735a5cf08fe66ff4",
+        "musicxml": "melodi/data/nft-031.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=357",
+        "comment": "Boka oppgjev firedel ≈ 96–108; kjeldeopptaket er oppgjeve til 104. Prøvelytting brukar 104.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-031-357.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "rad-ce1c017e-990e-5178-8217-25fed50c7166",
+    "aggregate": true,
+    "source_title": "Østlandsrilen frå Holt, Aust-Agder · NF:T, side 151",
+    "title": "Østlandsrilen frå Holt, Aust-Agder",
+    "row_ids": [
+      "ce1c017e-990e-5178-8217-25fed50c7166"
+    ],
+    "aliases": [],
+    "source_code": "NF:T",
+    "table_page": "151",
+    "tracks": [
+      {
+        "id": "nft-013",
+        "variant": "Slått nr. 13",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "content_hash": "4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "musicxml": "melodi/data/nft-013.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=346",
+        "comment": "Boka oppgjev firedel ≈ 96–120; 104 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-013-346.jpg"
+        ],
+        "book_notation": true
+      },
+      {
+        "id": "nft-031",
+        "variant": "Slått nr. 31",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-3477383a894a662fde95864b06d9c3ef99e337514312f0e5735a5cf08fe66ff4",
+        "content_hash": "3477383a894a662fde95864b06d9c3ef99e337514312f0e5735a5cf08fe66ff4",
+        "musicxml": "melodi/data/nft-031.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=357",
+        "comment": "Boka oppgjev firedel ≈ 96–108; kjeldeopptaket er oppgjeve til 104. Prøvelytting brukar 104.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-031-357.jpg"
+        ],
+        "book_notation": true
       }
     ]
   }

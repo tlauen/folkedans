@@ -14,7 +14,7 @@ const input = z.object({
     z.url().refine((v) => /^https?:\/\//.test(v)),
   ]),
   contributor: z.string().trim().min(1).max(150),
-  tempo: z.number().int().min(40).max(160),
+  tempo: z.number().int().min(40).max(240),
   beat_unit: z.number().positive().max(8),
   instrument: z.enum(["piano", "violin"]),
   reason: z.string().trim().min(3).max(2000),

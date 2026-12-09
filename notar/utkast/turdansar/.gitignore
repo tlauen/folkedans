@@ -1,0 +1,7 @@
+# Mellombelse PDF-inndata kan byggjast frå notestart.json og kjeldebileta.
+/omr-input/
+
+# Maskinlesing og regenererbare arbeidsbilete skal haldast lokalt.
+/maskin/
+/utsnitt/
+/__pycache__/

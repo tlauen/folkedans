@@ -1,0 +1,764 @@
+[
+  {
+    "number": 1,
+    "title": "GILLERÅSEN",
+    "page": 339,
+    "y": 0.16715116314294276
+  },
+  {
+    "number": 2,
+    "title": "GILROSEN",
+    "page": 339,
+    "y": 0.6263067874515178
+  },
+  {
+    "number": 3,
+    "title": "KRABBELUR",
+    "page": 340,
+    "y": 0.20780254730721426
+  },
+  {
+    "number": 4,
+    "title": "TRIDANS FRÅ MERÅKER",
+    "page": 340,
+    "y": 0.5610403394484783
+  },
+  {
+    "number": 5,
+    "title": "TRIDANS FRÅ MERÅKER",
+    "page": 341,
+    "y": 0.1351495726077091
+  },
+  {
+    "number": 6,
+    "title": "PJOKKUM",
+    "page": 341,
+    "y": 0.731744589085242
+  },
+  {
+    "number": 7,
+    "title": "KØRSDANS",
+    "page": 342,
+    "y": 0.06540697666480777
+  },
+  {
+    "number": 8,
+    "title": "SJUSPRANG",
+    "page": 342,
+    "y": 0.5494186042882604
+  },
+  {
+    "number": 9,
+    "title": "KROSSEDANSANE",
+    "page": 343,
+    "y": 0.4694767446040057
+  },
+  {
+    "number": 10,
+    "title": "SEKSKORSEDANSEN",
+    "page": 344,
+    "y": 0.06776759465834903
+  },
+  {
+    "number": 11,
+    "title": "KROSSDANS",
+    "page": 344,
+    "y": 0.41560509554710934
+  },
+  {
+    "number": 12,
+    "title": "RIL TRETUR",
+    "page": 346,
+    "y": 0.06659658827457116
+  },
+  {
+    "number": 13,
+    "title": "RIL/TRETUR",
+    "page": 346,
+    "y": 0.5420212764900634
+  },
+  {
+    "number": 14,
+    "title": "RIL TRETUR",
+    "page": 347,
+    "y": 0.06976744215704667
+  },
+  {
+    "number": 15,
+    "title": "RIL TRETUR",
+    "page": 347,
+    "y": 0.4113372096025526
+  },
+  {
+    "number": 16,
+    "title": "RIL/TRETUR",
+    "page": 348,
+    "y": 0.07112526491057491
+  },
+  {
+    "number": 17,
+    "title": "RIL/TRETUR",
+    "page": 348,
+    "y": 0.7223837204931335
+  },
+  {
+    "number": 18,
+    "title": "RIL TRETUR",
+    "page": 349,
+    "y": 0.3829948847524258
+  },
+  {
+    "number": 19,
+    "title": "RIL/TRETUR",
+    "page": 350,
+    "y": 0.068313953126233
+  },
+  {
+    "number": 20,
+    "title": "RIL/TRETUR",
+    "page": 350,
+    "y": 0.5116279073430029
+  },
+  {
+    "number": 21,
+    "title": "RIL/TRETUR",
+    "page": 351,
+    "y": 0.06831395390673078
+  },
+  {
+    "number": 22,
+    "title": "RIL/TRETUR",
+    "page": 351,
+    "y": 0.5105391185115039
+  },
+  {
+    "number": 23,
+    "title": "RIL/TRETUR",
+    "page": 352,
+    "y": 0.06686046468381901
+  },
+  {
+    "number": 24,
+    "title": "RIL/TRETUR",
+    "page": 352,
+    "y": 0.5037906651704018
+  },
+  {
+    "number": 25,
+    "title": "RIL/TRETUR",
+    "page": 353,
+    "y": 0.06395348852893645
+  },
+  {
+    "number": 26,
+    "title": "RIL/TRETUR",
+    "page": 353,
+    "y": 0.5013326230182114
+  },
+  {
+    "number": 27,
+    "title": "RIL/TRETUR",
+    "page": 354,
+    "y": 0.06250000008399437
+  },
+  {
+    "number": 28,
+    "title": "RIL/TRETUR",
+    "page": 355,
+    "y": 0.06250000048305904
+  },
+  {
+    "number": 29,
+    "title": "RIL/TRETUR",
+    "page": 356,
+    "y": 0.06047694371520418
+  },
+  {
+    "number": 30,
+    "title": "TOLVKROSSEDANS",
+    "page": 356,
+    "y": 0.48982558114976793
+  },
+  {
+    "number": 31,
+    "title": "RIL/HONNFEIV",
+    "page": 357,
+    "y": 0.06383547009999258
+  },
+  {
+    "number": 32,
+    "title": "RIL",
+    "page": 357,
+    "y": 0.6206395352908501
+  },
+  {
+    "number": 33,
+    "title": "KIL",
+    "page": 358,
+    "y": 0.06483859465530617
+  },
+  {
+    "number": 34,
+    "title": "RIL",
+    "page": 358,
+    "y": 0.4385482865740624
+  },
+  {
+    "number": 35,
+    "title": "RIL",
+    "page": 359,
+    "y": 0.06831395389592265
+  },
+  {
+    "number": 36,
+    "title": "TRETUR",
+    "page": 359,
+    "y": 0.47088675214926645
+  },
+  {
+    "number": 37,
+    "title": "FIRETUR",
+    "page": 360,
+    "y": 0.1613372092453682
+  },
+  {
+    "number": 38,
+    "title": "FIRETUR",
+    "page": 361,
+    "y": 0.25133547057242867
+  },
+  {
+    "number": 39,
+    "title": "TOTUR",
+    "page": 362,
+    "y": 0.06550241916510846
+  },
+  {
+    "number": 40,
+    "title": "FIRETUR",
+    "page": 363,
+    "y": 0.06677350386873526
+  },
+  {
+    "number": 41,
+    "title": "FIRETUR",
+    "page": 363,
+    "y": 0.5806296948133154
+  },
+  {
+    "number": 42,
+    "title": "FIRETUR",
+    "page": 364,
+    "y": 0.0682059450701945
+  },
+  {
+    "number": 43,
+    "title": "FIRETUR",
+    "page": 365,
+    "y": 0.07122093010433439
+  },
+  {
+    "number": 44,
+    "title": "FIRETUR",
+    "page": 365,
+    "y": 0.5798611113572207
+  },
+  {
+    "number": 45,
+    "title": "FIRETUR",
+    "page": 366,
+    "y": 0.06831395311508048
+  },
+  {
+    "number": 46,
+    "title": "SEKSTUR",
+    "page": 366,
+    "y": 0.4302325580411863
+  },
+  {
+    "number": 47,
+    "title": "SEKSTUR",
+    "page": 367,
+    "y": 0.06540697716055455
+  },
+  {
+    "number": 48,
+    "title": "SEKSTUR",
+    "page": 367,
+    "y": 0.5683139539047406
+  },
+  {
+    "number": 49,
+    "title": "SEKSTUR",
+    "page": 368,
+    "y": 0.1685244159130339
+  },
+  {
+    "number": 50,
+    "title": "SEKSTUR",
+    "page": 368,
+    "y": 0.7165605098514568
+  },
+  {
+    "number": 51,
+    "title": "SEKSTUR",
+    "page": 369,
+    "y": 0.3997093021889291
+  },
+  {
+    "number": 52,
+    "title": "FEIAR",
+    "page": 370,
+    "y": 0.637876203835436
+  },
+  {
+    "number": 53,
+    "title": "FEIAR",
+    "page": 371,
+    "y": 0.06639697267017286
+  },
+  {
+    "number": 54,
+    "title": "FEIAR",
+    "page": 371,
+    "y": 0.32054822588494436
+  },
+  {
+    "number": 55,
+    "title": "FEIAR",
+    "page": 371,
+    "y": 0.6183062567377272
+  },
+  {
+    "number": 56,
+    "title": "FEIAR",
+    "page": 372,
+    "y": 0.06925093097956547
+  },
+  {
+    "number": 57,
+    "title": "FEIAR",
+    "page": 372,
+    "y": 0.40946785458068446
+  },
+  {
+    "number": 58,
+    "title": "FEIAR",
+    "page": 372,
+    "y": 0.6654441687079689
+  },
+  {
+    "number": 59,
+    "title": "FEIAR",
+    "page": 373,
+    "y": 0.06763338703911725
+  },
+  {
+    "number": 60,
+    "title": "FEIAR",
+    "page": 373,
+    "y": 0.3512071322932866
+  },
+  {
+    "number": 61,
+    "title": "FEIAR",
+    "page": 373,
+    "y": 0.6482371790002642
+  },
+  {
+    "number": 62,
+    "title": "TRONDHEIMAR/ FEIAR MED VALS",
+    "page": 374,
+    "y": 0.2485465120016488
+  },
+  {
+    "number": 63,
+    "title": "TRONDHEIMAR/ FEIAR MED VALS",
+    "page": 374,
+    "y": 0.6031914890973711
+  },
+  {
+    "number": 64,
+    "title": "TRONDHEIMAR/FEIAR MED VALS",
+    "page": 375,
+    "y": 0.06383546961314779
+  },
+  {
+    "number": 65,
+    "title": "TRONDHEIMAR/FEIAR MED VALS",
+    "page": 375,
+    "y": 0.5886627906466647
+  },
+  {
+    "number": 66,
+    "title": "HOPSER MED VALS",
+    "page": 376,
+    "y": 0.2513269643012399
+  },
+  {
+    "number": 67,
+    "title": "HOPSER MED VALS",
+    "page": 376,
+    "y": 0.7180232557564834
+  },
+  {
+    "number": 68,
+    "title": "HOPSER MED VALS",
+    "page": 377,
+    "y": 0.33279914521231424
+  },
+  {
+    "number": 69,
+    "title": "FANDANGO",
+    "page": 378,
+    "y": 0.283430232862971
+  },
+  {
+    "number": 70,
+    "title": "FANDANGO",
+    "page": 378,
+    "y": 0.7209302321933265
+  },
+  {
+    "number": 71,
+    "title": "FANDANGO",
+    "page": 379,
+    "y": 0.44040697715979404
+  },
+  {
+    "number": 72,
+    "title": "FANDANGO",
+    "page": 380,
+    "y": 0.06528662421889875
+  },
+  {
+    "number": 73,
+    "title": "FANDANGO",
+    "page": 380,
+    "y": 0.6395348834769401
+  },
+  {
+    "number": 74,
+    "title": "FANDANGO",
+    "page": 381,
+    "y": 0.42574786309660917
+  },
+  {
+    "number": 75,
+    "title": "FANDANGO",
+    "page": 382,
+    "y": 0.06127585180301509
+  },
+  {
+    "number": 76,
+    "title": "FANDANGO",
+    "page": 382,
+    "y": 0.7164893621884243
+  },
+  {
+    "number": 77,
+    "title": "FANDANGO",
+    "page": 383,
+    "y": 0.4127408996341644
+  },
+  {
+    "number": 78,
+    "title": "FIGARO",
+    "page": 384,
+    "y": 0.2266454349500051
+  },
+  {
+    "number": 79,
+    "title": "FIGARO",
+    "page": 385,
+    "y": 0.06303196611368511
+  },
+  {
+    "number": 80,
+    "title": "BØHMERDANS",
+    "page": 385,
+    "y": 0.5726744187587793
+  },
+  {
+    "number": 81,
+    "title": "MØLLEDANSEN",
+    "page": 386,
+    "y": 0.06382978709807785
+  },
+  {
+    "number": 82,
+    "title": "FRANSESE",
+    "page": 387,
+    "y": 0.26442307703037105
+  },
+  {
+    "number": 83,
+    "title": "LANCIERS",
+    "page": 392,
+    "y": 0.064
+  },
+  {
+    "number": 84,
+    "title": "KVADRILJE",
+    "page": 394,
+    "y": 0.6555232561754465
+  },
+  {
+    "number": 85,
+    "title": "POLONESE",
+    "page": 397,
+    "y": 0.521802325099327
+  },
+  {
+    "number": 86,
+    "title": "POLONESE",
+    "page": 398,
+    "y": 0.06382978730946054
+  },
+  {
+    "number": 87,
+    "title": "POLONESE",
+    "page": 401,
+    "y": 0.06529850749440236
+  },
+  {
+    "number": 88,
+    "title": "POLONESE",
+    "page": 402,
+    "y": 0.06540697636791293
+  },
+  {
+    "number": 89,
+    "title": "BRUREMARSJ",
+    "page": 403,
+    "y": 0.06677350388291015
+  },
+  {
+    "number": 90,
+    "title": "BRUREMARSJ",
+    "page": 403,
+    "y": 0.5712209306500766
+  },
+  {
+    "number": 91,
+    "title": "BRUREMARSJ",
+    "page": 404,
+    "y": 0.06820594475273645
+  },
+  {
+    "number": 92,
+    "title": "ÅTTAPARDANSEN",
+    "page": 404,
+    "y": 0.57404458624148
+  },
+  {
+    "number": 93,
+    "title": "ÅTTEPARDANSEN",
+    "page": 405,
+    "y": 0.0625774052042174
+  },
+  {
+    "number": 94,
+    "title": "ÅTTAPARDANSEN",
+    "page": 406,
+    "y": 0.06104651157693464
+  },
+  {
+    "number": 95,
+    "title": "ENKEMANNSVALSEN",
+    "page": 406,
+    "y": 0.5638297873231969
+  },
+  {
+    "number": 96,
+    "title": "STJERNETUR",
+    "page": 407,
+    "y": 0.40251068349034935
+  },
+  {
+    "number": 97,
+    "title": "STJERNETUR",
+    "page": 408,
+    "y": 0.06976744180362804
+  },
+  {
+    "number": 98,
+    "title": "KAVALERISJOKK",
+    "page": 408,
+    "y": 0.7398255813423826
+  },
+  {
+    "number": 99,
+    "title": "FIRETUR",
+    "page": 409,
+    "y": 0.06540697716031307
+  },
+  {
+    "number": 100,
+    "title": "ATTETUR",
+    "page": 409,
+    "y": 0.49273255849178
+  },
+  {
+    "number": 101,
+    "title": "ATTETUR MED MØLLE",
+    "page": 410,
+    "y": 0.0659737817330539
+  },
+  {
+    "number": 102,
+    "title": "ÅTTETUR MED MØLLE",
+    "page": 410,
+    "y": 0.7186025833401357
+  },
+  {
+    "number": 103,
+    "title": "ÅTTETUR MED MØLLE",
+    "page": 411,
+    "y": 0.42732558174759383
+  },
+  {
+    "number": 104,
+    "title": "ÅTTETUR MED MØLLE",
+    "page": 412,
+    "y": 0.06382978692719365
+  },
+  {
+    "number": 105,
+    "title": "ATTETUR MED MØLLE",
+    "page": 412,
+    "y": 0.5785664920629144
+  },
+  {
+    "number": 106,
+    "title": "FIRETUR FRÅ NES/ÅTTETUR FRÅ ASKER",
+    "page": 413,
+    "y": 0.5247093018675207
+  },
+  {
+    "number": 107,
+    "title": "FIRETUR FRÅ NES/ÄTTETUR FRÄ ASKER",
+    "page": 414,
+    "y": 0.06131205936842843
+  },
+  {
+    "number": 108,
+    "title": "FIRETUR FRĂ NES/ÄTTETUR FRĂ ASKER",
+    "page": 414,
+    "y": 0.520348837296662
+  },
+  {
+    "number": 109,
+    "title": "FIRETUR FRÅ NES/ÅTTETUR FRÅ ASKER",
+    "page": 415,
+    "y": 0.0625000000162792
+  },
+  {
+    "number": 110,
+    "title": "FIRETUR FRÅ NES/ÅTTETUR FRÅ ASKER",
+    "page": 415,
+    "y": 0.5229397269591771
+  },
+  {
+    "number": 111,
+    "title": "RUGEN",
+    "page": 416,
+    "y": 0.11191860439716739
+  },
+  {
+    "number": 112,
+    "title": "SJUTRØAREN",
+    "page": 416,
+    "y": 0.4229651160356287
+  },
+  {
+    "number": 113,
+    "title": "POLKASTOPPEN/STOGGEN",
+    "page": 416,
+    "y": 0.7354033973282745
+  },
+  {
+    "number": 114,
+    "title": "LOTTISTÅ",
+    "page": 417,
+    "y": 0.23397435856283932
+  },
+  {
+    "number": 115,
+    "title": "KLAPPDANS",
+    "page": 417,
+    "y": 0.5769230770328306
+  },
+  {
+    "number": 116,
+    "title": "NIAREN",
+    "page": 418,
+    "y": 0.06395348829835767
+  },
+  {
+    "number": 117,
+    "title": "TANTOLI",
+    "page": 418,
+    "y": 0.4345930231767492
+  },
+  {
+    "number": 118,
+    "title": "VARSOVIENNE",
+    "page": 418,
+    "y": 0.7340116280424268
+  },
+  {
+    "number": 119,
+    "title": "HERR SMETT",
+    "page": 419,
+    "y": 0.2020255864373416
+  },
+  {
+    "number": 120,
+    "title": "TYROLAREN",
+    "page": 419,
+    "y": 0.5799418606218795
+  },
+  {
+    "number": 121,
+    "title": "TYROLARVALS",
+    "page": 420,
+    "y": 0.24273255777841563
+  },
+  {
+    "number": 122,
+    "title": "TYROLARVALS",
+    "page": 421,
+    "y": 0.06677350388735204
+  },
+  {
+    "number": 123,
+    "title": "PAS D'ESPAGNE",
+    "page": 422,
+    "y": 0.06686046506241627
+  },
+  {
+    "number": 124,
+    "title": "GAMAL REINLENDER/SUNNMØRSREINLENDER",
+    "page": 423,
+    "y": 0.4489533604900722
+  },
+  {
+    "number": 125,
+    "title": "GAMAL REINLENDER/SUNNMØRSREINLENDER",
+    "page": 424,
+    "y": 0.06382978675877993
+  },
+  {
+    "number": 126,
+    "title": "PARISERPOLKA MED TURAR",
+    "page": 424,
+    "y": 0.5179001399608258
+  },
+  {
+    "number": 127,
+    "title": "PARISERPOLKA MED TURAR",
+    "page": 425,
+    "y": 0.06383547010496604
+  }
+]

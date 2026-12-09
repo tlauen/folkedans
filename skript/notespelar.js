@@ -88,8 +88,8 @@
             <button type="button" data-note="stop" disabled>Stopp</button>
           </div>
           <div class="note-tempo">
-            <label>Tempo <input aria-label="Tempo i slag per minutt" type="number" data-note="tempo-value" min="40" max="160" step="1" value="80"> slag/min</label>
-            <input hidden type="range" data-note="tempo" aria-label="Tempo i slag per minutt" min="40" max="160" step="1" value="80">
+            <label>Tempo <input aria-label="Tempo i slag per minutt" type="number" data-note="tempo-value" min="40" max="240" step="1" value="80"> slag/min</label>
+            <input hidden type="range" data-note="tempo" aria-label="Tempo i slag per minutt" min="40" max="240" step="1" value="80">
             <small data-note="tempo-unit"></small>
           </div>
           <label class="note-pickup" data-note="pickup-label" hidden>Valfri opptakt
@@ -567,7 +567,7 @@
             (n) => Number.isSafeInteger(n) && n >= 0,
           ) ||
           !Array.isArray(summary.tempos) ||
-          summary.tempos.some((n) => !Number.isInteger(n) || n < 40 || n > 160)
+          summary.tempos.some((n) => !Number.isInteger(n) || n < 40 || n > 240)
         )
           throw Error("Røystetala kunne ikkje lesast.");
         c["summary-up"].textContent = `👍 ${summary.up} har gitt tommel opp.`;

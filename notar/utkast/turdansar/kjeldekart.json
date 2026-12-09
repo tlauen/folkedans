@@ -1,0 +1,1733 @@
+{
+  "book": {
+    "title": "Norske folkedansar: turdansar",
+    "year": 1991,
+    "nb_id": "116deb337aa5355ce5d1928fe6f0f976",
+    "urn": "URN:NBN:no-nb_digibok_2007111904027",
+    "source_code": "NF:T"
+  },
+  "checked_at": "2026-12-09",
+  "scope": "Kjeldekartlegging; ikkje ferdige noteavskrifter eller godkjende publiseringskoplingar.",
+  "evidence_pages": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    331,
+    332,
+    333,
+    334
+  ],
+  "section_range_warning": "Intervalla er første kartlegging. Det detaljerte registeret slatter.json brukar boka sine slåttenummer 1–127 og presise radkoplingar; desse tek over for seksjonsintervalla.",
+  "dances": [
+    {
+      "row_id": "afa1f222-1f29-52cf-86c8-7edf4699a915",
+      "title": "Langedansen frå Øystre Slidre, Valdres",
+      "source_code": "NF:T",
+      "dance_page": 97,
+      "score_sections": [],
+      "status": "no-book-score-local-springar",
+      "existing_track_ids": [],
+      "decision": "Dansen brukar lokale springarar som ikkje har notar i boka.",
+      "decision_source": "Opplyst av brukaren 2026-12-09."
+    },
+    {
+      "row_id": "a320db66-2095-5cec-afa9-ce57feab2595",
+      "title": "Dansa jase frå Telemark",
+      "source_code": "NF:T",
+      "dance_page": 98,
+      "score_sections": [],
+      "status": "no-book-score-local-springar",
+      "existing_track_ids": [],
+      "decision": "Dansen brukar lokale springarar som ikkje har notar i boka.",
+      "decision_source": "Opplyst av brukaren 2026-12-09."
+    },
+    {
+      "row_id": "1f882572-1a7a-5441-9d60-edb3705bec97",
+      "title": "Gilleråsen frå Gjemnes, Nordmøre",
+      "source_code": "NF:T",
+      "dance_page": 100,
+      "score_sections": [
+        "gillerasen"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "dcddb9b2-3ff4-5836-9817-448df210c4c0",
+      "title": "Gilrosen frå Senja, Troms",
+      "source_code": "NF:T",
+      "dance_page": 103,
+      "score_sections": [
+        "gilrosen"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "93f2a1b3-876b-5635-a252-646c94088195",
+      "title": "Krabbelur frå Fræna, Romsdal",
+      "source_code": "NF:T",
+      "dance_page": 105,
+      "score_sections": [
+        "krabbelur"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "15479150-15f4-55b0-a18e-3335af1575f6",
+      "title": "Kørsdans frå Øystre Slidre, Valdres",
+      "source_code": "NF:T",
+      "dance_page": 108,
+      "score_sections": [],
+      "status": "no-book-score-local-springar",
+      "existing_track_ids": [],
+      "decision": "Dansen brukar lokale springarar som ikkje har notar i boka.",
+      "decision_source": "Opplyst av brukaren 2026-12-09."
+    },
+    {
+      "row_id": "7a871350-dbdd-544c-af44-bd8fe904ffe5",
+      "title": "Mass frå Øystre Slidre, Valdres",
+      "source_code": "NF:T",
+      "dance_page": 110,
+      "score_sections": [],
+      "status": "no-book-score-local-springar",
+      "existing_track_ids": [],
+      "decision": "Dansen brukar lokale springarar som ikkje har notar i boka.",
+      "decision_source": "Opplyst av brukaren 2026-12-09."
+    },
+    {
+      "row_id": "87c5dd26-cf82-5404-bf82-cf6d1266df54",
+      "title": "Tridans frå Meråker, Sør-Trøndelag",
+      "source_code": "NF:T",
+      "dance_page": 111,
+      "score_sections": [
+        "tridans"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "6ccbbe2d-a63a-5e36-98db-9ba5bfc51a6f",
+      "title": "Kørsdans frå Grue, Finnskog",
+      "source_code": "NF:T",
+      "dance_page": 114,
+      "score_sections": [
+        "korsdans-grue"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "ec99d0f4-52c0-5306-8b77-76577d89199e",
+      "title": "Sjusprang frå Landvik, Aust-Agder",
+      "source_code": "NF:T",
+      "dance_page": 116,
+      "score_sections": [
+        "sjusprang"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "fcaeb1cb-12d4-5adf-ab43-83e12782dc07",
+      "title": "Pjokkum frå Sandsvær, Buskerud",
+      "source_code": "NF:T",
+      "dance_page": 120,
+      "score_sections": [
+        "pjokkum"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "782a31ee-8f20-5f29-82cd-84787a6d0d34",
+      "title": "Trekrossedans frå Brekke i Sogn",
+      "source_code": "NF:T",
+      "dance_page": 122,
+      "score_sections": [
+        "krossedans-brekke"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "f789e79e-790d-553d-81ae-36faea02c5b2",
+      "title": "Sekskrossedans frå Brekke i Sogn",
+      "source_code": "NF:T",
+      "dance_page": 126,
+      "score_sections": [
+        "krossedans-brekke"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "a12f8773-5818-5ebe-859a-1399086542a8",
+      "title": "Nikrossedans frå Brekke i Sogn",
+      "source_code": "NF:T",
+      "dance_page": 129,
+      "score_sections": [
+        "krossedans-brekke"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "de84887f-ce0a-5153-8f67-621e2f6146e2",
+      "title": "Sekskrossedans frå Melvær, Sunnfjord",
+      "source_code": "NF:T",
+      "dance_page": 131,
+      "score_sections": [
+        "sekskorsedansen-melvaer"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "aa0f716e-a85c-5e7b-8117-5623db7d54f4",
+      "title": "Krossdans frå Nordhordland",
+      "source_code": "NF:T",
+      "dance_page": 133,
+      "score_sections": [
+        "krossdans-nordhordland"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "title": "Tretur frå Sotra, Hordaland",
+      "source_code": "NF:T",
+      "dance_page": 136,
+      "score_sections": [
+        "ril-tretur"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "title": "Tretur frå Fana, Hordaland",
+      "source_code": "NF:T",
+      "dance_page": 138,
+      "score_sections": [
+        "ril-tretur"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "title": "Tolvkrossedans frå Brekke i Sogn",
+      "source_code": "NF:T",
+      "dance_page": 140,
+      "score_sections": [
+        "ril-tretur"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "99891d78-9556-5e15-8c75-38733266b20a",
+      "title": "Ril frå Selbu, Sør-Trøndelag",
+      "source_code": "NF:T",
+      "dance_page": 141,
+      "score_sections": [
+        "ril-tretur"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "title": "Ril frå Oppdal, Sør-Trøndelag",
+      "source_code": "NF:T",
+      "dance_page": 143,
+      "score_sections": [
+        "ril-tretur"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "title": "Seksmannsril frå Asker, Akershus",
+      "source_code": "NF:T",
+      "dance_page": 145,
+      "score_sections": [
+        "ril-tretur"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "title": "Ril frå Vestfossen, Eiker",
+      "source_code": "NF:T",
+      "dance_page": 148,
+      "score_sections": [
+        "ril-tretur"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "ce1c017e-990e-5178-8217-25fed50c7166",
+      "title": "Østlandsrilen frå Holt, Aust-Agder",
+      "source_code": "NF:T",
+      "dance_page": 151,
+      "score_sections": [
+        "ril-tretur"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "title": "Ril frå Sandsvær, Buskerud",
+      "source_code": "NF:T",
+      "dance_page": 153,
+      "score_sections": [
+        "ril-tretur"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57",
+      "title": "Seksril frå Sandsvær, Buskerud",
+      "source_code": "NF:T",
+      "dance_page": 156,
+      "score_sections": [
+        "ril-tretur"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "5665f5d5-2d5f-5404-bd48-88e9007dbce1",
+      "title": "Firetur frå Landvik, Aust-Agder",
+      "source_code": "NF:T",
+      "dance_page": 158,
+      "score_sections": [
+        "firetur-landvik"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "f4931283-53ae-526f-a727-391e4e092b6a",
+      "title": "Totur frå Holt, Aust-Agder",
+      "source_code": "NF:T",
+      "dance_page": 164,
+      "score_sections": [
+        "totur-holt"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "0ef21878-a1cc-510f-bc01-c5587ab2f86e",
+      "title": "Firetur 1 frå Namdalen",
+      "source_code": "NF:T",
+      "dance_page": 167,
+      "score_sections": [
+        "firetur-namdalen"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "40b7d9b5-3897-507a-aea3-28b9d60d156e",
+      "title": "Firetur 2 frå Namdalen",
+      "source_code": "NF:T",
+      "dance_page": 170,
+      "score_sections": [
+        "firetur-namdalen"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "0d3cb7f1-c9be-5b38-80a6-ec3ce2c8fa5e",
+      "title": "Sekstur 1 frå Namdalen",
+      "source_code": "NF:T",
+      "dance_page": 174,
+      "score_sections": [
+        "sekstur-namdalen"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "ea9298a8-261e-59d1-8461-d06e57b66f46",
+      "title": "Sekstur 2 frå Namdalen",
+      "source_code": "NF:T",
+      "dance_page": 178,
+      "score_sections": [
+        "sekstur-namdalen"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "8f1cb16c-a83e-5ae0-8330-9ea893b12781",
+      "title": "Seierstad-hopsa frå Namdalen",
+      "source_code": "NF:T",
+      "dance_page": 182,
+      "score_sections": [
+        "feiar"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "3c4865c5-cb92-5b20-b9a5-d1d506ee639e",
+      "title": "Hopser med vals frå Namdalen",
+      "source_code": "NF:T",
+      "dance_page": 185,
+      "score_sections": [
+        "feiar"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "7c7d048b-b932-516a-916b-dff51717a7ca",
+      "title": "Feiar frå Sandsvær, Buskerud",
+      "source_code": "NF:T",
+      "dance_page": 188,
+      "score_sections": [
+        "feiar"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "4ceec676-ec0b-5540-910d-31413789fc4a",
+      "title": "Feiar frå Hordaland",
+      "source_code": "NF:T",
+      "dance_page": 190,
+      "score_sections": [
+        "feiar"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "c66a14a0-c4f9-538a-bc1a-892e70503747",
+      "title": "Feiar frå Søgne, Vest-Agder",
+      "source_code": "NF:T",
+      "dance_page": 193,
+      "score_sections": [
+        "feiar"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "1341f67c-7c5c-59d6-8460-70c92d9f3333",
+      "title": "Feiar frå Vestlandet",
+      "source_code": "NF:T",
+      "dance_page": 195,
+      "score_sections": [
+        "feiar"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "00bb0311-74dc-541a-bf39-0f14e15c4eed",
+      "title": "Trondheimar frå Ofoten",
+      "source_code": "NF:T",
+      "dance_page": 198,
+      "score_sections": [
+        "feiar"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "741758e3-3e2b-5c87-8bfb-5c09f88b03cb",
+      "title": "Trondheimar (Feiar med vals) frå Ringerike",
+      "source_code": "NF:T",
+      "dance_page": 200,
+      "score_sections": [
+        "feiar"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "693e5940-87d1-5003-868f-0d13749b61a2",
+      "title": "Fandango frå Namdalen",
+      "source_code": "NF:T",
+      "dance_page": 202,
+      "score_sections": [
+        "fandango"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "7abe981d-0e1d-5eaa-8388-fcbc85930908",
+      "title": "Fandango frå Austlandet",
+      "source_code": "NF:T",
+      "dance_page": 205,
+      "score_sections": [
+        "fandango"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": [
+        "fandango-austlandet"
+      ]
+    },
+    {
+      "row_id": "330cbd14-63b4-54e5-ae42-3cf73646b0e2",
+      "title": "Figaro med ei mølle",
+      "source_code": "NF:T",
+      "dance_page": 209,
+      "score_sections": [
+        "figaro"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "2a461375-003b-5187-92f7-fde75246f13f",
+      "title": "Figaro med to møller",
+      "source_code": "NF:T",
+      "dance_page": 212,
+      "score_sections": [
+        "figaro"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "b5060547-b310-519b-9233-cc57d37857b4",
+      "title": "Figaro der alle dansar",
+      "source_code": "NF:T",
+      "dance_page": 215,
+      "score_sections": [
+        "figaro"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "5c139f3b-80ff-59c0-8d07-e923d8373579",
+      "title": "Honnfeiv frå Namdalen",
+      "source_code": "NF:T",
+      "dance_page": 220,
+      "score_sections": [
+        "honnfeiv"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "2dbe61ef-8771-5e66-bfc1-353f38f91339",
+      "title": "Mølledansen",
+      "source_code": "NF:T",
+      "dance_page": 223,
+      "score_sections": [
+        "molledansen"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "3f5b4e3a-2b95-508b-91e6-e3bb68e2f65e",
+      "title": "Bøhmerdans",
+      "source_code": "NF:T",
+      "dance_page": 227,
+      "score_sections": [
+        "bohmerdans"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "e758c6da-3c69-5498-8751-3645012a8dbb",
+      "title": "Fransese",
+      "source_code": "NF:T",
+      "dance_page": 230,
+      "score_sections": [
+        "fransese"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "56ef2b6f-e412-5369-918e-3f1aae6fc059",
+      "title": "Lanciers frå Vardø, Finnmark",
+      "source_code": "NF:T",
+      "dance_page": 244,
+      "score_sections": [
+        "lanciers"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "6edb5951-8028-5f3e-ba4c-5d02636dfb99",
+      "title": "Kvadrilje",
+      "source_code": "NF:T",
+      "dance_page": 254,
+      "score_sections": [
+        "kvadrilje"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "0bea2495-f52e-5056-a995-c37b80d00a99",
+      "title": "Marsj/polonese",
+      "source_code": "NF:T",
+      "dance_page": 263,
+      "score_sections": [
+        "marsj-polonese"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "d8f8bfcc-34d8-5c38-9ee4-cec09b8b3d10",
+      "title": "Åttepardansen frå Sandnes, Rogaland etter NF 2",
+      "source_code": "NF:T",
+      "dance_page": 271,
+      "score_sections": [
+        "attepardansen"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "4d5c9915-af4a-5506-8094-8518aaa18e57",
+      "title": "Åttapardansen frå Sandnes, Rogaland etter filmopptak",
+      "source_code": "NF:T",
+      "dance_page": 274,
+      "score_sections": [
+        "attepardansen"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "5084cbd0-679a-52c8-9a51-b9e3d6ee20e6",
+      "title": "Firetur frå Nes på Romerike",
+      "source_code": "NF:T",
+      "dance_page": 277,
+      "score_sections": [
+        "firetur-nes",
+        "firetur-nes-attetur-asker"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "82163c8d-5d65-5261-ba91-f4fc44f73000",
+      "title": "Åttetur frå Asker, Akershus",
+      "source_code": "NF:T",
+      "dance_page": 279,
+      "score_sections": [
+        "attetur-asker",
+        "firetur-nes-attetur-asker"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "28af6d52-e10b-58fc-b639-3eb9ce9ae76d",
+      "title": "Åttetur med mølle",
+      "source_code": "NF:T",
+      "dance_page": 280,
+      "score_sections": [
+        "attetur-molle"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "92a3990b-45fa-56de-bb43-12dfa6b9371a",
+      "title": "Kavalerisjokk",
+      "source_code": "NF:T",
+      "dance_page": 283,
+      "score_sections": [
+        "kavalerisjokk"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "896536d6-cd26-5493-b234-1c56411ebb20",
+      "title": "Stjernetur frå Hobøl, Østfold",
+      "source_code": "NF:T",
+      "dance_page": 284,
+      "score_sections": [
+        "stjernetur"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "f8337051-a48c-5c90-812c-42fa5b6d7d80",
+      "title": "Enkemannsvalsen frå Vestfold",
+      "source_code": "NF:T",
+      "dance_page": 286,
+      "score_sections": [
+        "enkemannsvalsen"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "e53c2234-6189-5492-b3ac-7fc3e9e47dcc",
+      "title": "Rugen frå Søgne, Vest-Agder",
+      "source_code": "NF:T",
+      "dance_page": 287,
+      "score_sections": [
+        "rugen"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "6ca7b7d1-7c52-5690-a261-29c929d27f97",
+      "title": "Sjutrøaren frå Senja, Troms",
+      "source_code": "NF:T",
+      "dance_page": 289,
+      "score_sections": [
+        "sjutroaren"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "cb9e3d82-1046-5c77-b6b7-bbbd32e0b9d5",
+      "title": "Polkastoppen frå Østfold",
+      "source_code": "NF:T",
+      "dance_page": 290,
+      "score_sections": [
+        "polkastoppen-stoggen"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "ef7006d0-d40d-5a0c-807e-d8c35f155f80",
+      "title": "Stoggen frå Hordaland",
+      "source_code": "NF:T",
+      "dance_page": 291,
+      "score_sections": [
+        "polkastoppen-stoggen"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "05656bfb-aaad-5578-9253-3d6f9bf43cd5",
+      "title": "Lottistå frå Østfold",
+      "source_code": "NF:T",
+      "dance_page": 293,
+      "score_sections": [
+        "lottista"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "f564557e-6192-5317-a5c9-f72048ce952c",
+      "title": "Lottistå frå Nordhordland",
+      "source_code": "NF:T",
+      "dance_page": 295,
+      "score_sections": [
+        "lottista"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "e98ec922-64c8-5607-8ece-d96fdae44afd",
+      "title": "Klappdans frå Østfold",
+      "source_code": "NF:T",
+      "dance_page": 296,
+      "score_sections": [
+        "klappdans"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "8df760e5-c435-5b28-9c94-20f925d855a5",
+      "title": "Niaren frå Senja, Troms",
+      "source_code": "NF:T",
+      "dance_page": 298,
+      "score_sections": [
+        "niaren"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "212606a8-8c32-582e-8920-048bdbae904b",
+      "title": "Tantoli frå Østfold",
+      "source_code": "NF:T",
+      "dance_page": 299,
+      "score_sections": [
+        "tantoli"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "697a66a6-4444-5dcb-b215-757c96410dca",
+      "title": "Varsovienne",
+      "source_code": "NF:T",
+      "dance_page": 301,
+      "score_sections": [
+        "varsovienne"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "249f6372-92a3-5c69-9175-183dfca6a989",
+      "title": "Herr Smett frå Senja, Troms",
+      "source_code": "NF:T",
+      "dance_page": 303,
+      "score_sections": [
+        "herr-smett"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "c00dcc1c-0d54-585a-a4dd-8beef262e3bb",
+      "title": "Tyrolarvals frå Hordaland",
+      "source_code": "NF:T",
+      "dance_page": 305,
+      "score_sections": [
+        "tyrolarvals"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "cbd65377-bb48-5f6f-b485-bdd4eefb481e",
+      "title": "Tyrolaren frå Holt, Aust-Agder",
+      "source_code": "NF:T",
+      "dance_page": 307,
+      "score_sections": [
+        "tyrolaren"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "7b527996-4bb3-58c7-81b2-cb80fc44fa1a",
+      "title": "Pas d'Espagne frå Oslo",
+      "source_code": "NF:T",
+      "dance_page": 309,
+      "score_sections": [
+        "pas-despagne"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "984c5baf-0b6e-534a-b10b-2856a9bf577f",
+      "title": "Gamal reinlender",
+      "source_code": "NF:T",
+      "dance_page": 312,
+      "score_sections": [
+        "reinlender"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "a84c427a-2e5d-511d-9cbb-c10667358502",
+      "title": "Sunnmørsreinlender",
+      "source_code": "NF:T",
+      "dance_page": 318,
+      "score_sections": [
+        "reinlender"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    },
+    {
+      "row_id": "5de1dfea-bf84-59a5-a8f5-51283e6ce211",
+      "title": "Pariserpolka med turar",
+      "source_code": "NF:T",
+      "dance_page": 322,
+      "score_sections": [
+        "pariserpolka"
+      ],
+      "status": "section-mapped",
+      "existing_track_ids": []
+    }
+  ],
+  "score_sections": [
+    {
+      "id": "gillerasen",
+      "title": "Gilleråsen",
+      "score_page_range": [
+        339,
+        339
+      ],
+      "dance_pages": [
+        100
+      ],
+      "row_ids": [
+        "1f882572-1a7a-5441-9d60-edb3705bec97"
+      ],
+      "selection_rule_page": 332,
+      "relation": "fast",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "gilrosen",
+      "title": "Gilrosen",
+      "score_page_range": [
+        339,
+        339
+      ],
+      "dance_pages": [
+        103
+      ],
+      "row_ids": [
+        "dcddb9b2-3ff4-5836-9817-448df210c4c0"
+      ],
+      "selection_rule_page": 332,
+      "relation": "fast",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "krabbelur",
+      "title": "Krabbelur",
+      "score_page_range": [
+        340,
+        340
+      ],
+      "dance_pages": [
+        105
+      ],
+      "row_ids": [
+        "93f2a1b3-876b-5635-a252-646c94088195"
+      ],
+      "selection_rule_page": 332,
+      "relation": "fast",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "tridans",
+      "title": "Tridans frå Meråker",
+      "score_page_range": [
+        340,
+        341
+      ],
+      "dance_pages": [
+        111
+      ],
+      "row_ids": [
+        "87c5dd26-cf82-5404-bf82-cf6d1266df54"
+      ],
+      "selection_rule_page": 332,
+      "relation": "fast",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "pjokkum",
+      "title": "Pjokkum",
+      "score_page_range": [
+        341,
+        341
+      ],
+      "dance_pages": [
+        120
+      ],
+      "row_ids": [
+        "fcaeb1cb-12d4-5adf-ab43-83e12782dc07"
+      ],
+      "selection_rule_page": 332,
+      "relation": "fast",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "korsdans-grue",
+      "title": "Kørsdans frå Grue",
+      "score_page_range": [
+        342,
+        342
+      ],
+      "dance_pages": [
+        114
+      ],
+      "row_ids": [
+        "6ccbbe2d-a63a-5e36-98db-9ba5bfc51a6f"
+      ],
+      "selection_rule_page": 332,
+      "relation": "fast",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "sjusprang",
+      "title": "Sjusprang frå Landvik",
+      "score_page_range": [
+        342,
+        342
+      ],
+      "dance_pages": [
+        116
+      ],
+      "row_ids": [
+        "ec99d0f4-52c0-5306-8b77-76577d89199e"
+      ],
+      "selection_rule_page": 332,
+      "relation": "fast-med-valsval",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "krossedans-brekke",
+      "title": "Krossedansane frå Brekke",
+      "score_page_range": [
+        343,
+        343
+      ],
+      "dance_pages": [
+        122,
+        126,
+        129
+      ],
+      "row_ids": [
+        "782a31ee-8f20-5f29-82cd-84787a6d0d34",
+        "f789e79e-790d-553d-81ae-36faea02c5b2",
+        "a12f8773-5818-5ebe-859a-1399086542a8"
+      ],
+      "selection_rule_page": 332,
+      "relation": "felles-fast",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "sekskorsedansen-melvaer",
+      "title": "Sekskorsedansen frå Melvær",
+      "score_page_range": [
+        344,
+        344
+      ],
+      "dance_pages": [
+        131
+      ],
+      "row_ids": [
+        "de84887f-ce0a-5153-8f67-621e2f6146e2"
+      ],
+      "selection_rule_page": 332,
+      "relation": "fast",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "krossdans-nordhordland",
+      "title": "Krossdans frå Nordhordland",
+      "score_page_range": [
+        344,
+        344
+      ],
+      "dance_pages": [
+        133
+      ],
+      "row_ids": [
+        "aa0f716e-a85c-5e7b-8117-5623db7d54f4"
+      ],
+      "selection_rule_page": 332,
+      "relation": "sjekk-musikkmerknad",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "ril-tretur",
+      "title": "Rilar og treturar",
+      "score_page_range": [
+        346,
+        359
+      ],
+      "dance_pages": [
+        136,
+        138,
+        140,
+        141,
+        143,
+        145,
+        148,
+        151,
+        153,
+        156
+      ],
+      "row_ids": [
+        "d9008219-b23a-5331-bab7-172a3c58a2fb",
+        "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+        "2fe3727a-970d-5a55-805a-af193cecd00b",
+        "99891d78-9556-5e15-8c75-38733266b20a",
+        "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+        "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+        "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+        "ce1c017e-990e-5178-8217-25fed50c7166",
+        "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+        "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+      ],
+      "selection_rule_page": 332,
+      "relation": "alternativ",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "firetur-landvik",
+      "title": "Firetur frå Landvik",
+      "score_page_range": [
+        360,
+        361
+      ],
+      "dance_pages": [
+        158
+      ],
+      "row_ids": [
+        "5665f5d5-2d5f-5404-bd48-88e9007dbce1"
+      ],
+      "selection_rule_page": 332,
+      "relation": "fast",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "totur-holt",
+      "title": "Totur frå Holt",
+      "score_page_range": [
+        362,
+        362
+      ],
+      "dance_pages": [
+        164
+      ],
+      "row_ids": [
+        "f4931283-53ae-526f-a727-391e4e092b6a"
+      ],
+      "selection_rule_page": 332,
+      "relation": "fast",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "firetur-namdalen",
+      "title": "Firetur",
+      "score_page_range": [
+        363,
+        365
+      ],
+      "dance_pages": [
+        167,
+        170
+      ],
+      "row_ids": [
+        "0ef21878-a1cc-510f-bc01-c5587ab2f86e",
+        "40b7d9b5-3897-507a-aea3-28b9d60d156e"
+      ],
+      "selection_rule_page": 332,
+      "relation": "alternativ",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "sekstur-namdalen",
+      "title": "Sekstur",
+      "score_page_range": [
+        366,
+        369
+      ],
+      "dance_pages": [
+        174,
+        178
+      ],
+      "row_ids": [
+        "0d3cb7f1-c9be-5b38-80a6-ec3ce2c8fa5e",
+        "ea9298a8-261e-59d1-8461-d06e57b66f46"
+      ],
+      "selection_rule_page": 332,
+      "relation": "alternativ",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "feiar",
+      "title": "Feiarar og feiarar med vals",
+      "score_page_range": [
+        370,
+        377
+      ],
+      "dance_pages": [
+        182,
+        185,
+        188,
+        190,
+        193,
+        195,
+        198,
+        200
+      ],
+      "row_ids": [
+        "8f1cb16c-a83e-5ae0-8330-9ea893b12781",
+        "3c4865c5-cb92-5b20-b9a5-d1d506ee639e",
+        "7c7d048b-b932-516a-916b-dff51717a7ca",
+        "4ceec676-ec0b-5540-910d-31413789fc4a",
+        "c66a14a0-c4f9-538a-bc1a-892e70503747",
+        "1341f67c-7c5c-59d6-8460-70c92d9f3333",
+        "00bb0311-74dc-541a-bf39-0f14e15c4eed",
+        "741758e3-3e2b-5c87-8bfb-5c09f88b03cb"
+      ],
+      "selection_rule_page": 332,
+      "relation": "alternativ",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "fandango",
+      "title": "Fandango",
+      "score_page_range": [
+        378,
+        383
+      ],
+      "dance_pages": [
+        202,
+        205
+      ],
+      "row_ids": [
+        "693e5940-87d1-5003-868f-0d13749b61a2",
+        "7abe981d-0e1d-5eaa-8388-fcbc85930908"
+      ],
+      "selection_rule_page": 332,
+      "relation": "alternativ",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "figaro",
+      "title": "Figaro",
+      "score_page_range": [
+        384,
+        385
+      ],
+      "dance_pages": [
+        209,
+        212,
+        215
+      ],
+      "row_ids": [
+        "330cbd14-63b4-54e5-ae42-3cf73646b0e2",
+        "2a461375-003b-5187-92f7-fde75246f13f",
+        "b5060547-b310-519b-9233-cc57d37857b4"
+      ],
+      "selection_rule_page": 333,
+      "relation": "hovudmelodi-og-alternativ",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "honnfeiv",
+      "title": "Honnfeiv",
+      "score_page_range": [
+        357,
+        359
+      ],
+      "dance_pages": [
+        220
+      ],
+      "row_ids": [
+        "5c139f3b-80ff-59c0-8d07-e923d8373579"
+      ],
+      "selection_rule_page": 333,
+      "relation": "rilalternativ",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "bohmerdans",
+      "title": "Bøhmerdans",
+      "score_page_range": [
+        385,
+        385
+      ],
+      "dance_pages": [
+        227
+      ],
+      "row_ids": [
+        "3f5b4e3a-2b95-508b-91e6-e3bb68e2f65e"
+      ],
+      "selection_rule_page": 333,
+      "relation": "fast",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "molledansen",
+      "title": "Mølledansen",
+      "score_page_range": [
+        386,
+        386
+      ],
+      "dance_pages": [
+        223
+      ],
+      "row_ids": [
+        "2dbe61ef-8771-5e66-bfc1-353f38f91339"
+      ],
+      "selection_rule_page": 333,
+      "relation": "fast",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "fransese",
+      "title": "Fransese",
+      "score_page_range": [
+        387,
+        391
+      ],
+      "dance_pages": [
+        230
+      ],
+      "row_ids": [
+        "e758c6da-3c69-5498-8751-3645012a8dbb"
+      ],
+      "selection_rule_page": 333,
+      "relation": "melodisett-krev-tilpassing",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "lanciers",
+      "title": "Lanciers",
+      "score_page_range": [
+        392,
+        393
+      ],
+      "dance_pages": [
+        244
+      ],
+      "row_ids": [
+        "56ef2b6f-e412-5369-918e-3f1aae6fc059"
+      ],
+      "selection_rule_page": 333,
+      "relation": "fast-melodisett",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "kvadrilje",
+      "title": "Kvadrilje",
+      "score_page_range": [
+        394,
+        396
+      ],
+      "dance_pages": [
+        254
+      ],
+      "row_ids": [
+        "6edb5951-8028-5f3e-ba4c-5d02636dfb99"
+      ],
+      "selection_rule_page": 333,
+      "relation": "fast-melodisett",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "marsj-polonese",
+      "title": "Marsj/polonese",
+      "score_page_range": [
+        397,
+        403
+      ],
+      "dance_pages": [
+        263
+      ],
+      "row_ids": [
+        "0bea2495-f52e-5056-a995-c37b80d00a99"
+      ],
+      "selection_rule_page": 333,
+      "relation": "sjekk-musikkmerknad",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "attepardansen",
+      "title": "Åttepardansen/Åttapardansen",
+      "score_page_range": [
+        404,
+        405
+      ],
+      "dance_pages": [
+        271,
+        274
+      ],
+      "row_ids": [
+        "d8f8bfcc-34d8-5c38-9ee4-cec09b8b3d10",
+        "4d5c9915-af4a-5506-8094-8518aaa18e57"
+      ],
+      "selection_rule_page": 333,
+      "relation": "alternativ",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "enkemannsvalsen",
+      "title": "Enkemannsvalsen",
+      "score_page_range": [
+        406,
+        406
+      ],
+      "dance_pages": [
+        286
+      ],
+      "row_ids": [
+        "f8337051-a48c-5c90-812c-42fa5b6d7d80"
+      ],
+      "selection_rule_page": 334,
+      "relation": "fast-i-boka",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "stjernetur",
+      "title": "Stjernetur",
+      "score_page_range": [
+        407,
+        407
+      ],
+      "dance_pages": [
+        284
+      ],
+      "row_ids": [
+        "896536d6-cd26-5493-b234-1c56411ebb20"
+      ],
+      "selection_rule_page": 333,
+      "relation": "alternativ",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "kavalerisjokk",
+      "title": "Kavalerisjokk",
+      "score_page_range": [
+        408,
+        408
+      ],
+      "dance_pages": [
+        283
+      ],
+      "row_ids": [
+        "92a3990b-45fa-56de-bb43-12dfa6b9371a"
+      ],
+      "selection_rule_page": null,
+      "relation": "sjekk-musikkmerknad",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "firetur-nes",
+      "title": "Firetur frå Nes",
+      "score_page_range": [
+        409,
+        409
+      ],
+      "dance_pages": [
+        277
+      ],
+      "row_ids": [
+        "5084cbd0-679a-52c8-9a51-b9e3d6ee20e6"
+      ],
+      "selection_rule_page": 334,
+      "relation": "tradisjonsmelodi",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "attetur-asker",
+      "title": "Åttetur frå Asker",
+      "score_page_range": [
+        409,
+        409
+      ],
+      "dance_pages": [
+        279
+      ],
+      "row_ids": [
+        "82163c8d-5d65-5261-ba91-f4fc44f73000"
+      ],
+      "selection_rule_page": 334,
+      "relation": "tradisjonsmelodi",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "attetur-molle",
+      "title": "Åttetur med mølle",
+      "score_page_range": [
+        410,
+        412
+      ],
+      "dance_pages": [
+        280
+      ],
+      "row_ids": [
+        "28af6d52-e10b-58fc-b639-3eb9ce9ae76d"
+      ],
+      "selection_rule_page": 334,
+      "relation": "alternativ",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "firetur-nes-attetur-asker",
+      "title": "Firetur frå Nes/Åttetur frå Asker",
+      "score_page_range": [
+        413,
+        415
+      ],
+      "dance_pages": [
+        277,
+        279
+      ],
+      "row_ids": [
+        "5084cbd0-679a-52c8-9a51-b9e3d6ee20e6",
+        "82163c8d-5d65-5261-ba91-f4fc44f73000"
+      ],
+      "selection_rule_page": 334,
+      "relation": "alternativ",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "rugen",
+      "title": "Rugen",
+      "score_page_range": [
+        416,
+        416
+      ],
+      "dance_pages": [
+        287
+      ],
+      "row_ids": [
+        "e53c2234-6189-5492-b3ac-7fc3e9e47dcc"
+      ],
+      "selection_rule_page": 334,
+      "relation": "fast",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "sjutroaren",
+      "title": "Sjutrøaren",
+      "score_page_range": [
+        416,
+        416
+      ],
+      "dance_pages": [
+        289
+      ],
+      "row_ids": [
+        "6ca7b7d1-7c52-5690-a261-29c929d27f97"
+      ],
+      "selection_rule_page": 334,
+      "relation": "fast",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "polkastoppen-stoggen",
+      "title": "Polkastoppen/Stoggen",
+      "score_page_range": [
+        416,
+        416
+      ],
+      "dance_pages": [
+        290,
+        291
+      ],
+      "row_ids": [
+        "cb9e3d82-1046-5c77-b6b7-bbbd32e0b9d5",
+        "ef7006d0-d40d-5a0c-807e-d8c35f155f80"
+      ],
+      "selection_rule_page": 334,
+      "relation": "felles-fast",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "lottista",
+      "title": "Lottistå",
+      "score_page_range": [
+        417,
+        417
+      ],
+      "dance_pages": [
+        293,
+        295
+      ],
+      "row_ids": [
+        "05656bfb-aaad-5578-9253-3d6f9bf43cd5",
+        "f564557e-6192-5317-a5c9-f72048ce952c"
+      ],
+      "selection_rule_page": 334,
+      "relation": "fast",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "klappdans",
+      "title": "Klappdans",
+      "score_page_range": [
+        417,
+        417
+      ],
+      "dance_pages": [
+        296
+      ],
+      "row_ids": [
+        "e98ec922-64c8-5607-8ece-d96fdae44afd"
+      ],
+      "selection_rule_page": 334,
+      "relation": "fast",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "niaren",
+      "title": "Niaren",
+      "score_page_range": [
+        418,
+        418
+      ],
+      "dance_pages": [
+        298
+      ],
+      "row_ids": [
+        "8df760e5-c435-5b28-9c94-20f925d855a5"
+      ],
+      "selection_rule_page": 334,
+      "relation": "fast",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "tantoli",
+      "title": "Tantoli",
+      "score_page_range": [
+        418,
+        418
+      ],
+      "dance_pages": [
+        299
+      ],
+      "row_ids": [
+        "212606a8-8c32-582e-8920-048bdbae904b"
+      ],
+      "selection_rule_page": 334,
+      "relation": "fast",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "varsovienne",
+      "title": "Varsovienne",
+      "score_page_range": [
+        418,
+        418
+      ],
+      "dance_pages": [
+        301
+      ],
+      "row_ids": [
+        "697a66a6-4444-5dcb-b215-757c96410dca"
+      ],
+      "selection_rule_page": 334,
+      "relation": "fast",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "herr-smett",
+      "title": "Herr Smett",
+      "score_page_range": [
+        419,
+        419
+      ],
+      "dance_pages": [
+        303
+      ],
+      "row_ids": [
+        "249f6372-92a3-5c69-9175-183dfca6a989"
+      ],
+      "selection_rule_page": 334,
+      "relation": "fast",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "tyrolaren",
+      "title": "Tyrolaren",
+      "score_page_range": [
+        419,
+        419
+      ],
+      "dance_pages": [
+        307
+      ],
+      "row_ids": [
+        "cbd65377-bb48-5f6f-b485-bdd4eefb481e"
+      ],
+      "selection_rule_page": 334,
+      "relation": "sjekk-musikkmerknad",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "tyrolarvals",
+      "title": "Tyrolarvals",
+      "score_page_range": [
+        420,
+        421
+      ],
+      "dance_pages": [
+        305
+      ],
+      "row_ids": [
+        "c00dcc1c-0d54-585a-a4dd-8beef262e3bb"
+      ],
+      "selection_rule_page": 334,
+      "relation": "sjekk-musikkmerknad",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "pas-despagne",
+      "title": "Pas d’Espagne",
+      "score_page_range": [
+        422,
+        422
+      ],
+      "dance_pages": [
+        309
+      ],
+      "row_ids": [
+        "7b527996-4bb3-58c7-81b2-cb80fc44fa1a"
+      ],
+      "selection_rule_page": null,
+      "relation": "sjekk-musikkmerknad",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "reinlender",
+      "title": "Gamal reinlender/Sunnmørsreinlender",
+      "score_page_range": [
+        423,
+        423
+      ],
+      "dance_pages": [
+        312,
+        318
+      ],
+      "row_ids": [
+        "984c5baf-0b6e-534a-b10b-2856a9bf577f",
+        "a84c427a-2e5d-511d-9cbb-c10667358502"
+      ],
+      "selection_rule_page": 334,
+      "relation": "alternativ",
+      "status": "section-mapped-individual-scores-pending"
+    },
+    {
+      "id": "pariserpolka",
+      "title": "Pariserpolka med turar",
+      "score_page_range": [
+        424,
+        425
+      ],
+      "dance_pages": [
+        322
+      ],
+      "row_ids": [
+        "5de1dfea-bf84-59a5-a8f5-51283e6ce211"
+      ],
+      "selection_rule_page": 334,
+      "relation": "alternativ",
+      "status": "section-mapped-individual-scores-pending"
+    }
+  ]
+}

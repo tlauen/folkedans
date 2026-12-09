@@ -223,7 +223,7 @@ export const feedbackInput = z.object({
       track_id: z.string().max(100).optional(),
       revision: z.string().max(100).optional(),
       verse: z.number().int().positive().optional(),
-      tempo: z.number().int().min(40).max(160).optional(),
+      tempo: z.number().int().min(40).max(240).optional(),
       beat: z.number().finite().min(0).optional(),
       content_version: z.number().int().min(0).optional(),
       group_id: z.string().max(100).optional(),

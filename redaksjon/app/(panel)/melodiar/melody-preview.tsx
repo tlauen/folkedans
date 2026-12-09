@@ -11,7 +11,7 @@ function loadPlayer() {
   return (playerScript ??= new Promise<void>((resolve, reject) => {
     window.danseMelodiar = { root: new URL("/", location.href), groups: [] };
     const script = document.createElement("script");
-    script.src = "/skript/notespelar.js?v=20261206-2";
+    script.src = "/skript/notespelar.js?v=20261209-turdans";
     script.onload = () => resolve();
     script.onerror = () => {
       playerScript = undefined;

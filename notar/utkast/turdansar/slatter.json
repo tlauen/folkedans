@@ -1,0 +1,5064 @@
+[
+  {
+    "id": "nft-001",
+    "number": 1,
+    "title": "Gilleråsen",
+    "source_pages": [
+      339
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=339",
+    "dance_pages": [
+      100
+    ],
+    "row_ids": [
+      "1f882572-1a7a-5441-9d60-edb3705bec97"
+    ],
+    "crops": [
+      {
+        "page": 339,
+        "file": "utsnitt/nft-001-339.jpg",
+        "box": [
+          63,
+          588,
+          2457,
+          2270
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-002",
+    "number": 2,
+    "title": "Gilrosen",
+    "source_pages": [
+      339
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=339",
+    "dance_pages": [
+      103
+    ],
+    "row_ids": [
+      "dcddb9b2-3ff4-5836-9817-448df210c4c0"
+    ],
+    "crops": [
+      {
+        "page": 339,
+        "file": "utsnitt/nft-002-339.jpg",
+        "box": [
+          63,
+          2307,
+          2457,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-003",
+    "number": 3,
+    "title": "Krabbelur",
+    "source_pages": [
+      340
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=340",
+    "dance_pages": [
+      105
+    ],
+    "row_ids": [
+      "93f2a1b3-876b-5635-a252-646c94088195"
+    ],
+    "crops": [
+      {
+        "page": 340,
+        "file": "utsnitt/nft-003-340.jpg",
+        "box": [
+          63,
+          745,
+          2449,
+          2039
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-004",
+    "number": 4,
+    "title": "Tridans Frå Meråker",
+    "source_pages": [
+      340
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=340",
+    "dance_pages": [
+      111
+    ],
+    "row_ids": [
+      "87c5dd26-cf82-5404-bf82-cf6d1266df54"
+    ],
+    "crops": [
+      {
+        "page": 340,
+        "file": "utsnitt/nft-004-340.jpg",
+        "box": [
+          63,
+          2076,
+          2449,
+          3429
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-005",
+    "number": 5,
+    "title": "Tridans Frå Meråker",
+    "source_pages": [
+      341
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=341",
+    "dance_pages": [
+      111
+    ],
+    "row_ids": [
+      "87c5dd26-cf82-5404-bf82-cf6d1266df54"
+    ],
+    "crops": [
+      {
+        "page": 341,
+        "file": "utsnitt/nft-005-341.jpg",
+        "box": [
+          63,
+          469,
+          2457,
+          2665
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-006",
+    "number": 6,
+    "title": "Pjokkum",
+    "source_pages": [
+      341
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=341",
+    "dance_pages": [
+      120
+    ],
+    "row_ids": [
+      "fcaeb1cb-12d4-5adf-ab43-83e12782dc07"
+    ],
+    "crops": [
+      {
+        "page": 341,
+        "file": "utsnitt/nft-006-341.jpg",
+        "box": [
+          63,
+          2702,
+          2457,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-007",
+    "number": 7,
+    "title": "Kørsdans",
+    "source_pages": [
+      342
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=342",
+    "dance_pages": [
+      114
+    ],
+    "row_ids": [
+      "6ccbbe2d-a63a-5e36-98db-9ba5bfc51a6f"
+    ],
+    "crops": [
+      {
+        "page": 342,
+        "file": "utsnitt/nft-007-342.jpg",
+        "box": [
+          63,
+          208,
+          2457,
+          1991
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-008",
+    "number": 8,
+    "title": "Sjusprang",
+    "source_pages": [
+      342,
+      343
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=342",
+    "dance_pages": [
+      116
+    ],
+    "row_ids": [
+      "ec99d0f4-52c0-5306-8b77-76577d89199e"
+    ],
+    "crops": [
+      {
+        "page": 342,
+        "file": "utsnitt/nft-008-342.jpg",
+        "box": [
+          63,
+          2028,
+          2457,
+          3422
+        ]
+      },
+      {
+        "page": 343,
+        "file": "utsnitt/nft-008-343.jpg",
+        "box": [
+          63,
+          131,
+          2457,
+          1683
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-009",
+    "number": 9,
+    "title": "Krossedansane",
+    "source_pages": [
+      343
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=343",
+    "dance_pages": [
+      122,
+      126,
+      129
+    ],
+    "row_ids": [
+      "782a31ee-8f20-5f29-82cd-84787a6d0d34",
+      "f789e79e-790d-553d-81ae-36faea02c5b2",
+      "a12f8773-5818-5ebe-859a-1399086542a8"
+    ],
+    "crops": [
+      {
+        "page": 343,
+        "file": "utsnitt/nft-009-343.jpg",
+        "box": [
+          63,
+          1720,
+          2457,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-010",
+    "number": 10,
+    "title": "Sekskorsedansen",
+    "source_pages": [
+      344
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=344",
+    "dance_pages": [
+      131
+    ],
+    "row_ids": [
+      "de84887f-ce0a-5153-8f67-621e2f6146e2"
+    ],
+    "crops": [
+      {
+        "page": 344,
+        "file": "utsnitt/nft-010-344.jpg",
+        "box": [
+          63,
+          218,
+          2449,
+          1491
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-011",
+    "number": 11,
+    "title": "Krossdans",
+    "source_pages": [
+      344
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=344",
+    "dance_pages": [
+      133
+    ],
+    "row_ids": [
+      "aa0f716e-a85c-5e7b-8117-5623db7d54f4"
+    ],
+    "crops": [
+      {
+        "page": 344,
+        "file": "utsnitt/nft-011-344.jpg",
+        "box": [
+          63,
+          1528,
+          2449,
+          3429
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-012",
+    "number": 12,
+    "title": "Ril/tretur",
+    "source_pages": [
+      346
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=346",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 346,
+        "file": "utsnitt/nft-012-346.jpg",
+        "box": [
+          63,
+          213,
+          2449,
+          1963
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-013",
+    "number": 13,
+    "title": "Ril/tretur",
+    "source_pages": [
+      346
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=346",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 346,
+        "file": "utsnitt/nft-013-346.jpg",
+        "box": [
+          63,
+          2000,
+          2449,
+          3422
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-014",
+    "number": 14,
+    "title": "Ril/tretur",
+    "source_pages": [
+      347
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=347",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 347,
+        "file": "utsnitt/nft-014-347.jpg",
+        "box": [
+          63,
+          223,
+          2449,
+          1462
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-015",
+    "number": 15,
+    "title": "Ril/tretur",
+    "source_pages": [
+      347
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=347",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 347,
+        "file": "utsnitt/nft-015-347.jpg",
+        "box": [
+          63,
+          1499,
+          2449,
+          3400
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-016",
+    "number": 16,
+    "title": "Ril/tretur",
+    "source_pages": [
+      348
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=348",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 348,
+        "file": "utsnitt/nft-016-348.jpg",
+        "box": [
+          63,
+          230,
+          2449,
+          2647
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-017",
+    "number": 17,
+    "title": "Ril/tretur",
+    "source_pages": [
+      348,
+      349
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=348",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 348,
+        "file": "utsnitt/nft-017-348.jpg",
+        "box": [
+          63,
+          2684,
+          2449,
+          3429
+        ]
+      },
+      {
+        "page": 349,
+        "file": "utsnitt/nft-017-349.jpg",
+        "box": [
+          63,
+          131,
+          2457,
+          1362
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-018",
+    "number": 18,
+    "title": "Ril/tretur",
+    "source_pages": [
+      349
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=349",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 349,
+        "file": "utsnitt/nft-018-349.jpg",
+        "box": [
+          63,
+          1399,
+          2457,
+          3414
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-019",
+    "number": 19,
+    "title": "Ril/tretur",
+    "source_pages": [
+      350
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=350",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 350,
+        "file": "utsnitt/nft-019-350.jpg",
+        "box": [
+          63,
+          219,
+          2457,
+          1849
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-020",
+    "number": 20,
+    "title": "Ril/tretur",
+    "source_pages": [
+      350
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=350",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 350,
+        "file": "utsnitt/nft-020-350.jpg",
+        "box": [
+          63,
+          1886,
+          2457,
+          3422
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-021",
+    "number": 21,
+    "title": "Ril/tretur",
+    "source_pages": [
+      351
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=351",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 351,
+        "file": "utsnitt/nft-021-351.jpg",
+        "box": [
+          63,
+          218,
+          2457,
+          1837
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-022",
+    "number": 22,
+    "title": "Ril/tretur",
+    "source_pages": [
+      351
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=351",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 351,
+        "file": "utsnitt/nft-022-351.jpg",
+        "box": [
+          63,
+          1874,
+          2457,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-023",
+    "number": 23,
+    "title": "Ril/tretur",
+    "source_pages": [
+      352
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=352",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 352,
+        "file": "utsnitt/nft-023-352.jpg",
+        "box": [
+          63,
+          214,
+          2449,
+          1823
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-024",
+    "number": 24,
+    "title": "Ril/tretur",
+    "source_pages": [
+      352
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=352",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 352,
+        "file": "utsnitt/nft-024-352.jpg",
+        "box": [
+          63,
+          1861,
+          2449,
+          3429
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-025",
+    "number": 25,
+    "title": "Ril/tretur",
+    "source_pages": [
+      353
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=353",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 353,
+        "file": "utsnitt/nft-025-353.jpg",
+        "box": [
+          63,
+          202,
+          2457,
+          1806
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-026",
+    "number": 26,
+    "title": "Ril/tretur",
+    "source_pages": [
+      353
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=353",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 353,
+        "file": "utsnitt/nft-026-353.jpg",
+        "box": [
+          63,
+          1843,
+          2457,
+          3414
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-027",
+    "number": 27,
+    "title": "Ril/tretur",
+    "source_pages": [
+      354
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=354",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 354,
+        "file": "utsnitt/nft-027-354.jpg",
+        "box": [
+          63,
+          197,
+          2457,
+          3422
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-028",
+    "number": 28,
+    "title": "Ril/tretur",
+    "source_pages": [
+      355
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=355",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 355,
+        "file": "utsnitt/nft-028-355.jpg",
+        "box": [
+          63,
+          197,
+          2457,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-029",
+    "number": 29,
+    "title": "Ril/tretur",
+    "source_pages": [
+      356
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=356",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 356,
+        "file": "utsnitt/nft-029-356.jpg",
+        "box": [
+          63,
+          190,
+          2457,
+          1770
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-030",
+    "number": 30,
+    "title": "Tolvkrossedans",
+    "source_pages": [
+      356
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=356",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 356,
+        "file": "utsnitt/nft-030-356.jpg",
+        "box": [
+          63,
+          1808,
+          2457,
+          3429
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-031",
+    "number": 31,
+    "title": "Ril/Honnfeiv",
+    "source_pages": [
+      357
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=357",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156,
+      220
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57",
+      "5c139f3b-80ff-59c0-8d07-e923d8373579"
+    ],
+    "crops": [
+      {
+        "page": 357,
+        "file": "utsnitt/nft-031-357.jpg",
+        "box": [
+          63,
+          202,
+          2457,
+          2249
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-032",
+    "number": 32,
+    "title": "Ril",
+    "source_pages": [
+      357
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=357",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 357,
+        "file": "utsnitt/nft-032-357.jpg",
+        "box": [
+          63,
+          2286,
+          2457,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-033",
+    "number": 33,
+    "title": "Ril",
+    "source_pages": [
+      358
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=358",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 358,
+        "file": "utsnitt/nft-033-358.jpg",
+        "box": [
+          63,
+          206,
+          2457,
+          1574
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-034",
+    "number": 34,
+    "title": "Ril",
+    "source_pages": [
+      358
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=358",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 358,
+        "file": "utsnitt/nft-034-358.jpg",
+        "box": [
+          63,
+          1611,
+          2457,
+          3422
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-035",
+    "number": 35,
+    "title": "Ril",
+    "source_pages": [
+      359
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=359",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 359,
+        "file": "utsnitt/nft-035-359.jpg",
+        "box": [
+          63,
+          218,
+          2457,
+          1688
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-036",
+    "number": 36,
+    "title": "Tretur",
+    "source_pages": [
+      359
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=359",
+    "dance_pages": [
+      136,
+      138,
+      140,
+      141,
+      143,
+      145,
+      148,
+      151,
+      153,
+      156
+    ],
+    "row_ids": [
+      "d9008219-b23a-5331-bab7-172a3c58a2fb",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+    ],
+    "crops": [
+      {
+        "page": 359,
+        "file": "utsnitt/nft-036-359.jpg",
+        "box": [
+          63,
+          1726,
+          2457,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-037",
+    "number": 37,
+    "title": "Firetur",
+    "source_pages": [
+      360
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=360",
+    "dance_pages": [
+      158
+    ],
+    "row_ids": [
+      "5665f5d5-2d5f-5404-bd48-88e9007dbce1"
+    ],
+    "crops": [
+      {
+        "page": 360,
+        "file": "utsnitt/nft-037-360.jpg",
+        "box": [
+          63,
+          570,
+          2449,
+          3429
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-038",
+    "number": 38,
+    "title": "Firetur",
+    "source_pages": [
+      361
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=361",
+    "dance_pages": [
+      158
+    ],
+    "row_ids": [
+      "5665f5d5-2d5f-5404-bd48-88e9007dbce1"
+    ],
+    "crops": [
+      {
+        "page": 361,
+        "file": "utsnitt/nft-038-361.jpg",
+        "box": [
+          63,
+          904,
+          2457,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-039",
+    "number": 39,
+    "title": "Totur",
+    "source_pages": [
+      362
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=362",
+    "dance_pages": [
+      164
+    ],
+    "row_ids": [
+      "f4931283-53ae-526f-a727-391e4e092b6a"
+    ],
+    "crops": [
+      {
+        "page": 362,
+        "file": "utsnitt/nft-039-362.jpg",
+        "box": [
+          63,
+          209,
+          2457,
+          3422
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-040",
+    "number": 40,
+    "title": "Firetur",
+    "source_pages": [
+      363
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=363",
+    "dance_pages": [
+      167,
+      170
+    ],
+    "row_ids": [
+      "0ef21878-a1cc-510f-bc01-c5587ab2f86e",
+      "40b7d9b5-3897-507a-aea3-28b9d60d156e"
+    ],
+    "crops": [
+      {
+        "page": 363,
+        "file": "utsnitt/nft-040-363.jpg",
+        "box": [
+          63,
+          213,
+          2457,
+          2099
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-041",
+    "number": 41,
+    "title": "Firetur",
+    "source_pages": [
+      363
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=363",
+    "dance_pages": [
+      167,
+      170
+    ],
+    "row_ids": [
+      "0ef21878-a1cc-510f-bc01-c5587ab2f86e",
+      "40b7d9b5-3897-507a-aea3-28b9d60d156e"
+    ],
+    "crops": [
+      {
+        "page": 363,
+        "file": "utsnitt/nft-041-363.jpg",
+        "box": [
+          63,
+          2136,
+          2457,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-042",
+    "number": 42,
+    "title": "Firetur",
+    "source_pages": [
+      364
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=364",
+    "dance_pages": [
+      167,
+      170
+    ],
+    "row_ids": [
+      "0ef21878-a1cc-510f-bc01-c5587ab2f86e",
+      "40b7d9b5-3897-507a-aea3-28b9d60d156e"
+    ],
+    "crops": [
+      {
+        "page": 364,
+        "file": "utsnitt/nft-042-364.jpg",
+        "box": [
+          63,
+          219,
+          2457,
+          3429
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-043",
+    "number": 43,
+    "title": "Firetur",
+    "source_pages": [
+      365
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=365",
+    "dance_pages": [
+      167,
+      170
+    ],
+    "row_ids": [
+      "0ef21878-a1cc-510f-bc01-c5587ab2f86e",
+      "40b7d9b5-3897-507a-aea3-28b9d60d156e"
+    ],
+    "crops": [
+      {
+        "page": 365,
+        "file": "utsnitt/nft-043-365.jpg",
+        "box": [
+          63,
+          229,
+          2457,
+          2096
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-044",
+    "number": 44,
+    "title": "Firetur",
+    "source_pages": [
+      365
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=365",
+    "dance_pages": [
+      167,
+      170
+    ],
+    "row_ids": [
+      "0ef21878-a1cc-510f-bc01-c5587ab2f86e",
+      "40b7d9b5-3897-507a-aea3-28b9d60d156e"
+    ],
+    "crops": [
+      {
+        "page": 365,
+        "file": "utsnitt/nft-044-365.jpg",
+        "box": [
+          63,
+          2134,
+          2457,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-045",
+    "number": 45,
+    "title": "Firetur",
+    "source_pages": [
+      366
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=366",
+    "dance_pages": [
+      167,
+      170
+    ],
+    "row_ids": [
+      "0ef21878-a1cc-510f-bc01-c5587ab2f86e",
+      "40b7d9b5-3897-507a-aea3-28b9d60d156e"
+    ],
+    "crops": [
+      {
+        "page": 366,
+        "file": "utsnitt/nft-045-366.jpg",
+        "box": [
+          63,
+          219,
+          2457,
+          1542
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-046",
+    "number": 46,
+    "title": "Sekstur",
+    "source_pages": [
+      366
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=366",
+    "dance_pages": [
+      174,
+      178
+    ],
+    "row_ids": [
+      "0d3cb7f1-c9be-5b38-80a6-ec3ce2c8fa5e",
+      "ea9298a8-261e-59d1-8461-d06e57b66f46"
+    ],
+    "crops": [
+      {
+        "page": 366,
+        "file": "utsnitt/nft-046-366.jpg",
+        "box": [
+          63,
+          1580,
+          2457,
+          3422
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-047",
+    "number": 47,
+    "title": "Sekstur",
+    "source_pages": [
+      367
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=367",
+    "dance_pages": [
+      174,
+      178
+    ],
+    "row_ids": [
+      "0d3cb7f1-c9be-5b38-80a6-ec3ce2c8fa5e",
+      "ea9298a8-261e-59d1-8461-d06e57b66f46"
+    ],
+    "crops": [
+      {
+        "page": 367,
+        "file": "utsnitt/nft-047-367.jpg",
+        "box": [
+          63,
+          207,
+          2465,
+          2053
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-048",
+    "number": 48,
+    "title": "Sekstur",
+    "source_pages": [
+      367
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=367",
+    "dance_pages": [
+      174,
+      178
+    ],
+    "row_ids": [
+      "0d3cb7f1-c9be-5b38-80a6-ec3ce2c8fa5e",
+      "ea9298a8-261e-59d1-8461-d06e57b66f46"
+    ],
+    "crops": [
+      {
+        "page": 367,
+        "file": "utsnitt/nft-048-367.jpg",
+        "box": [
+          63,
+          2090,
+          2465,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-049",
+    "number": 49,
+    "title": "Sekstur",
+    "source_pages": [
+      368
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=368",
+    "dance_pages": [
+      174,
+      178
+    ],
+    "row_ids": [
+      "0d3cb7f1-c9be-5b38-80a6-ec3ce2c8fa5e",
+      "ea9298a8-261e-59d1-8461-d06e57b66f46"
+    ],
+    "crops": [
+      {
+        "page": 368,
+        "file": "utsnitt/nft-049-368.jpg",
+        "box": [
+          63,
+          597,
+          2457,
+          2625
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-050",
+    "number": 50,
+    "title": "Sekstur",
+    "source_pages": [
+      368,
+      369
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=368",
+    "dance_pages": [
+      174,
+      178
+    ],
+    "row_ids": [
+      "0d3cb7f1-c9be-5b38-80a6-ec3ce2c8fa5e",
+      "ea9298a8-261e-59d1-8461-d06e57b66f46"
+    ],
+    "crops": [
+      {
+        "page": 368,
+        "file": "utsnitt/nft-050-368.jpg",
+        "box": [
+          63,
+          2662,
+          2457,
+          3429
+        ]
+      },
+      {
+        "page": 369,
+        "file": "utsnitt/nft-050-369.jpg",
+        "box": [
+          63,
+          131,
+          2457,
+          1425
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-051",
+    "number": 51,
+    "title": "Sekstur",
+    "source_pages": [
+      369
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=369",
+    "dance_pages": [
+      174,
+      178
+    ],
+    "row_ids": [
+      "0d3cb7f1-c9be-5b38-80a6-ec3ce2c8fa5e",
+      "ea9298a8-261e-59d1-8461-d06e57b66f46"
+    ],
+    "crops": [
+      {
+        "page": 369,
+        "file": "utsnitt/nft-051-369.jpg",
+        "box": [
+          63,
+          1462,
+          2457,
+          3414
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-052",
+    "number": 52,
+    "title": "Feiar",
+    "source_pages": [
+      370
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=370",
+    "dance_pages": [
+      182,
+      188,
+      190,
+      193,
+      195
+    ],
+    "row_ids": [
+      "8f1cb16c-a83e-5ae0-8330-9ea893b12781",
+      "7c7d048b-b932-516a-916b-dff51717a7ca",
+      "4ceec676-ec0b-5540-910d-31413789fc4a",
+      "c66a14a0-c4f9-538a-bc1a-892e70503747",
+      "1341f67c-7c5c-59d6-8460-70c92d9f3333"
+    ],
+    "crops": [
+      {
+        "page": 370,
+        "file": "utsnitt/nft-052-370.jpg",
+        "box": [
+          63,
+          2361,
+          2457,
+          3422
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-053",
+    "number": 53,
+    "title": "Feiar",
+    "source_pages": [
+      371
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=371",
+    "dance_pages": [
+      182,
+      188,
+      190,
+      193,
+      195
+    ],
+    "row_ids": [
+      "8f1cb16c-a83e-5ae0-8330-9ea893b12781",
+      "7c7d048b-b932-516a-916b-dff51717a7ca",
+      "4ceec676-ec0b-5540-910d-31413789fc4a",
+      "c66a14a0-c4f9-538a-bc1a-892e70503747",
+      "1341f67c-7c5c-59d6-8460-70c92d9f3333"
+    ],
+    "crops": [
+      {
+        "page": 371,
+        "file": "utsnitt/nft-053-371.jpg",
+        "box": [
+          63,
+          211,
+          2457,
+          1125
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-054",
+    "number": 54,
+    "title": "Feiar",
+    "source_pages": [
+      371
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=371",
+    "dance_pages": [
+      182,
+      188,
+      190,
+      193,
+      195
+    ],
+    "row_ids": [
+      "8f1cb16c-a83e-5ae0-8330-9ea893b12781",
+      "7c7d048b-b932-516a-916b-dff51717a7ca",
+      "4ceec676-ec0b-5540-910d-31413789fc4a",
+      "c66a14a0-c4f9-538a-bc1a-892e70503747",
+      "1341f67c-7c5c-59d6-8460-70c92d9f3333"
+    ],
+    "crops": [
+      {
+        "page": 371,
+        "file": "utsnitt/nft-054-371.jpg",
+        "box": [
+          63,
+          1163,
+          2457,
+          2240
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-055",
+    "number": 55,
+    "title": "Feiar",
+    "source_pages": [
+      371
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=371",
+    "dance_pages": [
+      182,
+      188,
+      190,
+      193,
+      195
+    ],
+    "row_ids": [
+      "8f1cb16c-a83e-5ae0-8330-9ea893b12781",
+      "7c7d048b-b932-516a-916b-dff51717a7ca",
+      "4ceec676-ec0b-5540-910d-31413789fc4a",
+      "c66a14a0-c4f9-538a-bc1a-892e70503747",
+      "1341f67c-7c5c-59d6-8460-70c92d9f3333"
+    ],
+    "crops": [
+      {
+        "page": 371,
+        "file": "utsnitt/nft-055-371.jpg",
+        "box": [
+          63,
+          2277,
+          2457,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-056",
+    "number": 56,
+    "title": "Feiar",
+    "source_pages": [
+      372
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=372",
+    "dance_pages": [
+      182,
+      188,
+      190,
+      193,
+      195
+    ],
+    "row_ids": [
+      "8f1cb16c-a83e-5ae0-8330-9ea893b12781",
+      "7c7d048b-b932-516a-916b-dff51717a7ca",
+      "4ceec676-ec0b-5540-910d-31413789fc4a",
+      "c66a14a0-c4f9-538a-bc1a-892e70503747",
+      "1341f67c-7c5c-59d6-8460-70c92d9f3333"
+    ],
+    "crops": [
+      {
+        "page": 372,
+        "file": "utsnitt/nft-056-372.jpg",
+        "box": [
+          63,
+          223,
+          2457,
+          1468
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-057",
+    "number": 57,
+    "title": "Feiar",
+    "source_pages": [
+      372
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=372",
+    "dance_pages": [
+      182,
+      188,
+      190,
+      193,
+      195
+    ],
+    "row_ids": [
+      "8f1cb16c-a83e-5ae0-8330-9ea893b12781",
+      "7c7d048b-b932-516a-916b-dff51717a7ca",
+      "4ceec676-ec0b-5540-910d-31413789fc4a",
+      "c66a14a0-c4f9-538a-bc1a-892e70503747",
+      "1341f67c-7c5c-59d6-8460-70c92d9f3333"
+    ],
+    "crops": [
+      {
+        "page": 372,
+        "file": "utsnitt/nft-057-372.jpg",
+        "box": [
+          63,
+          1505,
+          2457,
+          2432
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-058",
+    "number": 58,
+    "title": "Feiar",
+    "source_pages": [
+      372
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=372",
+    "dance_pages": [
+      182,
+      188,
+      190,
+      193,
+      195
+    ],
+    "row_ids": [
+      "8f1cb16c-a83e-5ae0-8330-9ea893b12781",
+      "7c7d048b-b932-516a-916b-dff51717a7ca",
+      "4ceec676-ec0b-5540-910d-31413789fc4a",
+      "c66a14a0-c4f9-538a-bc1a-892e70503747",
+      "1341f67c-7c5c-59d6-8460-70c92d9f3333"
+    ],
+    "crops": [
+      {
+        "page": 372,
+        "file": "utsnitt/nft-058-372.jpg",
+        "box": [
+          63,
+          2470,
+          2457,
+          3429
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-059",
+    "number": 59,
+    "title": "Feiar",
+    "source_pages": [
+      373
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=373",
+    "dance_pages": [
+      182,
+      188,
+      190,
+      193,
+      195
+    ],
+    "row_ids": [
+      "8f1cb16c-a83e-5ae0-8330-9ea893b12781",
+      "7c7d048b-b932-516a-916b-dff51717a7ca",
+      "4ceec676-ec0b-5540-910d-31413789fc4a",
+      "c66a14a0-c4f9-538a-bc1a-892e70503747",
+      "1341f67c-7c5c-59d6-8460-70c92d9f3333"
+    ],
+    "crops": [
+      {
+        "page": 373,
+        "file": "utsnitt/nft-059-373.jpg",
+        "box": [
+          63,
+          216,
+          2457,
+          1240
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-060",
+    "number": 60,
+    "title": "Feiar",
+    "source_pages": [
+      373
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=373",
+    "dance_pages": [
+      182,
+      188,
+      190,
+      193,
+      195
+    ],
+    "row_ids": [
+      "8f1cb16c-a83e-5ae0-8330-9ea893b12781",
+      "7c7d048b-b932-516a-916b-dff51717a7ca",
+      "4ceec676-ec0b-5540-910d-31413789fc4a",
+      "c66a14a0-c4f9-538a-bc1a-892e70503747",
+      "1341f67c-7c5c-59d6-8460-70c92d9f3333"
+    ],
+    "crops": [
+      {
+        "page": 373,
+        "file": "utsnitt/nft-060-373.jpg",
+        "box": [
+          63,
+          1277,
+          2457,
+          2352
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-061",
+    "number": 61,
+    "title": "Feiar",
+    "source_pages": [
+      373
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=373",
+    "dance_pages": [
+      182,
+      188,
+      190,
+      193,
+      195
+    ],
+    "row_ids": [
+      "8f1cb16c-a83e-5ae0-8330-9ea893b12781",
+      "7c7d048b-b932-516a-916b-dff51717a7ca",
+      "4ceec676-ec0b-5540-910d-31413789fc4a",
+      "c66a14a0-c4f9-538a-bc1a-892e70503747",
+      "1341f67c-7c5c-59d6-8460-70c92d9f3333"
+    ],
+    "crops": [
+      {
+        "page": 373,
+        "file": "utsnitt/nft-061-373.jpg",
+        "box": [
+          63,
+          2390,
+          2457,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-062",
+    "number": 62,
+    "title": "Trondheimar/ Feiar Med Vals",
+    "source_pages": [
+      374
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=374",
+    "dance_pages": [
+      198,
+      200
+    ],
+    "row_ids": [
+      "00bb0311-74dc-541a-bf39-0f14e15c4eed",
+      "741758e3-3e2b-5c87-8bfb-5c09f88b03cb"
+    ],
+    "crops": [
+      {
+        "page": 374,
+        "file": "utsnitt/nft-062-374.jpg",
+        "box": [
+          63,
+          897,
+          2457,
+          2193
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-063",
+    "number": 63,
+    "title": "Trondheimar/ Feiar Med Vals",
+    "source_pages": [
+      374
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=374",
+    "dance_pages": [
+      198,
+      200
+    ],
+    "row_ids": [
+      "00bb0311-74dc-541a-bf39-0f14e15c4eed",
+      "741758e3-3e2b-5c87-8bfb-5c09f88b03cb"
+    ],
+    "crops": [
+      {
+        "page": 374,
+        "file": "utsnitt/nft-063-374.jpg",
+        "box": [
+          63,
+          2230,
+          2457,
+          3422
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-064",
+    "number": 64,
+    "title": "Trondheimar/Feiar Med Vals",
+    "source_pages": [
+      375
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=375",
+    "dance_pages": [
+      198,
+      200
+    ],
+    "row_ids": [
+      "00bb0311-74dc-541a-bf39-0f14e15c4eed",
+      "741758e3-3e2b-5c87-8bfb-5c09f88b03cb"
+    ],
+    "crops": [
+      {
+        "page": 375,
+        "file": "utsnitt/nft-064-375.jpg",
+        "box": [
+          63,
+          202,
+          2457,
+          2129
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-065",
+    "number": 65,
+    "title": "Trondheimar/Feiar Med Vals",
+    "source_pages": [
+      375
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=375",
+    "dance_pages": [
+      198,
+      200
+    ],
+    "row_ids": [
+      "00bb0311-74dc-541a-bf39-0f14e15c4eed",
+      "741758e3-3e2b-5c87-8bfb-5c09f88b03cb"
+    ],
+    "crops": [
+      {
+        "page": 375,
+        "file": "utsnitt/nft-065-375.jpg",
+        "box": [
+          63,
+          2167,
+          2457,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-066",
+    "number": 66,
+    "title": "Hopser Med Vals",
+    "source_pages": [
+      376
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=376",
+    "dance_pages": [
+      185
+    ],
+    "row_ids": [
+      "3c4865c5-cb92-5b20-b9a5-d1d506ee639e"
+    ],
+    "crops": [
+      {
+        "page": 376,
+        "file": "utsnitt/nft-066-376.jpg",
+        "box": [
+          63,
+          909,
+          2457,
+          2630
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-067",
+    "number": 67,
+    "title": "Hopser Med Vals",
+    "source_pages": [
+      376,
+      377
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=376",
+    "dance_pages": [
+      185
+    ],
+    "row_ids": [
+      "3c4865c5-cb92-5b20-b9a5-d1d506ee639e"
+    ],
+    "crops": [
+      {
+        "page": 376,
+        "file": "utsnitt/nft-067-376.jpg",
+        "box": [
+          63,
+          2668,
+          2457,
+          3429
+        ]
+      },
+      {
+        "page": 377,
+        "file": "utsnitt/nft-067-377.jpg",
+        "box": [
+          63,
+          131,
+          2457,
+          1171
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-068",
+    "number": 68,
+    "title": "Hopser Med Vals",
+    "source_pages": [
+      377
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=377",
+    "dance_pages": [
+      185
+    ],
+    "row_ids": [
+      "3c4865c5-cb92-5b20-b9a5-d1d506ee639e"
+    ],
+    "crops": [
+      {
+        "page": 377,
+        "file": "utsnitt/nft-068-377.jpg",
+        "box": [
+          63,
+          1209,
+          2457,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-069",
+    "number": 69,
+    "title": "Fandango",
+    "source_pages": [
+      378
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=378",
+    "dance_pages": [
+      202,
+      205
+    ],
+    "row_ids": [
+      "693e5940-87d1-5003-868f-0d13749b61a2",
+      "7abe981d-0e1d-5eaa-8388-fcbc85930908"
+    ],
+    "crops": [
+      {
+        "page": 378,
+        "file": "utsnitt/nft-069-378.jpg",
+        "box": [
+          63,
+          1028,
+          2457,
+          2635
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-070",
+    "number": 70,
+    "title": "Fandango",
+    "source_pages": [
+      378,
+      379
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=378",
+    "dance_pages": [
+      202,
+      205
+    ],
+    "row_ids": [
+      "693e5940-87d1-5003-868f-0d13749b61a2",
+      "7abe981d-0e1d-5eaa-8388-fcbc85930908"
+    ],
+    "crops": [
+      {
+        "page": 378,
+        "file": "utsnitt/nft-070-378.jpg",
+        "box": [
+          63,
+          2673,
+          2457,
+          3422
+        ]
+      },
+      {
+        "page": 379,
+        "file": "utsnitt/nft-070-379.jpg",
+        "box": [
+          63,
+          131,
+          2465,
+          1574
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-071",
+    "number": 71,
+    "title": "Fandango",
+    "source_pages": [
+      379
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=379",
+    "dance_pages": [
+      202,
+      205
+    ],
+    "row_ids": [
+      "693e5940-87d1-5003-868f-0d13749b61a2",
+      "7abe981d-0e1d-5eaa-8388-fcbc85930908"
+    ],
+    "crops": [
+      {
+        "page": 379,
+        "file": "utsnitt/nft-071-379.jpg",
+        "box": [
+          63,
+          1611,
+          2465,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-072",
+    "number": 72,
+    "title": "Fandango",
+    "source_pages": [
+      380
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=380",
+    "dance_pages": [
+      202,
+      205
+    ],
+    "row_ids": [
+      "693e5940-87d1-5003-868f-0d13749b61a2",
+      "7abe981d-0e1d-5eaa-8388-fcbc85930908"
+    ],
+    "crops": [
+      {
+        "page": 380,
+        "file": "utsnitt/nft-072-380.jpg",
+        "box": [
+          63,
+          208,
+          2457,
+          2334
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-073",
+    "number": 73,
+    "title": "Fandango",
+    "source_pages": [
+      380,
+      381
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=380",
+    "dance_pages": [
+      202,
+      205
+    ],
+    "row_ids": [
+      "693e5940-87d1-5003-868f-0d13749b61a2",
+      "7abe981d-0e1d-5eaa-8388-fcbc85930908"
+    ],
+    "crops": [
+      {
+        "page": 380,
+        "file": "utsnitt/nft-073-380.jpg",
+        "box": [
+          63,
+          2372,
+          2457,
+          3429
+        ]
+      },
+      {
+        "page": 381,
+        "file": "utsnitt/nft-073-381.jpg",
+        "box": [
+          63,
+          131,
+          2465,
+          1519
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-074",
+    "number": 74,
+    "title": "Fandango",
+    "source_pages": [
+      381
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=381",
+    "dance_pages": [
+      202,
+      205
+    ],
+    "row_ids": [
+      "693e5940-87d1-5003-868f-0d13749b61a2",
+      "7abe981d-0e1d-5eaa-8388-fcbc85930908"
+    ],
+    "crops": [
+      {
+        "page": 381,
+        "file": "utsnitt/nft-074-381.jpg",
+        "box": [
+          63,
+          1557,
+          2465,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-075",
+    "number": 75,
+    "title": "Fandango",
+    "source_pages": [
+      382
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=382",
+    "dance_pages": [
+      202,
+      205
+    ],
+    "row_ids": [
+      "693e5940-87d1-5003-868f-0d13749b61a2",
+      "7abe981d-0e1d-5eaa-8388-fcbc85930908"
+    ],
+    "crops": [
+      {
+        "page": 382,
+        "file": "utsnitt/nft-075-382.jpg",
+        "box": [
+          63,
+          193,
+          2457,
+          2619
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-076",
+    "number": 76,
+    "title": "Fandango",
+    "source_pages": [
+      382,
+      383
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=382",
+    "dance_pages": [
+      202,
+      205
+    ],
+    "row_ids": [
+      "693e5940-87d1-5003-868f-0d13749b61a2",
+      "7abe981d-0e1d-5eaa-8388-fcbc85930908"
+    ],
+    "crops": [
+      {
+        "page": 382,
+        "file": "utsnitt/nft-076-382.jpg",
+        "box": [
+          63,
+          2656,
+          2457,
+          3422
+        ]
+      },
+      {
+        "page": 383,
+        "file": "utsnitt/nft-076-383.jpg",
+        "box": [
+          63,
+          131,
+          2457,
+          1467
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-077",
+    "number": 77,
+    "title": "Fandango",
+    "source_pages": [
+      383
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=383",
+    "dance_pages": [
+      202,
+      205
+    ],
+    "row_ids": [
+      "693e5940-87d1-5003-868f-0d13749b61a2",
+      "7abe981d-0e1d-5eaa-8388-fcbc85930908"
+    ],
+    "crops": [
+      {
+        "page": 383,
+        "file": "utsnitt/nft-077-383.jpg",
+        "box": [
+          63,
+          1505,
+          2457,
+          3400
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-078",
+    "number": 78,
+    "title": "Figaro",
+    "source_pages": [
+      384
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=384",
+    "dance_pages": [
+      209,
+      212,
+      215
+    ],
+    "row_ids": [
+      "330cbd14-63b4-54e5-ae42-3cf73646b0e2",
+      "2a461375-003b-5187-92f7-fde75246f13f",
+      "b5060547-b310-519b-9233-cc57d37857b4"
+    ],
+    "crops": [
+      {
+        "page": 384,
+        "file": "utsnitt/nft-078-384.jpg",
+        "box": [
+          63,
+          816,
+          2457,
+          3429
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-079",
+    "number": 79,
+    "title": "Figaro",
+    "source_pages": [
+      385
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=385",
+    "dance_pages": [
+      209,
+      212,
+      215
+    ],
+    "row_ids": [
+      "330cbd14-63b4-54e5-ae42-3cf73646b0e2",
+      "2a461375-003b-5187-92f7-fde75246f13f",
+      "b5060547-b310-519b-9233-cc57d37857b4"
+    ],
+    "crops": [
+      {
+        "page": 385,
+        "file": "utsnitt/nft-079-385.jpg",
+        "box": [
+          63,
+          199,
+          2457,
+          2074
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-080",
+    "number": 80,
+    "title": "Bøhmerdans",
+    "source_pages": [
+      385
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=385",
+    "dance_pages": [
+      227
+    ],
+    "row_ids": [
+      "3f5b4e3a-2b95-508b-91e6-e3bb68e2f65e"
+    ],
+    "crops": [
+      {
+        "page": 385,
+        "file": "utsnitt/nft-080-385.jpg",
+        "box": [
+          63,
+          2111,
+          2457,
+          3414
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-081",
+    "number": 81,
+    "title": "Mølledansen",
+    "source_pages": [
+      386
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=386",
+    "dance_pages": [
+      223
+    ],
+    "row_ids": [
+      "2dbe61ef-8771-5e66-bfc1-353f38f91339"
+    ],
+    "crops": [
+      {
+        "page": 386,
+        "file": "utsnitt/nft-081-386.jpg",
+        "box": [
+          63,
+          202,
+          2457,
+          3422
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-082",
+    "number": 82,
+    "title": "Fransese",
+    "source_pages": [
+      387,
+      388,
+      389,
+      390,
+      391
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=387",
+    "dance_pages": [
+      230
+    ],
+    "row_ids": [
+      "e758c6da-3c69-5498-8751-3645012a8dbb"
+    ],
+    "crops": [
+      {
+        "page": 387,
+        "file": "utsnitt/nft-082-387.jpg",
+        "box": [
+          63,
+          953,
+          2465,
+          3407
+        ]
+      },
+      {
+        "page": 388,
+        "file": "utsnitt/nft-082-388.jpg",
+        "box": [
+          63,
+          132,
+          2465,
+          3429
+        ]
+      },
+      {
+        "page": 389,
+        "file": "utsnitt/nft-082-389.jpg",
+        "box": [
+          63,
+          131,
+          2465,
+          3414
+        ]
+      },
+      {
+        "page": 390,
+        "file": "utsnitt/nft-082-390.jpg",
+        "box": [
+          63,
+          132,
+          2465,
+          3422
+        ]
+      },
+      {
+        "page": 391,
+        "file": "utsnitt/nft-082-391.jpg",
+        "box": [
+          63,
+          131,
+          2465,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-083",
+    "number": 83,
+    "title": "Lanciers",
+    "source_pages": [
+      392,
+      393,
+      394
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=392",
+    "dance_pages": [
+      244
+    ],
+    "row_ids": [
+      "56ef2b6f-e412-5369-918e-3f1aae6fc059"
+    ],
+    "crops": [
+      {
+        "page": 392,
+        "file": "utsnitt/nft-083-392.jpg",
+        "box": [
+          63,
+          203,
+          2465,
+          3429
+        ]
+      },
+      {
+        "page": 393,
+        "file": "utsnitt/nft-083-393.jpg",
+        "box": [
+          63,
+          131,
+          2465,
+          3414
+        ]
+      },
+      {
+        "page": 394,
+        "file": "utsnitt/nft-083-394.jpg",
+        "box": [
+          63,
+          132,
+          2465,
+          2390
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-084",
+    "number": 84,
+    "title": "Kvadrilje",
+    "source_pages": [
+      394,
+      395,
+      396,
+      397
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=394",
+    "dance_pages": [
+      254
+    ],
+    "row_ids": [
+      "6edb5951-8028-5f3e-ba4c-5d02636dfb99"
+    ],
+    "crops": [
+      {
+        "page": 394,
+        "file": "utsnitt/nft-084-394.jpg",
+        "box": [
+          63,
+          2427,
+          2465,
+          3422
+        ]
+      },
+      {
+        "page": 395,
+        "file": "utsnitt/nft-084-395.jpg",
+        "box": [
+          63,
+          131,
+          2465,
+          3407
+        ]
+      },
+      {
+        "page": 396,
+        "file": "utsnitt/nft-084-396.jpg",
+        "box": [
+          63,
+          132,
+          2465,
+          3429
+        ]
+      },
+      {
+        "page": 397,
+        "file": "utsnitt/nft-084-397.jpg",
+        "box": [
+          63,
+          131,
+          2465,
+          1883
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-085",
+    "number": 85,
+    "title": "Polonese",
+    "source_pages": [
+      397
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=397",
+    "dance_pages": [
+      263
+    ],
+    "row_ids": [
+      "0bea2495-f52e-5056-a995-c37b80d00a99"
+    ],
+    "crops": [
+      {
+        "page": 397,
+        "file": "utsnitt/nft-085-397.jpg",
+        "box": [
+          63,
+          1920,
+          2465,
+          3414
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-086",
+    "number": 86,
+    "title": "Polonese",
+    "source_pages": [
+      398,
+      399,
+      400
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=398",
+    "dance_pages": [
+      263
+    ],
+    "row_ids": [
+      "0bea2495-f52e-5056-a995-c37b80d00a99"
+    ],
+    "crops": [
+      {
+        "page": 398,
+        "file": "utsnitt/nft-086-398.jpg",
+        "box": [
+          63,
+          202,
+          2465,
+          3422
+        ]
+      },
+      {
+        "page": 399,
+        "file": "utsnitt/nft-086-399.jpg",
+        "box": [
+          63,
+          131,
+          2465,
+          3407
+        ]
+      },
+      {
+        "page": 400,
+        "file": "utsnitt/nft-086-400.jpg",
+        "box": [
+          63,
+          132,
+          2465,
+          3429
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-087",
+    "number": 87,
+    "title": "Polonese",
+    "source_pages": [
+      401
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=401",
+    "dance_pages": [
+      263
+    ],
+    "row_ids": [
+      "0bea2495-f52e-5056-a995-c37b80d00a99"
+    ],
+    "crops": [
+      {
+        "page": 401,
+        "file": "utsnitt/nft-087-401.jpg",
+        "box": [
+          63,
+          207,
+          2473,
+          3414
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-088",
+    "number": 88,
+    "title": "Polonese",
+    "source_pages": [
+      402
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=402",
+    "dance_pages": [
+      263
+    ],
+    "row_ids": [
+      "0bea2495-f52e-5056-a995-c37b80d00a99"
+    ],
+    "crops": [
+      {
+        "page": 402,
+        "file": "utsnitt/nft-088-402.jpg",
+        "box": [
+          63,
+          208,
+          2465,
+          3422
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-089",
+    "number": 89,
+    "title": "Bruremarsj",
+    "source_pages": [
+      403
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=403",
+    "dance_pages": [
+      263
+    ],
+    "row_ids": [
+      "0bea2495-f52e-5056-a995-c37b80d00a99"
+    ],
+    "crops": [
+      {
+        "page": 403,
+        "file": "utsnitt/nft-089-403.jpg",
+        "box": [
+          63,
+          213,
+          2465,
+          2064
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-090",
+    "number": 90,
+    "title": "Bruremarsj",
+    "source_pages": [
+      403
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=403",
+    "dance_pages": [
+      263
+    ],
+    "row_ids": [
+      "0bea2495-f52e-5056-a995-c37b80d00a99"
+    ],
+    "crops": [
+      {
+        "page": 403,
+        "file": "utsnitt/nft-090-403.jpg",
+        "box": [
+          63,
+          2101,
+          2465,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-091",
+    "number": 91,
+    "title": "Bruremarsj",
+    "source_pages": [
+      404
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=404",
+    "dance_pages": [
+      263
+    ],
+    "row_ids": [
+      "0bea2495-f52e-5056-a995-c37b80d00a99"
+    ],
+    "crops": [
+      {
+        "page": 404,
+        "file": "utsnitt/nft-091-404.jpg",
+        "box": [
+          63,
+          219,
+          2465,
+          2088
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-092",
+    "number": 92,
+    "title": "Åttapardansen",
+    "source_pages": [
+      404
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=404",
+    "dance_pages": [
+      271,
+      274
+    ],
+    "row_ids": [
+      "d8f8bfcc-34d8-5c38-9ee4-cec09b8b3d10",
+      "4d5c9915-af4a-5506-8094-8518aaa18e57"
+    ],
+    "crops": [
+      {
+        "page": 404,
+        "file": "utsnitt/nft-092-404.jpg",
+        "box": [
+          63,
+          2125,
+          2465,
+          3429
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-093",
+    "number": 93,
+    "title": "Åttepardansen",
+    "source_pages": [
+      405
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=405",
+    "dance_pages": [
+      271,
+      274
+    ],
+    "row_ids": [
+      "d8f8bfcc-34d8-5c38-9ee4-cec09b8b3d10",
+      "4d5c9915-af4a-5506-8094-8518aaa18e57"
+    ],
+    "crops": [
+      {
+        "page": 405,
+        "file": "utsnitt/nft-093-405.jpg",
+        "box": [
+          63,
+          197,
+          2465,
+          3414
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-094",
+    "number": 94,
+    "title": "Åttapardansen",
+    "source_pages": [
+      406
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=406",
+    "dance_pages": [
+      271,
+      274
+    ],
+    "row_ids": [
+      "d8f8bfcc-34d8-5c38-9ee4-cec09b8b3d10",
+      "4d5c9915-af4a-5506-8094-8518aaa18e57"
+    ],
+    "crops": [
+      {
+        "page": 406,
+        "file": "utsnitt/nft-094-406.jpg",
+        "box": [
+          63,
+          192,
+          2465,
+          2045
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-095",
+    "number": 95,
+    "title": "Enkemannsvalsen",
+    "source_pages": [
+      406,
+      407
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=406",
+    "dance_pages": [
+      286
+    ],
+    "row_ids": [
+      "f8337051-a48c-5c90-812c-42fa5b6d7d80"
+    ],
+    "crops": [
+      {
+        "page": 406,
+        "file": "utsnitt/nft-095-406.jpg",
+        "box": [
+          63,
+          2082,
+          2465,
+          3422
+        ]
+      },
+      {
+        "page": 407,
+        "file": "utsnitt/nft-095-407.jpg",
+        "box": [
+          63,
+          131,
+          2473,
+          1432
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-096",
+    "number": 96,
+    "title": "Stjernetur",
+    "source_pages": [
+      407
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=407",
+    "dance_pages": [
+      284
+    ],
+    "row_ids": [
+      "896536d6-cd26-5493-b234-1c56411ebb20"
+    ],
+    "crops": [
+      {
+        "page": 407,
+        "file": "utsnitt/nft-096-407.jpg",
+        "box": [
+          63,
+          1470,
+          2473,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-097",
+    "number": 97,
+    "title": "Stjernetur",
+    "source_pages": [
+      408
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=408",
+    "dance_pages": [
+      284
+    ],
+    "row_ids": [
+      "896536d6-cd26-5493-b234-1c56411ebb20"
+    ],
+    "crops": [
+      {
+        "page": 408,
+        "file": "utsnitt/nft-097-408.jpg",
+        "box": [
+          63,
+          225,
+          2465,
+          2712
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-098",
+    "number": 98,
+    "title": "Kavalerisjokk",
+    "source_pages": [
+      408
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=408",
+    "dance_pages": [
+      283
+    ],
+    "row_ids": [
+      "92a3990b-45fa-56de-bb43-12dfa6b9371a"
+    ],
+    "crops": [
+      {
+        "page": 408,
+        "file": "utsnitt/nft-098-408.jpg",
+        "box": [
+          63,
+          2750,
+          2465,
+          3429
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-099",
+    "number": 99,
+    "title": "Firetur",
+    "source_pages": [
+      409
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=409",
+    "dance_pages": [
+      277
+    ],
+    "row_ids": [
+      "5084cbd0-679a-52c8-9a51-b9e3d6ee20e6"
+    ],
+    "crops": [
+      {
+        "page": 409,
+        "file": "utsnitt/nft-099-409.jpg",
+        "box": [
+          63,
+          207,
+          2465,
+          1770
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-100",
+    "number": 100,
+    "title": "Åttetur",
+    "source_pages": [
+      409
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=409",
+    "dance_pages": [
+      279
+    ],
+    "row_ids": [
+      "82163c8d-5d65-5261-ba91-f4fc44f73000"
+    ],
+    "crops": [
+      {
+        "page": 409,
+        "file": "utsnitt/nft-100-409.jpg",
+        "box": [
+          63,
+          1807,
+          2465,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-101",
+    "number": 101,
+    "title": "Åttetur Med Mølle",
+    "source_pages": [
+      410
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=410",
+    "dance_pages": [
+      280
+    ],
+    "row_ids": [
+      "28af6d52-e10b-58fc-b639-3eb9ce9ae76d"
+    ],
+    "crops": [
+      {
+        "page": 410,
+        "file": "utsnitt/nft-101-410.jpg",
+        "box": [
+          63,
+          210,
+          2465,
+          2627
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-102",
+    "number": 102,
+    "title": "Åttetur Med Mølle",
+    "source_pages": [
+      410,
+      411
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=410",
+    "dance_pages": [
+      280
+    ],
+    "row_ids": [
+      "28af6d52-e10b-58fc-b639-3eb9ce9ae76d"
+    ],
+    "crops": [
+      {
+        "page": 410,
+        "file": "utsnitt/nft-102-410.jpg",
+        "box": [
+          63,
+          2664,
+          2465,
+          3422
+        ]
+      },
+      {
+        "page": 411,
+        "file": "utsnitt/nft-102-411.jpg",
+        "box": [
+          63,
+          131,
+          2473,
+          1525
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-103",
+    "number": 103,
+    "title": "Åttetur Med Mølle",
+    "source_pages": [
+      411
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=411",
+    "dance_pages": [
+      280
+    ],
+    "row_ids": [
+      "28af6d52-e10b-58fc-b639-3eb9ce9ae76d"
+    ],
+    "crops": [
+      {
+        "page": 411,
+        "file": "utsnitt/nft-103-411.jpg",
+        "box": [
+          63,
+          1562,
+          2473,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-104",
+    "number": 104,
+    "title": "Åttetur Med Mølle",
+    "source_pages": [
+      412
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=412",
+    "dance_pages": [
+      280
+    ],
+    "row_ids": [
+      "28af6d52-e10b-58fc-b639-3eb9ce9ae76d"
+    ],
+    "crops": [
+      {
+        "page": 412,
+        "file": "utsnitt/nft-104-412.jpg",
+        "box": [
+          63,
+          202,
+          2473,
+          2100
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-105",
+    "number": 105,
+    "title": "Åttetur Med Mølle",
+    "source_pages": [
+      412,
+      413
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=412",
+    "dance_pages": [
+      280
+    ],
+    "row_ids": [
+      "28af6d52-e10b-58fc-b639-3eb9ce9ae76d"
+    ],
+    "crops": [
+      {
+        "page": 412,
+        "file": "utsnitt/nft-105-412.jpg",
+        "box": [
+          63,
+          2138,
+          2473,
+          3422
+        ]
+      },
+      {
+        "page": 413,
+        "file": "utsnitt/nft-105-413.jpg",
+        "box": [
+          63,
+          131,
+          2473,
+          1890
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-106",
+    "number": 106,
+    "title": "Firetur Frå Nes/Åttetur Frå Asker",
+    "source_pages": [
+      413
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=413",
+    "dance_pages": [
+      277,
+      279
+    ],
+    "row_ids": [
+      "5084cbd0-679a-52c8-9a51-b9e3d6ee20e6",
+      "82163c8d-5d65-5261-ba91-f4fc44f73000"
+    ],
+    "crops": [
+      {
+        "page": 413,
+        "file": "utsnitt/nft-106-413.jpg",
+        "box": [
+          63,
+          1927,
+          2473,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-107",
+    "number": 107,
+    "title": "Firetur Frå Nes/Åttetur Frå Asker",
+    "source_pages": [
+      414
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=414",
+    "dance_pages": [
+      277,
+      279
+    ],
+    "row_ids": [
+      "5084cbd0-679a-52c8-9a51-b9e3d6ee20e6",
+      "82163c8d-5d65-5261-ba91-f4fc44f73000"
+    ],
+    "crops": [
+      {
+        "page": 414,
+        "file": "utsnitt/nft-107-414.jpg",
+        "box": [
+          63,
+          193,
+          2465,
+          1881
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-108",
+    "number": 108,
+    "title": "Firetur Frå Nes/Åttetur Frå Asker",
+    "source_pages": [
+      414
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=414",
+    "dance_pages": [
+      277,
+      279
+    ],
+    "row_ids": [
+      "5084cbd0-679a-52c8-9a51-b9e3d6ee20e6",
+      "82163c8d-5d65-5261-ba91-f4fc44f73000"
+    ],
+    "crops": [
+      {
+        "page": 414,
+        "file": "utsnitt/nft-108-414.jpg",
+        "box": [
+          63,
+          1919,
+          2465,
+          3422
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-109",
+    "number": 109,
+    "title": "Firetur Frå Nes/Åttetur Frå Asker",
+    "source_pages": [
+      415
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=415",
+    "dance_pages": [
+      277,
+      279
+    ],
+    "row_ids": [
+      "5084cbd0-679a-52c8-9a51-b9e3d6ee20e6",
+      "82163c8d-5d65-5261-ba91-f4fc44f73000"
+    ],
+    "crops": [
+      {
+        "page": 415,
+        "file": "utsnitt/nft-109-415.jpg",
+        "box": [
+          63,
+          197,
+          2473,
+          1883
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-110",
+    "number": 110,
+    "title": "Firetur Frå Nes/Åttetur Frå Asker",
+    "source_pages": [
+      415
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=415",
+    "dance_pages": [
+      277,
+      279
+    ],
+    "row_ids": [
+      "5084cbd0-679a-52c8-9a51-b9e3d6ee20e6",
+      "82163c8d-5d65-5261-ba91-f4fc44f73000"
+    ],
+    "crops": [
+      {
+        "page": 415,
+        "file": "utsnitt/nft-110-415.jpg",
+        "box": [
+          63,
+          1920,
+          2473,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-111",
+    "number": 111,
+    "title": "Rugen",
+    "source_pages": [
+      416
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=416",
+    "dance_pages": [
+      287
+    ],
+    "row_ids": [
+      "e53c2234-6189-5492-b3ac-7fc3e9e47dcc"
+    ],
+    "crops": [
+      {
+        "page": 416,
+        "file": "utsnitt/nft-111-416.jpg",
+        "box": [
+          63,
+          384,
+          2473,
+          1518
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-112",
+    "number": 112,
+    "title": "Sjutrøaren",
+    "source_pages": [
+      416
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=416",
+    "dance_pages": [
+      289
+    ],
+    "row_ids": [
+      "6ca7b7d1-7c52-5690-a261-29c929d27f97"
+    ],
+    "crops": [
+      {
+        "page": 416,
+        "file": "utsnitt/nft-112-416.jpg",
+        "box": [
+          63,
+          1556,
+          2473,
+          2696
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-113",
+    "number": 113,
+    "title": "Polkastoppen/Stoggen",
+    "source_pages": [
+      416,
+      417
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=416",
+    "dance_pages": [
+      290,
+      291
+    ],
+    "row_ids": [
+      "cb9e3d82-1046-5c77-b6b7-bbbd32e0b9d5",
+      "ef7006d0-d40d-5a0c-807e-d8c35f155f80"
+    ],
+    "crops": [
+      {
+        "page": 416,
+        "file": "utsnitt/nft-113-416.jpg",
+        "box": [
+          63,
+          2733,
+          2473,
+          3429
+        ]
+      },
+      {
+        "page": 417,
+        "file": "utsnitt/nft-113-417.jpg",
+        "box": [
+          64,
+          131,
+          2480,
+          801
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-114",
+    "number": 114,
+    "title": "Lottistå",
+    "source_pages": [
+      417
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=417",
+    "dance_pages": [
+      293,
+      295
+    ],
+    "row_ids": [
+      "05656bfb-aaad-5578-9253-3d6f9bf43cd5",
+      "f564557e-6192-5317-a5c9-f72048ce952c"
+    ],
+    "crops": [
+      {
+        "page": 417,
+        "file": "utsnitt/nft-114-417.jpg",
+        "box": [
+          64,
+          839,
+          2480,
+          2085
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-115",
+    "number": 115,
+    "title": "Klappdans",
+    "source_pages": [
+      417
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=417",
+    "dance_pages": [
+      296
+    ],
+    "row_ids": [
+      "e98ec922-64c8-5607-8ece-d96fdae44afd"
+    ],
+    "crops": [
+      {
+        "page": 417,
+        "file": "utsnitt/nft-115-417.jpg",
+        "box": [
+          64,
+          2123,
+          2480,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-116",
+    "number": 116,
+    "title": "Niaren",
+    "source_pages": [
+      418
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=418",
+    "dance_pages": [
+      298
+    ],
+    "row_ids": [
+      "8df760e5-c435-5b28-9c94-20f925d855a5"
+    ],
+    "crops": [
+      {
+        "page": 418,
+        "file": "utsnitt/nft-116-418.jpg",
+        "box": [
+          63,
+          203,
+          2473,
+          1562
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-117",
+    "number": 117,
+    "title": "Tantoli",
+    "source_pages": [
+      418
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=418",
+    "dance_pages": [
+      299
+    ],
+    "row_ids": [
+      "212606a8-8c32-582e-8920-048bdbae904b"
+    ],
+    "crops": [
+      {
+        "page": 418,
+        "file": "utsnitt/nft-117-418.jpg",
+        "box": [
+          63,
+          1600,
+          2473,
+          2690
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-118",
+    "number": 118,
+    "title": "Varsovienne",
+    "source_pages": [
+      418,
+      419
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=418",
+    "dance_pages": [
+      301
+    ],
+    "row_ids": [
+      "697a66a6-4444-5dcb-b215-757c96410dca"
+    ],
+    "crops": [
+      {
+        "page": 418,
+        "file": "utsnitt/nft-118-418.jpg",
+        "box": [
+          63,
+          2728,
+          2473,
+          3429
+        ]
+      },
+      {
+        "page": 419,
+        "file": "utsnitt/nft-118-419.jpg",
+        "box": [
+          64,
+          131,
+          2480,
+          683
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-119",
+    "number": 119,
+    "title": "Herr Smett",
+    "source_pages": [
+      419
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=419",
+    "dance_pages": [
+      303
+    ],
+    "row_ids": [
+      "249f6372-92a3-5c69-9175-183dfca6a989"
+    ],
+    "crops": [
+      {
+        "page": 419,
+        "file": "utsnitt/nft-119-419.jpg",
+        "box": [
+          64,
+          720,
+          2480,
+          2101
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-120",
+    "number": 120,
+    "title": "Tyrolaren",
+    "source_pages": [
+      419
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=419",
+    "dance_pages": [
+      307
+    ],
+    "row_ids": [
+      "cbd65377-bb48-5f6f-b485-bdd4eefb481e"
+    ],
+    "crops": [
+      {
+        "page": 419,
+        "file": "utsnitt/nft-120-419.jpg",
+        "box": [
+          64,
+          2138,
+          2480,
+          3414
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-121",
+    "number": 121,
+    "title": "Tyrolarvals",
+    "source_pages": [
+      420
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=420",
+    "dance_pages": [
+      305
+    ],
+    "row_ids": [
+      "c00dcc1c-0d54-585a-a4dd-8beef262e3bb"
+    ],
+    "crops": [
+      {
+        "page": 420,
+        "file": "utsnitt/nft-121-420.jpg",
+        "box": [
+          64,
+          875,
+          2480,
+          3422
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-122",
+    "number": 122,
+    "title": "Tyrolarvals",
+    "source_pages": [
+      421
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=421",
+    "dance_pages": [
+      305
+    ],
+    "row_ids": [
+      "c00dcc1c-0d54-585a-a4dd-8beef262e3bb"
+    ],
+    "crops": [
+      {
+        "page": 421,
+        "file": "utsnitt/nft-122-421.jpg",
+        "box": [
+          64,
+          213,
+          2480,
+          3407
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-123",
+    "number": 123,
+    "title": "Pas D'Espagne",
+    "source_pages": [
+      422
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=422",
+    "dance_pages": [
+      309
+    ],
+    "row_ids": [
+      "7b527996-4bb3-58c7-81b2-cb80fc44fa1a"
+    ],
+    "crops": [
+      {
+        "page": 422,
+        "file": "utsnitt/nft-123-422.jpg",
+        "box": [
+          64,
+          214,
+          2480,
+          3429
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-124",
+    "number": 124,
+    "title": "Gamal Reinlender/Sunnmørsreinlender",
+    "source_pages": [
+      423
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=423",
+    "dance_pages": [
+      312,
+      318
+    ],
+    "row_ids": [
+      "984c5baf-0b6e-534a-b10b-2856a9bf577f",
+      "a84c427a-2e5d-511d-9cbb-c10667358502"
+    ],
+    "crops": [
+      {
+        "page": 423,
+        "file": "utsnitt/nft-124-423.jpg",
+        "box": [
+          64,
+          1647,
+          2480,
+          3414
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-125",
+    "number": 125,
+    "title": "Gamal Reinlender/Sunnmørsreinlender",
+    "source_pages": [
+      424
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=424",
+    "dance_pages": [
+      312,
+      318
+    ],
+    "row_ids": [
+      "984c5baf-0b6e-534a-b10b-2856a9bf577f",
+      "a84c427a-2e5d-511d-9cbb-c10667358502"
+    ],
+    "crops": [
+      {
+        "page": 424,
+        "file": "utsnitt/nft-125-424.jpg",
+        "box": [
+          64,
+          202,
+          2480,
+          1872
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-126",
+    "number": 126,
+    "title": "Pariserpolka Med Turar",
+    "source_pages": [
+      424
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=424",
+    "dance_pages": [
+      322
+    ],
+    "row_ids": [
+      "5de1dfea-bf84-59a5-a8f5-51283e6ce211"
+    ],
+    "crops": [
+      {
+        "page": 424,
+        "file": "utsnitt/nft-126-424.jpg",
+        "box": [
+          64,
+          1910,
+          2480,
+          3422
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  },
+  {
+    "id": "nft-127",
+    "number": 127,
+    "title": "Pariserpolka Med Turar",
+    "source_pages": [
+      425
+    ],
+    "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=425",
+    "dance_pages": [
+      322
+    ],
+    "row_ids": [
+      "5de1dfea-bf84-59a5-a8f5-51283e6ce211"
+    ],
+    "crops": [
+      {
+        "page": 425,
+        "file": "utsnitt/nft-127-425.jpg",
+        "box": [
+          64,
+          202,
+          2488,
+          3332
+        ]
+      }
+    ],
+    "status": "awaiting-transcription",
+    "visual_check": false,
+    "musical_approval": false,
+    "notes": [
+      "Slåtteseksjonane er kartlagde; kvar avskrift og kvar avspelingsrekkjefølgje må kontrollerast mot boka."
+    ]
+  }
+]

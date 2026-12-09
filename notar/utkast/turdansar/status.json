@@ -1,0 +1,663 @@
+{
+  "total_dances": 73,
+  "total_numbered_scores": 127,
+  "manual_scores": 46,
+  "manual_tracks": 62,
+  "existing_tracks": 1,
+  "dances_with_playback": 73,
+  "dances_with_manual_score": 71,
+  "tracks": [
+    {
+      "id": "nft-001",
+      "number": 1,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "1f882572-1a7a-5441-9d60-edb3705bec97"
+      ]
+    },
+    {
+      "id": "nft-003",
+      "number": 3,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "93f2a1b3-876b-5635-a252-646c94088195"
+      ]
+    },
+    {
+      "id": "nft-006",
+      "number": 6,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "fcaeb1cb-12d4-5adf-ab43-83e12782dc07"
+      ]
+    },
+    {
+      "id": "nft-013",
+      "number": 13,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "d9008219-b23a-5331-bab7-172a3c58a2fb",
+        "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+        "2fe3727a-970d-5a55-805a-af193cecd00b",
+        "99891d78-9556-5e15-8c75-38733266b20a",
+        "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+        "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+        "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+        "ce1c017e-990e-5178-8217-25fed50c7166",
+        "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+        "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57"
+      ]
+    },
+    {
+      "id": "nft-112",
+      "number": 112,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "6ca7b7d1-7c52-5690-a261-29c929d27f97"
+      ]
+    },
+    {
+      "id": "nft-114",
+      "number": 114,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "05656bfb-aaad-5578-9253-3d6f9bf43cd5",
+        "f564557e-6192-5317-a5c9-f72048ce952c"
+      ]
+    },
+    {
+      "id": "nft-119",
+      "number": 119,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "249f6372-92a3-5c69-9175-183dfca6a989"
+      ]
+    },
+    {
+      "id": "nft-002",
+      "number": 2,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "dcddb9b2-3ff4-5836-9817-448df210c4c0"
+      ]
+    },
+    {
+      "id": "nft-117",
+      "number": 117,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "212606a8-8c32-582e-8920-048bdbae904b"
+      ]
+    },
+    {
+      "id": "nft-111",
+      "number": 111,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "e53c2234-6189-5492-b3ac-7fc3e9e47dcc"
+      ]
+    },
+    {
+      "id": "nft-116",
+      "number": 116,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "8df760e5-c435-5b28-9c94-20f925d855a5"
+      ]
+    },
+    {
+      "id": "nft-115",
+      "number": 115,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "e98ec922-64c8-5607-8ece-d96fdae44afd"
+      ]
+    },
+    {
+      "id": "nft-052",
+      "number": 52,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "8f1cb16c-a83e-5ae0-8330-9ea893b12781",
+        "7c7d048b-b932-516a-916b-dff51717a7ca",
+        "4ceec676-ec0b-5540-910d-31413789fc4a",
+        "c66a14a0-c4f9-538a-bc1a-892e70503747",
+        "1341f67c-7c5c-59d6-8460-70c92d9f3333"
+      ]
+    },
+    {
+      "id": "nft-009-sekskrossedans",
+      "number": 9,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "f789e79e-790d-553d-81ae-36faea02c5b2"
+      ]
+    },
+    {
+      "id": "nft-009-tre-og-nikrossedans",
+      "number": 9,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "782a31ee-8f20-5f29-82cd-84787a6d0d34",
+        "a12f8773-5818-5ebe-859a-1399086542a8"
+      ]
+    },
+    {
+      "id": "nft-040",
+      "number": 40,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "0ef21878-a1cc-510f-bc01-c5587ab2f86e",
+        "40b7d9b5-3897-507a-aea3-28b9d60d156e"
+      ]
+    },
+    {
+      "id": "nft-113-stoggen",
+      "number": 113,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "ef7006d0-d40d-5a0c-807e-d8c35f155f80"
+      ]
+    },
+    {
+      "id": "nft-113-polkastoppen",
+      "number": 113,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "cb9e3d82-1046-5c77-b6b7-bbbd32e0b9d5"
+      ]
+    },
+    {
+      "id": "nft-046",
+      "number": 46,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "0d3cb7f1-c9be-5b38-80a6-ec3ce2c8fa5e",
+        "ea9298a8-261e-59d1-8461-d06e57b66f46"
+      ]
+    },
+    {
+      "id": "nft-062",
+      "number": 62,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "00bb0311-74dc-541a-bf39-0f14e15c4eed",
+        "741758e3-3e2b-5c87-8bfb-5c09f88b03cb"
+      ]
+    },
+    {
+      "id": "nft-098",
+      "number": 98,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "92a3990b-45fa-56de-bb43-12dfa6b9371a"
+      ]
+    },
+    {
+      "id": "nft-007",
+      "number": 7,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "6ccbbe2d-a63a-5e36-98db-9ba5bfc51a6f"
+      ]
+    },
+    {
+      "id": "nft-120",
+      "number": 120,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "cbd65377-bb48-5f6f-b485-bdd4eefb481e"
+      ]
+    },
+    {
+      "id": "nft-031",
+      "number": 31,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "d9008219-b23a-5331-bab7-172a3c58a2fb",
+        "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+        "2fe3727a-970d-5a55-805a-af193cecd00b",
+        "99891d78-9556-5e15-8c75-38733266b20a",
+        "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+        "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+        "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+        "ce1c017e-990e-5178-8217-25fed50c7166",
+        "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+        "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57",
+        "5c139f3b-80ff-59c0-8d07-e923d8373579"
+      ]
+    },
+    {
+      "id": "nft-039",
+      "number": 39,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "f4931283-53ae-526f-a727-391e4e092b6a"
+      ]
+    },
+    {
+      "id": "nft-080",
+      "number": 80,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "3f5b4e3a-2b95-508b-91e6-e3bb68e2f65e"
+      ]
+    },
+    {
+      "id": "nft-106-firetur-nes",
+      "number": 106,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "5084cbd0-679a-52c8-9a51-b9e3d6ee20e6"
+      ]
+    },
+    {
+      "id": "nft-106-attetur-asker",
+      "number": 106,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "82163c8d-5d65-5261-ba91-f4fc44f73000"
+      ]
+    },
+    {
+      "id": "nft-126",
+      "number": 126,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "5de1dfea-bf84-59a5-a8f5-51283e6ce211"
+      ]
+    },
+    {
+      "id": "nft-010",
+      "number": 10,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "de84887f-ce0a-5153-8f67-621e2f6146e2"
+      ]
+    },
+    {
+      "id": "nft-004",
+      "number": 4,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "87c5dd26-cf82-5404-bf82-cf6d1266df54"
+      ]
+    },
+    {
+      "id": "nft-037",
+      "number": 37,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "5665f5d5-2d5f-5404-bd48-88e9007dbce1"
+      ]
+    },
+    {
+      "id": "nft-066",
+      "number": 66,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "3c4865c5-cb92-5b20-b9a5-d1d506ee639e"
+      ]
+    },
+    {
+      "id": "nft-081",
+      "number": 81,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "2dbe61ef-8771-5e66-bfc1-353f38f91339"
+      ]
+    },
+    {
+      "id": "nft-078",
+      "number": 78,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "330cbd14-63b4-54e5-ae42-3cf73646b0e2",
+        "2a461375-003b-5187-92f7-fde75246f13f",
+        "b5060547-b310-519b-9233-cc57d37857b4"
+      ]
+    },
+    {
+      "id": "nft-085",
+      "number": 85,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "0bea2495-f52e-5056-a995-c37b80d00a99"
+      ]
+    },
+    {
+      "id": "nft-092",
+      "number": 92,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "d8f8bfcc-34d8-5c38-9ee4-cec09b8b3d10",
+        "4d5c9915-af4a-5506-8094-8518aaa18e57"
+      ]
+    },
+    {
+      "id": "nft-096",
+      "number": 96,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "896536d6-cd26-5493-b234-1c56411ebb20"
+      ]
+    },
+    {
+      "id": "nft-118",
+      "number": 118,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "697a66a6-4444-5dcb-b215-757c96410dca"
+      ]
+    },
+    {
+      "id": "nft-125",
+      "number": 125,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "984c5baf-0b6e-534a-b10b-2856a9bf577f",
+        "a84c427a-2e5d-511d-9cbb-c10667358502"
+      ]
+    },
+    {
+      "id": "nft-121",
+      "number": 121,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "c00dcc1c-0d54-585a-a4dd-8beef262e3bb"
+      ]
+    },
+    {
+      "id": "nft-123",
+      "number": 123,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "7b527996-4bb3-58c7-81b2-cb80fc44fa1a"
+      ]
+    },
+    {
+      "id": "nft-095",
+      "number": 95,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "f8337051-a48c-5c90-812c-42fa5b6d7d80"
+      ]
+    },
+    {
+      "id": "nft-008",
+      "number": 8,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "ec99d0f4-52c0-5306-8b77-76577d89199e"
+      ]
+    },
+    {
+      "id": "nft-101",
+      "number": 101,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "28af6d52-e10b-58fc-b639-3eb9ce9ae76d"
+      ]
+    },
+    {
+      "id": "nft-011",
+      "number": 11,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "aa0f716e-a85c-5e7b-8117-5623db7d54f4"
+      ]
+    },
+    {
+      "id": "nft-082-tur-1",
+      "number": 82,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "e758c6da-3c69-5498-8751-3645012a8dbb"
+      ]
+    },
+    {
+      "id": "nft-082-tur-2",
+      "number": 82,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "e758c6da-3c69-5498-8751-3645012a8dbb"
+      ]
+    },
+    {
+      "id": "nft-082-tur-3",
+      "number": 82,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "e758c6da-3c69-5498-8751-3645012a8dbb"
+      ]
+    },
+    {
+      "id": "nft-082-tur-4",
+      "number": 82,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "e758c6da-3c69-5498-8751-3645012a8dbb"
+      ]
+    },
+    {
+      "id": "nft-082-tur-5",
+      "number": 82,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "e758c6da-3c69-5498-8751-3645012a8dbb"
+      ]
+    },
+    {
+      "id": "nft-082-tur-6",
+      "number": 82,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "e758c6da-3c69-5498-8751-3645012a8dbb"
+      ]
+    },
+    {
+      "id": "nft-083-tur-1",
+      "number": 83,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "56ef2b6f-e412-5369-918e-3f1aae6fc059"
+      ]
+    },
+    {
+      "id": "nft-083-tur-3",
+      "number": 83,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "56ef2b6f-e412-5369-918e-3f1aae6fc059"
+      ]
+    },
+    {
+      "id": "nft-083-tur-4",
+      "number": 83,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "56ef2b6f-e412-5369-918e-3f1aae6fc059"
+      ]
+    },
+    {
+      "id": "nft-083-tur-2",
+      "number": 83,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "56ef2b6f-e412-5369-918e-3f1aae6fc059"
+      ]
+    },
+    {
+      "id": "nft-083-tur-5",
+      "number": 83,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "56ef2b6f-e412-5369-918e-3f1aae6fc059"
+      ]
+    },
+    {
+      "id": "nft-084-tur-1",
+      "number": 84,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "6edb5951-8028-5f3e-ba4c-5d02636dfb99"
+      ]
+    },
+    {
+      "id": "nft-084-tur-2",
+      "number": 84,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "6edb5951-8028-5f3e-ba4c-5d02636dfb99"
+      ]
+    },
+    {
+      "id": "nft-084-tur-3",
+      "number": 84,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "6edb5951-8028-5f3e-ba4c-5d02636dfb99"
+      ]
+    },
+    {
+      "id": "nft-084-tur-4",
+      "number": 84,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "6edb5951-8028-5f3e-ba4c-5d02636dfb99"
+      ]
+    },
+    {
+      "id": "nft-084-tur-5",
+      "number": 84,
+      "visual_check": true,
+      "musical_approval": false,
+      "status": "manual-local-preview",
+      "row_ids": [
+        "6edb5951-8028-5f3e-ba4c-5d02636dfb99"
+      ]
+    }
+  ]
+}
