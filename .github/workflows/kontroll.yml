@@ -23,6 +23,7 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: npm run test:browser
       - run: npm run test:melodi
+      - run: npm run test:dansevisur
       - run: npm run test:skandering
       - run: npm run test:skanderingsutsnitt
       - run: npm run test:folkedanspedia

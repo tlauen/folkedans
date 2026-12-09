@@ -7,6 +7,7 @@
     "test:skanderingsutsnitt": "node testar/skanderingsutsnitt-nettlesar.cjs",
     "test:folkedanspedia": "node testar/folkedanspedia-nettlesar.cjs",
     "test:melodi": "node testar/melodi-nettlesar.cjs",
+    "test:dansevisur": "node --experimental-strip-types --test testar/dansevisurutkast.test.cjs && node testar/dansevisur-nettlesar.cjs",
     "test:browser": "node testar/nettlesar.cjs",
     "test:ballade": "node testar/ballade-nettlesar.cjs",
     "test:a11y": "node testar/tilgjenge-nettlesar.cjs",

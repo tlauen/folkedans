@@ -7,8 +7,8 @@ const vm=require('node:vm');
 const root=path.resolve(__dirname,'..');
 const box={window:{}};
 vm.runInNewContext(fs.readFileSync(path.join(root,'skript/kjelder/melodiar.js'),'utf8'),box);
-// Songregresjonen brukar songkjelde og songtekst; turdansane har eigen kontroll.
-const groups=JSON.parse(JSON.stringify(box.window.DANSEMELODIAR)).filter(g=>!g.aggregate&&!g.id.startsWith('nft-'));
+// Songdansbok-regresjonen brukar songkjelde og songtekst; andre bøker har eigne kontrollar.
+const groups=JSON.parse(JSON.stringify(box.window.DANSEMELODIAR)).filter(g=>!g.aggregate&&!g.id.startsWith('nft-')&&!g.id.startsWith('nd-'));
 const sourceTracks=JSON.parse(fs.readFileSync(path.join(root,'notar/songdansar.json'),'utf8')).tracks.concat(JSON.parse(fs.readFileSync(path.join(root,'redaksjon/data/turdans-pilot.json'),'utf8')).map(t=>({...t,key_fifths:-1,lyrics:[]})));
 const csv=require('papaparse').unparse(groups.map(g=>({Namn:g.aliases.at(-1),Kjelde:g.source_code,Sidetal:g.table_page,Vers:'1'})).concat([
   {Namn:'Feil bok – Falkvord Lommannsson',Kjelde:'ND',Sidetal:120},
