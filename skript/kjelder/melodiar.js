@@ -5266,6 +5266,2288 @@ window.DANSEMELODIAR = [
     ]
   },
   {
+    "id": "nd-aa-koyre-vatten",
+    "custom": true,
+    "title": "Aa køyre vatten",
+    "source_code": "ND",
+    "table_page": "72",
+    "source_title": "Norske dansevisur (1923), side 72, 73",
+    "aliases": [
+      "Aa køyre vatten"
+    ],
+    "row_ids": [
+      "053146d5-ac0b-5f65-baa9-ebe81a8117c9"
+    ],
+    "tracks": [
+      {
+        "id": "nd-aa-koyre-vatten",
+        "variant": "",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-918aaef4933505b88d22d1ca77e00fe77780a4b9373480a3e7c25141d8ee576b",
+        "content_hash": "918aaef4933505b88d22d1ca77e00fe77780a4b9373480a3e7c25141d8ee576b",
+        "musicxml": "melodi/data/nd-aa-koyre-vatten.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=77",
+        "comment": "Førebels tempo, firedel = 104. Repetisjonen på side 72 er skriven ut med begge tekstlinjene før etterstevet på side 73. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-aa-koyre-vatten-72.jpg",
+          "melodi/notar/dansevisur/nd-aa-koyre-vatten-73.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-aa-tostein-tala-til-staven-sin",
+    "custom": true,
+    "title": "Aa Tostein tala til staven sin",
+    "source_code": "ND",
+    "table_page": "86",
+    "source_title": "Norske dansevisur (1923), side 86",
+    "aliases": [
+      "Aa Tostein tala til staven sin"
+    ],
+    "row_ids": [
+      "65b90c9f-8671-54a1-a0eb-4353158c2c90"
+    ],
+    "tracks": [
+      {
+        "id": "nd-aa-tostein-tala-til-staven-sin",
+        "variant": "",
+        "tempo": 96,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-9f787ab8121abf59c37d379e66564750261d5c4c2f4acab3c8f08b2fc2bc1b8f",
+        "content_hash": "9f787ab8121abf59c37d379e66564750261d5c4c2f4acab3c8f08b2fc2bc1b8f",
+        "musicxml": "melodi/data/nd-aa-tostein-tala-til-staven-sin.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=91",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-aa-tostein-tala-til-staven-sin-86.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-aasmund-fraegdegjaevar",
+    "custom": true,
+    "title": "Aasmund Frægdegjævar",
+    "source_code": "ND",
+    "table_page": "9",
+    "source_title": "Norske dansevisur (1923), side 9",
+    "aliases": [
+      "Aasmund Frægdegjævar"
+    ],
+    "row_ids": [
+      "0c58adbe-8719-55a7-8745-7fee56192b7a"
+    ],
+    "tracks": [
+      {
+        "id": "nd-aasmund-fraegdegjaevar",
+        "variant": "",
+        "tempo": 72,
+        "beat_unit": 1.5,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-d8f3878c99b87f8768f3b9f657e3b1010e071e92fd75d08c299c103d9cbda0f4",
+        "content_hash": "d8f3878c99b87f8768f3b9f657e3b1010e071e92fd75d08c299c103d9cbda0f4",
+        "musicxml": "melodi/data/nd-aasmund-fraegdegjaevar.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=14",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-aasmund-fraegdegjaevar-9.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-agnus-dei",
+    "custom": true,
+    "title": "Agnus dei",
+    "source_code": "ND",
+    "table_page": "52",
+    "source_title": "Norske dansevisur (1923), side 52",
+    "aliases": [
+      "Agnus dei"
+    ],
+    "row_ids": [
+      "86d2a0a7-9e61-529d-b3ab-796157cf26b5"
+    ],
+    "tracks": [
+      {
+        "id": "nd-agnus-dei",
+        "variant": "",
+        "tempo": 112,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-9b38869878453c8696be0281190a1daba6b794e964e9a0af8e111f36ece2dd08",
+        "content_hash": "9b38869878453c8696be0281190a1daba6b794e964e9a0af8e111f36ece2dd08",
+        "musicxml": "melodi/data/nd-agnus-dei.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=57",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-agnus-dei-52.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-aka-paa-isen-haale",
+    "custom": true,
+    "title": "Aka paa isen haale",
+    "source_code": "ND",
+    "table_page": "77",
+    "source_title": "Norske dansevisur (1923), side 77",
+    "aliases": [
+      "Aka paa isen haale"
+    ],
+    "row_ids": [
+      "0d13c926-c8a1-57f9-ac2f-00f333d475b3"
+    ],
+    "tracks": [
+      {
+        "id": "nd-aka-paa-isen-haale",
+        "variant": "",
+        "tempo": 72,
+        "beat_unit": 1.5,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-3a3b21ce3988286f9000c6652e4a22c942473ad32046caba1d1c9338c555b945",
+        "content_hash": "3a3b21ce3988286f9000c6652e4a22c942473ad32046caba1d1c9338c555b945",
+        "musicxml": "melodi/data/nd-aka-paa-isen-haale.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=82",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-aka-paa-isen-haale-77.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-akkedas-millom-mann-og-kjerring",
+    "custom": true,
+    "title": "Akkedas millom mann og kjerring",
+    "source_code": "ND",
+    "table_page": "155",
+    "source_title": "Norske dansevisur (1923), side 155, 156",
+    "aliases": [
+      "Akkedas millom mann og kjerring"
+    ],
+    "row_ids": [
+      "d71278b7-3f63-5785-973d-7e1e3b587a64"
+    ],
+    "tracks": [
+      {
+        "id": "nd-akkedas-millom-mann-og-kjerring",
+        "variant": "",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-312e29f5b70d6cad4ce3a2c655fcee4f26d5b203f3efa5705a1c2a1f43643cf9",
+        "content_hash": "312e29f5b70d6cad4ce3a2c655fcee4f26d5b203f3efa5705a1c2a1f43643cf9",
+        "musicxml": "melodi/data/nd-akkedas-millom-mann-og-kjerring.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=160",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-akkedas-millom-mann-og-kjerring-155.jpg",
+          "melodi/notar/dansevisur/nd-akkedas-millom-mann-og-kjerring-156.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-anne-sveltihel",
+    "custom": true,
+    "title": "Anne Sveltihel",
+    "source_code": "ND",
+    "table_page": "80",
+    "source_title": "Norske dansevisur (1923), side 80, 81",
+    "aliases": [
+      "Anne Sveltihel"
+    ],
+    "row_ids": [
+      "838bae66-fe60-5ef0-92c8-8b30e3c3f493"
+    ],
+    "tracks": [
+      {
+        "id": "nd-anne-sveltihel",
+        "variant": "",
+        "tempo": 112,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-48253bca9dc094daa899efe886c2957ccec0f02a2f03eb628e1c1b93d3f1f9b1",
+        "content_hash": "48253bca9dc094daa899efe886c2957ccec0f02a2f03eb628e1c1b93d3f1f9b1",
+        "musicxml": "melodi/data/nd-anne-sveltihel.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=85",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-anne-sveltihel-80.jpg",
+          "melodi/notar/dansevisur/nd-anne-sveltihel-81.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-bendik-og-aarolilja",
+    "custom": true,
+    "title": "Bendik og Aarolilja",
+    "source_code": "ND",
+    "table_page": "13",
+    "source_title": "Norske dansevisur (1923), side 13",
+    "aliases": [
+      "Bendik og Aarolilja"
+    ],
+    "row_ids": [
+      "4c2d11c1-6970-5b68-891a-67f0de75ab85"
+    ],
+    "tracks": [
+      {
+        "id": "nd-bendik-og-aarolilja",
+        "variant": "",
+        "tempo": 108,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-037031965f81cb8660711a0ecae7fe88aae2197a0b3f6417556945890d30c62f",
+        "content_hash": "037031965f81cb8660711a0ecae7fe88aae2197a0b3f6417556945890d30c62f",
+        "musicxml": "melodi/data/nd-bendik-og-aarolilja.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=18",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-bendik-og-aarolilja-13.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-bukkevisa",
+    "custom": true,
+    "title": "Bukkevisa",
+    "source_code": "ND",
+    "table_page": "74",
+    "source_title": "Norske dansevisur (1923), side 74",
+    "aliases": [
+      "Bukkevisa"
+    ],
+    "row_ids": [
+      "298b8601-4486-5bd1-95d9-4c618199c7e5",
+      "403f6e2f-5925-54d2-939b-3993528efc2d"
+    ],
+    "tracks": [
+      {
+        "id": "nd-bukkevisa",
+        "variant": "",
+        "tempo": 92,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-a6d88f1b37154d97d6393551a785e11c4fd210cc6ed0f88c19868c5a70f7decf",
+        "content_hash": "a6d88f1b37154d97d6393551a785e11c4fd210cc6ed0f88c19868c5a70f7decf",
+        "musicxml": "melodi/data/nd-bukkevisa.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=79",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Andre opptakt er avlesen som sekstendel, slik flagga står i trykket; inga taktfylling er lagd til.",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-bukkevisa-74.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-den-bakvende-visa",
+    "custom": true,
+    "title": "Den bakvende visa",
+    "source_code": "ND",
+    "table_page": "137",
+    "source_title": "Norske dansevisur (1923), side 137",
+    "aliases": [
+      "Den bakvende visa"
+    ],
+    "row_ids": [
+      "e9e25adb-7ff0-518a-9688-32263c3da797"
+    ],
+    "tracks": [
+      {
+        "id": "nd-den-bakvende-visa",
+        "variant": "",
+        "tempo": 76,
+        "beat_unit": 1.5,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-de939fd9cf721dcbc291d7437143bf21674c020ff47a8365edc2f0bc46daeeaf",
+        "content_hash": "de939fd9cf721dcbc291d7437143bf21674c020ff47a8365edc2f0bc46daeeaf",
+        "musicxml": "melodi/data/nd-den-bakvende-visa.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=142",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Begge tekstlinjene under den repeterte melodien er skrivne ut før siste delen av verset. Boka har to faste b-ar; oppløysingsteikna og krossane er bevarte.",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-den-bakvende-visa-137.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-det-var-i-kveld",
+    "custom": true,
+    "title": "Det var i kveld, medan tankane sveiv",
+    "source_code": "ND",
+    "table_page": "151",
+    "source_title": "Norske dansevisur (1923), side 151",
+    "aliases": [
+      "Det var i kveld, medan tankane sveiv"
+    ],
+    "row_ids": [
+      "330c916c-0844-52cd-9740-960f9c5361d9"
+    ],
+    "tracks": [
+      {
+        "id": "nd-det-var-i-kveld",
+        "variant": "",
+        "tempo": 76,
+        "beat_unit": 1.5,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-16d65eb1221b614dd8fb2acfd1417a2b27d05411c1fdda317b92ab6ac713918d",
+        "content_hash": "16d65eb1221b614dd8fb2acfd1417a2b27d05411c1fdda317b92ab6ac713918d",
+        "musicxml": "melodi/data/nd-det-var-i-kveld.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=156",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Begge tekstlinjene under repetisjonen er skrivne ut, slik at eit heilt fyrstevers blir spela før slutt. Fermatane er bevarte som notasjon.",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-det-var-i-kveld-151.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-draumkvaedet-i",
+    "custom": true,
+    "title": "Draumkvædet I",
+    "source_code": "ND",
+    "table_page": "115",
+    "source_title": "Norske dansevisur (1923), side 115",
+    "aliases": [
+      "Draumkvædet I"
+    ],
+    "row_ids": [
+      "dfb37039-e793-559b-acb8-420a89e3c1ec"
+    ],
+    "tracks": [
+      {
+        "id": "nd-draumkvaedet-i",
+        "variant": "",
+        "tempo": 96,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-795c749bbb7874775f93b6786af71ff4a58a00614cd7958e150c3872ea6bfb85",
+        "content_hash": "795c749bbb7874775f93b6786af71ff4a58a00614cd7958e150c3872ea6bfb85",
+        "musicxml": "melodi/data/nd-draumkvaedet-i.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=120",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Den trykte takten ved «heve sove so» er ein halv firedel lengre enn 2/4. Avskrifta bevarer notelengdene utan å leggje til eller fjerne tonar.",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-draumkvaedet-i-115.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-draumkvaedet-ii",
+    "custom": true,
+    "title": "Draumkvædet II",
+    "source_code": "ND",
+    "table_page": "116",
+    "source_title": "Norske dansevisur (1923), side 116",
+    "aliases": [
+      "Draumkvædet II"
+    ],
+    "row_ids": [
+      "dfb37039-e793-559b-acb8-420a89e3c1ec"
+    ],
+    "tracks": [
+      {
+        "id": "nd-draumkvaedet-ii",
+        "variant": "",
+        "tempo": 96,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-25c8dac857dc444846c37a4517aa50e05f7bdda65598e73eac33b100b64df36c",
+        "content_hash": "25c8dac857dc444846c37a4517aa50e05f7bdda65598e73eac33b100b64df36c",
+        "musicxml": "melodi/data/nd-draumkvaedet-ii.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=121",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-draumkvaedet-ii-116.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-draumkvaedet-iii",
+    "custom": true,
+    "title": "Draumkvædet III",
+    "source_code": "ND",
+    "table_page": "118",
+    "source_title": "Norske dansevisur (1923), side 118",
+    "aliases": [
+      "Draumkvædet III"
+    ],
+    "row_ids": [
+      "dfb37039-e793-559b-acb8-420a89e3c1ec"
+    ],
+    "tracks": [
+      {
+        "id": "nd-draumkvaedet-iii",
+        "variant": "",
+        "tempo": 88,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-c06b4a54a9da0a9ecda2573a7cb9400b397ce08edd0b91a199317d6e25fedea2",
+        "content_hash": "c06b4a54a9da0a9ecda2573a7cb9400b397ce08edd0b91a199317d6e25fedea2",
+        "musicxml": "melodi/data/nd-draumkvaedet-iii.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=123",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-draumkvaedet-iii-118.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-draumkvaedet-iv",
+    "custom": true,
+    "title": "Draumkvædet IV",
+    "source_code": "ND",
+    "table_page": "119",
+    "source_title": "Norske dansevisur (1923), side 119",
+    "aliases": [
+      "Draumkvædet IV"
+    ],
+    "row_ids": [
+      "dfb37039-e793-559b-acb8-420a89e3c1ec"
+    ],
+    "tracks": [
+      {
+        "id": "nd-draumkvaedet-iv",
+        "variant": "",
+        "tempo": 64,
+        "beat_unit": 1.5,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-f58fbbd409bc73855bedd7ee77bef5f4fa44a9d7fba2a769839b820669e29b0e",
+        "content_hash": "f58fbbd409bc73855bedd7ee77bef5f4fa44a9d7fba2a769839b820669e29b0e",
+        "musicxml": "melodi/data/nd-draumkvaedet-iv.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=124",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Avspelinga følgjer dei store hovudnotane i opninga. Boka har òg små alternativnotar ved «i» og ei alternativ pause ved opptakten.",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-draumkvaedet-iv-119.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-dvergemoy",
+    "custom": true,
+    "title": "Dvergemøy",
+    "source_code": "ND",
+    "table_page": "55",
+    "source_title": "Norske dansevisur (1923), side 55, 56",
+    "aliases": [
+      "Dvergemøy"
+    ],
+    "row_ids": [
+      "55581893-4b85-5c34-9344-269f084bd5e8"
+    ],
+    "tracks": [
+      {
+        "id": "nd-dvergemoy",
+        "variant": "",
+        "tempo": 80,
+        "beat_unit": 2,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-6c0b71fcaa7148247e512748b45477ff747de1b8838fc3b383dee3a1a21fa56b",
+        "content_hash": "6c0b71fcaa7148247e512748b45477ff747de1b8838fc3b383dee3a1a21fa56b",
+        "musicxml": "melodi/data/nd-dvergemoy.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=60",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Triolgruppene i etterstevet har to notar: halvnote og firedel. Dei har ulik lengd, og er ikkje to jamlange halvnotar.",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-dvergemoy-55.jpg",
+          "melodi/notar/dansevisur/nd-dvergemoy-56.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-eg-gjaette-tulla",
+    "custom": true,
+    "title": "Eg gjætte Tulla",
+    "source_code": "ND",
+    "table_page": "82",
+    "source_title": "Norske dansevisur (1923), side 82, 83",
+    "aliases": [
+      "Eg gjætte Tulla"
+    ],
+    "row_ids": [
+      "97e70752-fd0e-5a16-82fb-efaaafedd7ac"
+    ],
+    "tracks": [
+      {
+        "id": "nd-eg-gjaette-tulla",
+        "variant": "",
+        "tempo": 88,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-4665db1fc2adb1c735058f78131bc809e5767d1e9ba81ed8a661240c551b4f4f",
+        "content_hash": "4665db1fc2adb1c735058f78131bc809e5767d1e9ba81ed8a661240c551b4f4f",
+        "musicxml": "melodi/data/nd-eg-gjaette-tulla.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=87",
+        "comment": "Andante, più moto og a tempo er noterte i boka. Firedel = 88 og 108 er førebelse avspelingsforslag. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-eg-gjaette-tulla-82.jpg",
+          "melodi/notar/dansevisur/nd-eg-gjaette-tulla-83.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-eg-ser-deg-utfor-gluggen",
+    "custom": true,
+    "title": "Eg ser deg utfor gluggen",
+    "source_code": "ND",
+    "table_page": "142",
+    "source_title": "Norske dansevisur (1923), side 142",
+    "aliases": [
+      "Eg ser deg utfor gluggen"
+    ],
+    "row_ids": [
+      "93928ee0-307d-5c3d-bb0e-83ee0c8d49e8"
+    ],
+    "tracks": [
+      {
+        "id": "nd-eg-ser-deg-utfor-gluggen",
+        "variant": "",
+        "tempo": 64,
+        "beat_unit": 1.5,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-9c15d9975fa7d194df63de61eacc9c6de925932b2fd33f55da9ca1cb34dadbbc",
+        "content_hash": "9c15d9975fa7d194df63de61eacc9c6de925932b2fd33f55da9ca1cb34dadbbc",
+        "musicxml": "melodi/data/nd-eg-ser-deg-utfor-gluggen.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=147",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Boka skiftar frå ingen faste forteikn til tre krossar i siste delen og bed om snøggare tempo. Begge tekstlinjene i repetisjonen er skrivne ut.",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-eg-ser-deg-utfor-gluggen-142.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-eg-veit-ei-liti-gjente",
+    "custom": true,
+    "title": "Eg veit ei liti gjente",
+    "source_code": "ND",
+    "table_page": "85",
+    "source_title": "Norske dansevisur (1923), side 85",
+    "aliases": [
+      "Eg veit ei liti gjente"
+    ],
+    "row_ids": [
+      "4c3c85ca-c11e-54b5-a1a6-f2b1f2fdc7f6"
+    ],
+    "tracks": [
+      {
+        "id": "nd-eg-veit-ei-liti-gjente",
+        "variant": "",
+        "tempo": 88,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-8eba338f266990c75e74f2049a416fb97eb3e98a1bfd7e165964f67bec0587c8",
+        "content_hash": "8eba338f266990c75e74f2049a416fb97eb3e98a1bfd7e165964f67bec0587c8",
+        "musicxml": "melodi/data/nd-eg-veit-ei-liti-gjente.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=90",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-eg-veit-ei-liti-gjente-85.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-ei-gjente-eg-saag",
+    "custom": true,
+    "title": "Ei gjente eg saag",
+    "source_code": "ND",
+    "table_page": "148",
+    "source_title": "Norske dansevisur (1923), side 148",
+    "aliases": [
+      "Ei gjente eg saag"
+    ],
+    "row_ids": [
+      "4d740417-8803-5497-8a9f-3dd78f78dadd"
+    ],
+    "tracks": [
+      {
+        "id": "nd-ei-gjente-eg-saag",
+        "variant": "",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-5687becf1bf8ccf8bc70ceedab322ac11ab0234168488ece0f2ee0d7cc1c500b",
+        "content_hash": "5687becf1bf8ccf8bc70ceedab322ac11ab0234168488ece0f2ee0d7cc1c500b",
+        "musicxml": "melodi/data/nd-ei-gjente-eg-saag.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=153",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Boka oppgjev Johs. Helleland ved melodien og Vinje ved teksten.",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-ei-gjente-eg-saag-148.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-falkvor-lommansson",
+    "custom": true,
+    "title": "Falkvor Lommansson",
+    "source_code": "ND",
+    "table_page": "23",
+    "source_title": "Norske dansevisur (1923), side 23",
+    "aliases": [
+      "Falkvor Lommansson"
+    ],
+    "row_ids": [
+      "d1849ae9-1e0a-5f25-a7e9-a8d3b1547775"
+    ],
+    "tracks": [
+      {
+        "id": "nd-falkvor-lommansson",
+        "variant": "",
+        "tempo": 72,
+        "beat_unit": 1.5,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-d9af0bcdfd76a89c9063edbbec33c87970caaa43d8e28ac328143add9affc58c",
+        "content_hash": "d9af0bcdfd76a89c9063edbbec33c87970caaa43d8e28ac328143add9affc58c",
+        "musicxml": "melodi/data/nd-falkvor-lommansson.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=28",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-falkvor-lommansson-23.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-fanteguten",
+    "custom": true,
+    "title": "Fanteguten",
+    "source_code": "ND",
+    "table_page": "69",
+    "source_title": "Norske dansevisur (1923), side 69",
+    "aliases": [
+      "Fanteguten"
+    ],
+    "row_ids": [
+      "07c4c306-afa8-59a6-b5c2-dcd9c6526f1f"
+    ],
+    "tracks": [
+      {
+        "id": "nd-fanteguten",
+        "variant": "",
+        "tempo": 100,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-92f244d93abe11509d5d8ec8cf6e4985e98a0085632ae92da4966fdcbc2b416e",
+        "content_hash": "92f244d93abe11509d5d8ec8cf6e4985e98a0085632ae92da4966fdcbc2b416e",
+        "musicxml": "melodi/data/nd-fanteguten.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=74",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-fanteguten-69.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-fraanarormen-og-yslandsgalten",
+    "custom": true,
+    "title": "Fraanarormen og Yslandsgalten",
+    "source_code": "ND",
+    "table_page": "18",
+    "source_title": "Norske dansevisur (1923), side 18",
+    "aliases": [
+      "Fraanarormen og Yslandsgalten"
+    ],
+    "row_ids": [
+      "82c19a5b-9eec-57fa-a919-97ea8f67e036"
+    ],
+    "tracks": [
+      {
+        "id": "nd-fraanarormen-og-yslandsgalten",
+        "variant": "",
+        "tempo": 96,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-84edd8751062da9fbadc05869b7409813e4e4ab461699de614b7d4aba0382d9f",
+        "content_hash": "84edd8751062da9fbadc05869b7409813e4e4ab461699de614b7d4aba0382d9f",
+        "musicxml": "melodi/data/nd-fraanarormen-og-yslandsgalten.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=23",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Triolen på «fri» har ein åttandedel og ein sekstendel; den neste tonen står utanfor triolen. Taktskiftet til 2/4 er bevart.",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-fraanarormen-og-yslandsgalten-18.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-gudmund-og-signeliti",
+    "custom": true,
+    "title": "Gudmund og Signeliti",
+    "source_code": "ND",
+    "table_page": "34",
+    "source_title": "Norske dansevisur (1923), side 34",
+    "aliases": [
+      "Gudmund og Signeliti"
+    ],
+    "row_ids": [
+      "3e609e9e-ee61-5622-9623-a569ba530c82"
+    ],
+    "tracks": [
+      {
+        "id": "nd-gudmund-og-signeliti",
+        "variant": "",
+        "tempo": 100,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-e6b9c28e2193d3e5cf40ceade57c410c85e2196240ec315ca158fac311920571",
+        "content_hash": "e6b9c28e2193d3e5cf40ceade57c410c85e2196240ec315ca158fac311920571",
+        "musicxml": "melodi/data/nd-gudmund-og-signeliti.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=39",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-gudmund-og-signeliti-34.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-haavard-hedde",
+    "custom": true,
+    "title": "Haavard Hedde",
+    "source_code": "ND",
+    "table_page": "83",
+    "source_title": "Norske dansevisur (1923), side 83, 84",
+    "aliases": [
+      "Haavard Hedde"
+    ],
+    "row_ids": [
+      "69357a25-b85c-5136-bad8-ba1d021d7b4a"
+    ],
+    "tracks": [
+      {
+        "id": "nd-haavard-hedde",
+        "variant": "",
+        "tempo": 88,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-d2f1a37f8129cb3860bc4ad0668bc85f6fe4d46d8ecd8b7a0a5ba0cc56a60bd7",
+        "content_hash": "d2f1a37f8129cb3860bc4ad0668bc85f6fe4d46d8ecd8b7a0a5ba0cc56a60bd7",
+        "musicxml": "melodi/data/nd-haavard-hedde.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=88",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-haavard-hedde-83.jpg",
+          "melodi/notar/dansevisur/nd-haavard-hedde-84.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-han-mass-og-han-lasse",
+    "custom": true,
+    "title": "Han Mass og han Lasse",
+    "source_code": "ND",
+    "table_page": "67",
+    "source_title": "Norske dansevisur (1923), side 67, 68",
+    "aliases": [
+      "Han Mass og han Lasse"
+    ],
+    "row_ids": [
+      "4f945783-f6ad-5aa5-bc39-fb9f1cb1fd73"
+    ],
+    "tracks": [
+      {
+        "id": "nd-han-mass-og-han-lasse",
+        "variant": "",
+        "tempo": 88,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-7d0a9d2e833f35af3641103a49a59e5b8ae1b0aadfaa60fecb7fdfc05e928a1b",
+        "content_hash": "7d0a9d2e833f35af3641103a49a59e5b8ae1b0aadfaa60fecb7fdfc05e928a1b",
+        "musicxml": "melodi/data/nd-han-mass-og-han-lasse.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=72",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-han-mass-og-han-lasse-67.jpg",
+          "melodi/notar/dansevisur/nd-han-mass-og-han-lasse-68.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-haugebonden",
+    "custom": true,
+    "title": "Haugebonden, som leikar og rimar",
+    "source_code": "ND",
+    "table_page": "26",
+    "source_title": "Norske dansevisur (1923), side 26, 27",
+    "aliases": [
+      "Haugebonden, som leikar og rimar"
+    ],
+    "row_ids": [
+      "b3f7e859-0e6c-5c4d-bf57-fc9d35f79c84"
+    ],
+    "tracks": [
+      {
+        "id": "nd-haugebonden",
+        "variant": "",
+        "tempo": 108,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-228056eb132f7f34772c68a5ded1b953b35bf6d4ced0f814fafb9c583e374068",
+        "content_hash": "228056eb132f7f34772c68a5ded1b953b35bf6d4ced0f814fafb9c583e374068",
+        "musicxml": "melodi/data/nd-haugebonden.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=31",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-haugebonden-26.jpg",
+          "melodi/notar/dansevisur/nd-haugebonden-27.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-heimreisa-fraa-saeteren",
+    "custom": true,
+    "title": "Heimreisa fraa sæteren",
+    "source_code": "ND",
+    "table_page": "154",
+    "source_title": "Norske dansevisur (1923), side 154, 155",
+    "aliases": [
+      "Heimreisa fraa sæteren"
+    ],
+    "row_ids": [
+      "0a5657b2-7bd4-50aa-a3ef-6c22c03ca543"
+    ],
+    "tracks": [
+      {
+        "id": "nd-heimreisa-fraa-saeteren",
+        "variant": "",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-6a356838c4fa961145f8d2bcd2a4661a169205e9396b41deaf290fdd49e86a4b",
+        "content_hash": "6a356838c4fa961145f8d2bcd2a4661a169205e9396b41deaf290fdd49e86a4b",
+        "musicxml": "melodi/data/nd-heimreisa-fraa-saeteren.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=159",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Heile notasjonen går over side 154–155. Forslaga før «gjort», «laas», «os» og «gla» er bevarte.",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-heimreisa-fraa-saeteren-154.jpg",
+          "melodi/notar/dansevisur/nd-heimreisa-fraa-saeteren-155.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-ifjor-gjaett-eg-gjeitinn",
+    "custom": true,
+    "title": "Ifjor gjætt’ eg gjeitinn",
+    "source_code": "ND",
+    "table_page": "144",
+    "source_title": "Norske dansevisur (1923), side 144",
+    "aliases": [
+      "Ifjor gjætt’ eg gjeitinn"
+    ],
+    "row_ids": [
+      "29312e21-6704-5dcc-a4ac-1cdd290c7e05"
+    ],
+    "tracks": [
+      {
+        "id": "nd-ifjor-gjaett-eg-gjeitinn",
+        "variant": "",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-b27fbd9a22a0a3390fb4e5e1eb1a6f687aa8efe7454f1fe64f71e17e75c2dcf6",
+        "content_hash": "b27fbd9a22a0a3390fb4e5e1eb1a6f687aa8efe7454f1fe64f71e17e75c2dcf6",
+        "musicxml": "melodi/data/nd-ifjor-gjaett-eg-gjeitinn.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=149",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-ifjor-gjaett-eg-gjeitinn-144.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-inga-litimor",
+    "custom": true,
+    "title": "Inga Litimor",
+    "source_code": "ND",
+    "table_page": "79",
+    "source_title": "Norske dansevisur (1923), side 79",
+    "aliases": [
+      "Inga Litimor"
+    ],
+    "row_ids": [
+      "ab4eda69-06a6-5f9b-bcf8-ef9d3c0340e9"
+    ],
+    "tracks": [
+      {
+        "id": "nd-inga-litimor",
+        "variant": "",
+        "tempo": 88,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-560de13cd912b62f5894fc88765d8cba86e624c742062c3d8dd5098cacdfe96a",
+        "content_hash": "560de13cd912b62f5894fc88765d8cba86e624c742062c3d8dd5098cacdfe96a",
+        "musicxml": "melodi/data/nd-inga-litimor.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=84",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-inga-litimor-79.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-knut-liten-og-sylvelin",
+    "custom": true,
+    "title": "Knut liten og Sylvelin",
+    "source_code": "ND",
+    "table_page": "36",
+    "source_title": "Norske dansevisur (1923), side 36",
+    "aliases": [
+      "Knut liten og Sylvelin"
+    ],
+    "row_ids": [
+      "b4fef75c-7bb7-558b-849c-5ec1f3a6da72"
+    ],
+    "tracks": [
+      {
+        "id": "nd-knut-liten-og-sylvelin",
+        "variant": "",
+        "tempo": 88,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-1192795fcefe77def59a3e0447f66910f20cfc34a88248384db5abe030efe559",
+        "content_hash": "1192795fcefe77def59a3e0447f66910f20cfc34a88248384db5abe030efe559",
+        "musicxml": "melodi/data/nd-knut-liten-og-sylvelin.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=41",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-knut-liten-og-sylvelin-36.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-kraakevisa",
+    "custom": true,
+    "title": "Kraakevisa",
+    "source_code": "ND",
+    "table_page": "75",
+    "source_title": "Norske dansevisur (1923), side 75",
+    "aliases": [
+      "Kraakevisa"
+    ],
+    "row_ids": [
+      "1ef0c7b9-6d3d-5580-808e-3a5a8d1b2b7e"
+    ],
+    "tracks": [
+      {
+        "id": "nd-kraakevisa",
+        "variant": "",
+        "tempo": 72,
+        "beat_unit": 1.5,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-6c7f3556f775d9a794d0031ccc141e766f46fc9d8e87e5287ffba4b48e428891",
+        "content_hash": "6c7f3556f775d9a794d0031ccc141e766f46fc9d8e87e5287ffba4b48e428891",
+        "musicxml": "melodi/data/nd-kraakevisa.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=80",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Boka trykkjer òg ein pause under opptaktsnoten. Her er den skrivne Ciss-opptakta med.",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-kraakevisa-75.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-liti-kersti",
+    "custom": true,
+    "title": "Liti Kersti",
+    "source_code": "ND",
+    "table_page": "31",
+    "source_title": "Norske dansevisur (1923), side 31",
+    "aliases": [
+      "Liti Kersti"
+    ],
+    "row_ids": [
+      "05f2c864-acae-5d37-9923-bc0b7db76268"
+    ],
+    "tracks": [
+      {
+        "id": "nd-liti-kersti",
+        "variant": "",
+        "tempo": 88,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-3a589210d22ffebebf1c29b80d8082a0d793173923c3d2624887fc9bc5c5c3cd",
+        "content_hash": "3a589210d22ffebebf1c29b80d8082a0d793173923c3d2624887fc9bc5c5c3cd",
+        "musicxml": "melodi/data/nd-liti-kersti.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=36",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-liti-kersti-31.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-maalfrid-mi-fruve",
+    "custom": true,
+    "title": "Maalfrid mi fruve",
+    "source_code": "ND",
+    "table_page": "29",
+    "source_title": "Norske dansevisur (1923), side 29, 30",
+    "aliases": [
+      "Maalfrid mi fruve"
+    ],
+    "row_ids": [
+      "6c24cb9a-b5d7-5f7c-955f-de9f31302b3a"
+    ],
+    "tracks": [
+      {
+        "id": "nd-maalfrid-mi-fruve",
+        "variant": "",
+        "tempo": 88,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-bf11d30225bca3079aff3ceaffa06c5fd50f1ff4bb2ad67cf23f6dcc6dcd05ec",
+        "content_hash": "bf11d30225bca3079aff3ceaffa06c5fd50f1ff4bb2ad67cf23f6dcc6dcd05ec",
+        "musicxml": "melodi/data/nd-maalfrid-mi-fruve.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=34",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-maalfrid-mi-fruve-29.jpg",
+          "melodi/notar/dansevisur/nd-maalfrid-mi-fruve-30.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-maidans",
+    "custom": true,
+    "title": "Maidans",
+    "source_code": "ND",
+    "table_page": "159",
+    "source_title": "Norske dansevisur (1923), side 159, 160",
+    "aliases": [
+      "Maidans"
+    ],
+    "row_ids": [
+      "db5486a2-d76e-5b04-90de-69496e4b3afd"
+    ],
+    "tracks": [
+      {
+        "id": "nd-maidans",
+        "variant": "",
+        "tempo": 100,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-bd74517f04b4361b9df287c2b289d81cb863f60fff331c537bcdaf019f4be41a",
+        "content_hash": "bd74517f04b4361b9df287c2b289d81cb863f60fff331c537bcdaf019f4be41a",
+        "musicxml": "melodi/data/nd-maidans.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=164",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Åttetalet under G-nøkkelen på side 159 er bevart: melodien kling ein oktav under vanleg G-nøkkel.",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-maidans-159.jpg",
+          "melodi/notar/dansevisur/nd-maidans-160.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-margit-hjukse",
+    "custom": true,
+    "title": "Margit Hjukse",
+    "source_code": "ND",
+    "table_page": "43",
+    "source_title": "Norske dansevisur (1923), side 43",
+    "aliases": [
+      "Margit Hjukse"
+    ],
+    "row_ids": [
+      "05cd484e-0ee2-583c-99ed-1e4cba611986"
+    ],
+    "tracks": [
+      {
+        "id": "nd-margit-hjukse",
+        "variant": "",
+        "tempo": 100,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-45deb1aa02bd552cfccfa56eff8285c4066c220ab12c98bc1d426f02d8855414",
+        "content_hash": "45deb1aa02bd552cfccfa56eff8285c4066c220ab12c98bc1d426f02d8855414",
+        "musicxml": "melodi/data/nd-margit-hjukse.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=48",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-margit-hjukse-43.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-nykken-og-heiemo",
+    "custom": true,
+    "title": "Nykken og Heiemo",
+    "source_code": "ND",
+    "table_page": "130",
+    "source_title": "Norske dansevisur (1923), side 130",
+    "aliases": [
+      "Nykken og Heiemo"
+    ],
+    "row_ids": [
+      "8e8ae87c-960a-5d77-b75d-2f56f3bcc2ec"
+    ],
+    "tracks": [
+      {
+        "id": "nd-nykken-og-heiemo",
+        "variant": "",
+        "tempo": 88,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-2fe68f5ee6d709fb921e72cc0bc32cfd8efa3cb16e40d201a24d37535a5b9ac8",
+        "content_hash": "2fe68f5ee6d709fb921e72cc0bc32cfd8efa3cb16e40d201a24d37535a5b9ac8",
+        "musicxml": "melodi/data/nd-nykken-og-heiemo.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=135",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-nykken-og-heiemo-130.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-nykken-paa-kyrkjeveg",
+    "custom": true,
+    "title": "Nykken paa kyrkjeveg",
+    "source_code": "ND",
+    "table_page": "48",
+    "source_title": "Norske dansevisur (1923), side 48",
+    "aliases": [
+      "Nykken paa kyrkjeveg"
+    ],
+    "row_ids": [
+      "2f1ab086-e478-5151-a9f0-3647b4716c48"
+    ],
+    "tracks": [
+      {
+        "id": "nd-nykken-paa-kyrkjeveg",
+        "variant": "",
+        "tempo": 88,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-cda2daf1e884d304d1a287a777bdee2131bb985fdf5f79ccf6490e8d58be38c4",
+        "content_hash": "cda2daf1e884d304d1a287a777bdee2131bb985fdf5f79ccf6490e8d58be38c4",
+        "musicxml": "melodi/data/nd-nykken-paa-kyrkjeveg.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=53",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-nykken-paa-kyrkjeveg-48.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-olafur-liljuros",
+    "custom": true,
+    "title": "Olafur Liljurós",
+    "source_code": "ND",
+    "table_page": "41",
+    "source_title": "Norske dansevisur (1923), side 41",
+    "aliases": [
+      "Olafur Liljurós"
+    ],
+    "row_ids": [
+      "6c6510d9-6b66-5be3-a270-12bb493a1ffd",
+      "94202982-fa12-58f0-a3a6-030fd15a5ce3"
+    ],
+    "tracks": [
+      {
+        "id": "nd-olafur-liljuros",
+        "variant": "",
+        "tempo": 88,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-41beefdec94cfd04c8ac47e74915dee2c3c5cf7740690f2303fd090527eb2bdd",
+        "content_hash": "41beefdec94cfd04c8ac47e74915dee2c3c5cf7740690f2303fd090527eb2bdd",
+        "musicxml": "melodi/data/nd-olafur-liljuros.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=46",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-olafur-liljuros-41.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-olav-liljukrans",
+    "custom": true,
+    "title": "Olav Liljukrans",
+    "source_code": "ND",
+    "table_page": "38",
+    "source_title": "Norske dansevisur (1923), side 38, 39",
+    "aliases": [
+      "Olav Liljukrans"
+    ],
+    "row_ids": [
+      "c9e0620c-e8a5-5074-9732-a3cf05b37b9c"
+    ],
+    "tracks": [
+      {
+        "id": "nd-olav-liljukrans",
+        "variant": "",
+        "tempo": 100,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-b694af6c0bdd7969a8da0ee938cacbf443b54869e21d62c463adfd3aff094637",
+        "content_hash": "b694af6c0bdd7969a8da0ee938cacbf443b54869e21d62c463adfd3aff094637",
+        "musicxml": "melodi/data/nd-olav-liljukrans.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=43",
+        "comment": "Moderato står i boka. Firedel = 100 er eit førebels avspelingsforslag. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-olav-liljukrans-38.jpg",
+          "melodi/notar/dansevisur/nd-olav-liljukrans-39.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-olav-liljukrans-ny-tone",
+    "custom": true,
+    "title": "Olav Liljukrans – dansk tone frå vers 11",
+    "source_code": "ND",
+    "table_page": "159",
+    "source_title": "Norske dansevisur (1923), side 159",
+    "aliases": [
+      "Olav Liljukrans – dansk tone frå vers 11"
+    ],
+    "row_ids": [
+      "b6608603-efa2-5764-ab47-08e8a56d7285"
+    ],
+    "tracks": [
+      {
+        "id": "nd-olav-liljukrans-ny-tone",
+        "variant": "",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-6906559974b004d1971df8b9a614f2040993fa592f24611cfc82da81dc7906a1",
+        "content_hash": "6906559974b004d1971df8b9a614f2040993fa592f24611cfc82da81dc7906a1",
+        "musicxml": "melodi/data/nd-olav-liljukrans-ny-tone.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=164",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Boka seier at denne danske tonen kan brukast frå vers 11. Tonen står som eit eige alternativ til melodien på side 38–39.",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-olav-liljukrans-ny-tone-159.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-ormen-lange",
+    "custom": true,
+    "title": "Ormen lange",
+    "source_code": "ND",
+    "table_page": "53",
+    "source_title": "Norske dansevisur (1923), side 53",
+    "aliases": [
+      "Ormen lange"
+    ],
+    "row_ids": [
+      "45152a66-dc2d-5cd4-9f82-a0bad04d8f1b",
+      "fe21dfff-8f6a-52f5-a765-4ff72fbbddb9"
+    ],
+    "tracks": [
+      {
+        "id": "nd-ormen-lange",
+        "variant": "",
+        "tempo": 80,
+        "beat_unit": 2,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-d44382832465ace3dd7414dbd1719a44447effed72b7440ed69083886979235e",
+        "content_hash": "d44382832465ace3dd7414dbd1719a44447effed72b7440ed69083886979235e",
+        "musicxml": "melodi/data/nd-ormen-lange.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=58",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-ormen-lange-53.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-paal-paa-haugom",
+    "custom": true,
+    "title": "Paal paa haugom",
+    "source_code": "ND",
+    "table_page": "87",
+    "source_title": "Norske dansevisur (1923), side 87, 88",
+    "aliases": [
+      "Paal paa haugom"
+    ],
+    "row_ids": [
+      "3dc49bf7-ea77-5e06-ba7e-7d7dae462ab4"
+    ],
+    "tracks": [
+      {
+        "id": "nd-paal-paa-haugom",
+        "variant": "",
+        "tempo": 100,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-897dadc1afdf4d4171fd688fa5a249b57b215350a05f106e9269727fb38b1d11",
+        "content_hash": "897dadc1afdf4d4171fd688fa5a249b57b215350a05f106e9269727fb38b1d11",
+        "musicxml": "melodi/data/nd-paal-paa-haugom.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=92",
+        "comment": "Førebels tempo, firedel = 100. Dei to tekstlinjene før etterstevet er skrivne ut, og «Klukk»-etterstevet blir repetert som i boka. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-paal-paa-haugom-87.jpg",
+          "melodi/notar/dansevisur/nd-paal-paa-haugom-88.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-per-spelmann",
+    "custom": true,
+    "title": "Per spelmann",
+    "source_code": "ND",
+    "table_page": "74",
+    "source_title": "Norske dansevisur (1923), side 74, 75",
+    "aliases": [
+      "Per spelmann"
+    ],
+    "row_ids": [
+      "567ee49d-6a68-5bfa-93d3-833979879abb"
+    ],
+    "tracks": [
+      {
+        "id": "nd-per-spelmann",
+        "variant": "",
+        "tempo": 72,
+        "beat_unit": 1.5,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-4680371246374c61eff6f2cafb9850c8e15a08a8024268908c6917fc41dc7286",
+        "content_hash": "4680371246374c61eff6f2cafb9850c8e15a08a8024268908c6917fc41dc7286",
+        "musicxml": "melodi/data/nd-per-spelmann.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=79",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-per-spelmann-74.jpg",
+          "melodi/notar/dansevisur/nd-per-spelmann-75.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-reven-og-bjonnen",
+    "custom": true,
+    "title": "Reven og bjønnen",
+    "source_code": "ND",
+    "table_page": "64",
+    "source_title": "Norske dansevisur (1923), side 64",
+    "aliases": [
+      "Reven og bjønnen"
+    ],
+    "row_ids": [
+      "f2e6e463-7c7e-589e-a283-2401cac8c6c5"
+    ],
+    "tracks": [
+      {
+        "id": "nd-reven-og-bjonnen",
+        "variant": "",
+        "tempo": 108,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-c2fc9c1a3aec124ec8a64098dbb5184f03dda120386a1bc21d65a6a25781a578",
+        "content_hash": "c2fc9c1a3aec124ec8a64098dbb5184f03dda120386a1bc21d65a6a25781a578",
+        "musicxml": "melodi/data/nd-reven-og-bjonnen.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=69",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-reven-og-bjonnen-64.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-reven-og-nils-fiskar",
+    "custom": true,
+    "title": "Reven og Nils fiskar",
+    "source_code": "ND",
+    "table_page": "65",
+    "source_title": "Norske dansevisur (1923), side 65",
+    "aliases": [
+      "Reven og Nils fiskar"
+    ],
+    "row_ids": [
+      "3768b195-9d65-57ae-a6c7-255f39ae094c"
+    ],
+    "tracks": [
+      {
+        "id": "nd-reven-og-nils-fiskar",
+        "variant": "",
+        "tempo": 100,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-96b0765b420564c85475d5f0c5f12730060d907be016bd554bbf87fd4afa9fce",
+        "content_hash": "96b0765b420564c85475d5f0c5f12730060d907be016bd554bbf87fd4afa9fce",
+        "musicxml": "melodi/data/nd-reven-og-nils-fiskar.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=70",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-reven-og-nils-fiskar-65.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-ro-fjorden",
+    "custom": true,
+    "title": "Ro fjorden",
+    "source_code": "ND",
+    "table_page": "141",
+    "source_title": "Norske dansevisur (1923), side 141",
+    "aliases": [
+      "Ro fjorden"
+    ],
+    "row_ids": [
+      "a0f57679-6799-5068-b02d-c1460f7e9900"
+    ],
+    "tracks": [
+      {
+        "id": "nd-ro-fjorden",
+        "variant": "",
+        "tempo": 84,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-911599dee83589b1e75dff25c1448e18b90123c26c82b65a3c06e40340721816",
+        "content_hash": "911599dee83589b1e75dff25c1448e18b90123c26c82b65a3c06e40340721816",
+        "musicxml": "melodi/data/nd-ro-fjorden.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=146",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-ro-fjorden-141.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-roland-og-magnus-kongen",
+    "custom": true,
+    "title": "Roland og Magnus kongen",
+    "source_code": "ND",
+    "table_page": "127",
+    "source_title": "Norske dansevisur (1923), side 127",
+    "aliases": [
+      "Roland og Magnus kongen"
+    ],
+    "row_ids": [
+      "e16d3d0e-3b3d-5ad7-8f7d-5e5c6c852330"
+    ],
+    "tracks": [
+      {
+        "id": "nd-roland-og-magnus-kongen",
+        "variant": "",
+        "tempo": 72,
+        "beat_unit": 1.5,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-a8cff488fdc7c511a428d11db301669d04549fb73625fd1ccbc3ee3144b7692f",
+        "content_hash": "a8cff488fdc7c511a428d11db301669d04549fb73625fd1ccbc3ee3144b7692f",
+        "musicxml": "melodi/data/nd-roland-og-magnus-kongen.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=132",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Etterstevet skiftar til 3/8, slik det står i boka. Det vesle alternative pauseteiknet ved «dei» er ikkje ein ekstra pause i hovudmelodien.",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-roland-og-magnus-kongen-127.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-rotnams-knut",
+    "custom": true,
+    "title": "Røtnams Knut",
+    "source_code": "ND",
+    "table_page": "138",
+    "source_title": "Norske dansevisur (1923), side 138, 139",
+    "aliases": [
+      "Røtnams Knut"
+    ],
+    "row_ids": [
+      "fac91fd3-2cdb-55ca-8215-0a90bb3dbe60"
+    ],
+    "tracks": [
+      {
+        "id": "nd-rotnams-knut",
+        "variant": "",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-4df511675e29426eecf62a4b2ea4bf9134b7505ac5741b1225b27a918264e59c",
+        "content_hash": "4df511675e29426eecf62a4b2ea4bf9134b7505ac5741b1225b27a918264e59c",
+        "musicxml": "melodi/data/nd-rotnams-knut.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=143",
+        "comment": "Boka oppgjev Allegretto; firedel = 104 er eit førebels avspelingsforslag. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-rotnams-knut-138.jpg",
+          "melodi/notar/dansevisur/nd-rotnams-knut-139.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-sigurd-svein",
+    "custom": true,
+    "title": "Sigurd svein",
+    "source_code": "ND",
+    "table_page": "121",
+    "source_title": "Norske dansevisur (1923), side 121",
+    "aliases": [
+      "Sigurd svein"
+    ],
+    "row_ids": [
+      "9475db07-0922-5022-9355-7b2586cb3bf1"
+    ],
+    "tracks": [
+      {
+        "id": "nd-sigurd-svein",
+        "variant": "",
+        "tempo": 100,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-d67c55800b7f3c87d9495f6274b1d287e0febc817124f8d55b655f1f813e5da3",
+        "content_hash": "d67c55800b7f3c87d9495f6274b1d287e0febc817124f8d55b655f1f813e5da3",
+        "musicxml": "melodi/data/nd-sigurd-svein.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=126",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-sigurd-svein-121.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-so-rodde-me-ut",
+    "custom": true,
+    "title": "So rodde me ut paa seiegrunnen",
+    "source_code": "ND",
+    "table_page": "143",
+    "source_title": "Norske dansevisur (1923), side 143, 144",
+    "aliases": [
+      "So rodde me ut paa seiegrunnen"
+    ],
+    "row_ids": [
+      "e5d1c6fc-9cd4-53c7-83de-7fca902a2371"
+    ],
+    "tracks": [
+      {
+        "id": "nd-so-rodde-me-ut",
+        "variant": "",
+        "tempo": 96,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-037af1b78675239e331a0bbe4772a5d3e0dccf04c4d8744e6b52f3aca88d46dd",
+        "content_hash": "037af1b78675239e331a0bbe4772a5d3e0dccf04c4d8744e6b52f3aca88d46dd",
+        "musicxml": "melodi/data/nd-so-rodde-me-ut.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=148",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Både vers og etterstev er tekne med frå dei to notesidene. Forslag, triolar og fermatar er bevarte.",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-so-rodde-me-ut-143.jpg",
+          "melodi/notar/dansevisur/nd-so-rodde-me-ut-144.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-so-tente-eg-meg",
+    "custom": true,
+    "title": "So tente eg meg hjaa ein telebondemann – vers 1",
+    "source_code": "ND",
+    "table_page": "158",
+    "source_title": "Norske dansevisur (1923), side 158",
+    "aliases": [
+      "So tente eg meg hjaa ein telebondemann – vers 1"
+    ],
+    "row_ids": [
+      "9356a98d-e265-56f1-88b3-3a1b263fe75a"
+    ],
+    "tracks": [
+      {
+        "id": "nd-so-tente-eg-meg",
+        "variant": "",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-eb1e9b2be68ffd2f64e48af4564204031d0a55598999059fec0a09d00d4dd9ea",
+        "content_hash": "eb1e9b2be68ffd2f64e48af4564204031d0a55598999059fec0a09d00d4dd9ea",
+        "musicxml": "melodi/data/nd-so-tente-eg-meg.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=163",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Dette er fyrsteverset. Boka viser òg eit fullt døme på det sjuande, samlande verset; det ligg som ei eiga avspeling.",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-so-tente-eg-meg-158.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-so-tente-eg-meg-vers-7",
+    "custom": true,
+    "title": "So tente eg meg hjaa ein telebondemann – vers 7",
+    "source_code": "ND",
+    "table_page": "158",
+    "source_title": "Norske dansevisur (1923), side 158, 159",
+    "aliases": [
+      "So tente eg meg hjaa ein telebondemann – vers 7"
+    ],
+    "row_ids": [
+      "9356a98d-e265-56f1-88b3-3a1b263fe75a"
+    ],
+    "tracks": [
+      {
+        "id": "nd-so-tente-eg-meg-vers-7",
+        "variant": "",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-b17506c9672a5ab7031472010ac4d8397810cc7cfe72647ce3dc6ba8d00643fc",
+        "content_hash": "b17506c9672a5ab7031472010ac4d8397810cc7cfe72647ce3dc6ba8d00643fc",
+        "musicxml": "melodi/data/nd-so-tente-eg-meg-vers-7.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=163",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Det sjuande verset følgjer bokdømet: hund, katt, geit, sau, ku, hest og til slutt garden. Namna på kua og hesten står på side 159.",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-so-tente-eg-meg-vers-7-158.jpg",
+          "melodi/notar/dansevisur/nd-so-tente-eg-meg-vers-7-159.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-solfager-og-ormekongen",
+    "custom": true,
+    "title": "Solfager og Ormekongen",
+    "source_code": "ND",
+    "table_page": "44",
+    "source_title": "Norske dansevisur (1923), side 44, 45",
+    "aliases": [
+      "Solfager og Ormekongen"
+    ],
+    "row_ids": [
+      "6ef7aa2b-9e7a-51d6-bc86-567363ff9389",
+      "ac165c86-3579-5491-af41-c9ddc2738e5c"
+    ],
+    "tracks": [
+      {
+        "id": "nd-solfager-og-ormekongen",
+        "variant": "",
+        "tempo": 88,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-39e535ed47a0644e9f56a8c1d84fe25be3e203b36590dc6eebf0cc4e11801d05",
+        "content_hash": "39e535ed47a0644e9f56a8c1d84fe25be3e203b36590dc6eebf0cc4e11801d05",
+        "musicxml": "melodi/data/nd-solfager-og-ormekongen.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=49",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-solfager-og-ormekongen-44.jpg",
+          "melodi/notar/dansevisur/nd-solfager-og-ormekongen-45.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-stev-5",
+    "custom": true,
+    "title": "Stev 5 – Aa nei somenn",
+    "source_code": "ND",
+    "table_page": "109",
+    "source_title": "Norske dansevisur (1923), side 109",
+    "aliases": [
+      "Stev 5 – Aa nei somenn"
+    ],
+    "row_ids": [
+      "2e1fd553-d8da-5ccc-b76e-42c9615e8d25"
+    ],
+    "tracks": [
+      {
+        "id": "nd-stev-5",
+        "variant": "",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-cbaf4199ea9b1bed48ed8e1a43db4a8bf15eddd41a5c0d9edd044c3ddb067f40",
+        "content_hash": "cbaf4199ea9b1bed48ed8e1a43db4a8bf15eddd41a5c0d9edd044c3ddb067f40",
+        "musicxml": "melodi/data/nd-stev-5.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=114",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Boka merkar dette stev nr. 5 «Etter Landstad». «Aasof Edland» på side 146 viser uttrykkeleg til denne tonen. Avspelinga bevarer teksten under notane på side 109.",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-stev-5-109.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-storebror-og-veslebror",
+    "custom": true,
+    "title": "Storebror og Veslebror",
+    "source_code": "ND",
+    "table_page": "15",
+    "source_title": "Norske dansevisur (1923), side 15, 16",
+    "aliases": [
+      "Storebror og Veslebror"
+    ],
+    "row_ids": [
+      "a68412ad-40d2-5f33-9058-66eef215a478"
+    ],
+    "tracks": [
+      {
+        "id": "nd-storebror-og-veslebror",
+        "variant": "",
+        "tempo": 88,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-0d59cd747a4ac08ccdf2e1396e589c8c5de7698d6913856df0894f41da6d3f30",
+        "content_hash": "0d59cd747a4ac08ccdf2e1396e589c8c5de7698d6913856df0894f41da6d3f30",
+        "musicxml": "melodi/data/nd-storebror-og-veslebror.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=20",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-storebror-og-veslebror-15.jpg",
+          "melodi/notar/dansevisur/nd-storebror-og-veslebror-16.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-tor-brynjulv-og-flugo",
+    "custom": true,
+    "title": "Tor Brynjulv og flugo",
+    "source_code": "ND",
+    "table_page": "71",
+    "source_title": "Norske dansevisur (1923), side 71",
+    "aliases": [
+      "Tor Brynjulv og flugo"
+    ],
+    "row_ids": [
+      "27482315-8ea5-533e-ad6c-e5f6f46d1541"
+    ],
+    "tracks": [
+      {
+        "id": "nd-tor-brynjulv-og-flugo",
+        "variant": "",
+        "tempo": 108,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-9de17ea168241d176c8ba7ce2c130080142e3f9ea0036e29721f519a36b3df91",
+        "content_hash": "9de17ea168241d176c8ba7ce2c130080142e3f9ea0036e29721f519a36b3df91",
+        "musicxml": "melodi/data/nd-tor-brynjulv-og-flugo.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=76",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-tor-brynjulv-og-flugo-71.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-toro-liti",
+    "custom": true,
+    "title": "Torø liti",
+    "source_code": "ND",
+    "table_page": "50",
+    "source_title": "Norske dansevisur (1923), side 50, 51",
+    "aliases": [
+      "Torø liti"
+    ],
+    "row_ids": [
+      "b56c9dd7-9f98-5b76-90d9-f90033cdddbc"
+    ],
+    "tracks": [
+      {
+        "id": "nd-toro-liti",
+        "variant": "",
+        "tempo": 100,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-58bb21022a0c46f69c12e0e1a5a8af9aa32605ff241fd113caaf275f99822fc1",
+        "content_hash": "58bb21022a0c46f69c12e0e1a5a8af9aa32605ff241fd113caaf275f99822fc1",
+        "musicxml": "melodi/data/nd-toro-liti.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=55",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-toro-liti-50.jpg",
+          "melodi/notar/dansevisur/nd-toro-liti-51.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-truls-med-bogen",
+    "custom": true,
+    "title": "Truls med bogen",
+    "source_code": "ND",
+    "table_page": "139",
+    "source_title": "Norske dansevisur (1923), side 139",
+    "aliases": [
+      "Truls med bogen"
+    ],
+    "row_ids": [
+      "898f080e-bf55-5b24-afb0-45ae82af15f1"
+    ],
+    "tracks": [
+      {
+        "id": "nd-truls-med-bogen",
+        "variant": "",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-636e217e4d462f4339e3a224ec6d1f7a5bc0eaa962a736118bc4110e6ef3508a",
+        "content_hash": "636e217e4d462f4339e3a224ec6d1f7a5bc0eaa962a736118bc4110e6ef3508a",
+        "musicxml": "melodi/data/nd-truls-med-bogen.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=144",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-truls-med-bogen-139.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-unge-raamund",
+    "custom": true,
+    "title": "Unge Raamund",
+    "source_code": "ND",
+    "table_page": "20",
+    "source_title": "Norske dansevisur (1923), side 20, 21",
+    "aliases": [
+      "Unge Raamund"
+    ],
+    "row_ids": [
+      "a248724b-97a3-559b-8f3e-dd05926cce6c"
+    ],
+    "tracks": [
+      {
+        "id": "nd-unge-raamund",
+        "variant": "",
+        "tempo": 72,
+        "beat_unit": 1.5,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-c8b315869435631bee82ad97e6771403ccbb0bc0bf60551ca74b5f48984a177a",
+        "content_hash": "c8b315869435631bee82ad97e6771403ccbb0bc0bf60551ca74b5f48984a177a",
+        "musicxml": "melodi/data/nd-unge-raamund.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=25",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-unge-raamund-20.jpg",
+          "melodi/notar/dansevisur/nd-unge-raamund-21.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nd-veva-vadmaal",
+    "custom": true,
+    "title": "Veva vadmaal",
+    "source_code": "ND",
+    "table_page": "50",
+    "source_title": "Norske dansevisur (1923), side 50",
+    "aliases": [
+      "Veva vadmaal"
+    ],
+    "row_ids": [
+      "a4cb7ef2-91c1-5c4a-9ef1-0bc4b85888c0"
+    ],
+    "tracks": [
+      {
+        "id": "nd-veva-vadmaal",
+        "variant": "",
+        "tempo": 100,
+        "beat_unit": 1,
+        "instrument": "piano",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-dc53d257a43a580a62a65a8531bd1deafa655fe99f7a8226ef8b2813e9411743",
+        "content_hash": "dc53d257a43a580a62a65a8531bd1deafa655fe99f7a8226ef8b2813e9411743",
+        "musicxml": "melodi/data/nd-veva-vadmaal.musicxml",
+        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=55",
+        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "score_images": [
+          "melodi/notar/dansevisur/nd-veva-vadmaal-50.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
     "id": "nft-001",
     "custom": true,
     "title": "Gilleråsen frå Gjemnes",
@@ -5297,238 +7579,6 @@ window.DANSEMELODIAR = [
         "comment": "Firedel = 144, oppgjeve av Klara Semb i boka.",
         "score_images": [
           "melodi/notar/turdansar-nft-001-339.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-003",
-    "custom": true,
-    "title": "Krabbelur frå Fræna",
-    "source_code": "NF:T",
-    "table_page": "105",
-    "source_title": "Norske folkedansar: turdansar (1991), side 340",
-    "aliases": [
-      "Krabbelur frå Fræna"
-    ],
-    "row_ids": [
-      "93f2a1b3-876b-5635-a252-646c94088195"
-    ],
-    "tracks": [
-      {
-        "id": "nft-003",
-        "variant": "Slått nr. 3",
-        "tempo": 144,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-28f0c258c8b3f637e6a08364768f8d4161df66ea4f23f1ee359841ca55831782",
-        "content_hash": "28f0c258c8b3f637e6a08364768f8d4161df66ea4f23f1ee359841ca55831782",
-        "musicxml": "melodi/data/nft-003.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=340",
-        "comment": "Boka oppgjev firedel ≈ 140–152; 144 er valt til prøvelytting.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-003-340.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-006",
-    "custom": true,
-    "title": "Pjokkum frå Sandsvær",
-    "source_code": "NF:T",
-    "table_page": "120",
-    "source_title": "Norske folkedansar: turdansar (1991), side 341",
-    "aliases": [
-      "Pjokkum frå Sandsvær"
-    ],
-    "row_ids": [
-      "fcaeb1cb-12d4-5adf-ab43-83e12782dc07"
-    ],
-    "tracks": [
-      {
-        "id": "nft-006",
-        "variant": "Slått nr. 6",
-        "tempo": 120,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-57d2ea5d687efb97be07376572d65a316e355c90cddeeb68e909e03c90b133b1",
-        "content_hash": "57d2ea5d687efb97be07376572d65a316e355c90cddeeb68e909e03c90b133b1",
-        "musicxml": "melodi/data/nft-006.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=341",
-        "comment": "Boka oppgjev firedel ≈ 112–132; 120 er valt til prøvelytting.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-006-341.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-013",
-    "custom": true,
-    "title": "Ril/tretur – Askerril",
-    "source_code": "NF:T",
-    "table_page": "136",
-    "source_title": "Norske folkedansar: turdansar (1991), side 346",
-    "aliases": [
-      "Ril/tretur – Askerril"
-    ],
-    "row_ids": [
-      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
-      "2fe3727a-970d-5a55-805a-af193cecd00b",
-      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
-      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
-      "99891d78-9556-5e15-8c75-38733266b20a",
-      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
-      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57",
-      "ce1c017e-990e-5178-8217-25fed50c7166",
-      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
-      "d9008219-b23a-5331-bab7-172a3c58a2fb"
-    ],
-    "tracks": [
-      {
-        "id": "nft-013",
-        "variant": "Slått nr. 13",
-        "tempo": 104,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
-        "content_hash": "4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
-        "musicxml": "melodi/data/nft-013.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=346",
-        "comment": "Boka oppgjev firedel ≈ 96–120; 104 er valt til prøvelytting.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-013-346.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-112",
-    "custom": true,
-    "title": "Sjutrøaren frå Senja",
-    "source_code": "NF:T",
-    "table_page": "289",
-    "source_title": "Norske folkedansar: turdansar (1991), side 416",
-    "aliases": [
-      "Sjutrøaren frå Senja"
-    ],
-    "row_ids": [
-      "6ca7b7d1-7c52-5690-a261-29c929d27f97"
-    ],
-    "tracks": [
-      {
-        "id": "nft-112",
-        "variant": "Slått nr. 112",
-        "tempo": 78,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-b3e59b28cc5e928cf55416d2519c2ccef89c9b4df30acf727156344d6822326d",
-        "content_hash": "b3e59b28cc5e928cf55416d2519c2ccef89c9b4df30acf727156344d6822326d",
-        "musicxml": "melodi/data/nft-112.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=416",
-        "comment": "Boka oppgjev firedel ≈ 72–84; 78 er valt til prøvelytting.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-112-416.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-114",
-    "custom": true,
-    "title": "Lottistå",
-    "source_code": "NF:T",
-    "table_page": "293",
-    "source_title": "Norske folkedansar: turdansar (1991), side 417",
-    "aliases": [
-      "Lottistå"
-    ],
-    "row_ids": [
-      "05656bfb-aaad-5578-9253-3d6f9bf43cd5",
-      "f564557e-6192-5317-a5c9-f72048ce952c"
-    ],
-    "tracks": [
-      {
-        "id": "nft-114",
-        "variant": "Slått nr. 114",
-        "tempo": 100,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-c8b4d80ba65ee09388085efd0dbfd6351b4e811f6ffe6ad0b0f3f6e7bdb7127b",
-        "content_hash": "c8b4d80ba65ee09388085efd0dbfd6351b4e811f6ffe6ad0b0f3f6e7bdb7127b",
-        "musicxml": "melodi/data/nft-114.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=417",
-        "comment": "Boka oppgjev firedel ≈ 88–116; 100 er valt til prøvelytting. Ingen oppdikta tempoendring mellom takt 1–4 og 5–8.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-114-417.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-119",
-    "custom": true,
-    "title": "Herr Smett frå Senja",
-    "source_code": "NF:T",
-    "table_page": "303",
-    "source_title": "Norske folkedansar: turdansar (1991), side 419",
-    "aliases": [
-      "Herr Smett frå Senja"
-    ],
-    "row_ids": [
-      "249f6372-92a3-5c69-9175-183dfca6a989"
-    ],
-    "tracks": [
-      {
-        "id": "nft-119",
-        "variant": "Slått nr. 119",
-        "tempo": 120,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-e2245d79e10871d6dc9feaa1bf4c425cd291a1aa935080ebb58c166df7bd21db",
-        "content_hash": "e2245d79e10871d6dc9feaa1bf4c425cd291a1aa935080ebb58c166df7bd21db",
-        "musicxml": "melodi/data/nft-119.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=419",
-        "comment": "Boka oppgjev firedel ≈ 112–132; 120 er valt til prøvelytting.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-119-419.jpg"
         ],
         "book_notation": true
       }
@@ -5572,23 +7622,23 @@ window.DANSEMELODIAR = [
     ]
   },
   {
-    "id": "nft-117",
+    "id": "nft-003",
     "custom": true,
-    "title": "Tantoli",
+    "title": "Krabbelur frå Fræna",
     "source_code": "NF:T",
-    "table_page": "299",
-    "source_title": "Norske folkedansar: turdansar (1991), side 418",
+    "table_page": "105",
+    "source_title": "Norske folkedansar: turdansar (1991), side 340",
     "aliases": [
-      "Tantoli"
+      "Krabbelur frå Fræna"
     ],
     "row_ids": [
-      "212606a8-8c32-582e-8920-048bdbae904b"
+      "93f2a1b3-876b-5635-a252-646c94088195"
     ],
     "tracks": [
       {
-        "id": "nft-117",
-        "variant": "Slått nr. 117",
-        "tempo": 76,
+        "id": "nft-003",
+        "variant": "Slått nr. 3",
+        "tempo": 144,
         "beat_unit": 1,
         "instrument": "violin",
         "generation": {
@@ -5596,35 +7646,146 @@ window.DANSEMELODIAR = [
           "agent": "Codex"
         },
         "contributor": "",
-        "revision": "base-0b13b52e4db263750c56a6ebd034651b67c5f0cbcfbb1b57c2dd3a6a920aca10",
-        "content_hash": "0b13b52e4db263750c56a6ebd034651b67c5f0cbcfbb1b57c2dd3a6a920aca10",
-        "musicxml": "melodi/data/nft-117.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=418",
-        "comment": "Boka oppgjev firedel ≈ 72–80; 76 er valt til prøvelytting.",
+        "revision": "base-28f0c258c8b3f637e6a08364768f8d4161df66ea4f23f1ee359841ca55831782",
+        "content_hash": "28f0c258c8b3f637e6a08364768f8d4161df66ea4f23f1ee359841ca55831782",
+        "musicxml": "melodi/data/nft-003.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=340",
+        "comment": "Boka oppgjev firedel ≈ 140–152; 144 er valt til prøvelytting.",
         "score_images": [
-          "melodi/notar/turdansar-nft-117-418.jpg"
+          "melodi/notar/turdansar-nft-003-340.jpg"
         ],
         "book_notation": true
       }
     ]
   },
   {
-    "id": "nft-111",
+    "id": "nft-004",
     "custom": true,
-    "title": "Rugen",
+    "title": "Tridans frå Meråker – springar etter J. J. Brekken",
     "source_code": "NF:T",
-    "table_page": "287",
-    "source_title": "Norske folkedansar: turdansar (1991), side 416",
+    "table_page": "111",
+    "source_title": "Norske folkedansar: turdansar (1991), side 340",
     "aliases": [
-      "Rugen"
+      "Tridans frå Meråker – springar etter J. J. Brekken"
     ],
     "row_ids": [
-      "e53c2234-6189-5492-b3ac-7fc3e9e47dcc"
+      "87c5dd26-cf82-5404-bf82-cf6d1266df54"
     ],
     "tracks": [
       {
-        "id": "nft-111",
-        "variant": "Slått nr. 111",
+        "id": "nft-004",
+        "variant": "Slått nr. 4",
+        "tempo": 156,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-da3ff4b7b6eff6904754e6b9da5170122d592cac4f9d3b0749a79544f6c43e4e",
+        "content_hash": "da3ff4b7b6eff6904754e6b9da5170122d592cac4f9d3b0749a79544f6c43e4e",
+        "musicxml": "melodi/data/nft-004.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=340",
+        "comment": "Boka oppgjev firedel ≈ 152–160. Øvste meloditone er brukt i dobbeltgrepa.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-004-340.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-006",
+    "custom": true,
+    "title": "Pjokkum frå Sandsvær",
+    "source_code": "NF:T",
+    "table_page": "120",
+    "source_title": "Norske folkedansar: turdansar (1991), side 341",
+    "aliases": [
+      "Pjokkum frå Sandsvær"
+    ],
+    "row_ids": [
+      "fcaeb1cb-12d4-5adf-ab43-83e12782dc07"
+    ],
+    "tracks": [
+      {
+        "id": "nft-006",
+        "variant": "Slått nr. 6",
+        "tempo": 120,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-57d2ea5d687efb97be07376572d65a316e355c90cddeeb68e909e03c90b133b1",
+        "content_hash": "57d2ea5d687efb97be07376572d65a316e355c90cddeeb68e909e03c90b133b1",
+        "musicxml": "melodi/data/nft-006.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=341",
+        "comment": "Boka oppgjev firedel ≈ 112–132; 120 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-006-341.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-007",
+    "custom": true,
+    "title": "Kørsdans frå Grue",
+    "source_code": "NF:T",
+    "table_page": "114",
+    "source_title": "Norske folkedansar: turdansar (1991), side 342",
+    "aliases": [
+      "Kørsdans frå Grue"
+    ],
+    "row_ids": [
+      "6ccbbe2d-a63a-5e36-98db-9ba5bfc51a6f"
+    ],
+    "tracks": [
+      {
+        "id": "nft-007",
+        "variant": "Slått nr. 7",
+        "tempo": 120,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-2ef93ffb8d7b3fcc43efe1c0c3f50b4cc7f06947621bc0758f45ecd97737f6ca",
+        "content_hash": "2ef93ffb8d7b3fcc43efe1c0c3f50b4cc7f06947621bc0758f45ecd97737f6ca",
+        "musicxml": "melodi/data/nft-007.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=342",
+        "comment": "Boka oppgjev firedel ≈ 112–132; 120 er valt til prøvelytting. Takt 10 er 3/4, dei andre taktane er 2/4.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-007-342.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-008",
+    "custom": true,
+    "title": "Sjusprang frå Landvik",
+    "source_code": "NF:T",
+    "table_page": "116",
+    "source_title": "Norske folkedansar: turdansar (1991), side 342, 343",
+    "aliases": [
+      "Sjusprang frå Landvik"
+    ],
+    "row_ids": [
+      "ec99d0f4-52c0-5306-8b77-76577d89199e"
+    ],
+    "tracks": [
+      {
+        "id": "nft-008",
+        "variant": "Slått nr. 8",
         "tempo": 78,
         "beat_unit": 1,
         "instrument": "violin",
@@ -5633,128 +7794,14 @@ window.DANSEMELODIAR = [
           "agent": "Codex"
         },
         "contributor": "",
-        "revision": "base-6c10dc33ad3a0c12e508a3e104033abad3a583016841a8187260baa4f1905fb8",
-        "content_hash": "6c10dc33ad3a0c12e508a3e104033abad3a583016841a8187260baa4f1905fb8",
-        "musicxml": "melodi/data/nft-111.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=416",
-        "comment": "Boka oppgjev firedel = 72–84; 78 er valt til prøvelytting.",
+        "revision": "base-3ff630eb7905189c7fd8ebf833d520094491865ed6ecc1a43aa52f85e6b1cdb4",
+        "content_hash": "3ff630eb7905189c7fd8ebf833d520094491865ed6ecc1a43aa52f85e6b1cdb4",
+        "musicxml": "melodi/data/nft-008.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=342",
+        "comment": "Firedel ≈ 72–84 i todelen og 152–160 i valsen. «rit.» i helsinga er her gjeve som 60 før valsen byrjar.",
         "score_images": [
-          "melodi/notar/turdansar-nft-111-416.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-116",
-    "custom": true,
-    "title": "Niaren frå Senja",
-    "source_code": "NF:T",
-    "table_page": "298",
-    "source_title": "Norske folkedansar: turdansar (1991), side 418",
-    "aliases": [
-      "Niaren frå Senja"
-    ],
-    "row_ids": [
-      "8df760e5-c435-5b28-9c94-20f925d855a5"
-    ],
-    "tracks": [
-      {
-        "id": "nft-116",
-        "variant": "Slått nr. 116",
-        "tempo": 100,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-6e5b39fdea21135df9ab77705f86488caa284d4f5eab1375d7fa8c41baca00d2",
-        "content_hash": "6e5b39fdea21135df9ab77705f86488caa284d4f5eab1375d7fa8c41baca00d2",
-        "musicxml": "melodi/data/nft-116.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=418",
-        "comment": "Boka oppgjev firedel ≈ 88–116; 100 er valt til prøvelytting.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-116-418.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-115",
-    "custom": true,
-    "title": "Klappdans frå Østfold",
-    "source_code": "NF:T",
-    "table_page": "296",
-    "source_title": "Norske folkedansar: turdansar (1991), side 417",
-    "aliases": [
-      "Klappdans frå Østfold"
-    ],
-    "row_ids": [
-      "e98ec922-64c8-5607-8ece-d96fdae44afd"
-    ],
-    "tracks": [
-      {
-        "id": "nft-115",
-        "variant": "Slått nr. 115",
-        "tempo": 104,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-09cd8831e1ff78524b10b428266053b6412eb239773767f3076cb23b2ba9caf7",
-        "content_hash": "09cd8831e1ff78524b10b428266053b6412eb239773767f3076cb23b2ba9caf7",
-        "musicxml": "melodi/data/nft-115.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=417",
-        "comment": "Boka oppgjev firedel = 96–112; 104 er valt til prøvelytting.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-115-417.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-052",
-    "custom": true,
-    "title": "Feiar",
-    "source_code": "NF:T",
-    "table_page": "182",
-    "source_title": "Norske folkedansar: turdansar (1991), side 370",
-    "aliases": [
-      "Feiar"
-    ],
-    "row_ids": [
-      "1341f67c-7c5c-59d6-8460-70c92d9f3333",
-      "4ceec676-ec0b-5540-910d-31413789fc4a",
-      "7c7d048b-b932-516a-916b-dff51717a7ca",
-      "8f1cb16c-a83e-5ae0-8330-9ea893b12781",
-      "c66a14a0-c4f9-538a-bc1a-892e70503747"
-    ],
-    "tracks": [
-      {
-        "id": "nft-052",
-        "variant": "Slått nr. 52",
-        "tempo": 92,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-210faf5ecf55f6651218eb3742729fae577b7792769904827549388ddba01f94",
-        "content_hash": "210faf5ecf55f6651218eb3742729fae577b7792769904827549388ddba01f94",
-        "musicxml": "melodi/data/nft-052.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=370",
-        "comment": "Boka oppgjev firedel ≈ 80–108; 92 er valt til prøvelytting.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-052-370.jpg"
+          "melodi/notar/turdansar-nft-008-342.jpg",
+          "melodi/notar/turdansar-nft-008-343.jpg"
         ],
         "book_notation": true
       }
@@ -5836,24 +7883,23 @@ window.DANSEMELODIAR = [
     ]
   },
   {
-    "id": "nft-040",
+    "id": "nft-010",
     "custom": true,
-    "title": "Firetur frå Namdalen – Johannes Moe",
+    "title": "Sekskorsedansen frå Melvær",
     "source_code": "NF:T",
-    "table_page": "167",
-    "source_title": "Norske folkedansar: turdansar (1991), side 363",
+    "table_page": "131",
+    "source_title": "Norske folkedansar: turdansar (1991), side 344",
     "aliases": [
-      "Firetur frå Namdalen – Johannes Moe"
+      "Sekskorsedansen frå Melvær"
     ],
     "row_ids": [
-      "0ef21878-a1cc-510f-bc01-c5587ab2f86e",
-      "40b7d9b5-3897-507a-aea3-28b9d60d156e"
+      "de84887f-ce0a-5153-8f67-621e2f6146e2"
     ],
     "tracks": [
       {
-        "id": "nft-040",
-        "variant": "Slått nr. 40",
-        "tempo": 168,
+        "id": "nft-010",
+        "variant": "Slått nr. 10",
+        "tempo": 76,
         "beat_unit": 1,
         "instrument": "violin",
         "generation": {
@@ -5861,150 +7907,35 @@ window.DANSEMELODIAR = [
           "agent": "Codex"
         },
         "contributor": "",
-        "revision": "base-346d44836600a2154b68f8a8f36612928241f971907e9653a5a32fa5581ffbad",
-        "content_hash": "346d44836600a2154b68f8a8f36612928241f971907e9653a5a32fa5581ffbad",
-        "musicxml": "melodi/data/nft-040.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=363",
-        "comment": "Boka oppgjev firedel ≈ 162–180; 168 er valt til prøvelytting.",
+        "revision": "base-99bd168efd111ae6db13c5dca6e55040955ac8ccdddaee93f5b88c6b634625fe",
+        "content_hash": "99bd168efd111ae6db13c5dca6e55040955ac8ccdddaee93f5b88c6b634625fe",
+        "musicxml": "melodi/data/nft-010.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=344",
+        "comment": "Firedel ≈ 76, tempoet i kjeldeopptaket. Rolig reinlenderrytme, som oppgjeve i boka.",
         "score_images": [
-          "melodi/notar/turdansar-nft-040-363.jpg"
+          "melodi/notar/turdansar-nft-010-344.jpg"
         ],
         "book_notation": true
       }
     ]
   },
   {
-    "id": "nft-113-stoggen",
+    "id": "nft-011",
     "custom": true,
-    "title": "Stoggen frå Hordaland",
+    "title": "Krossdans frå Nordhordland",
     "source_code": "NF:T",
-    "table_page": "291",
-    "source_title": "Norske folkedansar: turdansar (1991), side 416, 417",
+    "table_page": "133",
+    "source_title": "Norske folkedansar: turdansar (1991), side 344",
     "aliases": [
-      "Stoggen frå Hordaland"
+      "Krossdans frå Nordhordland"
     ],
     "row_ids": [
-      "ef7006d0-d40d-5a0c-807e-d8c35f155f80"
+      "aa0f716e-a85c-5e7b-8117-5623db7d54f4"
     ],
     "tracks": [
       {
-        "id": "nft-113-stoggen",
-        "variant": "Slått nr. 113",
-        "tempo": 100,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-c999bc11d57392264c78db01397f5f505d0a4a4f04656369975222298c914b02",
-        "content_hash": "c999bc11d57392264c78db01397f5f505d0a4a4f04656369975222298c914b02",
-        "musicxml": "melodi/data/nft-113-stoggen.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=416",
-        "comment": "Boka oppgjev firedel ≈ 88–116; 100 er valt til prøvelytting.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-113-416.jpg",
-          "melodi/notar/turdansar-nft-113-417.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-113-polkastoppen",
-    "custom": true,
-    "title": "Polkastoppen frå Østfold",
-    "source_code": "NF:T",
-    "table_page": "290",
-    "source_title": "Norske folkedansar: turdansar (1991), side 416, 417",
-    "aliases": [
-      "Polkastoppen frå Østfold"
-    ],
-    "row_ids": [
-      "cb9e3d82-1046-5c77-b6b7-bbbd32e0b9d5"
-    ],
-    "tracks": [
-      {
-        "id": "nft-113-polkastoppen",
-        "variant": "Slått nr. 113",
-        "tempo": 100,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-aa998e4abeea9994195b2d2a2ec0377d7023c9791a049de72aab234b37a50bb4",
-        "content_hash": "aa998e4abeea9994195b2d2a2ec0377d7023c9791a049de72aab234b37a50bb4",
-        "musicxml": "melodi/data/nft-113-polkastoppen.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=416",
-        "comment": "Boka oppgjev firedel ≈ 88–116; 100 er valt til prøvelytting.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-113-416.jpg",
-          "melodi/notar/turdansar-nft-113-417.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-046",
-    "custom": true,
-    "title": "Sekstur frå Namdalen – Johannes Moe",
-    "source_code": "NF:T",
-    "table_page": "174",
-    "source_title": "Norske folkedansar: turdansar (1991), side 366",
-    "aliases": [
-      "Sekstur frå Namdalen – Johannes Moe"
-    ],
-    "row_ids": [
-      "0d3cb7f1-c9be-5b38-80a6-ec3ce2c8fa5e",
-      "ea9298a8-261e-59d1-8461-d06e57b66f46"
-    ],
-    "tracks": [
-      {
-        "id": "nft-046",
-        "variant": "Slått nr. 46",
-        "tempo": 168,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-d4e67c36c66922ae420a86929aeebb8fe77b09e776d9e49089f9d0fc818bf4f4",
-        "content_hash": "d4e67c36c66922ae420a86929aeebb8fe77b09e776d9e49089f9d0fc818bf4f4",
-        "musicxml": "melodi/data/nft-046.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=366",
-        "comment": "Boka oppgjev firedel ≈ 162–180; 168 er valt til prøvelytting.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-046-366.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-062",
-    "custom": true,
-    "title": "Trondheimar / feiar med vals",
-    "source_code": "NF:T",
-    "table_page": "198",
-    "source_title": "Norske folkedansar: turdansar (1991), side 374",
-    "aliases": [
-      "Trondheimar / feiar med vals"
-    ],
-    "row_ids": [
-      "00bb0311-74dc-541a-bf39-0f14e15c4eed",
-      "741758e3-3e2b-5c87-8bfb-5c09f88b03cb"
-    ],
-    "tracks": [
-      {
-        "id": "nft-062",
-        "variant": "Slått nr. 62",
+        "id": "nft-011",
+        "variant": "Slått nr. 11",
         "tempo": 152,
         "beat_unit": 1,
         "instrument": "violin",
@@ -6013,36 +7944,45 @@ window.DANSEMELODIAR = [
           "agent": "Codex"
         },
         "contributor": "",
-        "revision": "base-ee49ebc7349da06d6d4a02e9697dd3edd4214406e8b1b69a9bedf7f42d3dfee1",
-        "content_hash": "ee49ebc7349da06d6d4a02e9697dd3edd4214406e8b1b69a9bedf7f42d3dfee1",
-        "musicxml": "melodi/data/nft-062.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=374",
-        "comment": "Boka byrjar med vals: firedel ≈ 144–160. Frå takt 9 er det feiar i 2/4, firedel ≈ 84–96. Prøvelytting brukar 152 og 90.",
+        "revision": "base-69c753fea487149529dd9a839882dd264bcdb5e40e02eeeced04abda0672fa91",
+        "content_hash": "69c753fea487149529dd9a839882dd264bcdb5e40e02eeeced04abda0672fa91",
+        "musicxml": "melodi/data/nft-011.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=344",
+        "comment": "Boka oppgjev firedel ≈ 144–160 og notar utan taktstrekar. Prøvelytting brukar 152 og øvste meloditone i dobbeltgrepa; felestillet før melodien er ikkje spela som ein eigen tone.",
         "score_images": [
-          "melodi/notar/turdansar-nft-062-374.jpg"
+          "melodi/notar/turdansar-nft-011-344.jpg"
         ],
         "book_notation": true
       }
     ]
   },
   {
-    "id": "nft-098",
+    "id": "nft-013",
     "custom": true,
-    "title": "Kavalerisjokk",
+    "title": "Ril/tretur – Askerril",
     "source_code": "NF:T",
-    "table_page": "283",
-    "source_title": "Norske folkedansar: turdansar (1991), side 408",
+    "table_page": "136",
+    "source_title": "Norske folkedansar: turdansar (1991), side 346",
     "aliases": [
-      "Kavalerisjokk"
+      "Ril/tretur – Askerril"
     ],
     "row_ids": [
-      "92a3990b-45fa-56de-bb43-12dfa6b9371a"
+      "21a2de5d-c8d9-53cf-8b24-9c3a9e043128",
+      "2fe3727a-970d-5a55-805a-af193cecd00b",
+      "54de1ae3-b5ae-54e8-ac5e-d7b77e4b41b4",
+      "83a3fb5b-a1cf-592d-b076-9f5d428f03b3",
+      "99891d78-9556-5e15-8c75-38733266b20a",
+      "b4cfdd74-5711-5c2e-952d-967fa8fb007a",
+      "b9572907-d5ac-55f6-b9a7-7a5de6aa3c57",
+      "ce1c017e-990e-5178-8217-25fed50c7166",
+      "d6eb8a5d-1263-56ca-8dd1-1ced0635d080",
+      "d9008219-b23a-5331-bab7-172a3c58a2fb"
     ],
     "tracks": [
       {
-        "id": "nft-098",
-        "variant": "Slått nr. 98",
-        "tempo": 112,
+        "id": "nft-013",
+        "variant": "Slått nr. 13",
+        "tempo": 104,
         "beat_unit": 1,
         "instrument": "violin",
         "generation": {
@@ -6050,87 +7990,13 @@ window.DANSEMELODIAR = [
           "agent": "Codex"
         },
         "contributor": "",
-        "revision": "base-5755b904fb9eab5f20d9c881818085c3821a1009f13bd5303a4e727392692022",
-        "content_hash": "5755b904fb9eab5f20d9c881818085c3821a1009f13bd5303a4e727392692022",
-        "musicxml": "melodi/data/nft-098.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=408",
-        "comment": "Boka oppgjev firedel ≈ 112. To omløp av repetisjonen, deretter den trykte avslutninga «Siste gong».",
+        "revision": "base-4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "content_hash": "4dd084942f9c49581d0b4c8131e25502d8648618c69eb88f466594813be272f1",
+        "musicxml": "melodi/data/nft-013.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=346",
+        "comment": "Boka oppgjev firedel ≈ 96–120; 104 er valt til prøvelytting.",
         "score_images": [
-          "melodi/notar/turdansar-nft-098-408.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-007",
-    "custom": true,
-    "title": "Kørsdans frå Grue",
-    "source_code": "NF:T",
-    "table_page": "114",
-    "source_title": "Norske folkedansar: turdansar (1991), side 342",
-    "aliases": [
-      "Kørsdans frå Grue"
-    ],
-    "row_ids": [
-      "6ccbbe2d-a63a-5e36-98db-9ba5bfc51a6f"
-    ],
-    "tracks": [
-      {
-        "id": "nft-007",
-        "variant": "Slått nr. 7",
-        "tempo": 120,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-2ef93ffb8d7b3fcc43efe1c0c3f50b4cc7f06947621bc0758f45ecd97737f6ca",
-        "content_hash": "2ef93ffb8d7b3fcc43efe1c0c3f50b4cc7f06947621bc0758f45ecd97737f6ca",
-        "musicxml": "melodi/data/nft-007.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=342",
-        "comment": "Boka oppgjev firedel ≈ 112–132; 120 er valt til prøvelytting. Takt 10 er 3/4, dei andre taktane er 2/4.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-007-342.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-120",
-    "custom": true,
-    "title": "Tyrolaren frå Holt",
-    "source_code": "NF:T",
-    "table_page": "307",
-    "source_title": "Norske folkedansar: turdansar (1991), side 419",
-    "aliases": [
-      "Tyrolaren frå Holt"
-    ],
-    "row_ids": [
-      "cbd65377-bb48-5f6f-b485-bdd4eefb481e"
-    ],
-    "tracks": [
-      {
-        "id": "nft-120",
-        "variant": "Slått nr. 120",
-        "tempo": 138,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-3780f416b3e22f1b56015a83f38f35cdf1ff37e4aeeafa9c0b173fa026aba6b1",
-        "content_hash": "3780f416b3e22f1b56015a83f38f35cdf1ff37e4aeeafa9c0b173fa026aba6b1",
-        "musicxml": "melodi/data/nft-120.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=419",
-        "comment": "Boka oppgjev firedel = 132–144; 138 er valt til prøvelytting.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-120-419.jpg"
+          "melodi/notar/turdansar-nft-013-346.jpg"
         ],
         "book_notation": true
       }
@@ -6184,265 +8050,6 @@ window.DANSEMELODIAR = [
     ]
   },
   {
-    "id": "nft-039",
-    "custom": true,
-    "title": "Totur frå Holt",
-    "source_code": "NF:T",
-    "table_page": "164",
-    "source_title": "Norske folkedansar: turdansar (1991), side 362",
-    "aliases": [
-      "Totur frå Holt"
-    ],
-    "row_ids": [
-      "f4931283-53ae-526f-a727-391e4e092b6a"
-    ],
-    "tracks": [
-      {
-        "id": "nft-039",
-        "variant": "Slått nr. 39",
-        "tempo": 78,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-9214e1bf205a39a741c2838dbfd85e3fc12adb5fe54c4bdfd04489b7d813da22",
-        "content_hash": "9214e1bf205a39a741c2838dbfd85e3fc12adb5fe54c4bdfd04489b7d813da22",
-        "musicxml": "melodi/data/nft-039.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=362",
-        "comment": "Boka oppgjev firedel ≈ 72–84; 78 er valt til prøvelytting. Andre avslutning på takt 4 er uttrykkeleg 3/4.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-039-362.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-080",
-    "custom": true,
-    "title": "Bøhmerdans",
-    "source_code": "NF:T",
-    "table_page": "227",
-    "source_title": "Norske folkedansar: turdansar (1991), side 385",
-    "aliases": [
-      "Bøhmerdans"
-    ],
-    "row_ids": [
-      "3f5b4e3a-2b95-508b-91e6-e3bb68e2f65e"
-    ],
-    "tracks": [
-      {
-        "id": "nft-080",
-        "variant": "Slått nr. 80",
-        "tempo": 96,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-0178144f0fc786bd747f34f3dd050e628c7cfd206cc9e3890a21efd6955c99de",
-        "content_hash": "0178144f0fc786bd747f34f3dd050e628c7cfd206cc9e3890a21efd6955c99de",
-        "musicxml": "melodi/data/nft-080.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=385",
-        "comment": "Boka oppgjev firedel ≈ 96 (Klara Semb).",
-        "score_images": [
-          "melodi/notar/turdansar-nft-080-385.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-106-firetur-nes",
-    "custom": true,
-    "title": "Firetur frå Nes – alternativ slått 106",
-    "source_code": "NF:T",
-    "table_page": "277",
-    "source_title": "Norske folkedansar: turdansar (1991), side 413",
-    "aliases": [
-      "Firetur frå Nes – alternativ slått 106"
-    ],
-    "row_ids": [
-      "5084cbd0-679a-52c8-9a51-b9e3d6ee20e6"
-    ],
-    "tracks": [
-      {
-        "id": "nft-106-firetur-nes",
-        "variant": "Slått nr. 106",
-        "tempo": 168,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-1ba04dbbbb08db2f873e54d9473514443e7d5623f5805cecfb7974104f2e9da5",
-        "content_hash": "1ba04dbbbb08db2f873e54d9473514443e7d5623f5805cecfb7974104f2e9da5",
-        "musicxml": "melodi/data/nft-106-firetur-nes.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=413",
-        "comment": "Alternativ Englis nr. 30 frå Ringerike. Boka oppgjev firedel ≈ 160–176 for Firetur frå Nes; prøvelytting brukar 168.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-106-413.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-106-attetur-asker",
-    "custom": true,
-    "title": "Åttetur frå Asker – alternativ slått 106",
-    "source_code": "NF:T",
-    "table_page": "279",
-    "source_title": "Norske folkedansar: turdansar (1991), side 413",
-    "aliases": [
-      "Åttetur frå Asker – alternativ slått 106"
-    ],
-    "row_ids": [
-      "82163c8d-5d65-5261-ba91-f4fc44f73000"
-    ],
-    "tracks": [
-      {
-        "id": "nft-106-attetur-asker",
-        "variant": "Slått nr. 106",
-        "tempo": 148,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-97600ca1e8c771ce2a135bf46a714ed4ecd724c7d328c329e612898c006b1575",
-        "content_hash": "97600ca1e8c771ce2a135bf46a714ed4ecd724c7d328c329e612898c006b1575",
-        "musicxml": "melodi/data/nft-106-attetur-asker.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=413",
-        "comment": "Alternativ Englis nr. 30 frå Ringerike. Boka oppgjev firedel ≈ 144–152 for Åttetur frå Asker; prøvelytting brukar 148.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-106-413.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-126",
-    "custom": true,
-    "title": "Pariserpolka med turar",
-    "source_code": "NF:T",
-    "table_page": "322",
-    "source_title": "Norske folkedansar: turdansar (1991), side 424",
-    "aliases": [
-      "Pariserpolka med turar"
-    ],
-    "row_ids": [
-      "5de1dfea-bf84-59a5-a8f5-51283e6ce211"
-    ],
-    "tracks": [
-      {
-        "id": "nft-126",
-        "variant": "Slått nr. 126",
-        "tempo": 84,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-cce5ce515845ea39b72353d2de42064844849738df8ac4a5cbbfe0b728f3d189",
-        "content_hash": "cce5ce515845ea39b72353d2de42064844849738df8ac4a5cbbfe0b728f3d189",
-        "musicxml": "melodi/data/nft-126.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=424",
-        "comment": "Boka oppgjev firedel ≈ 84 (Klara Semb). I dobbeltgrepa i takt 23–24 spelar prøvelyttinga den øvste meloditonen.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-126-424.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-010",
-    "custom": true,
-    "title": "Sekskorsedansen frå Melvær",
-    "source_code": "NF:T",
-    "table_page": "131",
-    "source_title": "Norske folkedansar: turdansar (1991), side 344",
-    "aliases": [
-      "Sekskorsedansen frå Melvær"
-    ],
-    "row_ids": [
-      "de84887f-ce0a-5153-8f67-621e2f6146e2"
-    ],
-    "tracks": [
-      {
-        "id": "nft-010",
-        "variant": "Slått nr. 10",
-        "tempo": 76,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-99bd168efd111ae6db13c5dca6e55040955ac8ccdddaee93f5b88c6b634625fe",
-        "content_hash": "99bd168efd111ae6db13c5dca6e55040955ac8ccdddaee93f5b88c6b634625fe",
-        "musicxml": "melodi/data/nft-010.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=344",
-        "comment": "Firedel ≈ 76, tempoet i kjeldeopptaket. Rolig reinlenderrytme, som oppgjeve i boka.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-010-344.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-004",
-    "custom": true,
-    "title": "Tridans frå Meråker – springar etter J. J. Brekken",
-    "source_code": "NF:T",
-    "table_page": "111",
-    "source_title": "Norske folkedansar: turdansar (1991), side 340",
-    "aliases": [
-      "Tridans frå Meråker – springar etter J. J. Brekken"
-    ],
-    "row_ids": [
-      "87c5dd26-cf82-5404-bf82-cf6d1266df54"
-    ],
-    "tracks": [
-      {
-        "id": "nft-004",
-        "variant": "Slått nr. 4",
-        "tempo": 156,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-da3ff4b7b6eff6904754e6b9da5170122d592cac4f9d3b0749a79544f6c43e4e",
-        "content_hash": "da3ff4b7b6eff6904754e6b9da5170122d592cac4f9d3b0749a79544f6c43e4e",
-        "musicxml": "melodi/data/nft-004.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=340",
-        "comment": "Boka oppgjev firedel ≈ 152–160. Øvste meloditone er brukt i dobbeltgrepa.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-004-340.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
     "id": "nft-037",
     "custom": true,
     "title": "Firetur frå Landvik",
@@ -6480,6 +8087,198 @@ window.DANSEMELODIAR = [
     ]
   },
   {
+    "id": "nft-039",
+    "custom": true,
+    "title": "Totur frå Holt",
+    "source_code": "NF:T",
+    "table_page": "164",
+    "source_title": "Norske folkedansar: turdansar (1991), side 362",
+    "aliases": [
+      "Totur frå Holt"
+    ],
+    "row_ids": [
+      "f4931283-53ae-526f-a727-391e4e092b6a"
+    ],
+    "tracks": [
+      {
+        "id": "nft-039",
+        "variant": "Slått nr. 39",
+        "tempo": 78,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-9214e1bf205a39a741c2838dbfd85e3fc12adb5fe54c4bdfd04489b7d813da22",
+        "content_hash": "9214e1bf205a39a741c2838dbfd85e3fc12adb5fe54c4bdfd04489b7d813da22",
+        "musicxml": "melodi/data/nft-039.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=362",
+        "comment": "Boka oppgjev firedel ≈ 72–84; 78 er valt til prøvelytting. Andre avslutning på takt 4 er uttrykkeleg 3/4.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-039-362.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-040",
+    "custom": true,
+    "title": "Firetur frå Namdalen – Johannes Moe",
+    "source_code": "NF:T",
+    "table_page": "167",
+    "source_title": "Norske folkedansar: turdansar (1991), side 363",
+    "aliases": [
+      "Firetur frå Namdalen – Johannes Moe"
+    ],
+    "row_ids": [
+      "0ef21878-a1cc-510f-bc01-c5587ab2f86e",
+      "40b7d9b5-3897-507a-aea3-28b9d60d156e"
+    ],
+    "tracks": [
+      {
+        "id": "nft-040",
+        "variant": "Slått nr. 40",
+        "tempo": 168,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-346d44836600a2154b68f8a8f36612928241f971907e9653a5a32fa5581ffbad",
+        "content_hash": "346d44836600a2154b68f8a8f36612928241f971907e9653a5a32fa5581ffbad",
+        "musicxml": "melodi/data/nft-040.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=363",
+        "comment": "Boka oppgjev firedel ≈ 162–180; 168 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-040-363.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-046",
+    "custom": true,
+    "title": "Sekstur frå Namdalen – Johannes Moe",
+    "source_code": "NF:T",
+    "table_page": "174",
+    "source_title": "Norske folkedansar: turdansar (1991), side 366",
+    "aliases": [
+      "Sekstur frå Namdalen – Johannes Moe"
+    ],
+    "row_ids": [
+      "0d3cb7f1-c9be-5b38-80a6-ec3ce2c8fa5e",
+      "ea9298a8-261e-59d1-8461-d06e57b66f46"
+    ],
+    "tracks": [
+      {
+        "id": "nft-046",
+        "variant": "Slått nr. 46",
+        "tempo": 168,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-d4e67c36c66922ae420a86929aeebb8fe77b09e776d9e49089f9d0fc818bf4f4",
+        "content_hash": "d4e67c36c66922ae420a86929aeebb8fe77b09e776d9e49089f9d0fc818bf4f4",
+        "musicxml": "melodi/data/nft-046.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=366",
+        "comment": "Boka oppgjev firedel ≈ 162–180; 168 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-046-366.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-052",
+    "custom": true,
+    "title": "Feiar",
+    "source_code": "NF:T",
+    "table_page": "182",
+    "source_title": "Norske folkedansar: turdansar (1991), side 370",
+    "aliases": [
+      "Feiar"
+    ],
+    "row_ids": [
+      "1341f67c-7c5c-59d6-8460-70c92d9f3333",
+      "4ceec676-ec0b-5540-910d-31413789fc4a",
+      "7c7d048b-b932-516a-916b-dff51717a7ca",
+      "8f1cb16c-a83e-5ae0-8330-9ea893b12781",
+      "c66a14a0-c4f9-538a-bc1a-892e70503747"
+    ],
+    "tracks": [
+      {
+        "id": "nft-052",
+        "variant": "Slått nr. 52",
+        "tempo": 92,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-210faf5ecf55f6651218eb3742729fae577b7792769904827549388ddba01f94",
+        "content_hash": "210faf5ecf55f6651218eb3742729fae577b7792769904827549388ddba01f94",
+        "musicxml": "melodi/data/nft-052.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=370",
+        "comment": "Boka oppgjev firedel ≈ 80–108; 92 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-052-370.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-062",
+    "custom": true,
+    "title": "Trondheimar / feiar med vals",
+    "source_code": "NF:T",
+    "table_page": "198",
+    "source_title": "Norske folkedansar: turdansar (1991), side 374",
+    "aliases": [
+      "Trondheimar / feiar med vals"
+    ],
+    "row_ids": [
+      "00bb0311-74dc-541a-bf39-0f14e15c4eed",
+      "741758e3-3e2b-5c87-8bfb-5c09f88b03cb"
+    ],
+    "tracks": [
+      {
+        "id": "nft-062",
+        "variant": "Slått nr. 62",
+        "tempo": 152,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-ee49ebc7349da06d6d4a02e9697dd3edd4214406e8b1b69a9bedf7f42d3dfee1",
+        "content_hash": "ee49ebc7349da06d6d4a02e9697dd3edd4214406e8b1b69a9bedf7f42d3dfee1",
+        "musicxml": "melodi/data/nft-062.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=374",
+        "comment": "Boka byrjar med vals: firedel ≈ 144–160. Frå takt 9 er det feiar i 2/4, firedel ≈ 84–96. Prøvelytting brukar 152 og 90.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-062-374.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
     "id": "nft-066",
     "custom": true,
     "title": "Hopser med vals",
@@ -6511,43 +8310,6 @@ window.DANSEMELODIAR = [
         "comment": "Firedel ≈ 96–108 i hopseren og 162–180 i valsen. Prøvelytting brukar 102 og 171.",
         "score_images": [
           "melodi/notar/turdansar-nft-066-376.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-081",
-    "custom": true,
-    "title": "Mølledansen",
-    "source_code": "NF:T",
-    "table_page": "223",
-    "source_title": "Norske folkedansar: turdansar (1991), side 386",
-    "aliases": [
-      "Mølledansen"
-    ],
-    "row_ids": [
-      "2dbe61ef-8771-5e66-bfc1-353f38f91339"
-    ],
-    "tracks": [
-      {
-        "id": "nft-081",
-        "variant": "Slått nr. 81",
-        "tempo": 102,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-674e73e2fb4806cf5fa87987bd732d4be4a6397cd6d133c92cf8df1e26b76dcf",
-        "content_hash": "674e73e2fb4806cf5fa87987bd732d4be4a6397cd6d133c92cf8df1e26b76dcf",
-        "musicxml": "melodi/data/nft-081.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=386",
-        "comment": "Boka oppgjev firedel ≈ 96–108; prøvelytting brukar 102.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-081-386.jpg"
         ],
         "book_notation": true
       }
@@ -6593,284 +8355,22 @@ window.DANSEMELODIAR = [
     ]
   },
   {
-    "id": "nft-085",
+    "id": "nft-080",
     "custom": true,
-    "title": "Polonese – Trond Knudsen nr. 299",
+    "title": "Bøhmerdans",
     "source_code": "NF:T",
-    "table_page": "263",
-    "source_title": "Norske folkedansar: turdansar (1991), side 397",
+    "table_page": "227",
+    "source_title": "Norske folkedansar: turdansar (1991), side 385",
     "aliases": [
-      "Polonese – Trond Knudsen nr. 299"
+      "Bøhmerdans"
     ],
     "row_ids": [
-      "0bea2495-f52e-5056-a995-c37b80d00a99"
+      "3f5b4e3a-2b95-508b-91e6-e3bb68e2f65e"
     ],
     "tracks": [
       {
-        "id": "nft-085",
-        "variant": "Slått nr. 85",
-        "tempo": 84,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-2f141862078b41dff44d3751a93d801127f97461125275b56e03c4a3eefdb271",
-        "content_hash": "2f141862078b41dff44d3751a93d801127f97461125275b56e03c4a3eefdb271",
-        "musicxml": "melodi/data/nft-085.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=397",
-        "comment": "Boka oppgjev firedel ≈ 84.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-085-397.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-092",
-    "custom": true,
-    "title": "Åttapardansen – Dei Hytlan",
-    "source_code": "NF:T",
-    "table_page": "271",
-    "source_title": "Norske folkedansar: turdansar (1991), side 404",
-    "aliases": [
-      "Åttapardansen – Dei Hytlan"
-    ],
-    "row_ids": [
-      "4d5c9915-af4a-5506-8094-8518aaa18e57",
-      "d8f8bfcc-34d8-5c38-9ee4-cec09b8b3d10"
-    ],
-    "tracks": [
-      {
-        "id": "nft-092",
-        "variant": "Slått nr. 92",
-        "tempo": 83,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-02f93e677d57999c6266589575739b59433b3aad6a776ef2af6b23f42d269ee3",
-        "content_hash": "02f93e677d57999c6266589575739b59433b3aad6a776ef2af6b23f42d269ee3",
-        "musicxml": "melodi/data/nft-092.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=404",
-        "comment": "Boka oppgjev firedel ≈ 78–88. Reinlenderslått etter Ivar Fuglestad, brukt i boka som døme på lokal slåttetradisjon. Den valfrie parentesnoten i fyrste takt er med.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-092-404.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-096",
-    "custom": true,
-    "title": "Stjernetur – vals etter Syver Stene",
-    "source_code": "NF:T",
-    "table_page": "284",
-    "source_title": "Norske folkedansar: turdansar (1991), side 407",
-    "aliases": [
-      "Stjernetur – vals etter Syver Stene"
-    ],
-    "row_ids": [
-      "896536d6-cd26-5493-b234-1c56411ebb20"
-    ],
-    "tracks": [
-      {
-        "id": "nft-096",
-        "variant": "Slått nr. 96",
-        "tempo": 171,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-88ab49625fc9ca956795284831954c73aeca7d8b9d90d5ea5894140c281cc4d4",
-        "content_hash": "88ab49625fc9ca956795284831954c73aeca7d8b9d90d5ea5894140c281cc4d4",
-        "musicxml": "melodi/data/nft-096.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=407",
-        "comment": "Boka oppgjev firedel ≈ 162–180. Vals nr. 68 etter Syver Stene er teken med som døme på lokal musikktradisjon.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-096-407.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-118",
-    "custom": true,
-    "title": "Varsovienne",
-    "source_code": "NF:T",
-    "table_page": "301",
-    "source_title": "Norske folkedansar: turdansar (1991), side 418, 419",
-    "aliases": [
-      "Varsovienne"
-    ],
-    "row_ids": [
-      "697a66a6-4444-5dcb-b215-757c96410dca"
-    ],
-    "tracks": [
-      {
-        "id": "nft-118",
-        "variant": "Slått nr. 118",
-        "tempo": 141,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-7b196ace16acc423d9f18e3e4db3353e8245db107436cf7bae78bd8f07b5f0f8",
-        "content_hash": "7b196ace16acc423d9f18e3e4db3353e8245db107436cf7bae78bd8f07b5f0f8",
-        "musicxml": "melodi/data/nft-118.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=418",
-        "comment": "Boka oppgjev firedel = 138–144 (Klara Semb). Prøvelytting brukar 141.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-118-418.jpg",
-          "melodi/notar/turdansar-nft-118-419.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-125",
-    "custom": true,
-    "title": "Gamal reinlender / Sunnmørsreinlender – frå Vingelen",
-    "source_code": "NF:T",
-    "table_page": "312",
-    "source_title": "Norske folkedansar: turdansar (1991), side 424",
-    "aliases": [
-      "Gamal reinlender / Sunnmørsreinlender – frå Vingelen"
-    ],
-    "row_ids": [
-      "984c5baf-0b6e-534a-b10b-2856a9bf577f",
-      "a84c427a-2e5d-511d-9cbb-c10667358502"
-    ],
-    "tracks": [
-      {
-        "id": "nft-125",
-        "variant": "Slått nr. 125",
-        "tempo": 82,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-15ca5ef407e47dd80d27d43b4cd47c1c127da42a218ca6f3743b761ddee2aaae",
-        "content_hash": "15ca5ef407e47dd80d27d43b4cd47c1c127da42a218ca6f3743b761ddee2aaae",
-        "musicxml": "melodi/data/nft-125.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=424",
-        "comment": "Boka oppgjev firedel ≈ 76–88 (Klara Semb). Prøvelytting brukar 82.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-125-424.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-121",
-    "custom": true,
-    "title": "Tyrolarvals – Trond Knudsen nr. 122",
-    "source_code": "NF:T",
-    "table_page": "305",
-    "source_title": "Norske folkedansar: turdansar (1991), side 420",
-    "aliases": [
-      "Tyrolarvals – Trond Knudsen nr. 122"
-    ],
-    "row_ids": [
-      "c00dcc1c-0d54-585a-a4dd-8beef262e3bb"
-    ],
-    "tracks": [
-      {
-        "id": "nft-121",
-        "variant": "Slått nr. 121",
-        "tempo": 138,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-e9fcefd9480392fe8d8d8ac2ee9d3c30134b48021930a5c437a707fe9ec1e39e",
-        "content_hash": "e9fcefd9480392fe8d8d8ac2ee9d3c30134b48021930a5c437a707fe9ec1e39e",
-        "musicxml": "melodi/data/nft-121.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=420",
-        "comment": "Boka oppgjev firedel = 132–144; prøvelytting brukar 138.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-121-420.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-123",
-    "custom": true,
-    "title": "Pas d’Espagne",
-    "source_code": "NF:T",
-    "table_page": "309",
-    "source_title": "Norske folkedansar: turdansar (1991), side 422",
-    "aliases": [
-      "Pas d’Espagne"
-    ],
-    "row_ids": [
-      "7b527996-4bb3-58c7-81b2-cb80fc44fa1a"
-    ],
-    "tracks": [
-      {
-        "id": "nft-123",
-        "variant": "Slått nr. 123",
-        "tempo": 152,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-cad2f4d49a17b8ced124fd6551d2d7a7dc25f89c9bd4d31c79a6e6a872a13a25",
-        "content_hash": "cad2f4d49a17b8ced124fd6551d2d7a7dc25f89c9bd4d31c79a6e6a872a13a25",
-        "musicxml": "melodi/data/nft-123.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=422",
-        "comment": "Boka oppgjev firedel ≈ 144–160; prøvelytting brukar 152.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-123-422.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-095",
-    "custom": true,
-    "title": "Enkemannsvalsen",
-    "source_code": "NF:T",
-    "table_page": "286",
-    "source_title": "Norske folkedansar: turdansar (1991), side 406, 407",
-    "aliases": [
-      "Enkemannsvalsen"
-    ],
-    "row_ids": [
-      "f8337051-a48c-5c90-812c-42fa5b6d7d80"
-    ],
-    "tracks": [
-      {
-        "id": "nft-095",
-        "variant": "Slått nr. 95",
+        "id": "nft-080",
+        "variant": "Slått nr. 80",
         "tempo": 96,
         "beat_unit": 1,
         "instrument": "violin",
@@ -6879,37 +8379,36 @@ window.DANSEMELODIAR = [
           "agent": "Codex"
         },
         "contributor": "",
-        "revision": "base-b2546c6e8ba2a1cc2fc535d66f13426c13146f3e85e91f2906725fd7b50de4d5",
-        "content_hash": "b2546c6e8ba2a1cc2fc535d66f13426c13146f3e85e91f2906725fd7b50de4d5",
-        "musicxml": "melodi/data/nft-095.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=406",
-        "comment": "Boka oppgjev firedel ≈ 96 i todelen og 168 i valsen.",
+        "revision": "base-0178144f0fc786bd747f34f3dd050e628c7cfd206cc9e3890a21efd6955c99de",
+        "content_hash": "0178144f0fc786bd747f34f3dd050e628c7cfd206cc9e3890a21efd6955c99de",
+        "musicxml": "melodi/data/nft-080.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=385",
+        "comment": "Boka oppgjev firedel ≈ 96 (Klara Semb).",
         "score_images": [
-          "melodi/notar/turdansar-nft-095-406.jpg",
-          "melodi/notar/turdansar-nft-095-407.jpg"
+          "melodi/notar/turdansar-nft-080-385.jpg"
         ],
         "book_notation": true
       }
     ]
   },
   {
-    "id": "nft-008",
+    "id": "nft-081",
     "custom": true,
-    "title": "Sjusprang frå Landvik",
+    "title": "Mølledansen",
     "source_code": "NF:T",
-    "table_page": "116",
-    "source_title": "Norske folkedansar: turdansar (1991), side 342, 343",
+    "table_page": "223",
+    "source_title": "Norske folkedansar: turdansar (1991), side 386",
     "aliases": [
-      "Sjusprang frå Landvik"
+      "Mølledansen"
     ],
     "row_ids": [
-      "ec99d0f4-52c0-5306-8b77-76577d89199e"
+      "2dbe61ef-8771-5e66-bfc1-353f38f91339"
     ],
     "tracks": [
       {
-        "id": "nft-008",
-        "variant": "Slått nr. 8",
-        "tempo": 78,
+        "id": "nft-081",
+        "variant": "Slått nr. 81",
+        "tempo": 102,
         "beat_unit": 1,
         "instrument": "violin",
         "generation": {
@@ -6917,88 +8416,13 @@ window.DANSEMELODIAR = [
           "agent": "Codex"
         },
         "contributor": "",
-        "revision": "base-3ff630eb7905189c7fd8ebf833d520094491865ed6ecc1a43aa52f85e6b1cdb4",
-        "content_hash": "3ff630eb7905189c7fd8ebf833d520094491865ed6ecc1a43aa52f85e6b1cdb4",
-        "musicxml": "melodi/data/nft-008.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=342",
-        "comment": "Firedel ≈ 72–84 i todelen og 152–160 i valsen. «rit.» i helsinga er her gjeve som 60 før valsen byrjar.",
+        "revision": "base-674e73e2fb4806cf5fa87987bd732d4be4a6397cd6d133c92cf8df1e26b76dcf",
+        "content_hash": "674e73e2fb4806cf5fa87987bd732d4be4a6397cd6d133c92cf8df1e26b76dcf",
+        "musicxml": "melodi/data/nft-081.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=386",
+        "comment": "Boka oppgjev firedel ≈ 96–108; prøvelytting brukar 102.",
         "score_images": [
-          "melodi/notar/turdansar-nft-008-342.jpg",
-          "melodi/notar/turdansar-nft-008-343.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-101",
-    "custom": true,
-    "title": "Åttetur med mølle – Daniel Hægstad nr. 11",
-    "source_code": "NF:T",
-    "table_page": "280",
-    "source_title": "Norske folkedansar: turdansar (1991), side 410",
-    "aliases": [
-      "Åttetur med mølle – Daniel Hægstad nr. 11"
-    ],
-    "row_ids": [
-      "28af6d52-e10b-58fc-b639-3eb9ce9ae76d"
-    ],
-    "tracks": [
-      {
-        "id": "nft-101",
-        "variant": "Slått nr. 101",
-        "tempo": 168,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-249e74618848147ae5fe9f309489cd5c7cf4abaddcd92bf1b013a00b4444834d",
-        "content_hash": "249e74618848147ae5fe9f309489cd5c7cf4abaddcd92bf1b013a00b4444834d",
-        "musicxml": "melodi/data/nft-101.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=410",
-        "comment": "Boka oppgjev firedel ≈ 160–176 (Klara Semb).",
-        "score_images": [
-          "melodi/notar/turdansar-nft-101-410.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-011",
-    "custom": true,
-    "title": "Krossdans frå Nordhordland",
-    "source_code": "NF:T",
-    "table_page": "133",
-    "source_title": "Norske folkedansar: turdansar (1991), side 344",
-    "aliases": [
-      "Krossdans frå Nordhordland"
-    ],
-    "row_ids": [
-      "aa0f716e-a85c-5e7b-8117-5623db7d54f4"
-    ],
-    "tracks": [
-      {
-        "id": "nft-011",
-        "variant": "Slått nr. 11",
-        "tempo": 152,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-69c753fea487149529dd9a839882dd264bcdb5e40e02eeeced04abda0672fa91",
-        "content_hash": "69c753fea487149529dd9a839882dd264bcdb5e40e02eeeced04abda0672fa91",
-        "musicxml": "melodi/data/nft-011.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=344",
-        "comment": "Boka oppgjev firedel ≈ 144–160 og notar utan taktstrekar. Prøvelytting brukar 152 og øvste meloditone i dobbeltgrepa; felestillet før melodien er ikkje spela som ein eigen tone.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-011-344.jpg"
+          "melodi/notar/turdansar-nft-081-386.jpg"
         ],
         "book_notation": true
       }
@@ -7266,6 +8690,43 @@ window.DANSEMELODIAR = [
     ]
   },
   {
+    "id": "nft-083-tur-2",
+    "custom": true,
+    "title": "Lanciers – tur II",
+    "source_code": "NF:T",
+    "table_page": "244",
+    "source_title": "Norske folkedansar: turdansar (1991), side 392",
+    "aliases": [
+      "Lanciers – tur II"
+    ],
+    "row_ids": [
+      "56ef2b6f-e412-5369-918e-3f1aae6fc059"
+    ],
+    "tracks": [
+      {
+        "id": "nft-083-tur-2",
+        "variant": "Slått nr. 83",
+        "tempo": 76,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-6798b983eb84d23097a9f684c7634a4a399d3eb541c756bdeab5dfcc3f492ec5",
+        "content_hash": "6798b983eb84d23097a9f684c7634a4a399d3eb541c756bdeab5dfcc3f492ec5",
+        "musicxml": "melodi/data/nft-083-tur-2.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=392",
+        "comment": "Firedel ≈ 72–80. Førespel og fire omgangar med trykte repetisjonar; siste omgang har fjerde avslutning. D.S. er skriven ut.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-083-392.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
     "id": "nft-083-tur-3",
     "custom": true,
     "title": "Lanciers – tur III",
@@ -7334,43 +8795,6 @@ window.DANSEMELODIAR = [
         "comment": "Firedel ≈ 132–140. Førespel og fire omgangar; D.S. og fjerde avslutning er skrivne ut.",
         "score_images": [
           "melodi/notar/turdansar-nft-083-393.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nft-083-tur-2",
-    "custom": true,
-    "title": "Lanciers – tur II",
-    "source_code": "NF:T",
-    "table_page": "244",
-    "source_title": "Norske folkedansar: turdansar (1991), side 392",
-    "aliases": [
-      "Lanciers – tur II"
-    ],
-    "row_ids": [
-      "56ef2b6f-e412-5369-918e-3f1aae6fc059"
-    ],
-    "tracks": [
-      {
-        "id": "nft-083-tur-2",
-        "variant": "Slått nr. 83",
-        "tempo": 76,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-6798b983eb84d23097a9f684c7634a4a399d3eb541c756bdeab5dfcc3f492ec5",
-        "content_hash": "6798b983eb84d23097a9f684c7634a4a399d3eb541c756bdeab5dfcc3f492ec5",
-        "musicxml": "melodi/data/nft-083-tur-2.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=392",
-        "comment": "Firedel ≈ 72–80. Førespel og fire omgangar med trykte repetisjonar; siste omgang har fjerde avslutning. D.S. er skriven ut.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-083-392.jpg"
         ],
         "book_notation": true
       }
@@ -7600,2282 +9024,858 @@ window.DANSEMELODIAR = [
     ]
   },
   {
-    "id": "nd-aasmund-fraegdegjaevar",
+    "id": "nft-085",
     "custom": true,
-    "title": "Aasmund Frægdegjævar",
-    "source_code": "ND",
-    "table_page": "9",
-    "source_title": "Norske dansevisur (1923), side 9",
+    "title": "Polonese – Trond Knudsen nr. 299",
+    "source_code": "NF:T",
+    "table_page": "263",
+    "source_title": "Norske folkedansar: turdansar (1991), side 397",
     "aliases": [
-      "Aasmund Frægdegjævar"
+      "Polonese – Trond Knudsen nr. 299"
     ],
     "row_ids": [
-      "0c58adbe-8719-55a7-8745-7fee56192b7a"
+      "0bea2495-f52e-5056-a995-c37b80d00a99"
     ],
     "tracks": [
       {
-        "id": "nd-aasmund-fraegdegjaevar",
-        "variant": "",
-        "tempo": 72,
-        "beat_unit": 1.5,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-d8f3878c99b87f8768f3b9f657e3b1010e071e92fd75d08c299c103d9cbda0f4",
-        "content_hash": "d8f3878c99b87f8768f3b9f657e3b1010e071e92fd75d08c299c103d9cbda0f4",
-        "musicxml": "melodi/data/nd-aasmund-fraegdegjaevar.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=14",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-aasmund-fraegdegjaevar-9.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-bendik-og-aarolilja",
-    "custom": true,
-    "title": "Bendik og Aarolilja",
-    "source_code": "ND",
-    "table_page": "13",
-    "source_title": "Norske dansevisur (1923), side 13",
-    "aliases": [
-      "Bendik og Aarolilja"
-    ],
-    "row_ids": [
-      "4c2d11c1-6970-5b68-891a-67f0de75ab85"
-    ],
-    "tracks": [
-      {
-        "id": "nd-bendik-og-aarolilja",
-        "variant": "",
-        "tempo": 108,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-037031965f81cb8660711a0ecae7fe88aae2197a0b3f6417556945890d30c62f",
-        "content_hash": "037031965f81cb8660711a0ecae7fe88aae2197a0b3f6417556945890d30c62f",
-        "musicxml": "melodi/data/nd-bendik-og-aarolilja.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=18",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-bendik-og-aarolilja-13.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-storebror-og-veslebror",
-    "custom": true,
-    "title": "Storebror og Veslebror",
-    "source_code": "ND",
-    "table_page": "15",
-    "source_title": "Norske dansevisur (1923), side 15, 16",
-    "aliases": [
-      "Storebror og Veslebror"
-    ],
-    "row_ids": [
-      "a68412ad-40d2-5f33-9058-66eef215a478"
-    ],
-    "tracks": [
-      {
-        "id": "nd-storebror-og-veslebror",
-        "variant": "",
-        "tempo": 88,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-0d59cd747a4ac08ccdf2e1396e589c8c5de7698d6913856df0894f41da6d3f30",
-        "content_hash": "0d59cd747a4ac08ccdf2e1396e589c8c5de7698d6913856df0894f41da6d3f30",
-        "musicxml": "melodi/data/nd-storebror-og-veslebror.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=20",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-storebror-og-veslebror-15.jpg",
-          "melodi/notar/dansevisur/nd-storebror-og-veslebror-16.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-unge-raamund",
-    "custom": true,
-    "title": "Unge Raamund",
-    "source_code": "ND",
-    "table_page": "20",
-    "source_title": "Norske dansevisur (1923), side 20, 21",
-    "aliases": [
-      "Unge Raamund"
-    ],
-    "row_ids": [
-      "a248724b-97a3-559b-8f3e-dd05926cce6c"
-    ],
-    "tracks": [
-      {
-        "id": "nd-unge-raamund",
-        "variant": "",
-        "tempo": 72,
-        "beat_unit": 1.5,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-c8b315869435631bee82ad97e6771403ccbb0bc0bf60551ca74b5f48984a177a",
-        "content_hash": "c8b315869435631bee82ad97e6771403ccbb0bc0bf60551ca74b5f48984a177a",
-        "musicxml": "melodi/data/nd-unge-raamund.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=25",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-unge-raamund-20.jpg",
-          "melodi/notar/dansevisur/nd-unge-raamund-21.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-falkvor-lommansson",
-    "custom": true,
-    "title": "Falkvor Lommansson",
-    "source_code": "ND",
-    "table_page": "23",
-    "source_title": "Norske dansevisur (1923), side 23",
-    "aliases": [
-      "Falkvor Lommansson"
-    ],
-    "row_ids": [
-      "d1849ae9-1e0a-5f25-a7e9-a8d3b1547775"
-    ],
-    "tracks": [
-      {
-        "id": "nd-falkvor-lommansson",
-        "variant": "",
-        "tempo": 72,
-        "beat_unit": 1.5,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-d9af0bcdfd76a89c9063edbbec33c87970caaa43d8e28ac328143add9affc58c",
-        "content_hash": "d9af0bcdfd76a89c9063edbbec33c87970caaa43d8e28ac328143add9affc58c",
-        "musicxml": "melodi/data/nd-falkvor-lommansson.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=28",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-falkvor-lommansson-23.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-haugebonden",
-    "custom": true,
-    "title": "Haugebonden, som leikar og rimar",
-    "source_code": "ND",
-    "table_page": "26",
-    "source_title": "Norske dansevisur (1923), side 26, 27",
-    "aliases": [
-      "Haugebonden, som leikar og rimar"
-    ],
-    "row_ids": [
-      "b3f7e859-0e6c-5c4d-bf57-fc9d35f79c84"
-    ],
-    "tracks": [
-      {
-        "id": "nd-haugebonden",
-        "variant": "",
-        "tempo": 108,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-228056eb132f7f34772c68a5ded1b953b35bf6d4ced0f814fafb9c583e374068",
-        "content_hash": "228056eb132f7f34772c68a5ded1b953b35bf6d4ced0f814fafb9c583e374068",
-        "musicxml": "melodi/data/nd-haugebonden.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=31",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-haugebonden-26.jpg",
-          "melodi/notar/dansevisur/nd-haugebonden-27.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-maalfrid-mi-fruve",
-    "custom": true,
-    "title": "Maalfrid mi fruve",
-    "source_code": "ND",
-    "table_page": "29",
-    "source_title": "Norske dansevisur (1923), side 29, 30",
-    "aliases": [
-      "Maalfrid mi fruve"
-    ],
-    "row_ids": [
-      "6c24cb9a-b5d7-5f7c-955f-de9f31302b3a"
-    ],
-    "tracks": [
-      {
-        "id": "nd-maalfrid-mi-fruve",
-        "variant": "",
-        "tempo": 88,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-bf11d30225bca3079aff3ceaffa06c5fd50f1ff4bb2ad67cf23f6dcc6dcd05ec",
-        "content_hash": "bf11d30225bca3079aff3ceaffa06c5fd50f1ff4bb2ad67cf23f6dcc6dcd05ec",
-        "musicxml": "melodi/data/nd-maalfrid-mi-fruve.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=34",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-maalfrid-mi-fruve-29.jpg",
-          "melodi/notar/dansevisur/nd-maalfrid-mi-fruve-30.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-liti-kersti",
-    "custom": true,
-    "title": "Liti Kersti",
-    "source_code": "ND",
-    "table_page": "31",
-    "source_title": "Norske dansevisur (1923), side 31",
-    "aliases": [
-      "Liti Kersti"
-    ],
-    "row_ids": [
-      "05f2c864-acae-5d37-9923-bc0b7db76268"
-    ],
-    "tracks": [
-      {
-        "id": "nd-liti-kersti",
-        "variant": "",
-        "tempo": 88,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-3a589210d22ffebebf1c29b80d8082a0d793173923c3d2624887fc9bc5c5c3cd",
-        "content_hash": "3a589210d22ffebebf1c29b80d8082a0d793173923c3d2624887fc9bc5c5c3cd",
-        "musicxml": "melodi/data/nd-liti-kersti.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=36",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-liti-kersti-31.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-gudmund-og-signeliti",
-    "custom": true,
-    "title": "Gudmund og Signeliti",
-    "source_code": "ND",
-    "table_page": "34",
-    "source_title": "Norske dansevisur (1923), side 34",
-    "aliases": [
-      "Gudmund og Signeliti"
-    ],
-    "row_ids": [
-      "3e609e9e-ee61-5622-9623-a569ba530c82"
-    ],
-    "tracks": [
-      {
-        "id": "nd-gudmund-og-signeliti",
-        "variant": "",
-        "tempo": 100,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-e6b9c28e2193d3e5cf40ceade57c410c85e2196240ec315ca158fac311920571",
-        "content_hash": "e6b9c28e2193d3e5cf40ceade57c410c85e2196240ec315ca158fac311920571",
-        "musicxml": "melodi/data/nd-gudmund-og-signeliti.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=39",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-gudmund-og-signeliti-34.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-knut-liten-og-sylvelin",
-    "custom": true,
-    "title": "Knut liten og Sylvelin",
-    "source_code": "ND",
-    "table_page": "36",
-    "source_title": "Norske dansevisur (1923), side 36",
-    "aliases": [
-      "Knut liten og Sylvelin"
-    ],
-    "row_ids": [
-      "b4fef75c-7bb7-558b-849c-5ec1f3a6da72"
-    ],
-    "tracks": [
-      {
-        "id": "nd-knut-liten-og-sylvelin",
-        "variant": "",
-        "tempo": 88,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-1192795fcefe77def59a3e0447f66910f20cfc34a88248384db5abe030efe559",
-        "content_hash": "1192795fcefe77def59a3e0447f66910f20cfc34a88248384db5abe030efe559",
-        "musicxml": "melodi/data/nd-knut-liten-og-sylvelin.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=41",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-knut-liten-og-sylvelin-36.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-olav-liljukrans",
-    "custom": true,
-    "title": "Olav Liljukrans",
-    "source_code": "ND",
-    "table_page": "38",
-    "source_title": "Norske dansevisur (1923), side 38, 39",
-    "aliases": [
-      "Olav Liljukrans"
-    ],
-    "row_ids": [
-      "c9e0620c-e8a5-5074-9732-a3cf05b37b9c"
-    ],
-    "tracks": [
-      {
-        "id": "nd-olav-liljukrans",
-        "variant": "",
-        "tempo": 100,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-b694af6c0bdd7969a8da0ee938cacbf443b54869e21d62c463adfd3aff094637",
-        "content_hash": "b694af6c0bdd7969a8da0ee938cacbf443b54869e21d62c463adfd3aff094637",
-        "musicxml": "melodi/data/nd-olav-liljukrans.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=43",
-        "comment": "Moderato står i boka. Firedel = 100 er eit førebels avspelingsforslag. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-olav-liljukrans-38.jpg",
-          "melodi/notar/dansevisur/nd-olav-liljukrans-39.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-olafur-liljuros",
-    "custom": true,
-    "title": "Olafur Liljurós",
-    "source_code": "ND",
-    "table_page": "41",
-    "source_title": "Norske dansevisur (1923), side 41",
-    "aliases": [
-      "Olafur Liljurós"
-    ],
-    "row_ids": [
-      "6c6510d9-6b66-5be3-a270-12bb493a1ffd",
-      "94202982-fa12-58f0-a3a6-030fd15a5ce3"
-    ],
-    "tracks": [
-      {
-        "id": "nd-olafur-liljuros",
-        "variant": "",
-        "tempo": 88,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-41beefdec94cfd04c8ac47e74915dee2c3c5cf7740690f2303fd090527eb2bdd",
-        "content_hash": "41beefdec94cfd04c8ac47e74915dee2c3c5cf7740690f2303fd090527eb2bdd",
-        "musicxml": "melodi/data/nd-olafur-liljuros.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=46",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-olafur-liljuros-41.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-margit-hjukse",
-    "custom": true,
-    "title": "Margit Hjukse",
-    "source_code": "ND",
-    "table_page": "43",
-    "source_title": "Norske dansevisur (1923), side 43",
-    "aliases": [
-      "Margit Hjukse"
-    ],
-    "row_ids": [
-      "05cd484e-0ee2-583c-99ed-1e4cba611986"
-    ],
-    "tracks": [
-      {
-        "id": "nd-margit-hjukse",
-        "variant": "",
-        "tempo": 100,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-45deb1aa02bd552cfccfa56eff8285c4066c220ab12c98bc1d426f02d8855414",
-        "content_hash": "45deb1aa02bd552cfccfa56eff8285c4066c220ab12c98bc1d426f02d8855414",
-        "musicxml": "melodi/data/nd-margit-hjukse.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=48",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-margit-hjukse-43.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-solfager-og-ormekongen",
-    "custom": true,
-    "title": "Solfager og Ormekongen",
-    "source_code": "ND",
-    "table_page": "44",
-    "source_title": "Norske dansevisur (1923), side 44, 45",
-    "aliases": [
-      "Solfager og Ormekongen"
-    ],
-    "row_ids": [
-      "6ef7aa2b-9e7a-51d6-bc86-567363ff9389",
-      "ac165c86-3579-5491-af41-c9ddc2738e5c"
-    ],
-    "tracks": [
-      {
-        "id": "nd-solfager-og-ormekongen",
-        "variant": "",
-        "tempo": 88,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-39e535ed47a0644e9f56a8c1d84fe25be3e203b36590dc6eebf0cc4e11801d05",
-        "content_hash": "39e535ed47a0644e9f56a8c1d84fe25be3e203b36590dc6eebf0cc4e11801d05",
-        "musicxml": "melodi/data/nd-solfager-og-ormekongen.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=49",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-solfager-og-ormekongen-44.jpg",
-          "melodi/notar/dansevisur/nd-solfager-og-ormekongen-45.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-nykken-paa-kyrkjeveg",
-    "custom": true,
-    "title": "Nykken paa kyrkjeveg",
-    "source_code": "ND",
-    "table_page": "48",
-    "source_title": "Norske dansevisur (1923), side 48",
-    "aliases": [
-      "Nykken paa kyrkjeveg"
-    ],
-    "row_ids": [
-      "2f1ab086-e478-5151-a9f0-3647b4716c48"
-    ],
-    "tracks": [
-      {
-        "id": "nd-nykken-paa-kyrkjeveg",
-        "variant": "",
-        "tempo": 88,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-cda2daf1e884d304d1a287a777bdee2131bb985fdf5f79ccf6490e8d58be38c4",
-        "content_hash": "cda2daf1e884d304d1a287a777bdee2131bb985fdf5f79ccf6490e8d58be38c4",
-        "musicxml": "melodi/data/nd-nykken-paa-kyrkjeveg.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=53",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-nykken-paa-kyrkjeveg-48.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-veva-vadmaal",
-    "custom": true,
-    "title": "Veva vadmaal",
-    "source_code": "ND",
-    "table_page": "50",
-    "source_title": "Norske dansevisur (1923), side 50",
-    "aliases": [
-      "Veva vadmaal"
-    ],
-    "row_ids": [
-      "a4cb7ef2-91c1-5c4a-9ef1-0bc4b85888c0"
-    ],
-    "tracks": [
-      {
-        "id": "nd-veva-vadmaal",
-        "variant": "",
-        "tempo": 100,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-dc53d257a43a580a62a65a8531bd1deafa655fe99f7a8226ef8b2813e9411743",
-        "content_hash": "dc53d257a43a580a62a65a8531bd1deafa655fe99f7a8226ef8b2813e9411743",
-        "musicxml": "melodi/data/nd-veva-vadmaal.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=55",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-veva-vadmaal-50.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-toro-liti",
-    "custom": true,
-    "title": "Torø liti",
-    "source_code": "ND",
-    "table_page": "50",
-    "source_title": "Norske dansevisur (1923), side 50, 51",
-    "aliases": [
-      "Torø liti"
-    ],
-    "row_ids": [
-      "b56c9dd7-9f98-5b76-90d9-f90033cdddbc"
-    ],
-    "tracks": [
-      {
-        "id": "nd-toro-liti",
-        "variant": "",
-        "tempo": 100,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-58bb21022a0c46f69c12e0e1a5a8af9aa32605ff241fd113caaf275f99822fc1",
-        "content_hash": "58bb21022a0c46f69c12e0e1a5a8af9aa32605ff241fd113caaf275f99822fc1",
-        "musicxml": "melodi/data/nd-toro-liti.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=55",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-toro-liti-50.jpg",
-          "melodi/notar/dansevisur/nd-toro-liti-51.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-agnus-dei",
-    "custom": true,
-    "title": "Agnus dei",
-    "source_code": "ND",
-    "table_page": "52",
-    "source_title": "Norske dansevisur (1923), side 52",
-    "aliases": [
-      "Agnus dei"
-    ],
-    "row_ids": [
-      "86d2a0a7-9e61-529d-b3ab-796157cf26b5"
-    ],
-    "tracks": [
-      {
-        "id": "nd-agnus-dei",
-        "variant": "",
-        "tempo": 112,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-9b38869878453c8696be0281190a1daba6b794e964e9a0af8e111f36ece2dd08",
-        "content_hash": "9b38869878453c8696be0281190a1daba6b794e964e9a0af8e111f36ece2dd08",
-        "musicxml": "melodi/data/nd-agnus-dei.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=57",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-agnus-dei-52.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-ormen-lange",
-    "custom": true,
-    "title": "Ormen lange",
-    "source_code": "ND",
-    "table_page": "53",
-    "source_title": "Norske dansevisur (1923), side 53",
-    "aliases": [
-      "Ormen lange"
-    ],
-    "row_ids": [
-      "45152a66-dc2d-5cd4-9f82-a0bad04d8f1b",
-      "fe21dfff-8f6a-52f5-a765-4ff72fbbddb9"
-    ],
-    "tracks": [
-      {
-        "id": "nd-ormen-lange",
-        "variant": "",
-        "tempo": 80,
-        "beat_unit": 2,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-d44382832465ace3dd7414dbd1719a44447effed72b7440ed69083886979235e",
-        "content_hash": "d44382832465ace3dd7414dbd1719a44447effed72b7440ed69083886979235e",
-        "musicxml": "melodi/data/nd-ormen-lange.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=58",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-ormen-lange-53.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-reven-og-bjonnen",
-    "custom": true,
-    "title": "Reven og bjønnen",
-    "source_code": "ND",
-    "table_page": "64",
-    "source_title": "Norske dansevisur (1923), side 64",
-    "aliases": [
-      "Reven og bjønnen"
-    ],
-    "row_ids": [
-      "f2e6e463-7c7e-589e-a283-2401cac8c6c5"
-    ],
-    "tracks": [
-      {
-        "id": "nd-reven-og-bjonnen",
-        "variant": "",
-        "tempo": 108,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-c2fc9c1a3aec124ec8a64098dbb5184f03dda120386a1bc21d65a6a25781a578",
-        "content_hash": "c2fc9c1a3aec124ec8a64098dbb5184f03dda120386a1bc21d65a6a25781a578",
-        "musicxml": "melodi/data/nd-reven-og-bjonnen.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=69",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-reven-og-bjonnen-64.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-reven-og-nils-fiskar",
-    "custom": true,
-    "title": "Reven og Nils fiskar",
-    "source_code": "ND",
-    "table_page": "65",
-    "source_title": "Norske dansevisur (1923), side 65",
-    "aliases": [
-      "Reven og Nils fiskar"
-    ],
-    "row_ids": [
-      "3768b195-9d65-57ae-a6c7-255f39ae094c"
-    ],
-    "tracks": [
-      {
-        "id": "nd-reven-og-nils-fiskar",
-        "variant": "",
-        "tempo": 100,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-96b0765b420564c85475d5f0c5f12730060d907be016bd554bbf87fd4afa9fce",
-        "content_hash": "96b0765b420564c85475d5f0c5f12730060d907be016bd554bbf87fd4afa9fce",
-        "musicxml": "melodi/data/nd-reven-og-nils-fiskar.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=70",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-reven-og-nils-fiskar-65.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-han-mass-og-han-lasse",
-    "custom": true,
-    "title": "Han Mass og han Lasse",
-    "source_code": "ND",
-    "table_page": "67",
-    "source_title": "Norske dansevisur (1923), side 67, 68",
-    "aliases": [
-      "Han Mass og han Lasse"
-    ],
-    "row_ids": [
-      "4f945783-f6ad-5aa5-bc39-fb9f1cb1fd73"
-    ],
-    "tracks": [
-      {
-        "id": "nd-han-mass-og-han-lasse",
-        "variant": "",
-        "tempo": 88,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-7d0a9d2e833f35af3641103a49a59e5b8ae1b0aadfaa60fecb7fdfc05e928a1b",
-        "content_hash": "7d0a9d2e833f35af3641103a49a59e5b8ae1b0aadfaa60fecb7fdfc05e928a1b",
-        "musicxml": "melodi/data/nd-han-mass-og-han-lasse.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=72",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-han-mass-og-han-lasse-67.jpg",
-          "melodi/notar/dansevisur/nd-han-mass-og-han-lasse-68.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-fanteguten",
-    "custom": true,
-    "title": "Fanteguten",
-    "source_code": "ND",
-    "table_page": "69",
-    "source_title": "Norske dansevisur (1923), side 69",
-    "aliases": [
-      "Fanteguten"
-    ],
-    "row_ids": [
-      "07c4c306-afa8-59a6-b5c2-dcd9c6526f1f"
-    ],
-    "tracks": [
-      {
-        "id": "nd-fanteguten",
-        "variant": "",
-        "tempo": 100,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-92f244d93abe11509d5d8ec8cf6e4985e98a0085632ae92da4966fdcbc2b416e",
-        "content_hash": "92f244d93abe11509d5d8ec8cf6e4985e98a0085632ae92da4966fdcbc2b416e",
-        "musicxml": "melodi/data/nd-fanteguten.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=74",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-fanteguten-69.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-tor-brynjulv-og-flugo",
-    "custom": true,
-    "title": "Tor Brynjulv og flugo",
-    "source_code": "ND",
-    "table_page": "71",
-    "source_title": "Norske dansevisur (1923), side 71",
-    "aliases": [
-      "Tor Brynjulv og flugo"
-    ],
-    "row_ids": [
-      "27482315-8ea5-533e-ad6c-e5f6f46d1541"
-    ],
-    "tracks": [
-      {
-        "id": "nd-tor-brynjulv-og-flugo",
-        "variant": "",
-        "tempo": 108,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-9de17ea168241d176c8ba7ce2c130080142e3f9ea0036e29721f519a36b3df91",
-        "content_hash": "9de17ea168241d176c8ba7ce2c130080142e3f9ea0036e29721f519a36b3df91",
-        "musicxml": "melodi/data/nd-tor-brynjulv-og-flugo.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=76",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-tor-brynjulv-og-flugo-71.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-aa-koyre-vatten",
-    "custom": true,
-    "title": "Aa køyre vatten",
-    "source_code": "ND",
-    "table_page": "72",
-    "source_title": "Norske dansevisur (1923), side 72, 73",
-    "aliases": [
-      "Aa køyre vatten"
-    ],
-    "row_ids": [
-      "053146d5-ac0b-5f65-baa9-ebe81a8117c9"
-    ],
-    "tracks": [
-      {
-        "id": "nd-aa-koyre-vatten",
-        "variant": "",
-        "tempo": 104,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-918aaef4933505b88d22d1ca77e00fe77780a4b9373480a3e7c25141d8ee576b",
-        "content_hash": "918aaef4933505b88d22d1ca77e00fe77780a4b9373480a3e7c25141d8ee576b",
-        "musicxml": "melodi/data/nd-aa-koyre-vatten.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=77",
-        "comment": "Førebels tempo, firedel = 104. Repetisjonen på side 72 er skriven ut med begge tekstlinjene før etterstevet på side 73. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-aa-koyre-vatten-72.jpg",
-          "melodi/notar/dansevisur/nd-aa-koyre-vatten-73.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-bukkevisa",
-    "custom": true,
-    "title": "Bukkevisa",
-    "source_code": "ND",
-    "table_page": "74",
-    "source_title": "Norske dansevisur (1923), side 74",
-    "aliases": [
-      "Bukkevisa"
-    ],
-    "row_ids": [
-      "298b8601-4486-5bd1-95d9-4c618199c7e5",
-      "403f6e2f-5925-54d2-939b-3993528efc2d"
-    ],
-    "tracks": [
-      {
-        "id": "nd-bukkevisa",
-        "variant": "",
-        "tempo": 92,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-a6d88f1b37154d97d6393551a785e11c4fd210cc6ed0f88c19868c5a70f7decf",
-        "content_hash": "a6d88f1b37154d97d6393551a785e11c4fd210cc6ed0f88c19868c5a70f7decf",
-        "musicxml": "melodi/data/nd-bukkevisa.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=79",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Andre opptakt er avlesen som sekstendel, slik flagga står i trykket; inga taktfylling er lagd til.",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-bukkevisa-74.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-per-spelmann",
-    "custom": true,
-    "title": "Per spelmann",
-    "source_code": "ND",
-    "table_page": "74",
-    "source_title": "Norske dansevisur (1923), side 74, 75",
-    "aliases": [
-      "Per spelmann"
-    ],
-    "row_ids": [
-      "567ee49d-6a68-5bfa-93d3-833979879abb"
-    ],
-    "tracks": [
-      {
-        "id": "nd-per-spelmann",
-        "variant": "",
-        "tempo": 72,
-        "beat_unit": 1.5,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-4680371246374c61eff6f2cafb9850c8e15a08a8024268908c6917fc41dc7286",
-        "content_hash": "4680371246374c61eff6f2cafb9850c8e15a08a8024268908c6917fc41dc7286",
-        "musicxml": "melodi/data/nd-per-spelmann.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=79",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-per-spelmann-74.jpg",
-          "melodi/notar/dansevisur/nd-per-spelmann-75.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-kraakevisa",
-    "custom": true,
-    "title": "Kraakevisa",
-    "source_code": "ND",
-    "table_page": "75",
-    "source_title": "Norske dansevisur (1923), side 75",
-    "aliases": [
-      "Kraakevisa"
-    ],
-    "row_ids": [
-      "1ef0c7b9-6d3d-5580-808e-3a5a8d1b2b7e"
-    ],
-    "tracks": [
-      {
-        "id": "nd-kraakevisa",
-        "variant": "",
-        "tempo": 72,
-        "beat_unit": 1.5,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-6c7f3556f775d9a794d0031ccc141e766f46fc9d8e87e5287ffba4b48e428891",
-        "content_hash": "6c7f3556f775d9a794d0031ccc141e766f46fc9d8e87e5287ffba4b48e428891",
-        "musicxml": "melodi/data/nd-kraakevisa.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=80",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Boka trykkjer òg ein pause under opptaktsnoten. Her er den skrivne Ciss-opptakta med.",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-kraakevisa-75.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-aka-paa-isen-haale",
-    "custom": true,
-    "title": "Aka paa isen haale",
-    "source_code": "ND",
-    "table_page": "77",
-    "source_title": "Norske dansevisur (1923), side 77",
-    "aliases": [
-      "Aka paa isen haale"
-    ],
-    "row_ids": [
-      "0d13c926-c8a1-57f9-ac2f-00f333d475b3"
-    ],
-    "tracks": [
-      {
-        "id": "nd-aka-paa-isen-haale",
-        "variant": "",
-        "tempo": 72,
-        "beat_unit": 1.5,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-3a3b21ce3988286f9000c6652e4a22c942473ad32046caba1d1c9338c555b945",
-        "content_hash": "3a3b21ce3988286f9000c6652e4a22c942473ad32046caba1d1c9338c555b945",
-        "musicxml": "melodi/data/nd-aka-paa-isen-haale.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=82",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-aka-paa-isen-haale-77.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-inga-litimor",
-    "custom": true,
-    "title": "Inga Litimor",
-    "source_code": "ND",
-    "table_page": "79",
-    "source_title": "Norske dansevisur (1923), side 79",
-    "aliases": [
-      "Inga Litimor"
-    ],
-    "row_ids": [
-      "ab4eda69-06a6-5f9b-bcf8-ef9d3c0340e9"
-    ],
-    "tracks": [
-      {
-        "id": "nd-inga-litimor",
-        "variant": "",
-        "tempo": 88,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-560de13cd912b62f5894fc88765d8cba86e624c742062c3d8dd5098cacdfe96a",
-        "content_hash": "560de13cd912b62f5894fc88765d8cba86e624c742062c3d8dd5098cacdfe96a",
-        "musicxml": "melodi/data/nd-inga-litimor.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=84",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-inga-litimor-79.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-anne-sveltihel",
-    "custom": true,
-    "title": "Anne Sveltihel",
-    "source_code": "ND",
-    "table_page": "80",
-    "source_title": "Norske dansevisur (1923), side 80, 81",
-    "aliases": [
-      "Anne Sveltihel"
-    ],
-    "row_ids": [
-      "838bae66-fe60-5ef0-92c8-8b30e3c3f493"
-    ],
-    "tracks": [
-      {
-        "id": "nd-anne-sveltihel",
-        "variant": "",
-        "tempo": 112,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-48253bca9dc094daa899efe886c2957ccec0f02a2f03eb628e1c1b93d3f1f9b1",
-        "content_hash": "48253bca9dc094daa899efe886c2957ccec0f02a2f03eb628e1c1b93d3f1f9b1",
-        "musicxml": "melodi/data/nd-anne-sveltihel.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=85",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-anne-sveltihel-80.jpg",
-          "melodi/notar/dansevisur/nd-anne-sveltihel-81.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-eg-gjaette-tulla",
-    "custom": true,
-    "title": "Eg gjætte Tulla",
-    "source_code": "ND",
-    "table_page": "82",
-    "source_title": "Norske dansevisur (1923), side 82, 83",
-    "aliases": [
-      "Eg gjætte Tulla"
-    ],
-    "row_ids": [
-      "97e70752-fd0e-5a16-82fb-efaaafedd7ac"
-    ],
-    "tracks": [
-      {
-        "id": "nd-eg-gjaette-tulla",
-        "variant": "",
-        "tempo": 88,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-4665db1fc2adb1c735058f78131bc809e5767d1e9ba81ed8a661240c551b4f4f",
-        "content_hash": "4665db1fc2adb1c735058f78131bc809e5767d1e9ba81ed8a661240c551b4f4f",
-        "musicxml": "melodi/data/nd-eg-gjaette-tulla.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=87",
-        "comment": "Andante, più moto og a tempo er noterte i boka. Firedel = 88 og 108 er førebelse avspelingsforslag. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-eg-gjaette-tulla-82.jpg",
-          "melodi/notar/dansevisur/nd-eg-gjaette-tulla-83.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-haavard-hedde",
-    "custom": true,
-    "title": "Haavard Hedde",
-    "source_code": "ND",
-    "table_page": "83",
-    "source_title": "Norske dansevisur (1923), side 83, 84",
-    "aliases": [
-      "Haavard Hedde"
-    ],
-    "row_ids": [
-      "69357a25-b85c-5136-bad8-ba1d021d7b4a"
-    ],
-    "tracks": [
-      {
-        "id": "nd-haavard-hedde",
-        "variant": "",
-        "tempo": 88,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-d2f1a37f8129cb3860bc4ad0668bc85f6fe4d46d8ecd8b7a0a5ba0cc56a60bd7",
-        "content_hash": "d2f1a37f8129cb3860bc4ad0668bc85f6fe4d46d8ecd8b7a0a5ba0cc56a60bd7",
-        "musicxml": "melodi/data/nd-haavard-hedde.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=88",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-haavard-hedde-83.jpg",
-          "melodi/notar/dansevisur/nd-haavard-hedde-84.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-eg-veit-ei-liti-gjente",
-    "custom": true,
-    "title": "Eg veit ei liti gjente",
-    "source_code": "ND",
-    "table_page": "85",
-    "source_title": "Norske dansevisur (1923), side 85",
-    "aliases": [
-      "Eg veit ei liti gjente"
-    ],
-    "row_ids": [
-      "4c3c85ca-c11e-54b5-a1a6-f2b1f2fdc7f6"
-    ],
-    "tracks": [
-      {
-        "id": "nd-eg-veit-ei-liti-gjente",
-        "variant": "",
-        "tempo": 88,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-8eba338f266990c75e74f2049a416fb97eb3e98a1bfd7e165964f67bec0587c8",
-        "content_hash": "8eba338f266990c75e74f2049a416fb97eb3e98a1bfd7e165964f67bec0587c8",
-        "musicxml": "melodi/data/nd-eg-veit-ei-liti-gjente.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=90",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-eg-veit-ei-liti-gjente-85.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-aa-tostein-tala-til-staven-sin",
-    "custom": true,
-    "title": "Aa Tostein tala til staven sin",
-    "source_code": "ND",
-    "table_page": "86",
-    "source_title": "Norske dansevisur (1923), side 86",
-    "aliases": [
-      "Aa Tostein tala til staven sin"
-    ],
-    "row_ids": [
-      "65b90c9f-8671-54a1-a0eb-4353158c2c90"
-    ],
-    "tracks": [
-      {
-        "id": "nd-aa-tostein-tala-til-staven-sin",
-        "variant": "",
-        "tempo": 96,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-9f787ab8121abf59c37d379e66564750261d5c4c2f4acab3c8f08b2fc2bc1b8f",
-        "content_hash": "9f787ab8121abf59c37d379e66564750261d5c4c2f4acab3c8f08b2fc2bc1b8f",
-        "musicxml": "melodi/data/nd-aa-tostein-tala-til-staven-sin.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=91",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-aa-tostein-tala-til-staven-sin-86.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-paal-paa-haugom",
-    "custom": true,
-    "title": "Paal paa haugom",
-    "source_code": "ND",
-    "table_page": "87",
-    "source_title": "Norske dansevisur (1923), side 87, 88",
-    "aliases": [
-      "Paal paa haugom"
-    ],
-    "row_ids": [
-      "3dc49bf7-ea77-5e06-ba7e-7d7dae462ab4"
-    ],
-    "tracks": [
-      {
-        "id": "nd-paal-paa-haugom",
-        "variant": "",
-        "tempo": 100,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-897dadc1afdf4d4171fd688fa5a249b57b215350a05f106e9269727fb38b1d11",
-        "content_hash": "897dadc1afdf4d4171fd688fa5a249b57b215350a05f106e9269727fb38b1d11",
-        "musicxml": "melodi/data/nd-paal-paa-haugom.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=92",
-        "comment": "Førebels tempo, firedel = 100. Dei to tekstlinjene før etterstevet er skrivne ut, og «Klukk»-etterstevet blir repetert som i boka. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-paal-paa-haugom-87.jpg",
-          "melodi/notar/dansevisur/nd-paal-paa-haugom-88.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-fraanarormen-og-yslandsgalten",
-    "custom": true,
-    "title": "Fraanarormen og Yslandsgalten",
-    "source_code": "ND",
-    "table_page": "18",
-    "source_title": "Norske dansevisur (1923), side 18",
-    "aliases": [
-      "Fraanarormen og Yslandsgalten"
-    ],
-    "row_ids": [
-      "82c19a5b-9eec-57fa-a919-97ea8f67e036"
-    ],
-    "tracks": [
-      {
-        "id": "nd-fraanarormen-og-yslandsgalten",
-        "variant": "",
-        "tempo": 96,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-84edd8751062da9fbadc05869b7409813e4e4ab461699de614b7d4aba0382d9f",
-        "content_hash": "84edd8751062da9fbadc05869b7409813e4e4ab461699de614b7d4aba0382d9f",
-        "musicxml": "melodi/data/nd-fraanarormen-og-yslandsgalten.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=23",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Triolen på «fri» har ein åttandedel og ein sekstendel; den neste tonen står utanfor triolen. Taktskiftet til 2/4 er bevart.",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-fraanarormen-og-yslandsgalten-18.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-dvergemoy",
-    "custom": true,
-    "title": "Dvergemøy",
-    "source_code": "ND",
-    "table_page": "55",
-    "source_title": "Norske dansevisur (1923), side 55, 56",
-    "aliases": [
-      "Dvergemøy"
-    ],
-    "row_ids": [
-      "55581893-4b85-5c34-9344-269f084bd5e8"
-    ],
-    "tracks": [
-      {
-        "id": "nd-dvergemoy",
-        "variant": "",
-        "tempo": 80,
-        "beat_unit": 2,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-6c0b71fcaa7148247e512748b45477ff747de1b8838fc3b383dee3a1a21fa56b",
-        "content_hash": "6c0b71fcaa7148247e512748b45477ff747de1b8838fc3b383dee3a1a21fa56b",
-        "musicxml": "melodi/data/nd-dvergemoy.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=60",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Triolgruppene i etterstevet har to notar: halvnote og firedel. Dei har ulik lengd, og er ikkje to jamlange halvnotar.",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-dvergemoy-55.jpg",
-          "melodi/notar/dansevisur/nd-dvergemoy-56.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-sigurd-svein",
-    "custom": true,
-    "title": "Sigurd svein",
-    "source_code": "ND",
-    "table_page": "121",
-    "source_title": "Norske dansevisur (1923), side 121",
-    "aliases": [
-      "Sigurd svein"
-    ],
-    "row_ids": [
-      "9475db07-0922-5022-9355-7b2586cb3bf1"
-    ],
-    "tracks": [
-      {
-        "id": "nd-sigurd-svein",
-        "variant": "",
-        "tempo": 100,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-d67c55800b7f3c87d9495f6274b1d287e0febc817124f8d55b655f1f813e5da3",
-        "content_hash": "d67c55800b7f3c87d9495f6274b1d287e0febc817124f8d55b655f1f813e5da3",
-        "musicxml": "melodi/data/nd-sigurd-svein.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=126",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-sigurd-svein-121.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-nykken-og-heiemo",
-    "custom": true,
-    "title": "Nykken og Heiemo",
-    "source_code": "ND",
-    "table_page": "130",
-    "source_title": "Norske dansevisur (1923), side 130",
-    "aliases": [
-      "Nykken og Heiemo"
-    ],
-    "row_ids": [
-      "8e8ae87c-960a-5d77-b75d-2f56f3bcc2ec"
-    ],
-    "tracks": [
-      {
-        "id": "nd-nykken-og-heiemo",
-        "variant": "",
-        "tempo": 88,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-2fe68f5ee6d709fb921e72cc0bc32cfd8efa3cb16e40d201a24d37535a5b9ac8",
-        "content_hash": "2fe68f5ee6d709fb921e72cc0bc32cfd8efa3cb16e40d201a24d37535a5b9ac8",
-        "musicxml": "melodi/data/nd-nykken-og-heiemo.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=135",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-nykken-og-heiemo-130.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-den-bakvende-visa",
-    "custom": true,
-    "title": "Den bakvende visa",
-    "source_code": "ND",
-    "table_page": "137",
-    "source_title": "Norske dansevisur (1923), side 137",
-    "aliases": [
-      "Den bakvende visa"
-    ],
-    "row_ids": [
-      "e9e25adb-7ff0-518a-9688-32263c3da797"
-    ],
-    "tracks": [
-      {
-        "id": "nd-den-bakvende-visa",
-        "variant": "",
-        "tempo": 76,
-        "beat_unit": 1.5,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-de939fd9cf721dcbc291d7437143bf21674c020ff47a8365edc2f0bc46daeeaf",
-        "content_hash": "de939fd9cf721dcbc291d7437143bf21674c020ff47a8365edc2f0bc46daeeaf",
-        "musicxml": "melodi/data/nd-den-bakvende-visa.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=142",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Begge tekstlinjene under den repeterte melodien er skrivne ut før siste delen av verset. Boka har to faste b-ar; oppløysingsteikna og krossane er bevarte.",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-den-bakvende-visa-137.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-rotnams-knut",
-    "custom": true,
-    "title": "Røtnams Knut",
-    "source_code": "ND",
-    "table_page": "138",
-    "source_title": "Norske dansevisur (1923), side 138, 139",
-    "aliases": [
-      "Røtnams Knut"
-    ],
-    "row_ids": [
-      "fac91fd3-2cdb-55ca-8215-0a90bb3dbe60"
-    ],
-    "tracks": [
-      {
-        "id": "nd-rotnams-knut",
-        "variant": "",
-        "tempo": 104,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-4df511675e29426eecf62a4b2ea4bf9134b7505ac5741b1225b27a918264e59c",
-        "content_hash": "4df511675e29426eecf62a4b2ea4bf9134b7505ac5741b1225b27a918264e59c",
-        "musicxml": "melodi/data/nd-rotnams-knut.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=143",
-        "comment": "Boka oppgjev Allegretto; firedel = 104 er eit førebels avspelingsforslag. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-rotnams-knut-138.jpg",
-          "melodi/notar/dansevisur/nd-rotnams-knut-139.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-truls-med-bogen",
-    "custom": true,
-    "title": "Truls med bogen",
-    "source_code": "ND",
-    "table_page": "139",
-    "source_title": "Norske dansevisur (1923), side 139",
-    "aliases": [
-      "Truls med bogen"
-    ],
-    "row_ids": [
-      "898f080e-bf55-5b24-afb0-45ae82af15f1"
-    ],
-    "tracks": [
-      {
-        "id": "nd-truls-med-bogen",
-        "variant": "",
-        "tempo": 104,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-636e217e4d462f4339e3a224ec6d1f7a5bc0eaa962a736118bc4110e6ef3508a",
-        "content_hash": "636e217e4d462f4339e3a224ec6d1f7a5bc0eaa962a736118bc4110e6ef3508a",
-        "musicxml": "melodi/data/nd-truls-med-bogen.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=144",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-truls-med-bogen-139.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-ifjor-gjaett-eg-gjeitinn",
-    "custom": true,
-    "title": "Ifjor gjætt’ eg gjeitinn",
-    "source_code": "ND",
-    "table_page": "144",
-    "source_title": "Norske dansevisur (1923), side 144",
-    "aliases": [
-      "Ifjor gjætt’ eg gjeitinn"
-    ],
-    "row_ids": [
-      "29312e21-6704-5dcc-a4ac-1cdd290c7e05"
-    ],
-    "tracks": [
-      {
-        "id": "nd-ifjor-gjaett-eg-gjeitinn",
-        "variant": "",
-        "tempo": 104,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-b27fbd9a22a0a3390fb4e5e1eb1a6f687aa8efe7454f1fe64f71e17e75c2dcf6",
-        "content_hash": "b27fbd9a22a0a3390fb4e5e1eb1a6f687aa8efe7454f1fe64f71e17e75c2dcf6",
-        "musicxml": "melodi/data/nd-ifjor-gjaett-eg-gjeitinn.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=149",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-ifjor-gjaett-eg-gjeitinn-144.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-ei-gjente-eg-saag",
-    "custom": true,
-    "title": "Ei gjente eg saag",
-    "source_code": "ND",
-    "table_page": "148",
-    "source_title": "Norske dansevisur (1923), side 148",
-    "aliases": [
-      "Ei gjente eg saag"
-    ],
-    "row_ids": [
-      "4d740417-8803-5497-8a9f-3dd78f78dadd"
-    ],
-    "tracks": [
-      {
-        "id": "nd-ei-gjente-eg-saag",
-        "variant": "",
-        "tempo": 104,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-5687becf1bf8ccf8bc70ceedab322ac11ab0234168488ece0f2ee0d7cc1c500b",
-        "content_hash": "5687becf1bf8ccf8bc70ceedab322ac11ab0234168488ece0f2ee0d7cc1c500b",
-        "musicxml": "melodi/data/nd-ei-gjente-eg-saag.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=153",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Boka oppgjev Johs. Helleland ved melodien og Vinje ved teksten.",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-ei-gjente-eg-saag-148.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-det-var-i-kveld",
-    "custom": true,
-    "title": "Det var i kveld, medan tankane sveiv",
-    "source_code": "ND",
-    "table_page": "151",
-    "source_title": "Norske dansevisur (1923), side 151",
-    "aliases": [
-      "Det var i kveld, medan tankane sveiv"
-    ],
-    "row_ids": [
-      "330c916c-0844-52cd-9740-960f9c5361d9"
-    ],
-    "tracks": [
-      {
-        "id": "nd-det-var-i-kveld",
-        "variant": "",
-        "tempo": 76,
-        "beat_unit": 1.5,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-16d65eb1221b614dd8fb2acfd1417a2b27d05411c1fdda317b92ab6ac713918d",
-        "content_hash": "16d65eb1221b614dd8fb2acfd1417a2b27d05411c1fdda317b92ab6ac713918d",
-        "musicxml": "melodi/data/nd-det-var-i-kveld.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=156",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Begge tekstlinjene under repetisjonen er skrivne ut, slik at eit heilt fyrstevers blir spela før slutt. Fermatane er bevarte som notasjon.",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-det-var-i-kveld-151.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-olav-liljukrans-ny-tone",
-    "custom": true,
-    "title": "Olav Liljukrans – dansk tone frå vers 11",
-    "source_code": "ND",
-    "table_page": "159",
-    "source_title": "Norske dansevisur (1923), side 159",
-    "aliases": [
-      "Olav Liljukrans – dansk tone frå vers 11"
-    ],
-    "row_ids": [
-      "b6608603-efa2-5764-ab47-08e8a56d7285"
-    ],
-    "tracks": [
-      {
-        "id": "nd-olav-liljukrans-ny-tone",
-        "variant": "",
-        "tempo": 104,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-6906559974b004d1971df8b9a614f2040993fa592f24611cfc82da81dc7906a1",
-        "content_hash": "6906559974b004d1971df8b9a614f2040993fa592f24611cfc82da81dc7906a1",
-        "musicxml": "melodi/data/nd-olav-liljukrans-ny-tone.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=164",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Boka seier at denne danske tonen kan brukast frå vers 11. Tonen står som eit eige alternativ til melodien på side 38–39.",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-olav-liljukrans-ny-tone-159.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-maidans",
-    "custom": true,
-    "title": "Maidans",
-    "source_code": "ND",
-    "table_page": "159",
-    "source_title": "Norske dansevisur (1923), side 159, 160",
-    "aliases": [
-      "Maidans"
-    ],
-    "row_ids": [
-      "db5486a2-d76e-5b04-90de-69496e4b3afd"
-    ],
-    "tracks": [
-      {
-        "id": "nd-maidans",
-        "variant": "",
-        "tempo": 100,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-bd74517f04b4361b9df287c2b289d81cb863f60fff331c537bcdaf019f4be41a",
-        "content_hash": "bd74517f04b4361b9df287c2b289d81cb863f60fff331c537bcdaf019f4be41a",
-        "musicxml": "melodi/data/nd-maidans.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=164",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Åttetalet under G-nøkkelen på side 159 er bevart: melodien kling ein oktav under vanleg G-nøkkel.",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-maidans-159.jpg",
-          "melodi/notar/dansevisur/nd-maidans-160.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-eg-ser-deg-utfor-gluggen",
-    "custom": true,
-    "title": "Eg ser deg utfor gluggen",
-    "source_code": "ND",
-    "table_page": "142",
-    "source_title": "Norske dansevisur (1923), side 142",
-    "aliases": [
-      "Eg ser deg utfor gluggen"
-    ],
-    "row_ids": [
-      "93928ee0-307d-5c3d-bb0e-83ee0c8d49e8"
-    ],
-    "tracks": [
-      {
-        "id": "nd-eg-ser-deg-utfor-gluggen",
-        "variant": "",
-        "tempo": 64,
-        "beat_unit": 1.5,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-9c15d9975fa7d194df63de61eacc9c6de925932b2fd33f55da9ca1cb34dadbbc",
-        "content_hash": "9c15d9975fa7d194df63de61eacc9c6de925932b2fd33f55da9ca1cb34dadbbc",
-        "musicxml": "melodi/data/nd-eg-ser-deg-utfor-gluggen.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=147",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Boka skiftar frå ingen faste forteikn til tre krossar i siste delen og bed om snøggare tempo. Begge tekstlinjene i repetisjonen er skrivne ut.",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-eg-ser-deg-utfor-gluggen-142.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-ro-fjorden",
-    "custom": true,
-    "title": "Ro fjorden",
-    "source_code": "ND",
-    "table_page": "141",
-    "source_title": "Norske dansevisur (1923), side 141",
-    "aliases": [
-      "Ro fjorden"
-    ],
-    "row_ids": [
-      "a0f57679-6799-5068-b02d-c1460f7e9900"
-    ],
-    "tracks": [
-      {
-        "id": "nd-ro-fjorden",
-        "variant": "",
+        "id": "nft-085",
+        "variant": "Slått nr. 85",
         "tempo": 84,
         "beat_unit": 1,
-        "instrument": "piano",
+        "instrument": "violin",
         "generation": {
           "date": "2026-12-09",
           "agent": "Codex"
         },
         "contributor": "",
-        "revision": "base-911599dee83589b1e75dff25c1448e18b90123c26c82b65a3c06e40340721816",
-        "content_hash": "911599dee83589b1e75dff25c1448e18b90123c26c82b65a3c06e40340721816",
-        "musicxml": "melodi/data/nd-ro-fjorden.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=146",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "revision": "base-2f141862078b41dff44d3751a93d801127f97461125275b56e03c4a3eefdb271",
+        "content_hash": "2f141862078b41dff44d3751a93d801127f97461125275b56e03c4a3eefdb271",
+        "musicxml": "melodi/data/nft-085.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=397",
+        "comment": "Boka oppgjev firedel ≈ 84.",
         "score_images": [
-          "melodi/notar/dansevisur/nd-ro-fjorden-141.jpg"
+          "melodi/notar/turdansar-nft-085-397.jpg"
         ],
         "book_notation": true
       }
     ]
   },
   {
-    "id": "nd-stev-5",
+    "id": "nft-092",
     "custom": true,
-    "title": "Stev 5 – Aa nei somenn",
-    "source_code": "ND",
-    "table_page": "109",
-    "source_title": "Norske dansevisur (1923), side 109",
+    "title": "Åttapardansen – Dei Hytlan",
+    "source_code": "NF:T",
+    "table_page": "271",
+    "source_title": "Norske folkedansar: turdansar (1991), side 404",
     "aliases": [
-      "Stev 5 – Aa nei somenn"
+      "Åttapardansen – Dei Hytlan"
     ],
     "row_ids": [
-      "2e1fd553-d8da-5ccc-b76e-42c9615e8d25"
+      "4d5c9915-af4a-5506-8094-8518aaa18e57",
+      "d8f8bfcc-34d8-5c38-9ee4-cec09b8b3d10"
     ],
     "tracks": [
       {
-        "id": "nd-stev-5",
-        "variant": "",
-        "tempo": 104,
+        "id": "nft-092",
+        "variant": "Slått nr. 92",
+        "tempo": 83,
         "beat_unit": 1,
-        "instrument": "piano",
+        "instrument": "violin",
         "generation": {
           "date": "2026-12-09",
           "agent": "Codex"
         },
         "contributor": "",
-        "revision": "base-cbaf4199ea9b1bed48ed8e1a43db4a8bf15eddd41a5c0d9edd044c3ddb067f40",
-        "content_hash": "cbaf4199ea9b1bed48ed8e1a43db4a8bf15eddd41a5c0d9edd044c3ddb067f40",
-        "musicxml": "melodi/data/nd-stev-5.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=114",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Boka merkar dette stev nr. 5 «Etter Landstad». «Aasof Edland» på side 146 viser uttrykkeleg til denne tonen. Avspelinga bevarer teksten under notane på side 109.",
+        "revision": "base-02f93e677d57999c6266589575739b59433b3aad6a776ef2af6b23f42d269ee3",
+        "content_hash": "02f93e677d57999c6266589575739b59433b3aad6a776ef2af6b23f42d269ee3",
+        "musicxml": "melodi/data/nft-092.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=404",
+        "comment": "Boka oppgjev firedel ≈ 78–88. Reinlenderslått etter Ivar Fuglestad, brukt i boka som døme på lokal slåttetradisjon. Den valfrie parentesnoten i fyrste takt er med.",
         "score_images": [
-          "melodi/notar/dansevisur/nd-stev-5-109.jpg"
+          "melodi/notar/turdansar-nft-092-404.jpg"
         ],
         "book_notation": true
       }
     ]
   },
   {
-    "id": "nd-heimreisa-fraa-saeteren",
+    "id": "nft-095",
     "custom": true,
-    "title": "Heimreisa fraa sæteren",
-    "source_code": "ND",
-    "table_page": "154",
-    "source_title": "Norske dansevisur (1923), side 154, 155",
+    "title": "Enkemannsvalsen",
+    "source_code": "NF:T",
+    "table_page": "286",
+    "source_title": "Norske folkedansar: turdansar (1991), side 406, 407",
     "aliases": [
-      "Heimreisa fraa sæteren"
+      "Enkemannsvalsen"
     ],
     "row_ids": [
-      "0a5657b2-7bd4-50aa-a3ef-6c22c03ca543"
+      "f8337051-a48c-5c90-812c-42fa5b6d7d80"
     ],
     "tracks": [
       {
-        "id": "nd-heimreisa-fraa-saeteren",
-        "variant": "",
-        "tempo": 104,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-6a356838c4fa961145f8d2bcd2a4661a169205e9396b41deaf290fdd49e86a4b",
-        "content_hash": "6a356838c4fa961145f8d2bcd2a4661a169205e9396b41deaf290fdd49e86a4b",
-        "musicxml": "melodi/data/nd-heimreisa-fraa-saeteren.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=159",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Heile notasjonen går over side 154–155. Forslaga før «gjort», «laas», «os» og «gla» er bevarte.",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-heimreisa-fraa-saeteren-154.jpg",
-          "melodi/notar/dansevisur/nd-heimreisa-fraa-saeteren-155.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-akkedas-millom-mann-og-kjerring",
-    "custom": true,
-    "title": "Akkedas millom mann og kjerring",
-    "source_code": "ND",
-    "table_page": "155",
-    "source_title": "Norske dansevisur (1923), side 155, 156",
-    "aliases": [
-      "Akkedas millom mann og kjerring"
-    ],
-    "row_ids": [
-      "d71278b7-3f63-5785-973d-7e1e3b587a64"
-    ],
-    "tracks": [
-      {
-        "id": "nd-akkedas-millom-mann-og-kjerring",
-        "variant": "",
-        "tempo": 104,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-312e29f5b70d6cad4ce3a2c655fcee4f26d5b203f3efa5705a1c2a1f43643cf9",
-        "content_hash": "312e29f5b70d6cad4ce3a2c655fcee4f26d5b203f3efa5705a1c2a1f43643cf9",
-        "musicxml": "melodi/data/nd-akkedas-millom-mann-og-kjerring.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=160",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-akkedas-millom-mann-og-kjerring-155.jpg",
-          "melodi/notar/dansevisur/nd-akkedas-millom-mann-og-kjerring-156.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-so-tente-eg-meg",
-    "custom": true,
-    "title": "So tente eg meg hjaa ein telebondemann – vers 1",
-    "source_code": "ND",
-    "table_page": "158",
-    "source_title": "Norske dansevisur (1923), side 158",
-    "aliases": [
-      "So tente eg meg hjaa ein telebondemann – vers 1"
-    ],
-    "row_ids": [
-      "9356a98d-e265-56f1-88b3-3a1b263fe75a"
-    ],
-    "tracks": [
-      {
-        "id": "nd-so-tente-eg-meg",
-        "variant": "",
-        "tempo": 104,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-eb1e9b2be68ffd2f64e48af4564204031d0a55598999059fec0a09d00d4dd9ea",
-        "content_hash": "eb1e9b2be68ffd2f64e48af4564204031d0a55598999059fec0a09d00d4dd9ea",
-        "musicxml": "melodi/data/nd-so-tente-eg-meg.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=163",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Dette er fyrsteverset. Boka viser òg eit fullt døme på det sjuande, samlande verset; det ligg som ei eiga avspeling.",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-so-tente-eg-meg-158.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-so-tente-eg-meg-vers-7",
-    "custom": true,
-    "title": "So tente eg meg hjaa ein telebondemann – vers 7",
-    "source_code": "ND",
-    "table_page": "158",
-    "source_title": "Norske dansevisur (1923), side 158, 159",
-    "aliases": [
-      "So tente eg meg hjaa ein telebondemann – vers 7"
-    ],
-    "row_ids": [
-      "9356a98d-e265-56f1-88b3-3a1b263fe75a"
-    ],
-    "tracks": [
-      {
-        "id": "nd-so-tente-eg-meg-vers-7",
-        "variant": "",
-        "tempo": 104,
-        "beat_unit": 1,
-        "instrument": "piano",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-b17506c9672a5ab7031472010ac4d8397810cc7cfe72647ce3dc6ba8d00643fc",
-        "content_hash": "b17506c9672a5ab7031472010ac4d8397810cc7cfe72647ce3dc6ba8d00643fc",
-        "musicxml": "melodi/data/nd-so-tente-eg-meg-vers-7.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=163",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Det sjuande verset følgjer bokdømet: hund, katt, geit, sau, ku, hest og til slutt garden. Namna på kua og hesten står på side 159.",
-        "score_images": [
-          "melodi/notar/dansevisur/nd-so-tente-eg-meg-vers-7-158.jpg",
-          "melodi/notar/dansevisur/nd-so-tente-eg-meg-vers-7-159.jpg"
-        ],
-        "book_notation": true
-      }
-    ]
-  },
-  {
-    "id": "nd-so-rodde-me-ut",
-    "custom": true,
-    "title": "So rodde me ut paa seiegrunnen",
-    "source_code": "ND",
-    "table_page": "143",
-    "source_title": "Norske dansevisur (1923), side 143, 144",
-    "aliases": [
-      "So rodde me ut paa seiegrunnen"
-    ],
-    "row_ids": [
-      "e5d1c6fc-9cd4-53c7-83de-7fca902a2371"
-    ],
-    "tracks": [
-      {
-        "id": "nd-so-rodde-me-ut",
-        "variant": "",
+        "id": "nft-095",
+        "variant": "Slått nr. 95",
         "tempo": 96,
         "beat_unit": 1,
-        "instrument": "piano",
+        "instrument": "violin",
         "generation": {
           "date": "2026-12-09",
           "agent": "Codex"
         },
         "contributor": "",
-        "revision": "base-037af1b78675239e331a0bbe4772a5d3e0dccf04c4d8744e6b52f3aca88d46dd",
-        "content_hash": "037af1b78675239e331a0bbe4772a5d3e0dccf04c4d8744e6b52f3aca88d46dd",
-        "musicxml": "melodi/data/nd-so-rodde-me-ut.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=148",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Både vers og etterstev er tekne med frå dei to notesidene. Forslag, triolar og fermatar er bevarte.",
+        "revision": "base-b2546c6e8ba2a1cc2fc535d66f13426c13146f3e85e91f2906725fd7b50de4d5",
+        "content_hash": "b2546c6e8ba2a1cc2fc535d66f13426c13146f3e85e91f2906725fd7b50de4d5",
+        "musicxml": "melodi/data/nft-095.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=406",
+        "comment": "Boka oppgjev firedel ≈ 96 i todelen og 168 i valsen.",
         "score_images": [
-          "melodi/notar/dansevisur/nd-so-rodde-me-ut-143.jpg",
-          "melodi/notar/dansevisur/nd-so-rodde-me-ut-144.jpg"
+          "melodi/notar/turdansar-nft-095-406.jpg",
+          "melodi/notar/turdansar-nft-095-407.jpg"
         ],
         "book_notation": true
       }
     ]
   },
   {
-    "id": "nd-draumkvaedet-i",
+    "id": "nft-096",
     "custom": true,
-    "title": "Draumkvædet I",
-    "source_code": "ND",
-    "table_page": "115",
-    "source_title": "Norske dansevisur (1923), side 115",
+    "title": "Stjernetur – vals etter Syver Stene",
+    "source_code": "NF:T",
+    "table_page": "284",
+    "source_title": "Norske folkedansar: turdansar (1991), side 407",
     "aliases": [
-      "Draumkvædet I"
+      "Stjernetur – vals etter Syver Stene"
     ],
     "row_ids": [
-      "dfb37039-e793-559b-acb8-420a89e3c1ec"
+      "896536d6-cd26-5493-b234-1c56411ebb20"
     ],
     "tracks": [
       {
-        "id": "nd-draumkvaedet-i",
-        "variant": "",
-        "tempo": 96,
+        "id": "nft-096",
+        "variant": "Slått nr. 96",
+        "tempo": 171,
         "beat_unit": 1,
-        "instrument": "piano",
+        "instrument": "violin",
         "generation": {
           "date": "2026-12-09",
           "agent": "Codex"
         },
         "contributor": "",
-        "revision": "base-795c749bbb7874775f93b6786af71ff4a58a00614cd7958e150c3872ea6bfb85",
-        "content_hash": "795c749bbb7874775f93b6786af71ff4a58a00614cd7958e150c3872ea6bfb85",
-        "musicxml": "melodi/data/nd-draumkvaedet-i.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=120",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Den trykte takten ved «heve sove so» er ein halv firedel lengre enn 2/4. Avskrifta bevarer notelengdene utan å leggje til eller fjerne tonar.",
+        "revision": "base-88ab49625fc9ca956795284831954c73aeca7d8b9d90d5ea5894140c281cc4d4",
+        "content_hash": "88ab49625fc9ca956795284831954c73aeca7d8b9d90d5ea5894140c281cc4d4",
+        "musicxml": "melodi/data/nft-096.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=407",
+        "comment": "Boka oppgjev firedel ≈ 162–180. Vals nr. 68 etter Syver Stene er teken med som døme på lokal musikktradisjon.",
         "score_images": [
-          "melodi/notar/dansevisur/nd-draumkvaedet-i-115.jpg"
+          "melodi/notar/turdansar-nft-096-407.jpg"
         ],
         "book_notation": true
       }
     ]
   },
   {
-    "id": "nd-draumkvaedet-ii",
+    "id": "nft-098",
     "custom": true,
-    "title": "Draumkvædet II",
-    "source_code": "ND",
-    "table_page": "116",
-    "source_title": "Norske dansevisur (1923), side 116",
+    "title": "Kavalerisjokk",
+    "source_code": "NF:T",
+    "table_page": "283",
+    "source_title": "Norske folkedansar: turdansar (1991), side 408",
     "aliases": [
-      "Draumkvædet II"
+      "Kavalerisjokk"
     ],
     "row_ids": [
-      "dfb37039-e793-559b-acb8-420a89e3c1ec"
+      "92a3990b-45fa-56de-bb43-12dfa6b9371a"
     ],
     "tracks": [
       {
-        "id": "nd-draumkvaedet-ii",
-        "variant": "",
-        "tempo": 96,
+        "id": "nft-098",
+        "variant": "Slått nr. 98",
+        "tempo": 112,
         "beat_unit": 1,
-        "instrument": "piano",
+        "instrument": "violin",
         "generation": {
           "date": "2026-12-09",
           "agent": "Codex"
         },
         "contributor": "",
-        "revision": "base-25c8dac857dc444846c37a4517aa50e05f7bdda65598e73eac33b100b64df36c",
-        "content_hash": "25c8dac857dc444846c37a4517aa50e05f7bdda65598e73eac33b100b64df36c",
-        "musicxml": "melodi/data/nd-draumkvaedet-ii.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=121",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "revision": "base-5755b904fb9eab5f20d9c881818085c3821a1009f13bd5303a4e727392692022",
+        "content_hash": "5755b904fb9eab5f20d9c881818085c3821a1009f13bd5303a4e727392692022",
+        "musicxml": "melodi/data/nft-098.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=408",
+        "comment": "Boka oppgjev firedel ≈ 112. To omløp av repetisjonen, deretter den trykte avslutninga «Siste gong».",
         "score_images": [
-          "melodi/notar/dansevisur/nd-draumkvaedet-ii-116.jpg"
+          "melodi/notar/turdansar-nft-098-408.jpg"
         ],
         "book_notation": true
       }
     ]
   },
   {
-    "id": "nd-draumkvaedet-iii",
+    "id": "nft-101",
     "custom": true,
-    "title": "Draumkvædet III",
-    "source_code": "ND",
-    "table_page": "118",
-    "source_title": "Norske dansevisur (1923), side 118",
+    "title": "Åttetur med mølle – Daniel Hægstad nr. 11",
+    "source_code": "NF:T",
+    "table_page": "280",
+    "source_title": "Norske folkedansar: turdansar (1991), side 410",
     "aliases": [
-      "Draumkvædet III"
+      "Åttetur med mølle – Daniel Hægstad nr. 11"
     ],
     "row_ids": [
-      "dfb37039-e793-559b-acb8-420a89e3c1ec"
+      "28af6d52-e10b-58fc-b639-3eb9ce9ae76d"
     ],
     "tracks": [
       {
-        "id": "nd-draumkvaedet-iii",
-        "variant": "",
-        "tempo": 88,
+        "id": "nft-101",
+        "variant": "Slått nr. 101",
+        "tempo": 168,
         "beat_unit": 1,
-        "instrument": "piano",
+        "instrument": "violin",
         "generation": {
           "date": "2026-12-09",
           "agent": "Codex"
         },
         "contributor": "",
-        "revision": "base-c06b4a54a9da0a9ecda2573a7cb9400b397ce08edd0b91a199317d6e25fedea2",
-        "content_hash": "c06b4a54a9da0a9ecda2573a7cb9400b397ce08edd0b91a199317d6e25fedea2",
-        "musicxml": "melodi/data/nd-draumkvaedet-iii.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=123",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. ",
+        "revision": "base-249e74618848147ae5fe9f309489cd5c7cf4abaddcd92bf1b013a00b4444834d",
+        "content_hash": "249e74618848147ae5fe9f309489cd5c7cf4abaddcd92bf1b013a00b4444834d",
+        "musicxml": "melodi/data/nft-101.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=410",
+        "comment": "Boka oppgjev firedel ≈ 160–176 (Klara Semb).",
         "score_images": [
-          "melodi/notar/dansevisur/nd-draumkvaedet-iii-118.jpg"
+          "melodi/notar/turdansar-nft-101-410.jpg"
         ],
         "book_notation": true
       }
     ]
   },
   {
-    "id": "nd-draumkvaedet-iv",
+    "id": "nft-106-attetur-asker",
     "custom": true,
-    "title": "Draumkvædet IV",
-    "source_code": "ND",
-    "table_page": "119",
-    "source_title": "Norske dansevisur (1923), side 119",
+    "title": "Åttetur frå Asker – alternativ slått 106",
+    "source_code": "NF:T",
+    "table_page": "279",
+    "source_title": "Norske folkedansar: turdansar (1991), side 413",
     "aliases": [
-      "Draumkvædet IV"
+      "Åttetur frå Asker – alternativ slått 106"
     ],
     "row_ids": [
-      "dfb37039-e793-559b-acb8-420a89e3c1ec"
+      "82163c8d-5d65-5261-ba91-f4fc44f73000"
     ],
     "tracks": [
       {
-        "id": "nd-draumkvaedet-iv",
-        "variant": "",
-        "tempo": 64,
-        "beat_unit": 1.5,
-        "instrument": "piano",
+        "id": "nft-106-attetur-asker",
+        "variant": "Slått nr. 106",
+        "tempo": 148,
+        "beat_unit": 1,
+        "instrument": "violin",
         "generation": {
           "date": "2026-12-09",
           "agent": "Codex"
         },
         "contributor": "",
-        "revision": "base-f58fbbd409bc73855bedd7ee77bef5f4fa44a9d7fba2a769839b820669e29b0e",
-        "content_hash": "f58fbbd409bc73855bedd7ee77bef5f4fa44a9d7fba2a769839b820669e29b0e",
-        "musicxml": "melodi/data/nd-draumkvaedet-iv.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=124",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Avspelinga følgjer dei store hovudnotane i opninga. Boka har òg små alternativnotar ved «i» og ei alternativ pause ved opptakten.",
+        "revision": "base-97600ca1e8c771ce2a135bf46a714ed4ecd724c7d328c329e612898c006b1575",
+        "content_hash": "97600ca1e8c771ce2a135bf46a714ed4ecd724c7d328c329e612898c006b1575",
+        "musicxml": "melodi/data/nft-106-attetur-asker.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=413",
+        "comment": "Alternativ Englis nr. 30 frå Ringerike. Boka oppgjev firedel ≈ 144–152 for Åttetur frå Asker; prøvelytting brukar 148.",
         "score_images": [
-          "melodi/notar/dansevisur/nd-draumkvaedet-iv-119.jpg"
+          "melodi/notar/turdansar-nft-106-413.jpg"
         ],
         "book_notation": true
       }
     ]
   },
   {
-    "id": "nd-roland-og-magnus-kongen",
+    "id": "nft-106-firetur-nes",
     "custom": true,
-    "title": "Roland og Magnus kongen",
-    "source_code": "ND",
-    "table_page": "127",
-    "source_title": "Norske dansevisur (1923), side 127",
+    "title": "Firetur frå Nes – alternativ slått 106",
+    "source_code": "NF:T",
+    "table_page": "277",
+    "source_title": "Norske folkedansar: turdansar (1991), side 413",
     "aliases": [
-      "Roland og Magnus kongen"
+      "Firetur frå Nes – alternativ slått 106"
     ],
     "row_ids": [
-      "e16d3d0e-3b3d-5ad7-8f7d-5e5c6c852330"
+      "5084cbd0-679a-52c8-9a51-b9e3d6ee20e6"
     ],
     "tracks": [
       {
-        "id": "nd-roland-og-magnus-kongen",
-        "variant": "",
-        "tempo": 72,
-        "beat_unit": 1.5,
-        "instrument": "piano",
+        "id": "nft-106-firetur-nes",
+        "variant": "Slått nr. 106",
+        "tempo": 168,
+        "beat_unit": 1,
+        "instrument": "violin",
         "generation": {
           "date": "2026-12-09",
           "agent": "Codex"
         },
         "contributor": "",
-        "revision": "base-a8cff488fdc7c511a428d11db301669d04549fb73625fd1ccbc3ee3144b7692f",
-        "content_hash": "a8cff488fdc7c511a428d11db301669d04549fb73625fd1ccbc3ee3144b7692f",
-        "musicxml": "melodi/data/nd-roland-og-magnus-kongen.musicxml",
-        "source_url": "https://www.nb.no/items/fbaf04438dfe2aa363a48836dc604291?page=132",
-        "comment": "Førebels avspelingsforslag; boka oppgjev ikkje metronomtal. Etterstevet skiftar til 3/8, slik det står i boka. Det vesle alternative pauseteiknet ved «dei» er ikkje ein ekstra pause i hovudmelodien.",
+        "revision": "base-1ba04dbbbb08db2f873e54d9473514443e7d5623f5805cecfb7974104f2e9da5",
+        "content_hash": "1ba04dbbbb08db2f873e54d9473514443e7d5623f5805cecfb7974104f2e9da5",
+        "musicxml": "melodi/data/nft-106-firetur-nes.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=413",
+        "comment": "Alternativ Englis nr. 30 frå Ringerike. Boka oppgjev firedel ≈ 160–176 for Firetur frå Nes; prøvelytting brukar 168.",
         "score_images": [
-          "melodi/notar/dansevisur/nd-roland-og-magnus-kongen-127.jpg"
+          "melodi/notar/turdansar-nft-106-413.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-111",
+    "custom": true,
+    "title": "Rugen",
+    "source_code": "NF:T",
+    "table_page": "287",
+    "source_title": "Norske folkedansar: turdansar (1991), side 416",
+    "aliases": [
+      "Rugen"
+    ],
+    "row_ids": [
+      "e53c2234-6189-5492-b3ac-7fc3e9e47dcc"
+    ],
+    "tracks": [
+      {
+        "id": "nft-111",
+        "variant": "Slått nr. 111",
+        "tempo": 78,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-6c10dc33ad3a0c12e508a3e104033abad3a583016841a8187260baa4f1905fb8",
+        "content_hash": "6c10dc33ad3a0c12e508a3e104033abad3a583016841a8187260baa4f1905fb8",
+        "musicxml": "melodi/data/nft-111.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=416",
+        "comment": "Boka oppgjev firedel = 72–84; 78 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-111-416.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-112",
+    "custom": true,
+    "title": "Sjutrøaren frå Senja",
+    "source_code": "NF:T",
+    "table_page": "289",
+    "source_title": "Norske folkedansar: turdansar (1991), side 416",
+    "aliases": [
+      "Sjutrøaren frå Senja"
+    ],
+    "row_ids": [
+      "6ca7b7d1-7c52-5690-a261-29c929d27f97"
+    ],
+    "tracks": [
+      {
+        "id": "nft-112",
+        "variant": "Slått nr. 112",
+        "tempo": 78,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-b3e59b28cc5e928cf55416d2519c2ccef89c9b4df30acf727156344d6822326d",
+        "content_hash": "b3e59b28cc5e928cf55416d2519c2ccef89c9b4df30acf727156344d6822326d",
+        "musicxml": "melodi/data/nft-112.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=416",
+        "comment": "Boka oppgjev firedel ≈ 72–84; 78 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-112-416.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-113-polkastoppen",
+    "custom": true,
+    "title": "Polkastoppen frå Østfold",
+    "source_code": "NF:T",
+    "table_page": "290",
+    "source_title": "Norske folkedansar: turdansar (1991), side 416, 417",
+    "aliases": [
+      "Polkastoppen frå Østfold"
+    ],
+    "row_ids": [
+      "cb9e3d82-1046-5c77-b6b7-bbbd32e0b9d5"
+    ],
+    "tracks": [
+      {
+        "id": "nft-113-polkastoppen",
+        "variant": "Slått nr. 113",
+        "tempo": 100,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-aa998e4abeea9994195b2d2a2ec0377d7023c9791a049de72aab234b37a50bb4",
+        "content_hash": "aa998e4abeea9994195b2d2a2ec0377d7023c9791a049de72aab234b37a50bb4",
+        "musicxml": "melodi/data/nft-113-polkastoppen.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=416",
+        "comment": "Boka oppgjev firedel ≈ 88–116; 100 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-113-416.jpg",
+          "melodi/notar/turdansar-nft-113-417.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-113-stoggen",
+    "custom": true,
+    "title": "Stoggen frå Hordaland",
+    "source_code": "NF:T",
+    "table_page": "291",
+    "source_title": "Norske folkedansar: turdansar (1991), side 416, 417",
+    "aliases": [
+      "Stoggen frå Hordaland"
+    ],
+    "row_ids": [
+      "ef7006d0-d40d-5a0c-807e-d8c35f155f80"
+    ],
+    "tracks": [
+      {
+        "id": "nft-113-stoggen",
+        "variant": "Slått nr. 113",
+        "tempo": 100,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-c999bc11d57392264c78db01397f5f505d0a4a4f04656369975222298c914b02",
+        "content_hash": "c999bc11d57392264c78db01397f5f505d0a4a4f04656369975222298c914b02",
+        "musicxml": "melodi/data/nft-113-stoggen.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=416",
+        "comment": "Boka oppgjev firedel ≈ 88–116; 100 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-113-416.jpg",
+          "melodi/notar/turdansar-nft-113-417.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-114",
+    "custom": true,
+    "title": "Lottistå",
+    "source_code": "NF:T",
+    "table_page": "293",
+    "source_title": "Norske folkedansar: turdansar (1991), side 417",
+    "aliases": [
+      "Lottistå"
+    ],
+    "row_ids": [
+      "05656bfb-aaad-5578-9253-3d6f9bf43cd5",
+      "f564557e-6192-5317-a5c9-f72048ce952c"
+    ],
+    "tracks": [
+      {
+        "id": "nft-114",
+        "variant": "Slått nr. 114",
+        "tempo": 100,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-c8b4d80ba65ee09388085efd0dbfd6351b4e811f6ffe6ad0b0f3f6e7bdb7127b",
+        "content_hash": "c8b4d80ba65ee09388085efd0dbfd6351b4e811f6ffe6ad0b0f3f6e7bdb7127b",
+        "musicxml": "melodi/data/nft-114.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=417",
+        "comment": "Boka oppgjev firedel ≈ 88–116; 100 er valt til prøvelytting. Ingen oppdikta tempoendring mellom takt 1–4 og 5–8.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-114-417.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-115",
+    "custom": true,
+    "title": "Klappdans frå Østfold",
+    "source_code": "NF:T",
+    "table_page": "296",
+    "source_title": "Norske folkedansar: turdansar (1991), side 417",
+    "aliases": [
+      "Klappdans frå Østfold"
+    ],
+    "row_ids": [
+      "e98ec922-64c8-5607-8ece-d96fdae44afd"
+    ],
+    "tracks": [
+      {
+        "id": "nft-115",
+        "variant": "Slått nr. 115",
+        "tempo": 104,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-09cd8831e1ff78524b10b428266053b6412eb239773767f3076cb23b2ba9caf7",
+        "content_hash": "09cd8831e1ff78524b10b428266053b6412eb239773767f3076cb23b2ba9caf7",
+        "musicxml": "melodi/data/nft-115.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=417",
+        "comment": "Boka oppgjev firedel = 96–112; 104 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-115-417.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-116",
+    "custom": true,
+    "title": "Niaren frå Senja",
+    "source_code": "NF:T",
+    "table_page": "298",
+    "source_title": "Norske folkedansar: turdansar (1991), side 418",
+    "aliases": [
+      "Niaren frå Senja"
+    ],
+    "row_ids": [
+      "8df760e5-c435-5b28-9c94-20f925d855a5"
+    ],
+    "tracks": [
+      {
+        "id": "nft-116",
+        "variant": "Slått nr. 116",
+        "tempo": 100,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-6e5b39fdea21135df9ab77705f86488caa284d4f5eab1375d7fa8c41baca00d2",
+        "content_hash": "6e5b39fdea21135df9ab77705f86488caa284d4f5eab1375d7fa8c41baca00d2",
+        "musicxml": "melodi/data/nft-116.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=418",
+        "comment": "Boka oppgjev firedel ≈ 88–116; 100 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-116-418.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-117",
+    "custom": true,
+    "title": "Tantoli",
+    "source_code": "NF:T",
+    "table_page": "299",
+    "source_title": "Norske folkedansar: turdansar (1991), side 418",
+    "aliases": [
+      "Tantoli"
+    ],
+    "row_ids": [
+      "212606a8-8c32-582e-8920-048bdbae904b"
+    ],
+    "tracks": [
+      {
+        "id": "nft-117",
+        "variant": "Slått nr. 117",
+        "tempo": 76,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-0b13b52e4db263750c56a6ebd034651b67c5f0cbcfbb1b57c2dd3a6a920aca10",
+        "content_hash": "0b13b52e4db263750c56a6ebd034651b67c5f0cbcfbb1b57c2dd3a6a920aca10",
+        "musicxml": "melodi/data/nft-117.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=418",
+        "comment": "Boka oppgjev firedel ≈ 72–80; 76 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-117-418.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-118",
+    "custom": true,
+    "title": "Varsovienne",
+    "source_code": "NF:T",
+    "table_page": "301",
+    "source_title": "Norske folkedansar: turdansar (1991), side 418, 419",
+    "aliases": [
+      "Varsovienne"
+    ],
+    "row_ids": [
+      "697a66a6-4444-5dcb-b215-757c96410dca"
+    ],
+    "tracks": [
+      {
+        "id": "nft-118",
+        "variant": "Slått nr. 118",
+        "tempo": 141,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-7b196ace16acc423d9f18e3e4db3353e8245db107436cf7bae78bd8f07b5f0f8",
+        "content_hash": "7b196ace16acc423d9f18e3e4db3353e8245db107436cf7bae78bd8f07b5f0f8",
+        "musicxml": "melodi/data/nft-118.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=418",
+        "comment": "Boka oppgjev firedel = 138–144 (Klara Semb). Prøvelytting brukar 141.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-118-418.jpg",
+          "melodi/notar/turdansar-nft-118-419.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-119",
+    "custom": true,
+    "title": "Herr Smett frå Senja",
+    "source_code": "NF:T",
+    "table_page": "303",
+    "source_title": "Norske folkedansar: turdansar (1991), side 419",
+    "aliases": [
+      "Herr Smett frå Senja"
+    ],
+    "row_ids": [
+      "249f6372-92a3-5c69-9175-183dfca6a989"
+    ],
+    "tracks": [
+      {
+        "id": "nft-119",
+        "variant": "Slått nr. 119",
+        "tempo": 120,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-e2245d79e10871d6dc9feaa1bf4c425cd291a1aa935080ebb58c166df7bd21db",
+        "content_hash": "e2245d79e10871d6dc9feaa1bf4c425cd291a1aa935080ebb58c166df7bd21db",
+        "musicxml": "melodi/data/nft-119.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=419",
+        "comment": "Boka oppgjev firedel ≈ 112–132; 120 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-119-419.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-120",
+    "custom": true,
+    "title": "Tyrolaren frå Holt",
+    "source_code": "NF:T",
+    "table_page": "307",
+    "source_title": "Norske folkedansar: turdansar (1991), side 419",
+    "aliases": [
+      "Tyrolaren frå Holt"
+    ],
+    "row_ids": [
+      "cbd65377-bb48-5f6f-b485-bdd4eefb481e"
+    ],
+    "tracks": [
+      {
+        "id": "nft-120",
+        "variant": "Slått nr. 120",
+        "tempo": 138,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-3780f416b3e22f1b56015a83f38f35cdf1ff37e4aeeafa9c0b173fa026aba6b1",
+        "content_hash": "3780f416b3e22f1b56015a83f38f35cdf1ff37e4aeeafa9c0b173fa026aba6b1",
+        "musicxml": "melodi/data/nft-120.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=419",
+        "comment": "Boka oppgjev firedel = 132–144; 138 er valt til prøvelytting.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-120-419.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-121",
+    "custom": true,
+    "title": "Tyrolarvals – Trond Knudsen nr. 122",
+    "source_code": "NF:T",
+    "table_page": "305",
+    "source_title": "Norske folkedansar: turdansar (1991), side 420",
+    "aliases": [
+      "Tyrolarvals – Trond Knudsen nr. 122"
+    ],
+    "row_ids": [
+      "c00dcc1c-0d54-585a-a4dd-8beef262e3bb"
+    ],
+    "tracks": [
+      {
+        "id": "nft-121",
+        "variant": "Slått nr. 121",
+        "tempo": 138,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-e9fcefd9480392fe8d8d8ac2ee9d3c30134b48021930a5c437a707fe9ec1e39e",
+        "content_hash": "e9fcefd9480392fe8d8d8ac2ee9d3c30134b48021930a5c437a707fe9ec1e39e",
+        "musicxml": "melodi/data/nft-121.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=420",
+        "comment": "Boka oppgjev firedel = 132–144; prøvelytting brukar 138.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-121-420.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-123",
+    "custom": true,
+    "title": "Pas d’Espagne",
+    "source_code": "NF:T",
+    "table_page": "309",
+    "source_title": "Norske folkedansar: turdansar (1991), side 422",
+    "aliases": [
+      "Pas d’Espagne"
+    ],
+    "row_ids": [
+      "7b527996-4bb3-58c7-81b2-cb80fc44fa1a"
+    ],
+    "tracks": [
+      {
+        "id": "nft-123",
+        "variant": "Slått nr. 123",
+        "tempo": 152,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-cad2f4d49a17b8ced124fd6551d2d7a7dc25f89c9bd4d31c79a6e6a872a13a25",
+        "content_hash": "cad2f4d49a17b8ced124fd6551d2d7a7dc25f89c9bd4d31c79a6e6a872a13a25",
+        "musicxml": "melodi/data/nft-123.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=422",
+        "comment": "Boka oppgjev firedel ≈ 144–160; prøvelytting brukar 152.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-123-422.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-125",
+    "custom": true,
+    "title": "Gamal reinlender / Sunnmørsreinlender – frå Vingelen",
+    "source_code": "NF:T",
+    "table_page": "312",
+    "source_title": "Norske folkedansar: turdansar (1991), side 424",
+    "aliases": [
+      "Gamal reinlender / Sunnmørsreinlender – frå Vingelen"
+    ],
+    "row_ids": [
+      "984c5baf-0b6e-534a-b10b-2856a9bf577f",
+      "a84c427a-2e5d-511d-9cbb-c10667358502"
+    ],
+    "tracks": [
+      {
+        "id": "nft-125",
+        "variant": "Slått nr. 125",
+        "tempo": 82,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-15ca5ef407e47dd80d27d43b4cd47c1c127da42a218ca6f3743b761ddee2aaae",
+        "content_hash": "15ca5ef407e47dd80d27d43b4cd47c1c127da42a218ca6f3743b761ddee2aaae",
+        "musicxml": "melodi/data/nft-125.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=424",
+        "comment": "Boka oppgjev firedel ≈ 76–88 (Klara Semb). Prøvelytting brukar 82.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-125-424.jpg"
+        ],
+        "book_notation": true
+      }
+    ]
+  },
+  {
+    "id": "nft-126",
+    "custom": true,
+    "title": "Pariserpolka med turar",
+    "source_code": "NF:T",
+    "table_page": "322",
+    "source_title": "Norske folkedansar: turdansar (1991), side 424",
+    "aliases": [
+      "Pariserpolka med turar"
+    ],
+    "row_ids": [
+      "5de1dfea-bf84-59a5-a8f5-51283e6ce211"
+    ],
+    "tracks": [
+      {
+        "id": "nft-126",
+        "variant": "Slått nr. 126",
+        "tempo": 84,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-cce5ce515845ea39b72353d2de42064844849738df8ac4a5cbbfe0b728f3d189",
+        "content_hash": "cce5ce515845ea39b72353d2de42064844849738df8ac4a5cbbfe0b728f3d189",
+        "musicxml": "melodi/data/nft-126.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=424",
+        "comment": "Boka oppgjev firedel ≈ 84 (Klara Semb). I dobbeltgrepa i takt 23–24 spelar prøvelyttinga den øvste meloditonen.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-126-424.jpg"
         ],
         "book_notation": true
       }
@@ -10332,6 +10332,27 @@ window.DANSEMELODIAR = [
         "book_notation": true
       },
       {
+        "id": "nft-083-tur-2",
+        "variant": "Slått nr. 83",
+        "tempo": 76,
+        "beat_unit": 1,
+        "instrument": "violin",
+        "generation": {
+          "date": "2026-12-09",
+          "agent": "Codex"
+        },
+        "contributor": "",
+        "revision": "base-6798b983eb84d23097a9f684c7634a4a399d3eb541c756bdeab5dfcc3f492ec5",
+        "content_hash": "6798b983eb84d23097a9f684c7634a4a399d3eb541c756bdeab5dfcc3f492ec5",
+        "musicxml": "melodi/data/nft-083-tur-2.musicxml",
+        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=392",
+        "comment": "Firedel ≈ 72–80. Førespel og fire omgangar med trykte repetisjonar; siste omgang har fjerde avslutning. D.S. er skriven ut.",
+        "score_images": [
+          "melodi/notar/turdansar-nft-083-392.jpg"
+        ],
+        "book_notation": true
+      },
+      {
         "id": "nft-083-tur-3",
         "variant": "Slått nr. 83",
         "tempo": 136,
@@ -10370,27 +10391,6 @@ window.DANSEMELODIAR = [
         "comment": "Firedel ≈ 132–140. Førespel og fire omgangar; D.S. og fjerde avslutning er skrivne ut.",
         "score_images": [
           "melodi/notar/turdansar-nft-083-393.jpg"
-        ],
-        "book_notation": true
-      },
-      {
-        "id": "nft-083-tur-2",
-        "variant": "Slått nr. 83",
-        "tempo": 76,
-        "beat_unit": 1,
-        "instrument": "violin",
-        "generation": {
-          "date": "2026-12-09",
-          "agent": "Codex"
-        },
-        "contributor": "",
-        "revision": "base-6798b983eb84d23097a9f684c7634a4a399d3eb541c756bdeab5dfcc3f492ec5",
-        "content_hash": "6798b983eb84d23097a9f684c7634a4a399d3eb541c756bdeab5dfcc3f492ec5",
-        "musicxml": "melodi/data/nft-083-tur-2.musicxml",
-        "source_url": "https://www.nb.no/items/116deb337aa5355ce5d1928fe6f0f976?page=392",
-        "comment": "Firedel ≈ 72–80. Førespel og fire omgangar med trykte repetisjonar; siste omgang har fjerde avslutning. D.S. er skriven ut.",
-        "score_images": [
-          "melodi/notar/turdansar-nft-083-392.jpg"
         ],
         "book_notation": true
       },
