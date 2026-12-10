@@ -3,6 +3,9 @@
 Avgrensa testområde frå Penpot-utkastet «Dansen i sentrum». Publisert på
 `/folkedanspedia/`, med `noindex`. Framsida til folkedans.net er uendra.
 
+Undertittelen på alle Folkedanspedia-sider skal vere «Ein prototype på noko
+som kan bli ganske kult.». Prototypestatusen gjeld heile Folkedanspedia.
+
 Roland, Seksmannsril og Stigelin har eigne dansesider. Dei andre korta lenkjer til dagens melodisider.
 NF:S-teksten på dansesida er ordrett avskriven frå PDF-en levert av
 Noregs Ungdomslag (s. 157–160). Originalsidene ligg under Kjelder.
