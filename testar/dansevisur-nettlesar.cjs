@@ -3,6 +3,7 @@ const {chromium}=require('playwright');
 const fs=require('node:fs');
 const path=require('node:path');
 const vm=require('node:vm');
+const os=require('node:os');
 const assert=require('node:assert/strict');
 const root=path.resolve(__dirname,'..');
 const additions=JSON.parse(fs.readFileSync(path.join(root,'redaksjon/data/dansevisur.json'),'utf8'));
@@ -54,7 +55,7 @@ for(const row of rows){
  await page.locator('[data-note=play]').click();
  await page.waitForFunction(()=>Number(document.querySelector('[data-note=seek]').value)>0);
  await page.locator('[data-note=stop]').click();
- await page.screenshot({path:'/private/tmp/dansevisur-publisert-mobil.png',fullPage:true});
+ await page.screenshot({path:path.join(os.tmpdir(),'dansevisur-publisert-mobil.png'),fullPage:true});
  assert.deepEqual(errors,[]);
  console.log('OK: 61 songrader, 61 avspelingar, sju utelatne oppføringar og fire Draumkvædet-variantar.');
  }finally{await browser.close();}
